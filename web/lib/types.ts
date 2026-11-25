@@ -12,7 +12,9 @@ export type Segment = { id: string; text: string; cards: string[]; image: string
 export type SubtitlePosition = "center" | "lower";
 export type EpisodeDetail = Episode & { segments: Segment[]; script: string; publish: string;
   /** "subtitles" in episode.json (null = renderer default: lower for host video, center otherwise) */
-  subtitles: SubtitlePosition | null; subtitlesDefault: SubtitlePosition };
+  subtitles: SubtitlePosition | null; subtitlesDefault: SubtitlePosition;
+  /** story mode: languages written in episode.json, and the subset to voice + render (episode.json "render_languages") */
+  languages: string[]; renderLanguages: string[] };
 export type Order = { id: string; template: string; title: string; series: string; prompt: string; created_at: string; job_id: string; episodes: string[] };
 export type Schedule = { timezone: "Asia/Bangkok"; slots: Record<Platform, string[]>; main_slot: string; test_until: string };
 export type Slot = { platform: Platform; time: string; state: "posted" | "due" | "upcoming" | "empty"; episode: Episode | null; post?: Post };

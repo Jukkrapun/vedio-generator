@@ -102,8 +102,12 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/tts.py", episode_path(a["episode"])]
     if t == "render":
         # long-form story mode builds its voice per language inside render_story.py
-        story = (read(ROOT / episode_path(a["episode"]) / "episode.json") or {}).get("mode") == "story"
-        return [PY, "tools/render_story.py" if story else "tools/render_reel.py", episode_path(a["episode"])]
+        episode = read(ROOT / episode_path(a["episode"]) / "episode.json") or {}
+        if episode.get("mode") != "story":
+            return [PY, "tools/render_reel.py", episode_path(a["episode"])]
+        langs = [l for l in episode.get("render_languages") or [] if l in episode.get("languages", {})]
+        lang_arg = ["--lang", langs[0]] if len(langs) == 1 else []  # 0 or all languages -> render_story renders every language
+        return [PY, "tools/render_story.py", episode_path(a["episode"]), *lang_arg]
     if t == "voice_samples":  # characters page: one ElevenLabs line per emotion in character.json "samples"
         return [PY, "tools/voice_samples.py", a["character"]]
     if t in ("claude", "revise"):

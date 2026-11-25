@@ -124,7 +124,7 @@ export function textOf(text: unknown, lang?: string): string {
   return "";
 }
 type RawSegment = { id?: string; text?: string | Record<string, string>; skip?: boolean; cards?: string[]; image?: string; image_prompt?: string; image_prompt_th?: string };
-type RawEpisode = { subtitles?: string; host?: unknown; title?: string; tags?: string[]; mode?: Mode; posts?: Post[]; publish_version?: string; review?: Review; segments?: RawSegment[] };
+type RawEpisode = { languages?: Record<string, unknown>; render_languages?: string[]; subtitles?: string; host?: unknown; title?: string; tags?: string[]; mode?: Mode; posts?: Post[]; publish_version?: string; review?: Review; segments?: RawSegment[] };
 
 async function loadEpisode(series: string, slug: string): Promise<{ episode: Episode; raw: RawEpisode } | null> {
   const raw = await readJson<RawEpisode | null>(path.join(episodeDir(series, slug), "episode.json"), null);
@@ -207,6 +207,9 @@ export async function getEpisodeDetail(series: string, slug: string): Promise<Ep
     // same default as tools/render_reel.py: lower third only when a lip-synced host is on screen
     subtitles: loaded.raw.subtitles === "lower" || loaded.raw.subtitles === "center" ? loaded.raw.subtitles : null,
     subtitlesDefault: loaded.raw.mode === "video" && loaded.raw.host ? "lower" : "center",
+    languages: Object.keys(loaded.raw.languages ?? {}),
+    renderLanguages: (loaded.raw.render_languages ?? []).filter(l => l in (loaded.raw.languages ?? {})).length
+      ? (loaded.raw.render_languages ?? []).filter(l => l in (loaded.raw.languages ?? {})) : Object.keys(loaded.raw.languages ?? {}),
     script: await readText(path.join(dir, "script.md")),
     publish: await readText(path.join(dir, "publish.md")),
   };
@@ -421,7 +424,7 @@ export async function stageAction(series: string, slug: string, action: StageAct
 }
 
 /** Inline script edits from the review page. */
-export async function updateScript(series: string, slug: string, body: { segments?: { id: string; text?: string; cards?: string[]; image_prompt?: string; image_prompt_th?: string }[]; publish?: string; title?: string; subtitles?: string | null }) {
+export async function updateScript(series: string, slug: string, body: { segments?: { id: string; text?: string; cards?: string[]; image_prompt?: string; image_prompt_th?: string }[]; publish?: string; title?: string; subtitles?: string | null; render_languages?: string[] }) {
   const thaiEdited: string[] = [];
   const dir = await resolveEpisode(series, slug);
   if (!dir) throw new Error("episode not found");
@@ -442,6 +445,12 @@ export async function updateScript(series: string, slug: string, body: { segment
     if (typeof body.title === "string" && body.title.trim()) data.title = body.title.trim();
     if (body.subtitles === null) delete data.subtitles;
     else if (body.subtitles === "lower" || body.subtitles === "center") data.subtitles = body.subtitles;
+    if (Array.isArray(body.render_languages)) {
+      const known = Object.keys(data.languages ?? {});
+      const chosen = body.render_languages.map(String).filter(l => known.includes(l));
+      if (!chosen.length) throw new Error("เลือกอย่างน้อย 1 ภาษา");
+      if (chosen.length === known.length) delete data.render_languages; else data.render_languages = chosen;
+    }
     await writeJson(file, data);
   });
   if (typeof body.publish === "string") await fs.writeFile(path.join(dir, "publish.md"), body.publish, "utf-8");

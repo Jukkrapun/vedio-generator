@@ -341,6 +341,28 @@ function PromptText({ seg }: { seg: EpisodeDetail["segments"][number] }) {
     <button type="button" className="lang-toggle" onClick={() => setEnglish(!english)}>{english ? "ไทย" : "EN"}</button></span>;
 }
 
+const LANG_NAMES: Record<string, string> = { th: "ไทย", en: "อังกฤษ", ja: "ญี่ปุ่น", zh: "จีน", ko: "เกาหลี" };
+
+/** Story mode: which languages to voice + render after the images are approved (episode.json "render_languages"). */
+function LanguagePicker({ id, detail, busy }: { id: string; detail: EpisodeDetail; busy: boolean }) {
+  const [chosen, setChosen] = useState<string[]>(detail.renderLanguages);
+  useEffect(() => { setChosen(detail.renderLanguages); }, [detail.renderLanguages]);
+  async function toggle(lang: string) {
+    const next = chosen.includes(lang) ? chosen.filter(l => l !== lang) : [...chosen, lang];
+    if (!next.length) { toast.error("ต้องเลือกอย่างน้อย 1 ภาษา"); return; }
+    await api("/api/episodes/" + id + "/script", { method: "PATCH", json: { render_languages: next } }).catch(fail);
+    setChosen(next);
+  }
+  return <Card className="section-card language-picker">
+    <div><span className="small muted">ทำเสียง + เรนเดอร์ภาษา</span>
+      <span className="small muted">{chosen.length} จาก {detail.languages.length} ภาษา · เรื่องยาวใช้เวลาเรนเดอร์หลายนาทีต่อภาษา</span></div>
+    <div className="language-options">{detail.languages.map(lang => <label key={lang} className={"language-option" + (chosen.includes(lang) ? " selected" : "")}>
+      <input type="checkbox" disabled={busy} checked={chosen.includes(lang)} onChange={() => void toggle(lang)} />
+      <strong>{LANG_NAMES[lang] ?? lang}</strong><span className="small muted">{lang}</span>
+    </label>)}</div>
+  </Card>;
+}
+
 function ImagesReview({ id, detail, asset, busy }: { id: string; detail: EpisodeDetail; asset: (f: string) => string; busy: boolean }) {
   const { enqueue } = useOps();
   const [redo, setRedo] = useState<{ seg: string; prompt: string } | null>(null);
@@ -360,6 +382,7 @@ function ImagesReview({ id, detail, asset, busy }: { id: string; detail: Episode
   const zoomed = zoom === null ? null : items[zoom];
   return <>
     {detail.mode !== "story" && <VoicePicker id={id} detail={detail} busy={busy} record={false} />}
+    {detail.mode === "story" && detail.languages.length > 1 && <LanguagePicker id={id} detail={detail} busy={busy} />}
     {zoomed && <div className="lightbox" role="dialog" aria-modal="true" aria-label={"ภาพ " + zoomed.id} onClick={() => setZoom(null)}>
       <img src={asset(zoomed.image)} alt={zoomed.image_prompt} />
       <div className="lightbox-bar" onClick={event => event.stopPropagation()}>

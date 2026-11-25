@@ -445,3 +445,9 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .character-uses { display: grid; gap: 4px; padding-left: 18px; overflow-wrap: anywhere; }
 @media (min-width: 620px) { .character-voice { grid-template-columns: 2fr 1fr; } }
 .character-sample-run { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.language-picker { display: grid; gap: 10px; margin-bottom: 14px; }
+.language-picker > div:first-child { display: flex; justify-content: space-between; gap: 8px; flex-wrap: wrap; }
+.language-options { display: flex; gap: 8px; flex-wrap: wrap; }
+.language-option { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; }
+.language-option.selected { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+.language-option input { width: 18px; height: 18px; min-height: 0; accent-color: var(--accent); }
