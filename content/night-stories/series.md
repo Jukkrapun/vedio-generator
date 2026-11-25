@@ -30,7 +30,11 @@ made from the same images. Plan: `docs/long-form/PLAN.md`.
 - English is a natural **rewrite**, not a word-for-word translation. Names/places may be localized.
 - **Bedtime story format (user's decision 2026-11-24, from 004 night-train on):** the story should
   lull people to sleep, not keep them guessing. Episodes 001–002 used the older "small mystery" style.
-  - Calm, safe, cozy settings (night trains, a grandmother's house in the rain, bakeries, lighthouses, libraries).
+  - **Audience (user, 2026-11-26): people who stay up late, watching at 21:00.** Topics start from their own
+    nights (can't stop scrolling, "I'll sleep early tonight", work chats, living alone). Generic cozy/folk settings
+    (grandma's house, bakeries, lighthouses) were rejected. The user wants **stress relief through light comedy**.
+  - **Main line from 006: "คืนนี้นอนเร็วแน่นอน"**, a recurring light comedy with ต้นกล้า `tonkla`
+    (plan + fixed open/close: `tonkla.md`). Clean-line webtoon look, `"characters": ["tonkla"]`.
   - Lots of sense detail: sounds, smells, warm light, blankets. A repeated sound motif works well (e.g. "กึก… กัก…").
   - No shocks, no strong twist. The turn is a gentle reframe at about 70% of the story.
   - Pace slows in the second half: shorter lines, `pause_sec` about 1.0.

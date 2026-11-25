@@ -1,0 +1,703 @@
+{
+  "mode": "story",
+  "title": "คืนนี้นอนเร็วแน่นอน #1: เพนกวินนอนวันละหลายพันครั้ง",
+  "tags": [
+    "tonkla",
+    "comedy",
+    "sleep-story",
+    "night-owl",
+    "phone"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "คืนนี้นอนเร็วแน่นอน #1: เพนกวินนอนวันละหลายพันครั้ง",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    },
+    "en": {
+      "title": "Early Night, Definitely #1: Penguins Nap Thousands of Times a Day",
+      "tts": "elevenlabs",
+      "voice": "Z3R5wn05IrDiVCyEkUrK",
+      "model": "eleven_v3",
+      "language": "en",
+      "fallback": {
+        "tts": "edge",
+        "voice": "en-US-AvaNeural",
+        "rate": "-8%"
+      }
+    }
+  },
+  "pause_sec": 1.0,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": true,
+  "image_style": "clean uniform dark-brown lineart (#3A2E2A), consistent line weight, flat cel shading with at most one hard-edged shadow tone, solid color fills, generous negative space, limited palette: cream #F4EBDD, terracotta #D9825B, teal #3E7C7B, lamp yellow #F2C14E, night shown as a muted dusty-blue window #6F8AA8 (never a heavy dark navy frame), light has a clear source (desk lamp, phone glow or window), gently funny and cozy mood, no gradients, no painterly texture, no film grain, no photorealism",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คำสัญญาตอนสี่ทุ่ม",
+        "en": "The 10 p.m. Promise"
+      },
+      "image": "images/01-promise.png",
+      "image_prompt": "Tonkla standing on his bed at 10 p.m., fist raised in a determined vow, pointing at a small round cactus in a pot on his desk, warm desk lamp on, dusty-blue window behind, medium-wide shot, comedic heroic pose",
+      "image_prompt_th": "ต้นกล้ายืนบนเตียงตอนสี่ทุ่ม ชูกำปั้นแบบตั้งใจแน่วแน่ ชี้ไปที่กระบองเพชรกลม ๆ ในกระถางบนโต๊ะ โคมไฟโต๊ะเปิดอยู่สีอุ่น หน้าต่างสีฟ้าหม่นด้านหลัง ภาพระยะกลางค่อนกว้าง ท่าฮีโร่แบบตลก ๆ",
+      "text": {
+        "th": "สี่ทุ่มตรง ต้นกล้าประกาศว่า…\nคืนนี้ นอนเร็วแน่นอน",
+        "en": "Ten p.m. sharp. Tonkla announced…\ntonight, he's sleeping early. Definitely."
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/02-pi-nam.png",
+      "image_prompt": "close-up of Pi Nam, a small round green cactus in a terracotta pot on a wooden desk, deadpan and unimpressed, warm lamp light from the side, Tonkla slightly out of focus in the background still in his vow pose",
+      "image_prompt_th": "ภาพใกล้พี่หนาม กระบองเพชรกลมสีเขียวในกระถางดินเผาบนโต๊ะไม้ ดูนิ่ง ๆ ไม่ตื่นเต้น แสงโคมไฟอุ่นจากด้านข้าง ต้นกล้าหลุดโฟกัสอยู่ด้านหลังยังทำท่าประกาศอยู่",
+      "text": {
+        "th": "เขาประกาศกับพี่หนาม\nกระบองเพชรบนโต๊ะ ที่เป็นรูมเมทคนเดียวของเขา",
+        "en": "He said it to Pi Nam,\nthe cactus on his desk and his only roommate."
+      }
+    },
+    {
+      "id": "s03",
+      "image": "images/02-pi-nam.png",
+      "text": {
+        "th": "พี่หนามไม่ได้ตอบอะไร\nแต่ก็ดูไม่ได้เชื่อเหมือนกัน",
+        "en": "Pi Nam didn't say anything.\nBut he didn't look convinced, either."
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/01-promise.png",
+      "text": {
+        "th": "นี่คือเรื่องของคืนนั้น\nว่าเกิดอะไรขึ้นบ้าง ระหว่างสี่ทุ่ม… กับตีสอง",
+        "en": "This is the story of that night,\nand everything that happened between ten p.m.… and two a.m."
+      }
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "พิธีก่อนนอน",
+        "en": "The Routine"
+      },
+      "image": "images/03-routine.png",
+      "image_prompt": "Tonkla in a small tidy bathroom brushing his teeth very seriously with a timer phone propped up, towel on his shoulder, bright warm light, medium shot, earnest expression",
+      "image_prompt_th": "ต้นกล้าในห้องน้ำเล็ก ๆ ที่สะอาด แปรงฟันอย่างจริงจังมาก ตั้งมือถือจับเวลาไว้ ผ้าขนหนูพาดไหล่ แสงอุ่นสว่าง ภาพระยะกลาง สีหน้าตั้งใจ",
+      "text": {
+        "th": "ต้นกล้าเริ่มอย่างมืออาชีพ\nอาบน้ำอุ่น แปรงฟันครบสองนาที จับเวลาจริง",
+        "en": "Tonkla started like a professional.\nA warm shower. Two full minutes of brushing, with a timer."
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/03-routine.png",
+      "text": {
+        "th": "ทาครีม ปิดไฟห้องน้ำ\nเปิดพัดลมเบอร์หนึ่ง ซึ่งเป็นเบอร์ของคนที่จริงจังกับการนอน",
+        "en": "Moisturiser. Bathroom light off.\nFan on speed one, which is the speed of someone who takes sleep seriously."
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/04-tucked-in.png",
+      "image_prompt": "Tonkla tucked neatly into bed under a teal blanket up to his chin, holding his phone above his face reading, satisfied smile, bedside lamp on, cactus on the desk nearby, overhead view",
+      "image_prompt_th": "ต้นกล้านอนห่มผ้าห่มสีเขียวอมฟ้าเรียบร้อยถึงคาง ถือมือถือไว้เหนือหน้าอ่านอะไรบางอย่าง ยิ้มพอใจ โคมไฟข้างเตียงเปิด กระบองเพชรอยู่บนโต๊ะใกล้ ๆ มุมมองจากด้านบน",
+      "text": {
+        "th": "สี่ทุ่มเจ็ดนาที เขาห่มผ้าถึงคาง\nเรียบร้อยเหมือนเด็กในโฆษณานม",
+        "en": "At seven past ten, the blanket was up to his chin,\nneat as a child in a milk commercial."
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "เหลืออย่างเดียว\nคืออ่านบทความ \"สิบวิธีหลับให้เร็วขึ้น\" เพื่อความชัวร์",
+        "en": "Only one thing left:\nreading an article called \"Ten Ways to Fall Asleep Faster\", just to be sure."
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "วิธีที่หนึ่ง… วางมือถือ",
+        "en": "Tip number one… put down your phone."
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "ต้นกล้าพยักหน้าเห็นด้วย\nแล้วเลื่อนลงไปอ่านวิธีที่สอง",
+        "en": "Tonkla nodded in full agreement,\nand scrolled down to tip number two."
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "แค่คลิปเดียว",
+        "en": "Just One Video"
+      },
+      "image": "images/05-one-video.png",
+      "image_prompt": "close-up of Tonkla's face lit by phone glow in the dark bedroom, glasses reflecting the screen, mouth slightly open, cowlick tilted, the room behind in soft dusty blue",
+      "image_prompt_th": "ภาพใกล้หน้าต้นกล้าที่สว่างด้วยแสงจอมือถือในห้องนอนที่มืด แว่นสะท้อนจอ ปากอ้านิด ๆ ผมปอยชี้เอียง ห้องด้านหลังเป็นสีฟ้าหม่นนุ่ม ๆ",
+      "text": {
+        "th": "ท้ายบทความมีคลิปแนะนำ\n\"ทำไมเราถึงนอนไม่หลับ\" ยาวแค่สี่นาที",
+        "en": "At the end of the article was a suggested video:\n\"Why Can't We Sleep?\" Only four minutes long."
+      }
+    },
+    {
+      "id": "s12",
+      "image": "images/05-one-video.png",
+      "text": {
+        "th": "สี่นาทีเอง\nต้นกล้าคิด ดูจบแล้วจะได้หลับอย่างมีความรู้",
+        "en": "Only four minutes,\nTonkla thought. He'd fall asleep better informed."
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/05-one-video.png",
+      "text": {
+        "th": "พอคลิปจบ ก็มีคลิปต่อไปขึ้นมาเอง\n\"สัตว์ชนิดไหน นอนแปลกที่สุดในโลก\"",
+        "en": "When it ended, the next one started by itself:\n\"Which Animal Sleeps the Weirdest?\""
+      }
+    },
+    {
+      "id": "s14",
+      "image": "images/06-dolphin.png",
+      "image_prompt": "imaginary scene in clean webtoon style: a happy dolphin sleeping while swimming in a calm teal sea, one eye closed and one eye open, little 'z' bubbles rising, cute and simple",
+      "image_prompt_th": "ฉากจินตนาการสไตล์เว็บตูน: โลมาอารมณ์ดีกำลังหลับขณะว่ายน้ำในทะเลสีเขียวอมฟ้าที่สงบ หลับตาข้างหนึ่ง ลืมตาอีกข้าง มีฟองอากาศลอยขึ้น น่ารักและเรียบง่าย",
+      "text": {
+        "th": "เขาได้รู้ว่าโลมานอนทีละครึ่งสมอง\nหลับไปข้างหนึ่ง อีกข้างยังว่ายน้ำต่อ",
+        "en": "He learned that dolphins sleep with half a brain at a time.\nOne half sleeps, the other half keeps swimming."
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/06-dolphin.png",
+      "text": {
+        "th": "ต้นกล้ามองเพดานแล้วคิดว่า…\nตอนประชุมบ่ายวันจันทร์ เขาก็ทำแบบนี้ได้เหมือนกัน",
+        "en": "Tonkla looked at the ceiling and thought…\nhe could do that too, in Monday afternoon meetings."
+      }
+    },
+    {
+      "id": "s16",
+      "image": "images/06-dolphin.png",
+      "text": {
+        "th": "คลิปต่อมาบอกว่าโคอาลานอนวันละยี่สิบชั่วโมง\nต้นกล้ารู้สึกอิจฉา แบบที่ไม่เคยอิจฉาใครมาก่อน",
+        "en": "The next one said koalas sleep twenty hours a day.\nTonkla felt a jealousy he had never felt for anyone."
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/07-penguins.png",
+      "image_prompt": "imaginary scene in clean webtoon style: a colony of small chinstrap penguins on white ice, many of them nodding off for a second while standing, tiny sleep bubbles over their heads, soft pastel sky, funny and cute",
+      "image_prompt_th": "ฉากจินตนาการสไตล์เว็บตูน: ฝูงเพนกวินชินสแตรปตัวเล็กบนน้ำแข็งสีขาว หลายตัวกำลังสัปหงกหลับวูบหนึ่งวินาทีทั้งที่ยืนอยู่ มีฟองสีขาวเล็ก ๆ เหนือหัว ฟ้าสีพาสเทลนุ่ม ๆ ตลกและน่ารัก",
+      "text": {
+        "th": "แล้วคลิปถัดไปก็เปลี่ยนชีวิตเขา",
+        "en": "And then the next video changed his life."
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/07-penguins.png",
+      "text": {
+        "th": "เพนกวินชนิดหนึ่ง\nงีบวันละหลายพันครั้ง",
+        "en": "There's a kind of penguin\nthat naps thousands of times a day."
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/07-penguins.png",
+      "text": {
+        "th": "ครั้งละไม่กี่วินาที\nยืนหลับวูบ… แล้วก็ตื่น… แล้วก็หลับวูบอีก",
+        "en": "Just a few seconds each time.\nNod off… wake up… nod off again."
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/07-penguins.png",
+      "text": {
+        "th": "รวมกันทั้งวัน\nได้นอนเกือบสิบเอ็ดชั่วโมง",
+        "en": "Add it all up,\nand they sleep almost eleven hours a day."
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/08-expert.png",
+      "image_prompt": "Tonkla sitting bolt upright in bed, lamp switched back on, holding his phone up like a trophy, eyes wide with excitement, blanket fallen off, medium shot, comedic",
+      "image_prompt_th": "ต้นกล้าลุกนั่งตัวตรงบนเตียง เปิดโคมไฟอีกครั้ง ชูมือถือเหมือนถือถ้วยรางวัล ตาโตตื่นเต้น ผ้าห่มหลุดลงไป ภาพระยะกลาง ตลก ๆ",
+      "text": {
+        "th": "ต้นกล้าลุกขึ้นนั่ง เปิดไฟ\nเพราะความรู้ระดับนี้ จะเก็บไว้คนเดียวไม่ได้",
+        "en": "Tonkla sat up and turned the lamp back on,\nbecause knowledge like this could not be kept to himself."
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/08-expert.png",
+      "text": {
+        "th": "ตอนนั้นเป็นเวลา…",
+        "en": "The time was…"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/08-expert.png",
+      "text": {
+        "th": "ห้าทุ่มสี่สิบ",
+        "en": "Eleven-forty."
+      }
+    },
+    {
+      "id": "s24",
+      "chapter": {
+        "th": "ไม่มีใครตื่น",
+        "en": "Nobody's Awake"
+      },
+      "image": "images/09-group-chat.png",
+      "image_prompt": "over-the-shoulder view of Tonkla typing fast on his phone in bed, the screen shows only simple blank chat bubbles with no readable text, a hopeful expression reflected in the dark window",
+      "image_prompt_th": "มุมมองข้ามไหล่ต้นกล้ากำลังพิมพ์มือถือเร็ว ๆ บนเตียง บนจอมีแค่ช่องแชทเปล่า ๆ ไม่มีตัวหนังสืออ่านได้ เงาหน้าที่มีความหวังสะท้อนบนหน้าต่างมืด",
+      "text": {
+        "th": "เขาพิมพ์ลงกลุ่มเพื่อนสมัยมหาลัย\n\"รู้ไหม เพนกวินงีบวันละหลายพันครั้ง\"",
+        "en": "He typed into his old university group chat:\n\"Did you know penguins nap thousands of times a day?\""
+      }
+    },
+    {
+      "id": "s25",
+      "image": "images/09-group-chat.png",
+      "text": {
+        "th": "แล้วก็พิมพ์ต่ออีกยาว ๆ\nพร้อมสติกเกอร์เพนกวินสามตัว",
+        "en": "Then he kept typing, a lot,\nwith three penguin stickers."
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/10-no-reply.png",
+      "image_prompt": "Tonkla lying flat on his back staring at the ceiling, phone resting on his chest, deadpan face, a single sweat drop, the cactus on the desk seen from his side, quiet and funny",
+      "image_prompt_th": "ต้นกล้านอนหงายราบมองเพดาน มือถือวางบนอก หน้านิ่งเฉย มีหยดเหงื่อหนึ่งหยด เห็นกระบองเพชรบนโต๊ะจากมุมของเขา เงียบและตลก",
+      "text": {
+        "th": "ไม่มีใครอ่านเลย",
+        "en": "Nobody read it."
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/10-no-reply.png",
+      "text": {
+        "th": "ทุกคนในกลุ่มหลับกันหมดแล้ว\nเหมือนผู้ใหญ่ที่มีวินัย",
+        "en": "Everyone in the group was asleep,\nlike disciplined adults."
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/10-no-reply.png",
+      "text": {
+        "th": "ต้นกล้านอนลงเงียบ ๆ\nแล้วหันไปมองพี่หนาม",
+        "en": "Tonkla lay back down quietly\nand looked over at Pi Nam."
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/02-pi-nam.png",
+      "text": {
+        "th": "พี่หนามก็ไม่ได้อ่านเหมือนกัน",
+        "en": "Pi Nam hadn't read it either."
+      }
+    },
+    {
+      "id": "s30",
+      "chapter": {
+        "th": "นับแกะ",
+        "en": "Counting Sheep"
+      },
+      "image": "images/11-counting.png",
+      "image_prompt": "Tonkla lying in bed with eyes closed trying to sleep, above his head a dreamy thought cloud where fluffy sheep jumping over a fence slowly turn into small penguins, dim lamp",
+      "image_prompt_th": "ต้นกล้านอนหลับตาพยายามจะหลับ เหนือหัวมีเมฆความคิด แกะขนฟูกระโดดข้ามรั้วค่อย ๆ กลายเป็นเพนกวินตัวเล็ก โคมไฟสลัว",
+      "text": {
+        "th": "โอเค ต้นกล้าบอกตัวเอง\nตอนนี้จริงจังแล้ว",
+        "en": "Okay, Tonkla told himself.\nNow it's serious."
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/11-counting.png",
+      "text": {
+        "th": "เขาหลับตา หายใจเข้าช้า ๆ\nแล้วเริ่มนับแกะ",
+        "en": "He closed his eyes, breathed in slowly,\nand started counting sheep."
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/11-counting.png",
+      "text": {
+        "th": "แกะหนึ่งตัว… แกะสองตัว…\nแกะสามตัว…",
+        "en": "One sheep… two sheep…\nthree sheep…"
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/11-counting.png",
+      "text": {
+        "th": "พอถึงตัวที่สิบสอง\nแกะก็กลายเป็นเพนกวินไปหมดแล้ว",
+        "en": "By number twelve,\nall the sheep had turned into penguins."
+      }
+    },
+    {
+      "id": "s34",
+      "image": "images/11-counting.png",
+      "text": {
+        "th": "และเพนกวินพวกนั้น\nงีบกลางอากาศตอนกระโดดข้ามรั้ว",
+        "en": "And the penguins\nwere napping mid-air as they jumped the fence."
+      }
+    },
+    {
+      "id": "s35",
+      "image": "images/12-door-check.png",
+      "image_prompt": "Tonkla tiptoeing down a small dark condo hallway with his phone flashlight, checking the front door lock, suspicious face, socks visible, dusty-blue night, wide shot",
+      "image_prompt_th": "ต้นกล้าย่องไปตามทางเดินในคอนโดที่มืด ใช้ไฟฉายมือถือ ไปเช็กกลอนประตูหน้าห้อง หน้าระแวง เห็นถุงเท้าชัด ๆ กลางคืนสีฟ้าหม่น ภาพกว้าง",
+      "text": {
+        "th": "ตอนนั้นเอง ความคิดหนึ่งก็โผล่มา\nล็อกประตูหรือยังนะ",
+        "en": "Right then, a thought appeared.\nDid I lock the door?"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/12-door-check.png",
+      "text": {
+        "th": "เขาลุกไปเช็กด้วยไฟฉายมือถือ\nย่องเหมือนขโมยในห้องตัวเอง",
+        "en": "He got up to check with his phone torch,\ntiptoeing like a burglar in his own home."
+      }
+    },
+    {
+      "id": "s37",
+      "image": "images/12-door-check.png",
+      "text": {
+        "th": "ล็อกแล้ว\nล็อกมาตั้งแต่หกโมงเย็น",
+        "en": "It was locked.\nIt had been locked since six."
+      }
+    },
+    {
+      "id": "s38",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "กลับมาถึงเตียง เขานึกได้ว่ายังไม่ได้ตั้งนาฬิกาปลุก",
+        "en": "Back in bed, he remembered he hadn't set an alarm."
+      }
+    },
+    {
+      "id": "s39",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "หกโมง หกโมงห้านาที หกโมงสิบนาที\nหกโมงสิบห้า หกโมงยี่สิบ…",
+        "en": "Six. Six-oh-five. Six-ten.\nSix-fifteen. Six-twenty…"
+      }
+    },
+    {
+      "id": "s40",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "รวมเจ็ดเรือน\nเพราะต้นกล้ารู้จักต้นกล้าตอนเช้าดีที่สุด",
+        "en": "Seven alarms in total,\nbecause no one knows morning-Tonkla better than Tonkla."
+      }
+    },
+    {
+      "id": "s41",
+      "image": "images/04-tucked-in.png",
+      "text": {
+        "th": "ต้นกล้าตอนเช้าเป็นคนดี\nแต่ไม่ค่อยฟังใคร",
+        "en": "Morning-Tonkla is a good person.\nHe just doesn't listen to anyone."
+      }
+    },
+    {
+      "id": "s42",
+      "chapter": {
+        "th": "ศึกตีหนึ่ง",
+        "en": "The 1 a.m. Battle"
+      },
+      "image": "images/13-mosquito.png",
+      "image_prompt": "Tonkla standing on his bed in a dramatic battle stance swinging an electric mosquito racket, all lights on, blanket flying, a tiny mosquito escaping in the air, dynamic comedic action shot",
+      "image_prompt_th": "ต้นกล้ายืนบนเตียงในท่าต่อสู้ดราม่า เหวี่ยงไม้ช็อตยุง เปิดไฟทุกดวง ผ้าห่มปลิว มียุงตัวเล็กบินหนีอยู่กลางอากาศ ภาพแอ็กชันตลก ๆ",
+      "text": {
+        "th": "แล้วในความเงียบ ก็มีเสียงหนึ่งดังขึ้น\nวี้…",
+        "en": "Then, in the silence, a sound.\nNnnnnn…"
+      }
+    },
+    {
+      "id": "s43",
+      "image": "images/13-mosquito.png",
+      "text": {
+        "th": "ยุงหนึ่งตัว",
+        "en": "One mosquito."
+      }
+    },
+    {
+      "id": "s44",
+      "image": "images/13-mosquito.png",
+      "text": {
+        "th": "ต้นกล้าเปิดไฟทุกดวงในห้อง\nหยิบไม้ช็อตยุง แล้วยืนขึ้นบนเตียง",
+        "en": "Tonkla turned on every light in the room,\ngrabbed the electric racket, and stood up on the bed."
+      }
+    },
+    {
+      "id": "s45",
+      "image": "images/13-mosquito.png",
+      "text": {
+        "th": "ศึกครั้งนั้นยาวนานยี่สิบนาที\nผ้าห่มปลิว หมอนหล่น พี่หนามเกือบตกโต๊ะ",
+        "en": "The battle lasted twenty minutes.\nThe blanket flew. A pillow fell. Pi Nam nearly went off the desk."
+      }
+    },
+    {
+      "id": "s46",
+      "image": "images/14-victory.png",
+      "image_prompt": "Tonkla raising the mosquito racket high in victory with a tiny spark on it, triumphant face, messy bed, lights on, low angle hero shot, funny",
+      "image_prompt_th": "ต้นกล้าชูไม้ช็อตยุงขึ้นสูงอย่างผู้ชนะ มีประกายไฟเล็ก ๆ บนไม้ หน้าภูมิใจ เตียงรก เปิดไฟ มุมกล้องต่ำแบบฮีโร่ ตลก ๆ",
+      "text": {
+        "th": "แล้วก็มีเสียง… เปรี๊ยะ",
+        "en": "And then… zap."
+      }
+    },
+    {
+      "id": "s47",
+      "image": "images/14-victory.png",
+      "text": {
+        "th": "ต้นกล้าชูไม้ช็อตยุงขึ้นสูง\nเหมือนนักรบที่เพิ่งชนะสงคราม",
+        "en": "Tonkla raised the racket high,\nlike a warrior who had just won a war."
+      }
+    },
+    {
+      "id": "s48",
+      "image": "images/15-wide-awake.png",
+      "image_prompt": "Tonkla sitting on the edge of the bed with very wide awake eyes, hair messy, cowlick standing straight, a plain round wall clock behind him with no numbers, the hands at twenty past one, deadpan",
+      "image_prompt_th": "ต้นกล้านั่งขอบเตียง ตาสว่างโพลง ผมยุ่ง ผมปอยชี้ตั้งตรง นาฬิกาแขวนกลมเรียบ ๆ ไม่มีตัวเลขอยู่ด้านหลัง เข็มชี้ตีหนึ่งยี่สิบ หน้านิ่งเฉย",
+      "text": {
+        "th": "ชัยชนะครั้งนั้นทำให้เขาตาสว่างที่สุดในรอบวัน\nสว่างกว่าตอนประชุมเช้าเสียอีก",
+        "en": "The victory left him more awake than he'd been all day,\nmore awake than in the morning meeting."
+      }
+    },
+    {
+      "id": "s49",
+      "image": "images/15-wide-awake.png",
+      "text": {
+        "th": "เขาหันไปมองนาฬิกา",
+        "en": "He looked at the clock."
+      }
+    },
+    {
+      "id": "s50",
+      "image": "images/15-wide-awake.png",
+      "text": {
+        "th": "…ตีหนึ่งยี่สิบ",
+        "en": "…One-twenty."
+      }
+    },
+    {
+      "id": "s51",
+      "chapter": {
+        "th": "เวลาของเรา",
+        "en": "Our Own Time"
+      },
+      "image": "images/16-window.png",
+      "image_prompt": "Tonkla leaning on the windowsill of his small condo, looking out at a quiet city night in dusty blue with a few warm lit windows, cool breeze moving the curtain, calm, seen from the side",
+      "image_prompt_th": "ต้นกล้าเท้าขอบหน้าต่างห้องคอนโดเล็ก ๆ มองออกไปที่เมืองยามดึกสีฟ้าหม่น มีหน้าต่างไฟอุ่นอยู่ไม่กี่บาน ลมเย็นพัดผ้าม่าน สงบ มองจากด้านข้าง",
+      "text": {
+        "th": "ต้นกล้าไม่ได้นอนต่อทันที\nเขาเดินไปเปิดหน้าต่าง",
+        "en": "Tonkla didn't go straight back to bed.\nHe went and opened the window."
+      }
+    },
+    {
+      "id": "s52",
+      "image": "images/16-window.png",
+      "text": {
+        "th": "ลมเย็นพัดเข้ามา\nตึกฝั่งตรงข้ามยังมีไฟเปิดอยู่สามสี่บาน",
+        "en": "A cool breeze came in.\nAcross the street, three or four windows were still lit."
+      }
+    },
+    {
+      "id": "s53",
+      "image": "images/16-window.png",
+      "text": {
+        "th": "ไม่มีเสียงแจ้งเตือนงาน\nไม่มีใครเรียกชื่อ ไม่มีใครรออะไรจากเขา",
+        "en": "No work notifications.\nNo one calling his name. No one waiting for anything from him."
+      }
+    },
+    {
+      "id": "s54",
+      "image": "images/17-realise.png",
+      "image_prompt": "close-up of Tonkla's face, soft gentle smile, eyes calm behind his glasses, warm lamp light on one side and dusty-blue window light on the other, quiet moment",
+      "image_prompt_th": "ภาพใกล้หน้าต้นกล้า ยิ้มบาง ๆ อ่อนโยน ตาสงบหลังแว่น แสงโคมไฟอุ่นด้านหนึ่ง แสงหน้าต่างสีฟ้าหม่นอีกด้าน ช่วงเวลาเงียบ ๆ",
+      "text": {
+        "th": "แล้วเขาก็เข้าใจขึ้นมานิดหนึ่ง",
+        "en": "And he understood, just a little."
+      }
+    },
+    {
+      "id": "s55",
+      "image": "images/17-realise.png",
+      "text": {
+        "th": "ที่เขาไม่ยอมนอน\nอาจไม่ใช่เพราะเพนกวิน หรือยุง",
+        "en": "Maybe the reason he wouldn't sleep\nwasn't the penguins, or the mosquito."
+      }
+    },
+    {
+      "id": "s56",
+      "image": "images/17-realise.png",
+      "text": {
+        "th": "แต่เพราะตอนดึกแบบนี้\nเป็นเวลาเดียวทั้งวัน ที่เป็นของเขาจริง ๆ",
+        "en": "It was because this, late at night,\nwas the only time all day that was truly his."
+      }
+    },
+    {
+      "id": "s57",
+      "image": "images/17-realise.png",
+      "text": {
+        "th": "เขาเลยเก็บมันไว้นาน ๆ\nเหมือนขนมชิ้นสุดท้าย ที่ไม่อยากให้หมด",
+        "en": "So he held on to it,\nlike the last piece of a snack you don't want to finish."
+      }
+    },
+    {
+      "id": "s58",
+      "image": "images/18-cactus-night.png",
+      "image_prompt": "Pi Nam the small round cactus on the desk lit by a sliver of dusty-blue moonlight, a tiny reflection of the city window behind it, peaceful still life",
+      "image_prompt_th": "พี่หนามกระบองเพชรกลมเล็กบนโต๊ะ มีแสงจันทร์สีฟ้าหม่นส่องเป็นเส้น เห็นเงาสะท้อนหน้าต่างเมืองเล็ก ๆ ด้านหลัง ภาพนิ่งสงบ",
+      "text": {
+        "th": "พี่หนามยืนอยู่ในแสงสีฟ้าจากหน้าต่าง\nเงียบเหมือนเดิม แต่คราวนี้ดูเหมือนจะเข้าใจ",
+        "en": "Pi Nam stood in the blue light from the window,\nquiet as ever, but this time he seemed to understand."
+      }
+    },
+    {
+      "id": "s59",
+      "image": "images/17-realise.png",
+      "text": {
+        "th": "ต้นกล้าพูดเบา ๆ ว่า\n\"วันนี้ของเรา… พอแล้วเนอะ\"",
+        "en": "Tonkla said softly,\n\"I think we've had enough of today… right?\""
+      }
+    },
+    {
+      "id": "s60",
+      "chapter": {
+        "th": "หลับแบบเพนกวิน",
+        "en": "Sleeping Like a Penguin"
+      },
+      "image": "images/19-dozing.png",
+      "image_prompt": "Tonkla back in bed under the teal blanket, holding his phone above his face, eyes half closed and nodding off like a penguin, glasses slipping, lamp dimmed",
+      "image_prompt_th": "ต้นกล้ากลับมานอนห่มผ้าสีเขียวอมฟ้า ถือมือถือไว้เหนือหน้า ตาปรือสัปหงกเหมือนเพนกวิน แว่นเลื่อน โคมไฟหรี่",
+      "text": {
+        "th": "เขาปิดหน้าต่าง ปิดไฟใหญ่\nกลับมาซุกใต้ผ้าห่ม",
+        "en": "He closed the window, turned off the big light,\nand burrowed back under the blanket."
+      }
+    },
+    {
+      "id": "s61",
+      "image": "images/19-dozing.png",
+      "text": {
+        "th": "แค่เช็กมือถืออีกนิดเดียว…\nเผื่อมีใครตอบเรื่องเพนกวิน",
+        "en": "Just one more look at the phone…\nin case someone answered about the penguins."
+      }
+    },
+    {
+      "id": "s62",
+      "image": "images/19-dozing.png",
+      "text": {
+        "th": "ตาเริ่มปรือ\nหัวเริ่มสัปหงก… วูบ… แล้วก็ตื่น",
+        "en": "His eyes grew heavy.\nHis head began to nod… dip… and up again."
+      }
+    },
+    {
+      "id": "s63",
+      "image": "images/19-dozing.png",
+      "text": {
+        "th": "วูบ… แล้วก็ตื่น\nเหมือนเพนกวินตัวหนึ่ง",
+        "en": "Dip… and up again,\njust like a penguin."
+      }
+    },
+    {
+      "id": "s64",
+      "image": "images/20-phone-face.png",
+      "image_prompt": "overhead close-up of Tonkla fast asleep with his phone lying flat on his face, glasses askew, cowlick finally lying flat on the pillow, peaceful, gently funny",
+      "image_prompt_th": "ภาพใกล้มุมบนของต้นกล้าหลับสนิท มือถือวางคว่ำอยู่บนหน้า แว่นเบี้ยว ผมปอยชี้นอนราบบนหมอนในที่สุด สงบ ตลกเบา ๆ",
+      "text": {
+        "th": "แล้วมือถือ… ก็ค่อย ๆ หล่นลงมาบนหน้า",
+        "en": "And the phone… slowly fell onto his face."
+      }
+    },
+    {
+      "id": "s65",
+      "image": "images/20-phone-face.png",
+      "text": {
+        "th": "ต้นกล้าไม่ตื่นเลย\nแว่นเบี้ยว ผมที่ชี้ขึ้นมาทั้งวัน ก็นอนราบลงในที่สุด",
+        "en": "Tonkla didn't wake up.\nHis glasses went crooked, and the cowlick that had stood up all day finally lay down."
+      }
+    },
+    {
+      "id": "s66",
+      "image": "images/21-room-asleep.png",
+      "image_prompt": "wide shot of the small dark condo room at 2 a.m., lamp off, Tonkla a small sleeping shape under the teal blanket, the cactus on the desk in dusty-blue window light, very calm",
+      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็ก ๆ ตอนตีสอง ปิดโคมไฟแล้ว ต้นกล้าเป็นก้อนเล็ก ๆ หลับอยู่ใต้ผ้าห่มสีเขียวอมฟ้า กระบองเพชรบนโต๊ะในแสงหน้าต่างสีฟ้าหม่น สงบมาก",
+      "text": {
+        "th": "ตอนนั้นเป็นเวลา…\nตีหนึ่งห้าสิบแปด",
+        "en": "The time was…\none fifty-eight."
+      }
+    },
+    {
+      "id": "s67",
+      "image": "images/21-room-asleep.png",
+      "text": {
+        "th": "เกือบได้นอนเร็ว\nเกือบแล้วจริง ๆ",
+        "en": "Almost an early night.\nAlmost. Really."
+      }
+    },
+    {
+      "id": "s68",
+      "chapter": {
+        "th": "ก่อนหลับ",
+        "en": "Before You Sleep"
+      },
+      "image": "images/21-room-asleep.png",
+      "text": {
+        "th": "ถ้าคืนนี้เธอก็บอกตัวเองว่าจะนอนเร็ว…\nแล้วยังไม่ได้นอน ไม่เป็นไรนะ",
+        "en": "If you told yourself you'd sleep early tonight…\nand you haven't yet, that's okay."
+      }
+    },
+    {
+      "id": "s69",
+      "image": "images/18-cactus-night.png",
+      "text": {
+        "th": "เวลาตอนดึกเป็นของเธอ\nเก็บไว้ได้อีกนิด แล้วค่อยปล่อยวันนี้ไปช้า ๆ",
+        "en": "The late hours are yours.\nKeep them a little longer, then let today go, slowly."
+      }
+    },
+    {
+      "id": "s70",
+      "image": "images/20-phone-face.png",
+      "text": {
+        "th": "วางมือถือไว้ข้าง ๆ ก่อนนะ\nจะได้ไม่หล่นใส่หน้าแบบต้นกล้า",
+        "en": "Maybe put the phone down beside you first,\nso it doesn't land on your face like Tonkla's."
+      }
+    },
+    {
+      "id": "s71",
+      "image": "images/21-room-asleep.png",
+      "text": {
+        "th": "คืนนี้นอนเร็วแน่นอน…\nมั้ง",
+        "en": "Early night tonight, definitely…\nmaybe."
+      }
+    },
+    {
+      "id": "s72",
+      "image": "images/21-room-asleep.png",
+      "text": {
+        "th": "หลับฝันดีนะ",
+        "en": "Sleep well."
+      }
+    }
+  ],
+  "characters": [
+    "tonkla"
+  ],
+  "image_rules": "2D webtoon-style digital illustration (NOT photorealistic, NOT painterly), horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no watermarks, no readable words on phones, clocks or screens; main subject inside the central area with clear foreground / midground / background separation for depth parallax, nothing important touching the edges; keep the bottom 20% calm and simple for subtitles"
+}

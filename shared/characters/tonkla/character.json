@@ -1,0 +1,13 @@
+{
+  "name": "Tonkla",
+  "image_block": "Tonkla: a 28-year-old Thai office worker drawn in clean-line webtoon style, slim with a slightly hunched phone posture, soft oval face, round thin-framed glasses, small dot-like eyes, expressive eyebrows, short messy black hair with ONE tall curly cowlick sprouting up from the crown like a seedling, light tan skin, oversized faded mustard-yellow hoodie, grey sweatpants, mismatched socks (one teal, one terracotta). Do not redesign the character.",
+  "refs": [
+    "reference/sheet.png",
+    "reference/expressions.png"
+  ],
+  "samples": {
+    "determined": "คืนนี้ นอนสี่ทุ่ม แน่นอน",
+    "guilty": "…ตีหนึ่งสี่สิบ",
+    "sleepy": "[softly] แล้วต้นกล้าก็หลับไป"
+  }
+}
