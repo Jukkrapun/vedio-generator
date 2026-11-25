@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #1: เพนกวินนอนวันละหลายพันครั้ง / Early Night, Definitely #1
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 460 # seconds (~3.4k TH chars, short comic lines + 72 x 1.0s pauses = about 7.5-8 min)
 publish_date:
 ---

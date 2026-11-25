@@ -35,7 +35,7 @@
       }
     }
   },
-  "pause_sec": 1.0,
+  "pause_sec": 1,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
   "style_anchor": true,
@@ -636,8 +636,8 @@
     {
       "id": "s66",
       "image": "images/21-room-asleep.png",
-      "image_prompt": "wide shot of the small dark condo room at 2 a.m., lamp off, Tonkla a small sleeping shape under the teal blanket, the cactus on the desk in dusty-blue window light, very calm",
-      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็ก ๆ ตอนตีสอง ปิดโคมไฟแล้ว ต้นกล้าเป็นก้อนเล็ก ๆ หลับอยู่ใต้ผ้าห่มสีเขียวอมฟ้า กระบองเพชรบนโต๊ะในแสงหน้าต่างสีฟ้าหม่น สงบมาก",
+      "image_prompt": "wide shot of the small dark condo room at 2 a.m., lamp off, Tonkla a small sleeping shape under the teal blanket, the cactus on the desk in dusty-blue window light, very calm. No pets and no animals anywhere in the room: Tonkla lives alone with only his cactus",
+      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็ก ๆ ตอนตีสอง ปิดโคมไฟแล้ว ต้นกล้าเป็นก้อนเล็ก ๆ หลับอยู่ใต้ผ้าห่มสีเขียวอมฟ้า กระบองเพชรบนโต๊ะในแสงหน้าต่างสีฟ้าหม่น สงบมาก ไม่มีสัตว์เลี้ยงหรือสัตว์ใด ๆ ในห้อง ต้นกล้าอยู่คนเดียวกับกระบองเพชร",
       "text": {
         "th": "ตอนนั้นเป็นเวลา…\nตีหนึ่งห้าสิบแปด",
         "en": "The time was…\none fifty-eight."
@@ -699,5 +699,11 @@
   "characters": [
     "tonkla"
   ],
-  "image_rules": "2D webtoon-style digital illustration (NOT photorealistic, NOT painterly), horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no watermarks, no readable words on phones, clocks or screens; main subject inside the central area with clear foreground / midground / background separation for depth parallax, nothing important touching the edges; keep the bottom 20% calm and simple for subtitles"
+  "image_rules": "2D webtoon-style digital illustration (NOT photorealistic, NOT painterly), horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no watermarks, no readable words on phones, clocks or screens; main subject inside the central area with clear foreground / midground / background separation for depth parallax, nothing important touching the edges; keep the bottom 20% calm and simple for subtitles",
+  "review": {
+    "stage": "images"
+  },
+  "render_languages": [
+    "th"
+  ]
 }
