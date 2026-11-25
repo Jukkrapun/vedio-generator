@@ -35,6 +35,7 @@ made from the same images. Plan: `docs/long-form/PLAN.md`.
     (grandma's house, bakeries, lighthouses) were rejected. The user wants **stress relief through light comedy**.
   - **Main line from 006: "คืนนี้นอนเร็วแน่นอน"**, a recurring light comedy with ต้นกล้า `tonkla`
     (plan + fixed open/close: `tonkla.md`). Clean-line webtoon look, `"characters": ["tonkla"]`.
+    **Length 6–8 min** for this comedy line (user, 2026-11-26): comic timing beats padding; #1 = 6.8 min.
   - Lots of sense detail: sounds, smells, warm light, blankets. A repeated sound motif works well (e.g. "กึก… กัก…").
   - No shocks, no strong twist. The turn is a gentle reframe at about 70% of the story.
   - Pace slows in the second half: shorter lines, `pause_sec` about 1.0.
