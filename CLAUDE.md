@@ -62,6 +62,9 @@ output/<series>/            rendered videos (git-ignored)
 - `story-hook-framework` — story/script: 1.5s hook, open loop within 3s, visual change every 3–5s, climax = Kishōtenketsu twist (standalone shorts) or Serial Reversal (episodic series).
 - `vertical-edit-techniques` — editing for 9:16: phone framing + safe zones, shot choice by emotion, pause before key lines, J/L-cuts, reaction shots, readable subtitles, voice above music, hard cuts by default, cliffhanger ending, check on a phone before export.
 - `art-director` — neutral (not channel-specific): picks the look from each content, proposes 2–3 distinct directions, anti-repetition vs recent episodes, 4-block image prompts, visual QA. Channel constraints live in `shared/brand/style-bible.md`: Layer 1 identity + Layer 2 quality are binding; Layer 3 mood (late-night default) may change per series/episode.
+- `packaging` — titles/covers/hook text: 2–3 honest variants (YouTube Test & Compare for long-form only, picked by watch time not CTR; manual hook tests for shorts).
+- `analytics-review` — rank posts by completion + shares/saves (not likes), compare slots, recommend remakes/drops.
+- `policy-check` — before posting: AI labels on every platform, YouTube "inauthentic content" (repetitive) risk vs recent episodes, honest packaging.
 - Reviews give a table per rule (✅/⚠️/❌ + segment + concrete fix). The series' `series.md` and the channel tone win over both skills.
 
 **New series:** create `content/<new-series>/` with its own `series.md`, `_template/`, `episodes/`, plus `output/<new-series>/`. Add it to "Current series" above.
