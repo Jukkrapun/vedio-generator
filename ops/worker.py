@@ -459,6 +459,43 @@ ME = f"{socket.gethostname()}:{os.getpid()}"
 STALE_SEC = 30
 
 
+# ---- Codex session cleanup -------------------------------------------------------
+# Every images.py run leaves a Codex session (history entry + its generated PNGs, already copied into the
+# episode). Remove the ones older than a week so the Codex history stays readable. Only sessions whose
+# prompt came from tools/images.py are touched - the user's own Codex sessions are left alone.
+CODEX_HOME = Path.home() / ".codex"
+CODEX_KEEP_DAYS = 7
+IMAGES_PY_MARKERS = ("[images.py job ", "Use your image generation tool to create")
+
+
+def cleanup_codex_sessions() -> int:
+    sessions = CODEX_HOME / "sessions"
+    if not sessions.exists():
+        return 0
+    cutoff = time.time() - CODEX_KEEP_DAYS * 86400
+    removed = 0
+    for rollout in sessions.rglob("rollout-*.jsonl"):
+        if rollout.stat().st_mtime > cutoff:
+            continue
+        try:
+            head = rollout.read_text(encoding="utf-8", errors="ignore")  # prompt can sit after MBs of embedded images
+        except OSError:
+            continue
+        if not any(m in head for m in IMAGES_PY_MARKERS):
+            continue
+        sid = re.search(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.jsonl$", rollout.name)
+        if sid:
+            shutil.rmtree(CODEX_HOME / "generated_images" / sid.group(1), ignore_errors=True)
+        rollout.unlink(missing_ok=True)
+        removed += 1
+    for folder in sorted(sessions.rglob("*"), key=lambda d: len(d.parts), reverse=True):  # empty YYYY/MM/DD dirs
+        if folder.is_dir() and not any(folder.iterdir()):
+            folder.rmdir()
+    if removed:
+        print(f"codex cleanup: removed {removed} image sessions older than {CODEX_KEEP_DAYS} days", flush=True)
+    return removed
+
+
 def heartbeat() -> bool:
     """Claim/refresh the active-worker slot. False while another live worker holds it."""
     other = read(WORKER_FILE) or {}
@@ -481,6 +518,7 @@ def main() -> None:
     once = "--once" in sys.argv
     print(f"worker {ME} ready (root={ROOT})", flush=True)
     last_scan, active = 0.0, False
+    last_cleanup = 0.0
     code_mtime = Path(__file__).stat().st_mtime
     while True:
         # code updated (e.g. a new job feature): exit between jobs; start-worker.ps1 relaunches with the new code
@@ -504,6 +542,12 @@ def main() -> None:
             except OSError as error:
                 print(f"archive failed: {error}", flush=True)
             last_scan = time.time()
+        if time.time() - last_cleanup > 3600:
+            try:
+                cleanup_codex_sessions()
+            except OSError as error:
+                print(f"codex cleanup failed: {error}", flush=True)
+            last_cleanup = time.time()
         jobs = queued()
         for p in jobs:
             if (read(p) or {}).get("status") != "queued":  # cancelled while waiting
