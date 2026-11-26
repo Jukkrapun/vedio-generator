@@ -296,13 +296,18 @@ def prepare(job: dict, log) -> None:
 
 def after_claude(job: dict, before: set[str]) -> None:
     """Tag episodes the Claude job created with their order and the first review stage."""
-    new = sorted(episode_dirs() - before)
+    order_id = job["args"].get("order", "")
+    if not order_id:  # the web writes the job before the order file: find the order that points at this job
+        order_id = next((p.stem for p in (OPS / "orders").glob("*.json") if (read(p) or {}).get("job_id") == job["id"]), "")
+    series = (read(OPS / "orders" / f"{order_id}.json") or {}).get("series", "")
+    # other sessions may create episodes at the same time: keep only this order's series (when it has one)
+    new = sorted(ep for ep in episode_dirs() - before if not series or ep.split("/")[0] == series)
     for ep in new:
         path = ROOT / episode_path(ep) / "episode.json"
         episode = read(path) or {}
-        episode["review"] = {"stage": "script", "order": job["args"].get("order", ""), "session": job_session(job)}
+        episode["review"] = {"stage": "script", "order": order_id, "session": job_session(job)}
         write(path, episode)
-    order_file = OPS / "orders" / f"{job['args'].get('order', '')}.json"
+    order_file = OPS / "orders" / f"{order_id}.json"
     if new and order_file.exists():
         order = read(order_file) or {}
         order["episodes"] = sorted(set(order.get("episodes", [])) | set(new))

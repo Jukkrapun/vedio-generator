@@ -400,6 +400,11 @@ export async function stageAction(series: string, slug: string, action: StageAct
   let job: JobType | undefined;
   const adopted = action === "adopt" ? await derivedStage(series, slug) : null;
   const story = episodeMode(series, slug) === "story";
+  // gate: don't move past a stage whose files are missing (e.g. an images job failed half-way)
+  const detail = action === "approve" || action === "all" ? await getEpisodeDetail(series, slug) : null;
+  const dir = episodeDir(series, slug);
+  const imagesMissing = detail ? [...new Set(detail.segments.filter(s => s.image && !s.skip).map(s => s.image))].filter(f => !existsSync(path.join(dir, f))) : [];
+  const audioMissing = detail ? detail.segments.filter(s => !s.skip && !s.audio).map(s => s.id) : [];
   const review = await setReview(series, slug, current => {
     if (adopted) return { ...current, stage: adopted };
     if (action === "drop") return { ...current, stage: "dropped" };
@@ -410,11 +415,15 @@ export async function stageAction(series: string, slug: string, action: StageAct
     }
     if (action === "all") {
       if (current.stage === "done" || current.stage === "dropped") throw new Error("nothing left to approve");
-      job = "produce";
+      // story with all images: render job (respects render_languages); otherwise produce.py makes what is missing
+      job = story && !imagesMissing.length ? "render" : "produce";
       return { ...current, stage: "render" };
     }
     let next = NEXT[current.stage];
     if (!next) throw new Error("nothing to approve");
+    if (current.stage === "images" && imagesMissing.length) throw new Error("ยังขาดภาพ " + imagesMissing.length + " ภาพ (" + imagesMissing.join(", ") + ") — สร้างให้ครบก่อนอนุมัติ");
+    if (current.stage === "voice" && !story && audioMissing.length) throw new Error("ยังไม่มีเสียงของช่วง " + audioMissing.join(", ") + " — ทำเสียงให้ครบก่อนอนุมัติ");
+    if (current.stage === "render" && !detail?.versions.length && !detail?.videoUrl) throw new Error("ยังไม่มีคลิปที่เรนเดอร์ — เรนเดอร์ก่อนอนุมัติ");
     if (story && next.stage === "voice") next = NEXT.voice; // story: images -> render (voice built by render_story.py)
     job = next.job;
     return { ...current, stage: next.stage };
