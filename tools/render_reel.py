@@ -200,7 +200,8 @@ def render(episode_dir: Path, host_video: Path | None = None, out: Path | None =
     (work / "fonts").mkdir(parents=True)
     font_file = ROOT / episode.get("font", DEFAULT_FONT)
     shutil.copy(font_file, work / "fonts")
-    position = episode.get("subtitles", "lower" if default_visual(episode) == "host" else "center")
+    # default "lower" for every reel since 2026-11-26 (user); "subtitles": "center" in episode.json opts out
+    position = episode.get("subtitles", "lower")
     subs = build_subtitles(kept, position, font_family(font_file), episode_dir / "audio")
     (work / "subs.ass").write_text(subs, encoding="utf-8")
 

@@ -206,7 +206,7 @@ export async function getEpisodeDetail(series: string, slug: string): Promise<Ep
     }),
     // same default as tools/render_reel.py: lower third only when a lip-synced host is on screen
     subtitles: loaded.raw.subtitles === "lower" || loaded.raw.subtitles === "center" ? loaded.raw.subtitles : null,
-    subtitlesDefault: loaded.raw.mode === "video" && loaded.raw.host ? "lower" : "center",
+    subtitlesDefault: "lower",  // same default as tools/render_reel.py (since 2026-11-26)
     languages: Object.keys(loaded.raw.languages ?? {}),
     renderLanguages: (loaded.raw.render_languages ?? []).filter(l => l in (loaded.raw.languages ?? {})).length
       ? (loaded.raw.render_languages ?? []).filter(l => l in (loaded.raw.languages ?? {})) : Object.keys(loaded.raw.languages ?? {}),
