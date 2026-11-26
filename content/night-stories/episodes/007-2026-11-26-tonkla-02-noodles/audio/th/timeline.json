@@ -1,0 +1,601 @@
+{
+  "total": 381.6,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คำสัญญาตอนสี่ทุ่ม",
+        "en": "The 10 p.m. Promise"
+      },
+      "image": "images/01-promise.png",
+      "image_prompt": "Tonkla standing beside his bed at 10 p.m. with a confident smile, pointing proudly across the room at his phone charging on a far shelf, Pi Nam the small round cactus on the desk, warm desk lamp, dusty-blue window, medium-wide shot",
+      "image_prompt_th": "ต้นกล้ายืนข้างเตียงตอนสี่ทุ่ม ยิ้มมั่นใจ ชี้อย่างภูมิใจไปที่มือถือที่ชาร์จอยู่บนชั้นไกลอีกฝั่งห้อง พี่หนามกระบองเพชรกลมอยู่บนโต๊ะ โคมไฟโต๊ะสีอุ่น หน้าต่างฟ้าหม่น ภาพระยะกลางค่อนกว้าง",
+      "text": "สี่ทุ่มตรง ต้นกล้าประกาศว่า…\nคืนนี้ นอนเร็วแน่นอน",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 5.98
+    },
+    {
+      "id": "s02",
+      "image": "images/01-promise.png",
+      "text": "และคืนนี้ เขาเตรียมตัวมาดีกว่าเดิม\nมือถือชาร์จไว้บนชั้นอีกฝั่งห้อง ไกลเกินกว่าจะเอื้อมถึง",
+      "audio": "01-s02.mp3",
+      "start": 6.98,
+      "end": 14.74
+    },
+    {
+      "id": "s03",
+      "image": "images/01-promise.png",
+      "text": "ไม่มีคลิปเพนกวิน ไม่มียุง\nไม่มีอะไรมาขวางได้แล้ว",
+      "audio": "02-s03.mp3",
+      "start": 15.74,
+      "end": 20.3
+    },
+    {
+      "id": "s04",
+      "image": "images/01-promise.png",
+      "text": "สิ่งเดียวที่ต้นกล้าลืมเตรียม…\nคือกระเพาะของตัวเอง",
+      "audio": "03-s04.mp3",
+      "start": 21.3,
+      "end": 25.46
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "เกือบแล้ว",
+        "en": "So Close"
+      },
+      "image": "images/02-almost-asleep.png",
+      "image_prompt": "Tonkla lying peacefully in bed under the teal blanket with eyes closed and a tiny satisfied smile, glasses on the bedside table, lamp dimmed, cowlick relaxed, overhead view, very calm",
+      "image_prompt_th": "ต้นกล้านอนหลับตาสบาย ๆ ใต้ผ้าห่มสีเขียวอมฟ้า ยิ้มพอใจเล็ก ๆ แว่นวางบนโต๊ะข้างเตียง โคมไฟหรี่ ผมปอยชี้ผ่อนคลาย มุมมองจากด้านบน สงบมาก",
+      "text": "สี่ทุ่มห้านาที เขาหลับตา\nหายใจช้า ๆ ร่างกายเบาเหมือนก้อนเมฆ",
+      "audio": "04-s05.mp3",
+      "start": 26.46,
+      "end": 33.74
+    },
+    {
+      "id": "s06",
+      "image": "images/02-almost-asleep.png",
+      "text": "ห้าทุ่มสิบ เขาเกือบหลับแล้วจริง ๆ\nเกือบมาก ๆ",
+      "audio": "05-s06.mp3",
+      "start": 34.74,
+      "end": 39.3
+    },
+    {
+      "id": "s07",
+      "image": "images/03-growl.png",
+      "image_prompt": "Tonkla's eyes snapping wide open in bed in the dark, hands on his stomach, a small comic sound burst drawn near his belly (no letters), cowlick springing straight up, Pi Nam on the desk looking startled, comedic",
+      "image_prompt_th": "ต้นกล้าลืมตาโพลงบนเตียงในความมืด มือกุมท้อง มีเส้นเสียงตลก ๆ วาดใกล้ท้อง (ไม่มีตัวหนังสือ) ผมปอยเด้งชี้ตรง พี่หนามบนโต๊ะดูตกใจ ตลก ๆ",
+      "text": "แล้วในความเงียบ ก็มีเสียงหนึ่งดังขึ้น",
+      "audio": "06-s07.mp3",
+      "start": 40.3,
+      "end": 43.82
+    },
+    {
+      "id": "s08",
+      "image": "images/03-growl.png",
+      "text": "โครก…",
+      "audio": "07-s08.mp3",
+      "start": 44.82,
+      "end": 46.1
+    },
+    {
+      "id": "s09",
+      "image": "images/03-growl.png",
+      "text": "ต้นกล้าลืมตา\nพี่หนามได้ยินด้วย",
+      "audio": "08-s09.mp3",
+      "start": 47.1,
+      "end": 50.3
+    },
+    {
+      "id": "s10",
+      "chapter": {
+        "th": "สลัดตอนหกโมง",
+        "en": "The 6 p.m. Salad"
+      },
+      "image": "images/04-salad.png",
+      "image_prompt": "flashback at 6 p.m. in a bright office: Tonkla at his desk looking sadly at a small plastic box of plain lettuce salad with a fork, colleagues' empty desks, warm daylight from big windows, daytime palette",
+      "image_prompt_th": "ภาพย้อนตอนหกโมงเย็นในออฟฟิศที่สว่าง ต้นกล้านั่งที่โต๊ะ มองกล่องสลัดผักกาดเปล่า ๆ อย่างเศร้า ๆ ถือส้อม โต๊ะเพื่อนว่าง แสงกลางวันอุ่นจากหน้าต่างบานใหญ่ โทนสีกลางวัน",
+      "text": "ย้อนไปตอนหกโมงเย็น\nต้นกล้าเพิ่งตั้งปณิธานใหม่ว่าจะกินคลีน",
+      "audio": "09-s10.mp3",
+      "start": 51.3,
+      "end": 56.58
+    },
+    {
+      "id": "s11",
+      "image": "images/04-salad.png",
+      "text": "มื้อเย็นของเขาจึงเป็นสลัดผักกาดหนึ่งกล่อง\nไม่มีน้ำสลัด เพราะน้ำสลัดคือการประนีประนอม",
+      "audio": "10-s11.mp3",
+      "start": 57.58,
+      "end": 65.1
+    },
+    {
+      "id": "s12",
+      "image": "images/04-salad.png",
+      "text": "ตอนกินเขารู้สึกภูมิใจมาก\nภูมิใจอยู่ประมาณสี่สิบนาที",
+      "audio": "11-s12.mp3",
+      "start": 66.1,
+      "end": 71.38
+    },
+    {
+      "id": "s13",
+      "chapter": {
+        "th": "การประชุมด่วน",
+        "en": "The Emergency Meeting"
+      },
+      "image": "images/05-debate.png",
+      "image_prompt": "Tonkla lying in bed staring at the ceiling, above him two tiny versions of himself argue on a thought cloud: one wearing a sweatband holding a glass of water, the other hugging an instant noodle cup, comedic courtroom energy, no text",
+      "image_prompt_th": "ต้นกล้านอนมองเพดาน เหนือหัวมีต้นกล้าตัวจิ๋วสองตัวเถียงกันบนเมฆความคิด ตัวหนึ่งคาดผ้าคาดหัวถือแก้วน้ำ อีกตัวกอดถ้วยบะหมี่กึ่งสำเร็จรูป บรรยากาศศาลแบบตลก ๆ ไม่มีตัวหนังสือ",
+      "text": "ตอนนี้ในหัวของต้นกล้า\nมีการประชุมด่วน",
+      "audio": "12-s13.mp3",
+      "start": 72.38,
+      "end": 76.06
+    },
+    {
+      "id": "s14",
+      "image": "images/05-debate.png",
+      "text": "ต้นกล้าคนแรกคาดผ้าคาดหัว ถือแก้วน้ำ\n\"กินดึกไม่ดี พรุ่งนี้หน้าบวม\"",
+      "audio": "13-s14.mp3",
+      "start": 77.06,
+      "end": 84.18
+    },
+    {
+      "id": "s15",
+      "image": "images/05-debate.png",
+      "text": "ต้นกล้าคนที่สองกอดถ้วยบะหมี่\n\"แต่เรากินผักไปแล้วทั้งกล่องนะ เราสมควรได้รับรางวัล\"",
+      "audio": "14-s15.mp3",
+      "start": 85.18,
+      "end": 92.22
+    },
+    {
+      "id": "s16",
+      "image": "images/05-debate.png",
+      "text": "ยังมีต้นกล้าคนที่สาม นั่งอยู่มุมห้องประชุม\nเสนอว่า \"นอนเลยตอนนี้ไม่ได้เหรอ\" แล้วก็หลับไปก่อนใคร",
+      "audio": "15-s16.mp3",
+      "start": 93.22,
+      "end": 101.86
+    },
+    {
+      "id": "s17",
+      "image": "images/05-debate.png",
+      "text": "ไม่มีใครฟังต้นกล้าคนที่สาม\nเหมือนทุกครั้ง",
+      "audio": "16-s17.mp3",
+      "start": 102.86,
+      "end": 106.7
+    },
+    {
+      "id": "s18",
+      "image": "images/05-debate.png",
+      "text": "ที่ประชุมมีมติ… ให้ดื่มน้ำก่อน\nแล้วค่อยว่ากันใหม่",
+      "audio": "17-s18.mp3",
+      "start": 107.7,
+      "end": 111.94
+    },
+    {
+      "id": "s19",
+      "image": "images/06-water.png",
+      "image_prompt": "Tonkla in a small dark kitchen drinking a big glass of water very seriously, eyes closed, fridge light glowing behind him, dusty-blue night, medium shot",
+      "image_prompt_th": "ต้นกล้าในครัวเล็ก ๆ ที่มืด ดื่มน้ำแก้วใหญ่อย่างจริงจัง หลับตา แสงตู้เย็นเรืองอยู่ด้านหลัง กลางคืนฟ้าหม่น ภาพระยะกลาง",
+      "text": "ต้นกล้าดื่มน้ำหนึ่งแก้วใหญ่\nอย่างตั้งใจ เหมือนดื่มยาวิเศษ",
+      "audio": "18-s19.mp3",
+      "start": 112.94,
+      "end": 118.46
+    },
+    {
+      "id": "s20",
+      "image": "images/06-water.png",
+      "text": "น้ำไม่ได้ช่วยอะไร\nแต่ทำให้ต้องลุกเข้าห้องน้ำอีกรอบ",
+      "audio": "19-s20.mp3",
+      "start": 119.46,
+      "end": 123.62
+    },
+    {
+      "id": "s21",
+      "chapter": {
+        "th": "กลิ่นจากช่องลม",
+        "en": "The Smell from the Vent"
+      },
+      "image": "images/07-smell.png",
+      "image_prompt": "Tonkla back in bed, nose twitching, wavy cartoon smell lines drifting in from a small air vent near the ceiling, his eyes following them like a hypnotised cat, comedic",
+      "image_prompt_th": "ต้นกล้ากลับมานอน จมูกกระตุก มีเส้นกลิ่นการ์ตูนหยัก ๆ ลอยเข้ามาจากช่องระบายอากาศใกล้เพดาน ตามองตามเหมือนแมวโดนสะกดจิต ตลก ๆ",
+      "text": "กลับมาที่เตียง ทุกอย่างเกือบจะโอเคแล้ว\nจนกระทั่ง…",
+      "audio": "20-s21.mp3",
+      "start": 124.62,
+      "end": 129.66
+    },
+    {
+      "id": "s22",
+      "image": "images/07-smell.png",
+      "text": "มีกลิ่นลอยมาจากช่องระบายอากาศ\nกลิ่นบะหมี่ต้ม ใส่ไข่ ใส่ผัก",
+      "audio": "21-s22.mp3",
+      "start": 130.66,
+      "end": 136.66
+    },
+    {
+      "id": "s23",
+      "image": "images/07-smell.png",
+      "text": "ห้องตรงข้ามกำลังต้มมาม่า\nตอนเที่ยงคืนสิบห้า",
+      "audio": "22-s23.mp3",
+      "start": 137.66,
+      "end": 141.74
+    },
+    {
+      "id": "s24",
+      "image": "images/07-smell.png",
+      "text": "ต้นกล้านอนนิ่ง ๆ\nจมูกขยับเอง โดยไม่ได้รับอนุญาต",
+      "audio": "23-s24.mp3",
+      "start": 142.74,
+      "end": 147.54
+    },
+    {
+      "id": "s25",
+      "image": "images/08-defeat.png",
+      "image_prompt": "Tonkla standing in the kitchen doorway at half past midnight in defeat, shoulders slumped, the open fridge glowing, an instant noodle pack in his hand, Pi Nam visible on the desk behind, wide shot",
+      "image_prompt_th": "ต้นกล้ายืนที่ประตูครัวตอนเที่ยงคืนครึ่งอย่างคนแพ้ ไหล่ตก ตู้เย็นเปิดเรืองแสง ถือซองบะหมี่กึ่งสำเร็จรูป เห็นพี่หนามบนโต๊ะด้านหลัง ภาพกว้าง",
+      "text": "เที่ยงคืนครึ่ง\nต้นกล้ายืนอยู่หน้าประตูครัว",
+      "audio": "24-s25.mp3",
+      "start": 148.54,
+      "end": 152.46
+    },
+    {
+      "id": "s26",
+      "image": "images/08-defeat.png",
+      "text": "ในมือมีมาม่าหนึ่งซอง\nบนใบหน้า มีความพ่ายแพ้",
+      "audio": "25-s26.mp3",
+      "start": 153.46,
+      "end": 158.42
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "แพ้อย่างมีศักดิ์ศรี",
+        "en": "Losing with Dignity"
+      },
+      "image": "images/09-chef.png",
+      "image_prompt": "Tonkla wearing a small terracotta apron over his hoodie, cooking instant noodles in a little pot with great seriousness, cracking an egg with one hand, adding green vegetables, steam rising, warm kitchen light",
+      "image_prompt_th": "ต้นกล้าใส่ผ้ากันเปื้อนสีส้มอิฐทับฮู้ด ต้มบะหมี่ในหม้อเล็กอย่างจริงจังมาก ตอกไข่มือเดียว ใส่ผักสีเขียว ไอร้อนลอย แสงครัวสีอุ่น",
+      "text": "แต่ถ้าจะแพ้\nต้นกล้าจะแพ้อย่างมีศักดิ์ศรี",
+      "audio": "26-s27.mp3",
+      "start": 159.42,
+      "end": 163.18
+    },
+    {
+      "id": "s28",
+      "image": "images/09-chef.png",
+      "text": "เขาผูกผ้ากันเปื้อน ตั้งหม้อ\nตอกไข่มือเดียว ซึ่งเพิ่งทำได้เป็นครั้งแรกในชีวิต",
+      "audio": "27-s28.mp3",
+      "start": 164.18,
+      "end": 171.06
+    },
+    {
+      "id": "s29",
+      "image": "images/09-chef.png",
+      "text": "ใส่ผักกาดที่เหลือจากสลัดตอนเย็น\nเพราะแบบนี้ ถือว่ายังกินคลีนอยู่",
+      "audio": "28-s29.mp3",
+      "start": 172.06,
+      "end": 177.42
+    },
+    {
+      "id": "s30",
+      "image": "images/10-plating.png",
+      "image_prompt": "Tonkla carefully placing a sprig of green onion on top of a bowl of noodles at a small table with a placemat, a folded napkin and chopsticks laid neatly, proud fine-dining pose, comedic",
+      "image_prompt_th": "ต้นกล้าวางต้นหอมบนชามบะหมี่อย่างพิถีพิถัน ที่โต๊ะเล็กมีแผ่นรองจาน ผ้าเช็ดปากพับ ตะเกียบวางเรียบร้อย ท่าภูมิใจแบบร้านอาหารหรู ตลก ๆ",
+      "text": "เขาไม่กินจากหม้อ\nเขาตักใส่ชามใบสวยที่สุดในบ้าน",
+      "audio": "29-s30.mp3",
+      "start": 178.42,
+      "end": 183.14
+    },
+    {
+      "id": "s31",
+      "image": "images/10-plating.png",
+      "text": "ปูแผ่นรองจาน วางตะเกียบให้ตรง\nโรยต้นหอมทีละเส้น เหมือนเชฟในรายการทำอาหาร",
+      "audio": "30-s31.mp3",
+      "start": 184.14,
+      "end": 191.42
+    },
+    {
+      "id": "s32",
+      "image": "images/10-plating.png",
+      "text": "เขาถ่ายรูปไว้สามสิบรูป\nเลือกได้หนึ่งรูป แล้วก็ตัดสินใจไม่โพสต์",
+      "audio": "31-s32.mp3",
+      "start": 192.42,
+      "end": 197.86
+    },
+    {
+      "id": "s33",
+      "image": "images/10-plating.png",
+      "text": "เพราะถ้าโพสต์ ทุกคนจะรู้\nว่าคนที่บอกว่าจะกินคลีน กินมาม่าตอนเที่ยงคืน",
+      "audio": "32-s33.mp3",
+      "start": 198.86,
+      "end": 205.26
+    },
+    {
+      "id": "s34",
+      "image": "images/11-bowl.png",
+      "image_prompt": "close-up food shot of a bowl of instant noodles with a soft-boiled egg, green vegetables and green onion, steam curling up, warm lamp light, clean webtoon style",
+      "image_prompt_th": "ภาพใกล้ชามบะหมี่กึ่งสำเร็จรูปใส่ไข่ยางมะตูม ผักสีเขียว ต้นหอม ไอร้อนม้วนขึ้น แสงโคมไฟอุ่น สไตล์เว็บตูนเส้นสะอาด",
+      "text": "ไอร้อนลอยขึ้นมาช้า ๆ\nไข่แดงยังเยิ้มนิด ๆ แบบที่ชอบที่สุด",
+      "audio": "33-s34.mp3",
+      "start": 206.26,
+      "end": 212.02
+    },
+    {
+      "id": "s35",
+      "image": "images/12-first-bite.png",
+      "image_prompt": "close-up of Tonkla taking the first bite of noodles, eyes closed in bliss, glasses fogged with steam, cowlick wiggling happily, warm light",
+      "image_prompt_th": "ภาพใกล้ต้นกล้ากินบะหมี่คำแรก หลับตาฟินสุด ๆ แว่นขึ้นฝ้าจากไอร้อน ผมปอยชี้ส่ายอย่างมีความสุข แสงอุ่น",
+      "text": "คำแรก…",
+      "audio": "34-s35.mp3",
+      "start": 213.02,
+      "end": 214.22
+    },
+    {
+      "id": "s36",
+      "image": "images/12-first-bite.png",
+      "text": "แว่นขึ้นฝ้า\nผมที่ชี้อยู่บนหัว ส่ายไปมาอย่างมีความสุข",
+      "audio": "35-s36.mp3",
+      "start": 215.22,
+      "end": 220.5
+    },
+    {
+      "id": "s37",
+      "image": "images/12-first-bite.png",
+      "text": "ไม่รู้ทำไม มาม่าตอนเที่ยงคืน\nถึงอร่อยกว่ามาม่าตอนกลางวันเสมอ",
+      "audio": "36-s37.mp3",
+      "start": 221.5,
+      "end": 227.1
+    },
+    {
+      "id": "s38",
+      "image": "images/12-first-bite.png",
+      "text": "อาจเพราะไม่มีใครเห็น\nหรืออาจเพราะเป็นของขวัญเล็ก ๆ ที่เราให้ตัวเอง",
+      "audio": "37-s38.mp3",
+      "start": 228.1,
+      "end": 233.54
+    },
+    {
+      "id": "s39",
+      "chapter": {
+        "th": "ห้องตรงข้าม",
+        "en": "Across the Hall"
+      },
+      "image": "images/13-listening.png",
+      "image_prompt": "Tonkla frozen with chopsticks halfway to his mouth, turning his head toward his front door, listening, a thin line of hallway light under the door, quiet tension, comedic",
+      "image_prompt_th": "ต้นกล้านิ่งค้าง ตะเกียบค้างกลางทางเข้าปาก หันหัวไปทางประตูหน้าห้อง ตั้งใจฟัง มีแสงจากทางเดินลอดใต้ประตูเป็นเส้นบาง ๆ ตลกแบบลุ้น ๆ",
+      "text": "แล้วข้างนอก ก็มีเสียงประตูห้องตรงข้าม",
+      "audio": "38-s39.mp3",
+      "start": 234.54,
+      "end": 237.82
+    },
+    {
+      "id": "s40",
+      "image": "images/13-listening.png",
+      "text": "ต้นกล้าหยุดตะเกียบค้างไว้กลางทาง\nแล้วแง้มประตูมองออกไป",
+      "audio": "39-s40.mp3",
+      "start": 238.82,
+      "end": 243.62
+    },
+    {
+      "id": "s41",
+      "image": "images/14-neighbour.png",
+      "image_prompt": "view through a slightly open door into the condo hallway: the back of a tired young neighbour in a delivery rider jacket carrying a helmet, unlocking the door opposite, dim hallway light, quiet",
+      "image_prompt_th": "มองผ่านประตูที่แง้มออกไปที่ทางเดินคอนโด เห็นแผ่นหลังเพื่อนบ้านหนุ่มที่ดูเหนื่อย ใส่เสื้อแจ็กเก็ตไรเดอร์ ถือหมวกกันน็อก กำลังไขประตูห้องตรงข้าม แสงทางเดินสลัว เงียบ",
+      "text": "เพื่อนบ้านห้องตรงข้าม\nเพิ่งกลับมาจากวิ่งส่งอาหาร",
+      "audio": "40-s41.mp3",
+      "start": 244.62,
+      "end": 248.54
+    },
+    {
+      "id": "s42",
+      "image": "images/14-neighbour.png",
+      "text": "แจ็กเก็ตยังไม่ได้ถอด หมวกกันน็อกยังอยู่ในมือ\nไหล่ห่อแบบคนที่ขี่มอเตอร์ไซค์มาทั้งคืน",
+      "audio": "41-s42.mp3",
+      "start": 249.54,
+      "end": 256.26
+    },
+    {
+      "id": "s43",
+      "image": "images/14-neighbour.png",
+      "text": "กลิ่นมาม่าเมื่อกี้…\nไม่ได้มาจากห้องเขา",
+      "audio": "42-s43.mp3",
+      "start": 257.26,
+      "end": 260.94
+    },
+    {
+      "id": "s44",
+      "image": "images/14-neighbour.png",
+      "text": "เขาเพิ่งกลับมา\nยังไม่ได้กินอะไรเลยด้วยซ้ำ",
+      "audio": "43-s44.mp3",
+      "start": 261.94,
+      "end": 265.3
+    },
+    {
+      "id": "s45",
+      "image": "images/15-second-pack.png",
+      "image_prompt": "Tonkla back in the kitchen cooking a second pot of noodles with gentle determination, a small paper bag and a takeaway container ready on the counter, warm light",
+      "image_prompt_th": "ต้นกล้ากลับเข้าครัวต้มบะหมี่หม้อที่สองอย่างตั้งใจแบบอ่อนโยน มีถุงกระดาษใบเล็กกับกล่องใส่อาหารเตรียมไว้บนเคาน์เตอร์ แสงอุ่น",
+      "text": "ต้นกล้ามองชามตัวเอง\nแล้วมองซองมาม่าที่เหลืออีกซอง",
+      "audio": "44-s45.mp3",
+      "start": 266.3,
+      "end": 270.7
+    },
+    {
+      "id": "s46",
+      "image": "images/15-second-pack.png",
+      "text": "เขาตั้งหม้ออีกรอบ\nคราวนี้ไม่ได้ทำเพื่อแพ้ใคร",
+      "audio": "45-s46.mp3",
+      "start": 271.7,
+      "end": 276.02
+    },
+    {
+      "id": "s47",
+      "image": "images/16-doorknob.png",
+      "image_prompt": "Tonkla tiptoeing in the hallway hanging a small paper bag on the neighbour's door handle, a sticky note on it with only a doodle of a little cactus (no letters), dim hallway, mismatched socks visible",
+      "image_prompt_th": "ต้นกล้าย่องในทางเดิน แขวนถุงกระดาษใบเล็กไว้ที่ลูกบิดประตูห้องเพื่อนบ้าน มีโน้ตแปะที่วาดแค่รูปกระบองเพชรเล็ก ๆ (ไม่มีตัวหนังสือ) ทางเดินสลัว เห็นถุงเท้าไม่เข้าคู่",
+      "text": "ใส่ไข่ ใส่ผัก ใส่กล่อง\nแขวนถุงไว้ที่ลูกบิดประตูห้องตรงข้าม",
+      "audio": "46-s47.mp3",
+      "start": 277.02,
+      "end": 282.94
+    },
+    {
+      "id": "s48",
+      "image": "images/16-doorknob.png",
+      "text": "แปะโน้ตไว้หนึ่งแผ่น\nไม่ได้เขียนอะไร วาดแค่รูปกระบองเพชรเล็ก ๆ",
+      "audio": "47-s48.mp3",
+      "start": 283.94,
+      "end": 288.9
+    },
+    {
+      "id": "s49",
+      "image": "images/16-doorknob.png",
+      "text": "เคาะประตูสองที\nแล้ววิ่งกลับห้องตัวเองเร็วที่สุดในชีวิต",
+      "audio": "48-s49.mp3",
+      "start": 289.9,
+      "end": 294.3
+    },
+    {
+      "id": "s50",
+      "image": "images/17-hand.png",
+      "image_prompt": "close-up of the neighbour's hand reaching out from a door opened a crack to take the paper bag from the handle, warm light spilling out, the cactus doodle note visible, tender moment",
+      "image_prompt_th": "ภาพใกล้มือเพื่อนบ้านยื่นออกมาจากประตูที่เปิดแง้ม หยิบถุงกระดาษจากลูกบิด แสงอุ่นลอดออกมา เห็นโน้ตรูปกระบองเพชร ช่วงเวลาอบอุ่น",
+      "text": "ผ่านไปสักพัก ประตูห้องตรงข้ามก็เปิดแง้ม\nมือหนึ่งยื่นออกมา หยิบถุงเข้าไป",
+      "audio": "49-s50.mp3",
+      "start": 295.3,
+      "end": 302.1
+    },
+    {
+      "id": "s51",
+      "image": "images/17-hand.png",
+      "text": "แล้วก็มีเสียงเบา ๆ ลอดออกมา\n\"ขอบคุณครับ\"",
+      "audio": "50-s51.mp3",
+      "start": 303.1,
+      "end": 306.7
+    },
+    {
+      "id": "s52",
+      "chapter": {
+        "th": "อิ่มแล้วง่วง",
+        "en": "Full and Sleepy"
+      },
+      "image": "images/18-quiet-smile.png",
+      "image_prompt": "Tonkla sitting at his small table with his half-finished bowl, soft smile, looking at the dusty-blue city window, Pi Nam beside the bowl, calm and warm",
+      "image_prompt_th": "ต้นกล้านั่งที่โต๊ะเล็ก ชามบะหมี่เหลือครึ่ง ยิ้มบาง ๆ มองหน้าต่างเมืองสีฟ้าหม่น พี่หนามวางอยู่ข้างชาม สงบและอบอุ่น",
+      "text": "ต้นกล้ากลับมานั่งกินชามที่เหลือ\nมันเย็นไปนิดหนึ่งแล้ว แต่อร่อยกว่าเดิม",
+      "audio": "51-s52.mp3",
+      "start": 307.7,
+      "end": 313.22
+    },
+    {
+      "id": "s53",
+      "image": "images/18-quiet-smile.png",
+      "text": "บางทีความหิวตอนดึก\nก็ไม่ได้หิวแค่ท้อง",
+      "audio": "52-s53.mp3",
+      "start": 314.22,
+      "end": 318.06
+    },
+    {
+      "id": "s54",
+      "image": "images/18-quiet-smile.png",
+      "text": "บางทีเราแค่อยากได้อะไรอุ่น ๆ สักอย่าง\nหลังจากวันที่ยาวมาก ๆ",
+      "audio": "53-s54.mp3",
+      "start": 319.06,
+      "end": 324.58
+    },
+    {
+      "id": "s55",
+      "image": "images/18-quiet-smile.png",
+      "text": "และถ้าได้แบ่งให้ใครอีกคน\nคืนนั้นก็จะไม่ค่อยเหงาเท่าไร",
+      "audio": "54-s55.mp3",
+      "start": 325.58,
+      "end": 330.3
+    },
+    {
+      "id": "s56",
+      "image": "images/19-sofa-asleep.png",
+      "image_prompt": "Tonkla asleep sitting on a small sofa, head tilted back, mouth slightly open, chopsticks still in one hand, an empty bowl on the side table, glasses askew, cowlick finally flat, gently funny",
+      "image_prompt_th": "ต้นกล้าหลับคานั่งบนโซฟาเล็ก หัวพิงหงาย ปากอ้านิด ๆ ยังถือตะเกียบอยู่ในมือ ชามเปล่าวางบนโต๊ะข้าง แว่นเบี้ยว ผมปอยชี้นอนราบในที่สุด ตลกเบา ๆ",
+      "text": "ท้องอิ่ม ตัวอุ่น\nโซฟานุ่มกว่าที่เคยรู้สึก",
+      "audio": "55-s56.mp3",
+      "start": 331.3,
+      "end": 335.94
+    },
+    {
+      "id": "s57",
+      "image": "images/19-sofa-asleep.png",
+      "text": "ต้นกล้าว่าจะนั่งพักแค่ห้านาที\nก่อนไปล้างชาม",
+      "audio": "56-s57.mp3",
+      "start": 336.94,
+      "end": 340.7
+    },
+    {
+      "id": "s58",
+      "image": "images/19-sofa-asleep.png",
+      "text": "ตะเกียบยังอยู่ในมือ\nแว่นค่อย ๆ เลื่อนลงมาที่ปลายจมูก",
+      "audio": "57-s58.mp3",
+      "start": 341.7,
+      "end": 346.42
+    },
+    {
+      "id": "s59",
+      "image": "images/20-room-night.png",
+      "image_prompt": "wide shot of the small condo at night, lamp off, Tonkla a small sleeping shape on the sofa under a teal blanket, Pi Nam on the desk in dusty-blue window light, no pets or animals, very calm",
+      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็กตอนกลางคืน ปิดโคมไฟ ต้นกล้าเป็นก้อนเล็ก ๆ หลับบนโซฟาใต้ผ้าห่มสีเขียวอมฟ้า พี่หนามบนโต๊ะในแสงหน้าต่างฟ้าหม่น ไม่มีสัตว์เลี้ยง สงบมาก",
+      "text": "ตอนนั้นเป็นเวลา…\nตีหนึ่งสี่สิบเจ็ด",
+      "audio": "58-s59.mp3",
+      "start": 347.42,
+      "end": 351.02
+    },
+    {
+      "id": "s60",
+      "image": "images/20-room-night.png",
+      "text": "ชามยังไม่ได้ล้าง\nแต่ใจสะอาดมาก",
+      "audio": "59-s60.mp3",
+      "start": 352.02,
+      "end": 355.46
+    },
+    {
+      "id": "s61",
+      "chapter": {
+        "th": "ก่อนหลับ",
+        "en": "Before You Sleep"
+      },
+      "image": "images/20-room-night.png",
+      "text": "ถ้าคืนนี้เธอก็บอกตัวเองว่าจะนอนเร็ว…\nแล้วยังไม่ได้นอน ไม่เป็นไรนะ",
+      "audio": "60-s61.mp3",
+      "start": 356.46,
+      "end": 362.7
+    },
+    {
+      "id": "s62",
+      "image": "images/11-bowl.png",
+      "text": "ถ้าหิว ก็กินอะไรอุ่น ๆ สักหน่อย\nไม่ต้องรู้สึกผิดหรอก",
+      "audio": "61-s62.mp3",
+      "start": 363.7,
+      "end": 368.18
+    },
+    {
+      "id": "s63",
+      "image": "images/18-quiet-smile.png",
+      "text": "แค่อย่าลืมล้างชาม…\nพรุ่งนี้เช้าก็ได้",
+      "audio": "62-s63.mp3",
+      "start": 369.18,
+      "end": 372.7
+    },
+    {
+      "id": "s64",
+      "image": "images/20-room-night.png",
+      "text": "คืนนี้นอนเร็วแน่นอน…\nมั้ง",
+      "audio": "63-s64.mp3",
+      "start": 373.7,
+      "end": 376.82
+    },
+    {
+      "id": "s65",
+      "image": "images/20-room-night.png",
+      "text": "หลับฝันดีนะ",
+      "audio": "64-s65.mp3",
+      "start": 377.82,
+      "end": 379.1
+    }
+  ]
+}
