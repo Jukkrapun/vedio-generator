@@ -89,6 +89,15 @@ def generate_images(episode_dir: Path) -> list[Path]:
     return written
 
 
+def png_size(path: Path) -> tuple[int, int]:
+    """(width, height) from the PNG header (Codex always writes PNG)."""
+    with path.open("rb") as f:
+        head = f.read(24)
+    if head[:8] != b"\x89PNG\r\n\x1a\n":
+        raise RuntimeError(f"not a PNG: {path}")
+    return int.from_bytes(head[16:20], "big"), int.from_bytes(head[20:24], "big")
+
+
 def codex_session_id(output: str, marker: str, started: float) -> str:
     """Session id of this Codex run: from its printed header, else the rollout file that contains our marker."""
     m = re.search(r"session id:\s*([0-9a-f-]{20,})", output)
@@ -124,6 +133,13 @@ def codex_batch(codex: str, todo: list[dict], episode: dict, episode_dir: Path, 
                        key=lambda p: p.stat().st_mtime)
     if len(new_files) < len(todo):
         raise RuntimeError(f"Codex produced {len(new_files)} of {len(todo)} images — run again to fill the rest")
+    # Guard against images from another job: they must have the orientation this episode asks for
+    # (shorts = portrait, story / "horizontal" rules = landscape). Wrong ones are rejected, nothing is copied.
+    landscape = bool(re.search(r"horizontal|landscape|16:9", rules, re.I))
+    wrong = [p.name for p in new_files[:len(todo)] if (png_size(p)[0] > png_size(p)[1]) != landscape]
+    if wrong:
+        raise RuntimeError(f"Codex images with the wrong orientation (expected {'landscape' if landscape else 'portrait'}): "
+                           f"{wrong} — not copied; run again")
     written = []
     for seg, src in zip(todo, new_files):
         dst = episode_dir / seg["image"]
