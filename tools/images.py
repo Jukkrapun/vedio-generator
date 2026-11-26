@@ -12,10 +12,12 @@ recurring character keeps the same look.
 Existing images are never regenerated — delete a file to redo it.
 """
 import json
+import re
 import shutil
 import subprocess
 import sys
 import time
+import uuid
 from pathlib import Path
 
 from media import ROOT
@@ -87,19 +89,38 @@ def generate_images(episode_dir: Path) -> list[Path]:
     return written
 
 
+def codex_session_id(output: str, marker: str, started: float) -> str:
+    """Session id of this Codex run: from its printed header, else the rollout file that contains our marker."""
+    m = re.search(r"session id:\s*([0-9a-f-]{20,})", output)
+    if m:
+        return m.group(1)
+    sessions = Path.home() / ".codex" / "sessions"
+    for f in sorted(sessions.rglob("rollout-*.jsonl"), key=lambda p: p.stat().st_mtime, reverse=True):
+        if f.stat().st_mtime < started:
+            break
+        if marker in f.read_text(encoding="utf-8", errors="ignore"):
+            return re.search(r"([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})\.jsonl$", f.name).group(1)
+    raise RuntimeError("Codex session not found; refusing to guess which images are ours")
+
+
 def codex_batch(codex: str, todo: list[dict], episode: dict, episode_dir: Path, rules: str, refs: list[str]) -> list[Path]:
     started = time.time()
+    marker = f"[images.py job {uuid.uuid4().hex}]"  # lets us find this run's session if the id isn't printed
     # Prompt goes through stdin ("-"): on Windows codex is a .cmd shim and cmd.exe cuts
     # command-line arguments at the first newline.
     result = subprocess.run(
         # --image takes several values: it must come AFTER "-" or it swallows the prompt argument.
         [codex, "exec", "--skip-git-repo-check", "-"] + (["--image", *refs] if refs else []),
-        input=codex_prompt(todo, episode.get("image_style", ""), rules, bool(refs), episode.get("_ref_roles")),
+        input=codex_prompt(todo, episode.get("image_style", ""), rules, bool(refs), episode.get("_ref_roles"))
+              + f"\n{marker} (ignore this tag)",
         capture_output=True, text=True, encoding="utf-8", timeout=CODEX_TIMEOUT_SEC,
     )
     if result.returncode != 0:
         raise RuntimeError(f"Codex failed: {result.stderr[-1500:]}")
-    new_files = sorted((p for p in CODEX_GENERATED.rglob("*.png") if p.stat().st_mtime > started),
+    # Only take images from THIS Codex session: other Codex runs (other sessions/projects) write to the
+    # same folder at the same time and once got mixed into an episode (2026-11-26).
+    session_dir = CODEX_GENERATED / codex_session_id(result.stdout + "\n" + result.stderr, marker, started)
+    new_files = sorted((p for p in session_dir.rglob("*.png") if p.stat().st_mtime > started),
                        key=lambda p: p.stat().st_mtime)
     if len(new_files) < len(todo):
         raise RuntimeError(f"Codex produced {len(new_files)} of {len(todo)} images — run again to fill the rest")
