@@ -2,7 +2,7 @@ import "server-only";
 import { existsSync, readFileSync } from "node:fs";
 import fs from "node:fs/promises";
 import path from "node:path";
-import type { Episode, EpisodeDetail, Job, JobType, Mode, Order, Post, Review, Schedule, Stage, Version, WorkerInfo } from "./types";
+import type { Episode, EpisodeDetail, Job, JobType, Mode, Order, Post, Review, Schedule, Stage, Version, WorkerInfo, ClaudeAccount } from "./types";
 
 export const ROOT = path.resolve(process.env.REPO_ROOT ?? path.join(process.cwd(), ".."));
 const OPS = path.join(ROOT, ".ops");
@@ -179,16 +179,19 @@ export async function selectedVersionOf(series: string, slug: string) {
 }
 
 export async function listEpisodes(): Promise<Episode[]> {
-  const out: Episode[] = [];
-  for (const series of await listSeries()) {
+  // load every episode in parallel (sequential reads were slow on the Docker bind mount)
+  const perSeries = await Promise.all((await listSeries()).map(async series => {
     const dir = path.join(ROOT, "content", seriesPath(series), "episodes");
     const slugs = existsSync(dir) ? (await fs.readdir(dir)).filter(s => SLUG_RE.test(s)).sort() : [];
-    for (const slug of slugs) {
-      const loaded = await loadEpisode(series, slug);
-      if (loaded) out.push(loaded.episode);
-    }
-  }
-  return out;
+    const loaded = await Promise.all(slugs.map(slug => loadEpisode(series, slug)));
+    return loaded.filter(l => !!l).map(l => l!.episode);
+  }));
+  return perSeries.flat();
+}
+
+/** publish.md only (no second episode load) */
+export async function readPublish(series: string, slug: string) {
+  return readText(path.join(episodeDir(series, slug), "publish.md"));
 }
 
 export async function getEpisodeDetail(series: string, slug: string): Promise<EpisodeDetail | null> {
@@ -332,9 +335,16 @@ export async function cancelJob(id: string) {
 
 // ---- worker status ------------------------------------------------------------
 export async function workerInfo(): Promise<WorkerInfo> {
-  const w = await readJson<{ kind?: "host" | "docker"; ts?: number; claude?: boolean; codex?: boolean } | null>(path.join(OPS, "worker.json"), null);
+  const w = await readJson<{ kind?: "host" | "docker"; ts?: number; claude?: boolean; codex?: boolean; accounts?: ClaudeAccount[]; account?: string } | null>(path.join(OPS, "worker.json"), null);
   if (!w?.kind) return null;
-  return { kind: w.kind, claude: !!w.claude, codex: !!w.codex, online: Date.now() / 1000 - (w.ts ?? 0) < 30 };
+  return { kind: w.kind, claude: !!w.claude, codex: !!w.codex, online: Date.now() / 1000 - (w.ts ?? 0) < 30, accounts: w.accounts ?? [], account: w.account ?? null };
+}
+/** Pick the Claude login the worker uses (dir from the worker's own account scan; "" = CLI default). */
+export async function setClaudeAccount(dir: string) {
+  const info = await workerInfo();
+  if (!info?.accounts.some(a => a.dir === dir)) throw new Error("ไม่พบบัญชีนี้ใน worker");
+  await writeJson(path.join(OPS, "claude-account.json"), { dir });
+  return { ok: true };
 }
 
 // ---- orders (one card per request; docs/ops-dashboard/PIPELINE.md) ---------------

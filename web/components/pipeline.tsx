@@ -73,7 +73,14 @@ export function WorkerBanner({ need }: { need?: "claude" | "codex" }) {
   }, []);
   if (info === undefined) return null;
   const missing = !info?.online ? "offline" : need && !info[need] ? need : null;
-  if (!missing) return <p className="small muted worker-ok"><span className="online-dot" /> worker ทำงานอยู่บน{info!.kind === "host" ? "เครื่อง" : " Docker"}</p>;
+  if (!missing) return <div className="small muted worker-ok"><span className="online-dot" /> worker ทำงานอยู่บน{info!.kind === "host" ? "เครื่อง" : " Docker"}
+    {need === "claude" && !!info!.accounts.length && <label className="worker-account">บัญชี Claude
+      <select value={info!.account ?? ""} onChange={async event => {
+        const dir = event.target.value;
+        try { await api("/api/worker", { method: "PUT", json: { dir } }); setInfo({ ...info!, account: dir }); toast.success("สลับบัญชีแล้ว (มีผลกับงานถัดไป)"); }
+        catch (error) { toast.error(error instanceof Error ? error.message : String(error)); }
+      }}>{info!.accounts.map(a => <option key={a.dir} value={a.dir}>{a.email}{a.plan ? ` (${a.plan})` : ""}</option>)}</select></label>}
+  </div>;
   return <Card className="worker-warn"><CircleAlert size={18} /><div>
     <strong>{missing === "offline" ? "worker ไม่ได้ทำงาน" : `worker ตอนนี้ใช้ ${missing} ไม่ได้ (รันอยู่ใน Docker)`}</strong>
     <p className="small muted">งานเขียนบทและสร้างภาพต้องใช้ worker บนเครื่อง: เปิด PowerShell ที่โฟลเดอร์โปรเจกต์แล้วรัน <code>powershell -ExecutionPolicy Bypass -File ops/start-worker.ps1</code></p>

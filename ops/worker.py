@@ -161,8 +161,69 @@ def job_session(job: dict) -> str:
     return str(uuid.uuid5(uuid.NAMESPACE_URL, "tonteesong-job:" + job["id"]))
 
 
+# ---- Claude account (web lets the owner switch; .ops/claude-account.json = {"dir": <CLAUDE_CONFIG_DIR>}) ----
+ACCOUNT_FILE = OPS / "claude-account.json"
+ACCOUNTS: list[dict] = []  # [{"dir", "email", "plan"}], refreshed in the background, shown in the web
+
+
+def account_dirs() -> list[str]:
+    """"" = the CLI default login (CLAUDE_CONFIG_DIR unset; pointing it at ~/.claude finds no login)."""
+    dirs = [""] + ([os.environ["CLAUDE_CONFIG_DIR"]] if os.environ.get("CLAUDE_CONFIG_DIR") else [])
+    appdata = Path(os.environ.get("APPDATA") or Path.home() / "AppData" / "Roaming")
+    dirs += [str(d) for d in sorted((appdata / "orca" / "claude-profiles").glob("*/home"))]  # Orca: one profile per login
+    return list(dict.fromkeys(dirs))
+
+
+def env_for(config_dir: str, **extra) -> dict:
+    env = {**os.environ, **extra}
+    env.pop("CLAUDE_CONFIG_DIR", None)
+    if config_dir:
+        env["CLAUDE_CONFIG_DIR"] = config_dir
+    return env
+
+
+def refresh_accounts() -> None:
+    exe = shutil.which("claude")
+    if not exe:
+        return
+    found, emails = [], set()
+    for d in account_dirs():
+        try:
+            out = subprocess.run([exe, "auth", "status"], capture_output=True, text=True, encoding="utf-8", timeout=30,
+                                 env=env_for(d), stdin=subprocess.DEVNULL)
+            info = json.loads(out.stdout)
+        except (OSError, ValueError, subprocess.TimeoutExpired):
+            continue
+        email = info.get("email")
+        if info.get("loggedIn") and email and email not in emails:
+            emails.add(email)
+            found.append({"dir": d, "email": email, "plan": info.get("subscriptionType", "")})
+    ACCOUNTS[:] = found
+
+
+def account_loop() -> None:
+    while True:
+        try:
+            refresh_accounts()
+        except Exception as error:  # never let it die
+            print(f"account scan failed: {error!r}", flush=True)
+        time.sleep(600)
+
+
+def claude_account() -> str:
+    """CLAUDE_CONFIG_DIR for the claude CLI: the account picked in the web ("" = default login), else the worker's own."""
+    picked = read(ACCOUNT_FILE) or {}
+    if "dir" in picked and (picked["dir"] == "" or Path(picked["dir"]).is_dir()):
+        return picked["dir"]
+    return os.environ.get("CLAUDE_CONFIG_DIR", "")
+
+
+def claude_env(**extra) -> dict:
+    return env_for(claude_account(), **extra)
+
+
 def session_exists(sid: str) -> bool:
-    base = Path(os.environ.get("CLAUDE_CONFIG_DIR") or Path.home() / ".claude") / "projects"
+    base = Path(claude_account() or Path.home() / ".claude") / "projects"
     return any(base.glob(f"*/{sid}.jsonl"))
 
 
@@ -217,7 +278,7 @@ def translate_prompt(thai: str, style: str) -> str:
     if not exe:
         raise ValueError("claude CLI not found - run the worker on the host")
     out = subprocess.run([exe, "-p", ask, "--disallowedTools", "Bash", "Write", "Edit", "WebFetch", "WebSearch"],
-                         cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=300)
+                         cwd=ROOT, capture_output=True, text=True, encoding="utf-8", timeout=300, env=claude_env())
     english = out.stdout.strip().strip('"').splitlines()[-1].strip() if out.stdout.strip() else ""
     if out.returncode or not english:
         raise ValueError(f"translation failed: {out.stderr[-300:]}")
@@ -255,7 +316,7 @@ def prepare(job: dict, log) -> None:
             log.write(f"(continuing Claude session {resume})\n")
         done = subprocess.run(claude_command(render_note_prompt(a["episode"], a["note"]), guard=False,
                                              session=job_session(job), resume=resume), cwd=ROOT,
-                              stdout=log, stderr=subprocess.STDOUT, timeout=1800)
+                              stdout=log, stderr=subprocess.STDOUT, timeout=1800, env=claude_env())
         if done.returncode:
             raise ValueError(f"Claude could not apply the render note (exit {done.returncode})")
         record_session(a["episode"], resume or job_session(job))
@@ -399,7 +460,7 @@ def after(job: dict, code: int) -> None:
 def run(path: Path) -> None:
     job = update(path, status="running", started_at=now())
     log_path = LOGS / f"{job['id']}.log"
-    env = {**os.environ, "PYTHONUNBUFFERED": "1", "PYTHONIOENCODING": "utf-8"}
+    env = claude_env(PYTHONUNBUFFERED="1", PYTHONIOENCODING="utf-8")
     with log_path.open("a", encoding="utf-8") as log:
         try:
             cmd = command(job)
@@ -504,7 +565,8 @@ def heartbeat() -> bool:
         return False
     try:
         write(WORKER_FILE, {"id": ME, "ts": time.time(), "kind": "docker" if Path("/.dockerenv").exists() else "host",
-                            "claude": bool(shutil.which("claude")), "codex": bool(shutil.which("codex"))})
+                            "claude": bool(shutil.which("claude")), "codex": bool(shutil.which("codex")),
+                            "accounts": ACCOUNTS, "account": claude_account()})
     except OSError as error:  # a missed heartbeat is harmless (next one in a few seconds); never kill a job over it
         print(f"heartbeat skipped: {error}", flush=True)
     return True
@@ -567,7 +629,7 @@ def chat_run(user: Path, reply: Path) -> None:
     cmd = [exe, "-p", text, *where, "--output-format", "stream-json", "--verbose",
            "--permission-mode", "acceptEdits", "--allowedTools", *chat_tools(),
            "--disallowedTools", "Bash(git push:*)", "Bash(git commit:*)", "Bash(rm:*)"]
-    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    env = claude_env(PYTHONIOENCODING="utf-8")
     proc = subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env,
                             stdin=subprocess.DEVNULL, text=True, encoding="utf-8", errors="replace")
     cancel = chat_dir / user.name.replace("-user.json", "-cancel")
@@ -636,6 +698,7 @@ def main() -> None:
     last_cleanup = 0.0
     code_mtime = Path(__file__).stat().st_mtime
     threading.Thread(target=chat_loop, daemon=True).start()
+    threading.Thread(target=account_loop, daemon=True).start()
     while True:
         # code updated (e.g. a new job feature): exit between jobs; start-worker.ps1 relaunches with the new code
         if Path(__file__).stat().st_mtime != code_mtime and not CHAT_BUSY.is_set():

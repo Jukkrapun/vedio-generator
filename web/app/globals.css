@@ -468,3 +468,6 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .chat-compose { position: sticky; bottom: 0; display: flex; gap: 8px; align-items: flex-end; background: var(--background); padding: 8px 0; }
 .chat-compose textarea { flex: 1; min-width: 0; resize: vertical; }
 @media (max-width: 1023px) { .chat-compose { bottom: calc(64px + env(safe-area-inset-bottom)); } }
+.worker-ok { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.worker-account { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
+.worker-account select { width: auto; min-height: 32px; padding: 3px 8px; font-size: .8rem; }
