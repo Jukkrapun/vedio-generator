@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #3: ช้อปตอนง่วง / Early Night, Definitely #3: Sleepy Shopping
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 375 # seconds (~3.2k TH chars + 64 x 1.0s pauses = about 6.2 min; series line allows 6–8)
 publish_date:
 ---

@@ -133,6 +133,11 @@ def codex_batch(codex: str, todo: list[dict], episode: dict, episode_dir: Path, 
                        key=lambda p: p.stat().st_mtime)
     if len(new_files) < len(todo):
         raise RuntimeError(f"Codex produced {len(new_files)} of {len(todo)} images — run again to fill the rest")
+    if len(new_files) > len(todo):
+        # Codex sometimes makes an extra/retry image; mapping by order would then shift every file after it
+        # (happened 2026-11-26). Copy nothing; a human picks from the session folder.
+        raise RuntimeError(f"Codex produced {len(new_files)} images for {len(todo)} prompts; order is unreliable. "
+                           f"Pick them by hand from {session_dir}")
     # Guard against images from another job: they must have the orientation this episode asks for
     # (shorts = portrait, story / "horizontal" rules = landscape). Wrong ones are rejected, nothing is copied.
     landscape = bool(re.search(r"horizontal|landscape|16:9", rules, re.I))
