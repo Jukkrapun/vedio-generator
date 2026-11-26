@@ -1,0 +1,647 @@
+{
+  "mode": "story",
+  "title": "คืนนี้นอนเร็วแน่นอน #3: ช้อปตอนง่วง",
+  "tags": [
+    "tonkla",
+    "comedy",
+    "sleep-story",
+    "night-owl",
+    "online-shopping",
+    "living-alone"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "คืนนี้นอนเร็วแน่นอน #3: ช้อปตอนง่วง",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    },
+    "en": {
+      "title": "Early Night, Definitely #3: Sleepy Shopping",
+      "tts": "elevenlabs",
+      "voice": "Z3R5wn05IrDiVCyEkUrK",
+      "model": "eleven_v3",
+      "language": "en",
+      "fallback": {
+        "tts": "edge",
+        "voice": "en-US-AvaNeural",
+        "rate": "-8%"
+      }
+    }
+  },
+  "pause_sec": 1.0,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": "content/night-stories/style-anchor-tonkla.png",
+  "image_style": "clean uniform dark-brown lineart (#3A2E2A), consistent line weight, flat cel shading with at most one hard-edged shadow tone, solid color fills, generous negative space, limited palette: cream #F4EBDD, terracotta #D9825B, teal #3E7C7B, lamp yellow #F2C14E, night shown as a muted dusty-blue window #6F8AA8 (never a heavy dark navy frame), light has a clear source (desk lamp, phone glow or window), gently funny and cozy mood, no gradients, no painterly texture, no film grain, no photorealism",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คำสัญญาตอนสี่ทุ่ม",
+        "en": "The 10 p.m. Promise"
+      },
+      "image": "images/01-promise.png",
+      "image_prompt": "Tonkla standing in his room at 10 p.m. giving a confident thumbs-up, a clean washed bowl drying on a rack in the small kitchen corner behind him, his phone charging on a far shelf, Pi Nam the small round cactus on the desk, warm desk lamp, dusty-blue window, medium-wide shot",
+      "image_prompt_th": "ต้นกล้ายืนในห้องตอนสี่ทุ่ม ชูนิ้วโป้งอย่างมั่นใจ มีชามที่ล้างแล้วตากอยู่บนที่คว่ำจานมุมครัวด้านหลัง มือถือชาร์จอยู่บนชั้นไกล ๆ พี่หนามกระบองเพชรกลมบนโต๊ะ โคมไฟโต๊ะสีอุ่น หน้าต่างฟ้าหม่น ภาพระยะกลางค่อนกว้าง",
+      "text": {
+        "th": "สี่ทุ่มตรง ต้นกล้าประกาศว่า…\nคืนนี้ นอนเร็วแน่นอน",
+        "en": "Ten p.m. sharp. Tonkla announced…\ntonight, he's sleeping early. Definitely."
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-promise.png",
+      "text": {
+        "th": "มือถืออยู่อีกฝั่งห้องเหมือนเดิม\nมื้อเย็นกินครบห้าหมู่ มีน้ำสลัดด้วย ชามล้างแล้วเรียบร้อย",
+        "en": "Phone across the room, as before.\nA proper dinner, salad dressing included. Bowl already washed."
+      }
+    },
+    {
+      "id": "s03",
+      "image": "images/01-promise.png",
+      "text": {
+        "th": "ต้นกล้าคิดว่าเขาปิดทุกช่องโหว่แล้ว",
+        "en": "Tonkla believed he had closed every loophole."
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/01-promise.png",
+      "text": {
+        "th": "ยกเว้นช่องเดียว…\nแอปช้อปปิ้ง ที่มีโปรตอนเที่ยงคืน",
+        "en": "Except one…\nthe shopping app, with its midnight sale."
+      }
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "แค่ไปปิดเสียง",
+        "en": "Just Turning It Off"
+      },
+      "image": "images/02-notification.png",
+      "image_prompt": "Tonkla lying in bed turning his head toward his phone on a far shelf, the phone screen lit up and buzzing with small comic vibration lines, his eyes wide, dark cozy room, dusty-blue window",
+      "image_prompt_th": "ต้นกล้านอนบนเตียงหันหัวไปมองมือถือบนชั้นไกล ๆ จอสว่างและสั่นมีเส้นสั่นการ์ตูน ตาโต ห้องมืดอบอุ่น หน้าต่างฟ้าหม่น",
+      "text": {
+        "th": "สี่ทุ่มห้าสิบ มือถือบนชั้นก็สั่นขึ้นมา\nแล้วจอก็สว่าง",
+        "en": "At ten-fifty, the phone on the shelf buzzed,\nand the screen lit up."
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/02-notification.png",
+      "text": {
+        "th": "ต้นกล้านอนนิ่ง ๆ\nบอกตัวเองว่า ไม่ต้องไปดู",
+        "en": "Tonkla lay very still\nand told himself not to look."
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/02-notification.png",
+      "text": {
+        "th": "มันสั่นอีกครั้ง",
+        "en": "It buzzed again."
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/03-just-turn-off.png",
+      "image_prompt": "Tonkla tiptoeing across the dark room toward the glowing phone on the shelf, one finger raised as if saying 'just for a second', sheepish face, mismatched socks visible, wide shot",
+      "image_prompt_th": "ต้นกล้าย่องข้ามห้องมืดไปหามือถือที่สว่างบนชั้น ชูนิ้วเดียวเหมือนบอกว่าแป๊บเดียว หน้าเขิน ๆ เห็นถุงเท้าไม่เข้าคู่ ภาพกว้าง",
+      "text": {
+        "th": "เขาลุกขึ้น\nไม่ใช่เพื่อเล่นนะ แค่จะไปปิดเสียงแจ้งเตือน",
+        "en": "He got up.\nNot to use it. Just to turn the notifications off."
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/03-just-turn-off.png",
+      "text": {
+        "th": "บนจอเขียนว่า มิดไนท์เซล\nลดสูงสุดเจ็ดสิบเปอร์เซ็นต์ เริ่มเที่ยงคืนตรง",
+        "en": "The screen said: Midnight Sale.\nUp to seventy percent off, starting at midnight."
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/03-just-turn-off.png",
+      "text": {
+        "th": "ต้นกล้าไม่ได้ปิดเสียงแจ้งเตือน",
+        "en": "Tonkla did not turn the notifications off."
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "งานวิจัยเรื่องหมอน",
+        "en": "Pillow Research"
+      },
+      "image": "images/04-pillow-search.png",
+      "image_prompt": "Tonkla sitting cross-legged on the floor by the shelf, face lit by his phone, the screen showing only simple pillow shapes with no text, deep concentration like a scientist, phone glow and lamp light",
+      "image_prompt_th": "ต้นกล้านั่งขัดสมาธิบนพื้นข้างชั้น หน้าสว่างด้วยแสงมือถือ บนจอมีแค่รูปหมอนเรียบ ๆ ไม่มีตัวหนังสือ ตั้งใจเหมือนนักวิทยาศาสตร์ แสงจอกับแสงโคมไฟ",
+      "text": {
+        "th": "แต่เขามีเหตุผลที่ดีมาก\nหมอนเขาเก่าแล้ว",
+        "en": "But he had a very good reason.\nHis pillow was old."
+      }
+    },
+    {
+      "id": "s12",
+      "image": "images/04-pillow-search.png",
+      "text": {
+        "th": "ถ้าได้หมอนดี ๆ\nก็จะหลับเร็วขึ้น นี่คือการลงทุนเพื่อการนอน",
+        "en": "With a good pillow,\nhe'd fall asleep faster. This was an investment in sleep."
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/04-pillow-search.png",
+      "text": {
+        "th": "เขานั่งลงบนพื้นข้างชั้น\nแล้วอ่านรีวิวหมอนอยู่สี่สิบนาที",
+        "en": "He sat down on the floor by the shelf\nand read pillow reviews for forty minutes."
+      }
+    },
+    {
+      "id": "s14",
+      "image": "images/04-pillow-search.png",
+      "text": {
+        "th": "หมอนยางพารา หมอนเมมโมรี่โฟม หมอนขนห่าน\nหมอนที่บอกว่า นอนแล้วเหมือนนอนบนเมฆ",
+        "en": "Latex pillows. Memory foam. Goose down.\nA pillow that claimed it felt like sleeping on a cloud."
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/04-pillow-search.png",
+      "text": {
+        "th": "ต้นกล้าไม่เคยนอนบนเมฆ\nเลยไม่รู้จะเชื่อดีไหม",
+        "en": "Tonkla had never slept on a cloud,\nso he couldn't say if it was true."
+      }
+    },
+    {
+      "id": "s16",
+      "chapter": {
+        "th": "สินค้าแนะนำ",
+        "en": "Recommended for You"
+      },
+      "image": "images/05-product-bubbles.png",
+      "image_prompt": "Tonkla on the floor with his phone, surrounded by floating round bubbles each showing a product: a bowl-shaped lamp, a sunrise alarm clock, a tiny cactus-shaped humidifier, a pack of socks, a penguin sleep mask; dreamy and funny, no text",
+      "image_prompt_th": "ต้นกล้านั่งบนพื้นถือมือถือ รอบตัวมีฟองกลม ๆ ลอยอยู่ แต่ละฟองมีสินค้า: โคมไฟทรงชาม นาฬิกาปลุกแสงพระอาทิตย์ เครื่องพ่นไอน้ำรูปกระบองเพชรจิ๋ว แพ็กถุงเท้า ผ้าปิดตารูปเพนกวิน ฝัน ๆ และตลก ไม่มีตัวหนังสือ",
+      "text": {
+        "th": "แล้วแอปก็เริ่มแนะนำสินค้าที่เขาอาจจะชอบ",
+        "en": "Then the app started recommending things he might like."
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/05-product-bubbles.png",
+      "text": {
+        "th": "โคมไฟทรงชาม ที่บอกว่าแสงจะช่วยให้ผ่อนคลาย\nนาฬิกาปลุกที่ค่อย ๆ สว่างเหมือนพระอาทิตย์ขึ้น",
+        "en": "A bowl-shaped lamp with \"relaxing light\".\nAn alarm clock that slowly brightens like a sunrise."
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/05-product-bubbles.png",
+      "text": {
+        "th": "ผ้าปิดตารูปเพนกวิน\nซึ่งต้นกล้าถือว่าเป็นสัญญาณจากจักรวาล",
+        "en": "A penguin sleep mask,\nwhich Tonkla took as a sign from the universe."
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/05-product-bubbles.png",
+      "text": {
+        "th": "ถุงเท้าแพ็กสิบคู่ สีเหมือนกันทุกคู่\nสำหรับคนที่อยากเป็นผู้ใหญ่ที่มีระเบียบ",
+        "en": "A pack of ten pairs of socks, every pair matching,\nfor people who want to be organised adults."
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/06-cactus-humidifier.png",
+      "image_prompt": "close-up of Pi Nam the small round cactus on the desk next to an imagined tiny cactus-shaped humidifier drawn with a dotted outline, Pi Nam looking unimpressed, warm lamp light",
+      "image_prompt_th": "ภาพใกล้พี่หนามบนโต๊ะ ข้าง ๆ มีเครื่องพ่นไอน้ำรูปกระบองเพชรจิ๋วที่วาดเป็นเส้นประแบบจินตนาการ พี่หนามดูไม่ประทับใจ แสงโคมไฟอุ่น",
+      "text": {
+        "th": "และเครื่องพ่นไอน้ำจิ๋ว รูปกระบองเพชร",
+        "en": "And a tiny humidifier, shaped like a cactus."
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/06-cactus-humidifier.png",
+      "text": {
+        "th": "ต้นกล้าหันไปมองพี่หนาม\n\"จะได้มีเพื่อนไง\"",
+        "en": "Tonkla looked over at Pi Nam.\n\"So you'll have a friend.\""
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/06-cactus-humidifier.png",
+      "text": {
+        "th": "พี่หนามไม่ได้ขอเพื่อน",
+        "en": "Pi Nam had not asked for a friend."
+      }
+    },
+    {
+      "id": "s23",
+      "chapter": {
+        "th": "นับถอยหลัง",
+        "en": "The Countdown"
+      },
+      "image": "images/07-countdown.png",
+      "image_prompt": "Tonkla gripping his phone with both hands like a game-show contestant, the screen showing only a big glowing circular countdown ring with no numbers, sweat drop, cowlick standing straight, dramatic comic tension",
+      "image_prompt_th": "ต้นกล้ากำมือถือสองมือเหมือนผู้เข้าแข่งขันเกมโชว์ บนจอมีแค่วงแหวนนับถอยหลังเรืองแสงไม่มีตัวเลข มีหยดเหงื่อ ผมปอยชี้ตั้งตรง ลุ้นแบบตลก",
+      "text": {
+        "th": "ห้าทุ่มห้าสิบเก้า\nบนจอมีวงกลมนับถอยหลัง",
+        "en": "Eleven fifty-nine.\nA countdown ring appeared on the screen."
+      }
+    },
+    {
+      "id": "s24",
+      "image": "images/07-countdown.png",
+      "text": {
+        "th": "ต้นกล้ากำมือถือสองมือ\nเหมือนผู้เข้าแข่งขันรอบชิงในรายการเกมโชว์",
+        "en": "Tonkla gripped the phone with both hands,\nlike a finalist on a game show."
+      }
+    },
+    {
+      "id": "s25",
+      "image": "images/07-countdown.png",
+      "text": {
+        "th": "สาม… สอง… หนึ่ง…",
+        "en": "Three… two… one…"
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/08-sleepy-scroll.png",
+      "image_prompt": "Tonkla lying on the floor rug with half-closed sleepy eyes, phone held loosely above his face, glasses slipping, cowlick drooping, one finger hovering over the screen, dim lamp",
+      "image_prompt_th": "ต้นกล้านอนบนพรม ตาปรือง่วง ถือมือถือหลวม ๆ เหนือหน้า แว่นเลื่อน ผมปอยชี้ตก นิ้วหนึ่งลอยอยู่เหนือจอ โคมไฟหรี่",
+      "text": {
+        "th": "พอเที่ยงคืนผ่านไปได้สักพัก\nความง่วงที่รอมาทั้งคืน ก็มาถึงพร้อมกันหมด",
+        "en": "A little after midnight,\nall the sleepiness he'd been waiting for arrived at once."
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/08-sleepy-scroll.png",
+      "text": {
+        "th": "ตาเริ่มปรือ\nแต่นิ้วยังทำงานอยู่ อย่างอิสระ",
+        "en": "His eyes grew heavy.\nBut his finger kept working, independently."
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/08-sleepy-scroll.png",
+      "text": {
+        "th": "และสิ่งที่นักวิทยาศาสตร์ยังไม่ได้ศึกษา คือ…\nยิ่งง่วง ทุกอย่างในตะกร้ายิ่งดูจำเป็น",
+        "en": "And something science has yet to study is this:\nthe sleepier you are, the more necessary everything in your cart looks."
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/09-giant-penguin-idea.png",
+      "image_prompt": "a big dreamy thought cloud above sleepy Tonkla showing a giant two-metre-long penguin body pillow glowing with sparkles, Tonkla's sleepy eyes shining, comedic",
+      "image_prompt_th": "เมฆความคิดใหญ่เหนือต้นกล้าที่กำลังง่วง ข้างในเป็นหมอนข้างรูปเพนกวินยักษ์ยาวสองเมตร มีประกายระยิบระยับ ตาง่วง ๆ ของต้นกล้าเป็นประกาย ตลก ๆ",
+      "text": {
+        "th": "ตอนเที่ยงคืนสี่สิบ\nเขาเจอสินค้าชิ้นหนึ่ง ที่เปล่งแสงออกมาจากจอ",
+        "en": "At twelve-forty,\nhe found an item that seemed to glow out of the screen."
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/09-giant-penguin-idea.png",
+      "text": {
+        "th": "หมอนข้างรูปเพนกวิน\nยาวสองเมตร",
+        "en": "A penguin body pillow.\nTwo metres long."
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/09-giant-penguin-idea.png",
+      "text": {
+        "th": "ต้นกล้าสูงร้อยเจ็ดสิบ\nเพนกวินตัวนี้สูงกว่าเขา",
+        "en": "Tonkla is one-seventy.\nThis penguin was taller than him."
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/09-giant-penguin-idea.png",
+      "text": {
+        "th": "ในสภาพที่ง่วงขนาดนี้\nมันดูเหมือนคำตอบของชีวิต",
+        "en": "In his state of sleepiness,\nit looked like the answer to life."
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/10-thumbprint.png",
+      "image_prompt": "close-up of Tonkla's thumb pressing the fingerprint area of his phone, small sparkle burst, the screen showing a simple check-mark shape only, warm phone glow",
+      "image_prompt_th": "ภาพใกล้นิ้วโป้งต้นกล้ากดสแกนลายนิ้วมือบนมือถือ มีประกายเล็ก ๆ บนจอมีแค่รูปเครื่องหมายถูก แสงจอสีอุ่น",
+      "text": {
+        "th": "นิ้วโป้งแตะเครื่องสแกนลายนิ้วมือ\nติ๊ง… สั่งซื้อสำเร็จ",
+        "en": "His thumb touched the fingerprint scanner.\nDing… order complete."
+      }
+    },
+    {
+      "id": "s34",
+      "chapter": {
+        "th": "ชัยชนะที่ไม่ได้ตั้งใจ",
+        "en": "An Accidental Victory"
+      },
+      "image": "images/11-asleep-floor.png",
+      "image_prompt": "Tonkla fast asleep on the floor rug hugging a cushion, phone resting on his chest, glasses askew, a plain wall clock with no numbers above showing about ten to one, Pi Nam watching from the desk, peaceful and funny",
+      "image_prompt_th": "ต้นกล้าหลับสนิทบนพรม กอดเบาะ มือถือวางบนอก แว่นเบี้ยว นาฬิกาแขวนเรียบ ๆ ไม่มีตัวเลขด้านบนชี้ประมาณเที่ยงคืนห้าสิบ พี่หนามมองจากบนโต๊ะ สงบและตลก",
+      "text": {
+        "th": "แล้วสิ่งที่ไม่มีใครคาดคิดก็เกิดขึ้น",
+        "en": "And then, the unexpected happened."
+      }
+    },
+    {
+      "id": "s35",
+      "image": "images/11-asleep-floor.png",
+      "text": {
+        "th": "ต้นกล้าหลับ\nตรงนั้นเลย บนพรม กอดเบาะไว้ มือถือยังอยู่บนอก",
+        "en": "Tonkla fell asleep.\nRight there, on the rug, hugging a cushion, phone still on his chest."
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/11-asleep-floor.png",
+      "text": {
+        "th": "ตอนนั้นเป็นเวลา…\nเที่ยงคืนห้าสิบสอง",
+        "en": "The time was…\ntwelve fifty-two."
+      }
+    },
+    {
+      "id": "s37",
+      "image": "images/11-asleep-floor.png",
+      "text": {
+        "th": "เร็วที่สุดในรอบสัปดาห์\nเพราะการช้อปปิ้ง",
+        "en": "His earliest night all week.\nThanks to shopping."
+      }
+    },
+    {
+      "id": "s38",
+      "chapter": {
+        "th": "พัสดุตอนเก้าโมง",
+        "en": "The 9 a.m. Parcel"
+      },
+      "image": "images/12-saturday-morning.png",
+      "image_prompt": "bright sunny Saturday morning in the small condo, Tonkla with wild bedhead stumbling out of bed, a phone on the table showing an incoming video call as a simple glowing green circle (no face, no text), sunlight through the window, daytime palette",
+      "image_prompt_th": "เช้าวันเสาร์แดดสดใสในคอนโดเล็ก ต้นกล้าผมยุ่งกระเซิงเดินโซเซลงจากเตียง มือถือบนโต๊ะมีสายวิดีโอคอลเข้าเป็นวงกลมสีเขียวเรืองแสง (ไม่มีหน้า ไม่มีตัวหนังสือ) แสงแดดเข้าหน้าต่าง โทนสีกลางวัน",
+      "text": {
+        "th": "เช้าวันเสาร์ เก้าโมงตรง\nกริ่งประตูดัง พร้อมกับมือถือที่มีวิดีโอคอลจากแม่",
+        "en": "Saturday morning, nine sharp.\nThe doorbell rang, at the same time as a video call from his mother."
+      }
+    },
+    {
+      "id": "s39",
+      "image": "images/12-saturday-morning.png",
+      "text": {
+        "th": "ต้นกล้ากดรับสาย ผมยังชี้ไปคนละทิศ\nแล้วเดินไปเปิดประตูทั้งที่แม่ยังอยู่ในสาย",
+        "en": "Tonkla answered, hair pointing in every direction,\nand went to open the door with his mother still on the line."
+      }
+    },
+    {
+      "id": "s40",
+      "image": "images/13-big-box.png",
+      "image_prompt": "at the open condo door in the morning, a delivery rider seen only from behind in a rider jacket handing Tonkla an enormous long cardboard box taller than both of them, Tonkla shocked in pajamas and bedhead, bright hallway light",
+      "image_prompt_th": "ที่ประตูคอนโดที่เปิดอยู่ตอนเช้า ไรเดอร์หันหลังใส่แจ็กเก็ตไรเดอร์ ยื่นกล่องกระดาษยาวมหึมาที่สูงกว่าทั้งสองคนให้ต้นกล้า ต้นกล้าตกใจในชุดนอน ผมยุ่ง แสงทางเดินสว่าง",
+      "text": {
+        "th": "หน้าประตูคือไรเดอร์ห้องตรงข้ามคนเดิม\nกับกล่องยาวมาก ยาวกว่าทั้งสองคน",
+        "en": "At the door was the rider from across the hall,\nwith a very long box, longer than both of them."
+      }
+    },
+    {
+      "id": "s41",
+      "image": "images/13-big-box.png",
+      "text": {
+        "th": "ไรเดอร์มองกล่อง มองต้นกล้า\nแล้วพยักหน้าให้เบา ๆ เหมือนเข้าใจทุกอย่าง",
+        "en": "The rider looked at the box, then at Tonkla,\nand gave a small nod, as if he understood everything."
+      }
+    },
+    {
+      "id": "s42",
+      "image": "images/14-unboxing.png",
+      "image_prompt": "Tonkla on the floor half buried under a giant two-metre penguin body pillow that just sprang out of the box, cardboard flaps flying, his phone propped on the table with comic laughing sound lines coming from it, bright morning, very funny",
+      "image_prompt_th": "ต้นกล้าบนพื้นโดนหมอนข้างเพนกวินยักษ์สองเมตรที่เด้งออกจากกล่องทับไปครึ่งตัว ฝากล่องปลิว มือถือตั้งบนโต๊ะมีเส้นเสียงหัวเราะการ์ตูนออกมา เช้าสดใส ตลกมาก",
+      "text": {
+        "th": "ต้นกล้าแกะกล่อง\nเพนกวินยักษ์ก็เด้งออกมาทับเขาไปครึ่งตัว",
+        "en": "Tonkla opened the box,\nand a giant penguin sprang out and landed on half of him."
+      }
+    },
+    {
+      "id": "s43",
+      "image": "images/14-unboxing.png",
+      "text": {
+        "th": "จากมือถือบนโต๊ะ\nมีเสียงแม่ถามว่า \"นั่นอะไรลูก\"",
+        "en": "From the phone on the table,\nhis mother asked, \"What is that, dear?\""
+      }
+    },
+    {
+      "id": "s44",
+      "image": "images/15-mom-call.png",
+      "image_prompt": "Tonkla sitting at the table hugging the giant penguin pillow with an embarrassed red face, talking to his phone propped up in front of him, the screen showing only a soft warm blur with no face, morning light",
+      "image_prompt_th": "ต้นกล้านั่งที่โต๊ะกอดหมอนเพนกวินยักษ์ หน้าแดงเขิน คุยกับมือถือที่ตั้งอยู่ตรงหน้า บนจอเป็นแค่ภาพเบลออุ่น ๆ ไม่มีหน้า แสงเช้า",
+      "text": {
+        "th": "ต้นกล้ากอดเพนกวินไว้ หน้าแดง\nแล้วตอบว่า \"…หมอนครับ\"",
+        "en": "Tonkla hugged the penguin, red-faced,\nand answered, \"…a pillow.\""
+      }
+    },
+    {
+      "id": "s45",
+      "image": "images/16-other-parcels.png",
+      "image_prompt": "small parcels opened on the desk: ten pairs of matching socks fanned out, a tiny cactus-shaped humidifier puffing a soft mist next to Pi Nam, Pi Nam looking pleased this time, a sunrise clock, morning light",
+      "image_prompt_th": "พัสดุเล็ก ๆ ที่แกะแล้วบนโต๊ะ: ถุงเท้าคู่เหมือนกันสิบคู่วางเรียง เครื่องพ่นไอน้ำรูปกระบองเพชรจิ๋วพ่นไอนุ่ม ๆ ข้างพี่หนาม คราวนี้พี่หนามดูพอใจ นาฬิกาปลุกแสงพระอาทิตย์ แสงเช้า",
+      "text": {
+        "th": "ตลอดวันนั้นพัสดุทยอยมาส่ง\nโคมไฟ นาฬิกาปลุก ผ้าปิดตาเพนกวิน",
+        "en": "Parcels kept arriving all day.\nThe lamp. The alarm clock. The penguin sleep mask."
+      }
+    },
+    {
+      "id": "s46",
+      "image": "images/16-other-parcels.png",
+      "text": {
+        "th": "เครื่องพ่นไอน้ำกระบองเพชร ถูกวางไว้ข้างพี่หนาม\nพ่นไอเบา ๆ เป็นจังหวะ",
+        "en": "The cactus humidifier went next to Pi Nam,\npuffing gently, in a little rhythm."
+      }
+    },
+    {
+      "id": "s47",
+      "image": "images/16-other-parcels.png",
+      "text": {
+        "th": "คราวนี้ พี่หนามดูพอใจนิดหน่อย",
+        "en": "This time, Pi Nam looked a little pleased."
+      }
+    },
+    {
+      "id": "s48",
+      "image": "images/17-socks-feet.png",
+      "image_prompt": "close-up of Tonkla's feet on the floor still wearing mismatched socks (one teal, one terracotta), the unopened neat pack of ten matching sock pairs lying beside them, funny detail",
+      "image_prompt_th": "ภาพใกล้เท้าต้นกล้าบนพื้น ยังใส่ถุงเท้าไม่เข้าคู่ (ข้างหนึ่งเขียวอมฟ้า อีกข้างส้มอิฐ) แพ็กถุงเท้าคู่เหมือนสิบคู่ที่ยังไม่แกะวางอยู่ข้าง ๆ ตลก ๆ",
+      "text": {
+        "th": "ส่วนถุงเท้าสิบคู่ที่สีเหมือนกันทุกคู่\nยังไม่ได้แกะ",
+        "en": "As for the ten matching pairs of socks,\nthey stayed in the packet."
+      }
+    },
+    {
+      "id": "s49",
+      "image": "images/17-socks-feet.png",
+      "text": {
+        "th": "ต้นกล้ายังใส่คู่ที่ไม่เข้ากันเหมือนเดิม\nเพราะมันใส่สบายกว่า",
+        "en": "Tonkla still wore his mismatched pair,\nbecause it was more comfortable."
+      }
+    },
+    {
+      "id": "s50",
+      "chapter": {
+        "th": "มีอะไรให้กอด",
+        "en": "Something to Hold"
+      },
+      "image": "images/18-evening-hug.png",
+      "image_prompt": "evening, Tonkla on the small sofa hugging the giant penguin pillow, soft peaceful smile, the window showing a dusk sky turning dusty blue, warm lamp light",
+      "image_prompt_th": "ตอนเย็น ต้นกล้านั่งโซฟาเล็กกอดหมอนเพนกวินยักษ์ ยิ้มบาง ๆ สงบ หน้าต่างเห็นฟ้าโพล้เพล้ค่อย ๆ เป็นสีฟ้าหม่น แสงโคมไฟอุ่น",
+      "text": {
+        "th": "ก่อนวางสาย แม่พูดว่า\n\"ก็ดีนะลูก จะได้มีอะไรให้กอดตอนนอน\"",
+        "en": "Before hanging up, his mother said,\n\"That's nice, dear. Now you'll have something to hug at night.\""
+      }
+    },
+    {
+      "id": "s51",
+      "image": "images/18-evening-hug.png",
+      "text": {
+        "th": "ต้นกล้านิ่งไปนิดหนึ่ง",
+        "en": "Tonkla went quiet for a moment."
+      }
+    },
+    {
+      "id": "s52",
+      "image": "images/18-evening-hug.png",
+      "text": {
+        "th": "อยู่คอนโดคนเดียวมาสามปี\nเขาไม่เคยคิดเรื่องนี้เลย",
+        "en": "Three years of living alone,\nand he had never thought about it."
+      }
+    },
+    {
+      "id": "s53",
+      "image": "images/18-evening-hug.png",
+      "text": {
+        "th": "บางทีสิ่งที่เขาตามหาตอนเที่ยงคืน\nอาจไม่ใช่หมอนที่ดีที่สุด",
+        "en": "Maybe what he'd been searching for at midnight\nwasn't the best pillow."
+      }
+    },
+    {
+      "id": "s54",
+      "image": "images/18-evening-hug.png",
+      "text": {
+        "th": "แค่อะไรสักอย่าง ที่อยู่ข้าง ๆ\nตอนที่ห้องเงียบเกินไป",
+        "en": "Just something beside him\nwhen the room got too quiet."
+      }
+    },
+    {
+      "id": "s55",
+      "chapter": {
+        "th": "คืนวันเสาร์",
+        "en": "Saturday Night"
+      },
+      "image": "images/19-asleep-penguin.png",
+      "image_prompt": "close-up of Tonkla asleep in bed with his cheek pressed against the giant penguin pillow, glasses folded on the bedside table, cowlick lying flat, teal blanket, very peaceful",
+      "image_prompt_th": "ภาพใกล้ต้นกล้าหลับบนเตียง แก้มแนบหมอนเพนกวินยักษ์ แว่นพับวางบนโต๊ะข้างเตียง ผมปอยชี้นอนราบ ผ้าห่มสีเขียวอมฟ้า สงบมาก",
+      "text": {
+        "th": "คืนนั้น ต้นกล้ากอดเพนกวินยักษ์\nเพนกวินนุ่ม เย็นนิด ๆ แล้วก็ค่อย ๆ อุ่นขึ้น",
+        "en": "That night, Tonkla hugged the giant penguin.\nSoft, a little cool at first, then slowly warm."
+      }
+    },
+    {
+      "id": "s56",
+      "image": "images/19-asleep-penguin.png",
+      "text": {
+        "th": "เครื่องพ่นไอน้ำส่งเสียงฟู่เบา ๆ\nเป็นจังหวะเหมือนลมหายใจ",
+        "en": "The humidifier gave a soft hiss,\nin a rhythm like breathing."
+      }
+    },
+    {
+      "id": "s57",
+      "image": "images/20-room-night.png",
+      "image_prompt": "wide shot of the small condo at night, lamp off, Tonkla asleep hugging the long penguin pillow under the teal blanket, Pi Nam on the desk beside the little cactus humidifier puffing a thin mist, dusty-blue window light, no pets, very calm",
+      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็กตอนกลางคืน ปิดโคมไฟ ต้นกล้าหลับกอดหมอนเพนกวินยาวใต้ผ้าห่มสีเขียวอมฟ้า พี่หนามบนโต๊ะข้างเครื่องพ่นไอน้ำกระบองเพชรที่พ่นไอบาง ๆ แสงหน้าต่างฟ้าหม่น ไม่มีสัตว์เลี้ยง สงบมาก",
+      "text": {
+        "th": "ตอนนั้นเป็นเวลา…\nห้าทุ่มห้าสิบแปด",
+        "en": "The time was…\neleven fifty-eight."
+      }
+    },
+    {
+      "id": "s58",
+      "image": "images/20-room-night.png",
+      "text": {
+        "th": "ก่อนเที่ยงคืน\nครั้งแรกในรอบหลายเดือน",
+        "en": "Before midnight,\nfor the first time in months."
+      }
+    },
+    {
+      "id": "s59",
+      "image": "images/20-room-night.png",
+      "text": {
+        "th": "ต้นกล้าไม่รู้ตัวเลย\nเพราะเขาหลับไปแล้ว",
+        "en": "Tonkla never noticed,\nbecause he was already asleep."
+      }
+    },
+    {
+      "id": "s60",
+      "chapter": {
+        "th": "ก่อนหลับ",
+        "en": "Before You Sleep"
+      },
+      "image": "images/20-room-night.png",
+      "text": {
+        "th": "ถ้าคืนนี้เธอก็บอกตัวเองว่าจะนอนเร็ว…\nแล้วยังไม่ได้นอน ไม่เป็นไรนะ",
+        "en": "If you told yourself you'd sleep early tonight…\nand you haven't yet, that's okay."
+      }
+    },
+    {
+      "id": "s61",
+      "image": "images/08-sleepy-scroll.png",
+      "text": {
+        "th": "ถ้ากำลังเลื่อนดูของอยู่…\nเก็บไว้ในตะกร้าก่อนก็ได้ พรุ่งนี้ค่อยตัดสินใจ",
+        "en": "If you're scrolling through a shop right now…\nleave it in the cart. Decide tomorrow."
+      }
+    },
+    {
+      "id": "s62",
+      "image": "images/19-asleep-penguin.png",
+      "text": {
+        "th": "แล้วหาอะไรนุ่ม ๆ สักอย่างมากอดไว้\nหมอน ผ้าห่ม หรือตุ๊กตาตัวเก่าก็ได้",
+        "en": "Then find something soft to hold.\nA pillow, a blanket, or an old plush toy."
+      }
+    },
+    {
+      "id": "s63",
+      "image": "images/20-room-night.png",
+      "text": {
+        "th": "คืนนี้นอนเร็วแน่นอน…\nมั้ง",
+        "en": "Early night tonight, definitely…\nmaybe."
+      }
+    },
+    {
+      "id": "s64",
+      "image": "images/20-room-night.png",
+      "text": {
+        "th": "หลับฝันดีนะ",
+        "en": "Sleep well."
+      }
+    }
+  ],
+  "characters": [
+    "tonkla"
+  ],
+  "parallax": {
+    "margin": 0.06,
+    "zoom": 0.06,
+    "pan": 0.02
+  },
+  "image_rules": "2D webtoon-style digital illustration (NOT photorealistic, NOT painterly), horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no watermarks, no readable words on phones, clocks or screens; main subject inside the central area with clear foreground / midground / background separation for depth parallax, nothing important touching the edges; keep the bottom 20% calm and simple for subtitles; leave clear empty space above Tonkla's head (at least 12% of the frame height) so his cowlick is never cut off, frame him slightly smaller rather than larger"
+}
