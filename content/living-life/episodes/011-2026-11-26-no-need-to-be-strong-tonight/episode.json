@@ -1,0 +1,48 @@
+{
+  "mode": "post",
+  "title": "ไม่ต้องเข้มแข็งทุกวันก็ได้",
+  "tags": [
+    "tired",
+    "self-kindness",
+    "reframe"
+  ],
+  "posts": [],
+  "quote": [
+    "ไม่ต้องเข้มแข็ง",
+    "ทุกวันก็ได้",
+    "คืนนี้ร้องไห้ได้นะ"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "image_style": "late-night cinematic film photography, dim warm lamp and soft window light, deep blue shadows with warm amber highlights, gentle grain, shallow depth of field, quiet and lonely but comforting mood",
+  "image_rules": "photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, no recognizable real people or celebrities, large calm darker empty area in the middle of the frame for a quote",
+  "music": {
+    "mood": "ปลอบใจ อบอุ่น ช้า",
+    "picks": [
+      {
+        "song": "ฤดูที่แตกต่าง - บอย โกสิยพงษ์ feat. นภ พรชำนิ",
+        "part": "ท่อนฮุก",
+        "why": "เพลงปลอบใจคลาสสิก ฟังแล้วรู้สึกมีคนอยู่ข้าง ๆ"
+      },
+      {
+        "song": "ลาลาลอย - The TOYS",
+        "part": "ท่อนเปิด",
+        "why": "เบา ลอย ๆ ทำให้คำคมไม่หนักเกิน"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"comforting piano / calm night\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "id": "post",
+      "image": "images/01-post.png",
+      "image_prompt": "a bedside table in a dim bedroom at night, a small warm lamp, a box of tissues, a glass of water and a closed notebook, rain streaks on the dark window behind, soft bokeh city lights, large calm dark empty area in the upper and middle part of the frame",
+      "image_prompt_th": "โต๊ะข้างเตียงในห้องนอนสลัวตอนกลางคืน โคมไฟเล็กแสงอุ่น กล่องทิชชู แก้วน้ำ และสมุดที่ปิดอยู่ หยดฝนไหลบนหน้าต่างมืดด้านหลัง ไฟเมืองเบลอนุ่ม ๆ มีพื้นที่ว่างมืด ๆ กว้าง ๆ ช่วงบนและกลางภาพ"
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "mode": "post",
+  "title": "ลบเบอร์ได้ แต่ลบความเคยชินต้องใช้เวลา",
+  "tags": [
+    "moving-on",
+    "missing",
+    "habit"
+  ],
+  "posts": [],
+  "quote": [
+    "ลบเบอร์ได้ในวินาทีเดียว",
+    "แต่ลบความเคยชิน",
+    "ต้องใช้เวลา"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "image_style": "soft warm cinematic film photography, muted golden tones, gentle grain, shallow depth of field",
+  "image_rules": "photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, no recognizable real people or celebrities, large calm darker empty area in the middle of the frame for a quote",
+  "music": {
+    "mood": "คิดถึงแบบอบอุ่น ไม่ฟูมฟาย อะคูสติก",
+    "picks": [
+      {
+        "song": "ทางของฝุ่น - อะตอม ชนกันต์",
+        "part": "ท่อนฮุก",
+        "why": "พูดถึงการยอมปล่อยและเดินต่อ อารมณ์ตรงกัน"
+      },
+      {
+        "song": "ไม่บอกเธอ - Bedroom Audio",
+        "part": "ท่อนฮุก",
+        "why": "เพลงคิดถึงที่คนยังเซฟเยอะ"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"soft acoustic guitar / lofi rain\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "id": "post",
+      "image": "images/01-post.png",
+      "image_prompt": "two coffee mugs on a small kitchen counter at night, one mug used and half full, the other clean and turned upside down beside it, single warm pendant light, dark quiet apartment behind, large calm dark empty area in the upper and middle part of the frame",
+      "image_prompt_th": "แก้วกาแฟสองใบบนเคาน์เตอร์ครัวเล็ก ๆ ตอนกลางคืน ใบหนึ่งใช้แล้วเหลือครึ่งแก้ว อีกใบสะอาดคว่ำไว้ข้าง ๆ โคมไฟห้อยดวงเดียวแสงอุ่น ห้องเงียบมืดอยู่ด้านหลัง มีพื้นที่ว่างมืด ๆ กว้าง ๆ ช่วงบนและกลางภาพ"
+    }
+  ]
+}
