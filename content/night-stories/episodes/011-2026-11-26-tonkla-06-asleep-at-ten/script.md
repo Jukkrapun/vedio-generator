@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #6: คืนที่หลับสี่ทุ่มจริง ๆ / Early Night, Definitely #6: The Night He Actually Slept at Ten
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 355 # seconds (~3.0k TH chars + 55 x 1.0s pauses = about 5.9 min; season finale)
 publish_date:
 ---
