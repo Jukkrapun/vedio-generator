@@ -17,6 +17,7 @@ import shutil
 import socket
 import subprocess
 import sys
+import threading
 import time
 import uuid
 from pathlib import Path
@@ -509,6 +510,120 @@ def heartbeat() -> bool:
     return True
 
 
+# ---- chat (web "แชท" menu) -------------------------------------------------------
+# .ops/chats/<id>/chat.json (web), NNN-user.json (web), NNN-reply.json (worker), NNN-cancel (web).
+# Runs in its own thread so a chat never waits behind a render. One chat message at a time.
+CHATS = OPS / "chats"
+CHAT_BUSY = threading.Event()
+CHAT_RULES = """You are the assistant of the ops dashboard of the Thai video channel "ตอนตีสอง", chatting with the
+channel owner from the web/phone. Reply in Thai, short and clear (they read on a phone); code/filenames in English.
+Typical asks: (1) a bug or new feature in the web dashboard (web/, Next.js) or ops/worker.py - fix it, then rebuild
+with `docker compose up -d --build web` and say what changed; (2) content ideas - research with WebSearch/WebFetch,
+read content/<series>/catalog.md + ideas.md + series.md so ideas don't repeat, propose concrete episodes;
+(3) use the project skills (Skill tool) whenever writing/reviewing scripts, images, packaging, analytics, policy.
+Rules: follow CLAUDE.md. Never post to any platform, never print .env secrets, never run paid jobs (vast.ai, lip-sync),
+never git commit/push (the owner commits), never delete content or output files. Ask before big or risky changes."""
+
+
+def chat_tools() -> list[str]:
+    tools = ["Read", "Write", "Edit", "Glob", "Grep", "WebSearch", "WebFetch", "Skill", "TodoWrite"]
+    for cmd in ("git status", "git diff", "git log", "git show", "docker compose up -d --build web",
+                "docker compose ps", "docker compose logs", "ls", "npm --prefix web run build", "npx tsc"):
+        tools += [f"Bash({cmd}:*)", f"PowerShell({cmd}:*)"]
+    for py in (".venv/Scripts/python.exe", ".venv\\Scripts\\python.exe", "python"):
+        for script in ("tools/new_episode.py", "tools/catalog.py"):
+            tools += [f"Bash({py} {script}:*)", f"PowerShell({py} {script}:*)"]
+    return tools
+
+
+def chat_pending() -> tuple[Path, Path] | None:
+    for d in sorted(CHATS.glob("*/"), key=lambda p: p.stat().st_mtime):
+        for user in sorted(d.glob("*-user.json")):
+            reply = d / user.name.replace("-user.json", "-reply.json")
+            if not reply.exists():
+                return user, reply
+    return None
+
+
+def chat_tool_line(block: dict) -> str:
+    name, inp = block.get("name", ""), block.get("input") or {}
+    detail = inp.get("query") or inp.get("url") or inp.get("file_path") or inp.get("pattern") or inp.get("command") \
+        or inp.get("skill") or inp.get("path") or ""
+    return f"{name} {str(detail)[:160]}".strip()
+
+
+def chat_run(user: Path, reply: Path) -> None:
+    chat_dir = user.parent
+    sid = str(uuid.uuid5(uuid.NAMESPACE_URL, "tonteesong-chat:" + chat_dir.name))
+    text = (read(user) or {}).get("text", "")
+    state = {"status": "running", "parts": [], "started_at": now()}
+    write(reply, state)
+    exe = shutil.which("claude")
+    if not exe:
+        write(reply, {**state, "status": "failed", "parts": [{"kind": "text", "text": "worker นี้ไม่มี claude CLI - เปิด worker บนเครื่อง (ops/start-worker.ps1)"}]})
+        return
+    where = ["--resume", sid] if session_exists(sid) else ["--session-id", sid]
+    where += ["--append-system-prompt", CHAT_RULES]
+    cmd = [exe, "-p", text, *where, "--output-format", "stream-json", "--verbose",
+           "--permission-mode", "acceptEdits", "--allowedTools", *chat_tools(),
+           "--disallowedTools", "Bash(git push:*)", "Bash(git commit:*)", "Bash(rm:*)"]
+    env = {**os.environ, "PYTHONIOENCODING": "utf-8"}
+    proc = subprocess.Popen(cmd, cwd=ROOT, stdout=subprocess.PIPE, stderr=subprocess.STDOUT, env=env,
+                            stdin=subprocess.DEVNULL, text=True, encoding="utf-8", errors="replace")
+    cancel = chat_dir / user.name.replace("-user.json", "-cancel")
+    stopper = threading.Thread(target=chat_watch_cancel, args=(proc, cancel), daemon=True)
+    stopper.start()
+    raw: list[str] = []
+    for line in proc.stdout:
+        try:
+            event = json.loads(line)
+        except ValueError:
+            raw.append(line)
+            continue
+        if event.get("type") == "assistant":
+            for block in (event.get("message") or {}).get("content", []):
+                if block.get("type") == "text" and block.get("text", "").strip():
+                    state["parts"].append({"kind": "text", "text": block["text"]})
+                elif block.get("type") == "tool_use":
+                    state["parts"].append({"kind": "tool", "text": chat_tool_line(block)})
+            write(reply, state)
+        elif event.get("type") == "result":
+            state["cost_usd"] = event.get("total_cost_usd")
+    code = proc.wait()
+    if cancel.exists():
+        state["parts"].append({"kind": "tool", "text": "[ยกเลิกแล้ว]"})
+    elif code != 0 and not any(p["kind"] == "text" for p in state["parts"]):
+        state["parts"].append({"kind": "text", "text": "เกิดข้อผิดพลาด:\n" + "".join(raw)[-1500:]})
+    write(reply, {**state, "status": "done" if code == 0 else "failed", "finished_at": now()})
+
+
+def chat_watch_cancel(proc: subprocess.Popen, cancel: Path) -> None:
+    while proc.poll() is None:
+        if cancel.exists():
+            proc.terminate()
+            return
+        time.sleep(1)
+
+
+def chat_loop() -> None:
+    CHATS.mkdir(parents=True, exist_ok=True)
+    while True:
+        try:
+            if WORKER_ACTIVE.is_set() and (item := chat_pending()):
+                CHAT_BUSY.set()
+                try:
+                    chat_run(*item)
+                finally:
+                    CHAT_BUSY.clear()
+                continue
+        except Exception as error:  # never let the chat thread die
+            print(f"chat failed: {error!r}", flush=True)
+        time.sleep(POLL_SEC)
+
+
+WORKER_ACTIVE = threading.Event()
+
+
 RELOAD_EXIT = 3  # start-worker.ps1 relaunches the worker on this exit code
 
 
@@ -520,9 +635,10 @@ def main() -> None:
     last_scan, active = 0.0, False
     last_cleanup = 0.0
     code_mtime = Path(__file__).stat().st_mtime
+    threading.Thread(target=chat_loop, daemon=True).start()
     while True:
         # code updated (e.g. a new job feature): exit between jobs; start-worker.ps1 relaunches with the new code
-        if Path(__file__).stat().st_mtime != code_mtime:
+        if Path(__file__).stat().st_mtime != code_mtime and not CHAT_BUSY.is_set():
             print("worker.py changed - restarting with the new code", flush=True)
             WORKER_FILE.unlink(missing_ok=True)  # let the relaunched worker take over at once
             sys.exit(RELOAD_EXIT)
@@ -530,12 +646,14 @@ def main() -> None:
             if active:
                 print("another worker took over - standing by", flush=True)
             active = False
+            WORKER_ACTIVE.clear()
             time.sleep(5)
             continue
         if not active:
             print("active worker", flush=True)
             recover()
             active = True
+            WORKER_ACTIVE.set()
         if time.time() - last_scan > 10:
             try:
                 archive_renders()
