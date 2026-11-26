@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #4: แชทงานตีหนึ่ง / Early Night, Definitely #4: The 1 a.m. Work Chat
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 370 # seconds (~3.2k TH chars + 61 x 1.0s pauses = about 6.2 min; series line allows 6–8)
 publish_date:
 ---
