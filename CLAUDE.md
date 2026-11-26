@@ -130,6 +130,7 @@ codex exec --skip-git-repo-check "Generate an image using your image generation 
 
 - Codex saves to `%USERPROFILE%\.codex\generated_images\<session-id>\`. Copy results into the episode's `images/` folder with descriptive kebab-case names (e.g. `01-hook-bg.png`).
 - One image takes up to a few minutes and ~30k tokens of the ChatGPT quota — batch sensibly.
+- `tools/images.py` (2026-11-26): **one Codex run per image** (`BATCH = 1`) and it only takes PNGs from its own Codex session (session id from the output, or a marker found in `~/.codex/sessions`). Multi-image runs kept returning extra takes and other jobs' images, which shifted every file. If a run still returns several takes of one shot, the newest is used.
 - If it fails with "Not logged in", the user must run `codex login` themselves (interactive).
 - Use the aspect ratio from the series' `series.md` (love-quotes = 9:16).
 - Same face across images: attach a generated (fictional) host image with `--image <path>` placed AFTER the prompt — `-i`/`--image` before the prompt swallows the prompt as an image path.

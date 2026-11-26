@@ -25,7 +25,7 @@ from characters import image_context
 
 CODEX_GENERATED = Path.home() / ".codex" / "generated_images"
 CODEX_TIMEOUT_SEC = 1200  # per batch
-BATCH = 8  # images per Codex run
+BATCH = 1  # images per Codex run: 1 = exact file mapping (batches of 8 kept returning extra takes, 2026-11-26)
 BASE_RULES = ("photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, "
               "no recognizable real people or celebrities, calm empty area in the middle for subtitles")
 
@@ -80,7 +80,7 @@ def generate_images(episode_dir: Path) -> list[Path]:
     codex = shutil.which("codex")
     if not codex:
         raise RuntimeError("codex CLI not found on PATH")
-    print(f"Images: generating {len(todo)} with Codex (a few minutes each, batches of {BATCH}) ...")
+    print(f"Images: generating {len(todo)} with Codex (one Codex run per image, a few minutes each) ...")
     written = []
     # One Codex run per batch: a long story (20+ images) overran the timeout in a single run
     # (2026-11-24), and per-batch copying keeps finished images if a later batch fails.
@@ -133,6 +133,10 @@ def codex_batch(codex: str, todo: list[dict], episode: dict, episode_dir: Path, 
                        key=lambda p: p.stat().st_mtime)
     if len(new_files) < len(todo):
         raise RuntimeError(f"Codex produced {len(new_files)} of {len(todo)} images — run again to fill the rest")
+    if len(todo) == 1 and len(new_files) > 1:
+        # One prompt per run: extra files are Codex's own retries of the same shot -> keep the newest.
+        print(f"  Codex made {len(new_files)} takes of one shot; using the newest", flush=True)
+        new_files = new_files[-1:]
     if len(new_files) > len(todo):
         # Codex sometimes makes an extra/retry image; mapping by order would then shift every file after it
         # (happened 2026-11-26). Copy nothing; a human picks from the session folder.
