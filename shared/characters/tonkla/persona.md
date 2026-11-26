@@ -64,7 +64,7 @@ His own lines are quoted by the narrator. If he ever gets his own voice, test a 
 ## reference/
 - [x] `sheet.png` turnaround (front / side / back) — generated 2026-11-26
 - [x] `expressions.png` expression sheet — generated 2026-11-26
-- [ ] style anchor frame (approve one scene of episode 1, save as `content/night-stories/style-anchor-tonkla.png`)
+- [x] style anchor frame: `content/night-stories/style-anchor-tonkla.png` (= #1 image 01, approved 2026-11-26)
 
 ## character.json (machine side — keep in sync with this file)
 See `character.json`. No `voice` block: the narrator is the series voice, set in each episode.
