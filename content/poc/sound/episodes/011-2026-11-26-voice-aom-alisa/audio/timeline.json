@@ -1,0 +1,30 @@
+{
+  "total": 8.51,
+  "segments": [
+    {
+      "id": "warm",
+      "image": "images/01-aom.png",
+      "text": "[softly] คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ",
+      "cards": [
+        "คืนนี้ใครยังไม่นอน",
+        "มานั่งคุยกันก่อนนะ"
+      ],
+      "audio": "00-warm.mp3",
+      "start": 0.3,
+      "end": 3.9,
+      "align": "00-warm.align.json"
+    },
+    {
+      "id": "sad",
+      "image": "images/01-aom.png",
+      "text": "[softly] บางวันก็แค่... เหนื่อยเฉย ๆ",
+      "cards": [
+        "บางวันก็แค่… เหนื่อยเฉย ๆ"
+      ],
+      "audio": "01-sad.mp3",
+      "start": 4.35,
+      "end": 7.31,
+      "align": "01-sad.align.json"
+    }
+  ]
+}

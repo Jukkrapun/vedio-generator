@@ -1,0 +1,43 @@
+{
+  "mode": "image",
+  "title": "ทดสอบเสียงออม: Emily",
+  "tags": [
+    "voice-test",
+    "aom"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "u14IW5Q2cGXcEj6L2joU",
+  "model": "eleven_v4",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "motion": "zoom",
+  "segments": [
+    {
+      "id": "warm",
+      "image": "images/01-aom.png",
+      "text": "[softly] คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ",
+      "cards": [
+        "คืนนี้ใครยังไม่นอน",
+        "มานั่งคุยกันก่อนนะ"
+      ]
+    },
+    {
+      "id": "sad",
+      "image": "images/01-aom.png",
+      "text": "[softly] บางวันก็แค่... เหนื่อยเฉย ๆ",
+      "cards": [
+        "บางวันก็แค่… เหนื่อยเฉย ๆ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "voice-test-aom-2026-11-26"
+  }
+}

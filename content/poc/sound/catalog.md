@@ -17,10 +17,15 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 | 008-2026-11-23-voice-en-hope | EN voice test: Hope - Poetic, Romantic (US) | voice-test | story | draft | - | - |
 | 009-2026-11-23-voice-en-arabella | EN voice test: Arabella - Mysterious and Emotive (US) | voice-test | story | draft | - | - |
 | 010-2026-11-23-voice-en-belle | EN voice test: Belle B - Soft, Romantic, Late-night (US) | voice-test | story | draft | - | - |
+| 011-2026-11-26-voice-aom-alisa | ทดสอบเสียงออม: Alisa | voice-test, aom | image | rendered | 8.5s | - |
+| 012-2026-11-26-voice-aom-ning | ทดสอบเสียงออม: Ning | voice-test, aom | image | rendered | 8.8s | - |
+| 013-2026-11-26-voice-aom-emily | ทดสอบเสียงออม: Emily | voice-test, aom | image | rendered | 8.4s | - |
+| 014-2026-11-26-voice-aom-beam | ทดสอบเสียงออม: Beam | voice-test, aom | image | rendered | 8.7s | - |
 
 ## Tags
 
-- **voice-test** (10): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010
+- **aom** (4): 011, 012, 013, 014
+- **voice-test** (14): 001, 002, 003, 004, 005, 006, 007, 008, 009, 010, 011, 012, 013, 014
 
 ## Lines already used
 
@@ -158,3 +163,19 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 แค่ไม่อยากให้ใครต้องนอนไม่หลับเพราะฉันอีกคน
 - ตอนนั้นฉันคิดว่า ความเหนื่อยเป็นเรื่องที่ต้องแบกคนเดียว
 เงียบ ๆ ไม่ต้องให้ใครรู้
+
+### 011-2026-11-26-voice-aom-alisa - ทดสอบเสียงออม: Alisa
+- คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ
+- บางวันก็แค่... เหนื่อยเฉย ๆ
+
+### 012-2026-11-26-voice-aom-ning - ทดสอบเสียงออม: Ning
+- คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ
+- บางวันก็แค่... เหนื่อยเฉย ๆ
+
+### 013-2026-11-26-voice-aom-emily - ทดสอบเสียงออม: Emily
+- คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ
+- บางวันก็แค่... เหนื่อยเฉย ๆ
+
+### 014-2026-11-26-voice-aom-beam - ทดสอบเสียงออม: Beam
+- คืนนี้ใครยังไม่นอน... มานั่งคุยกันก่อนนะ
+- บางวันก็แค่... เหนื่อยเฉย ๆ
