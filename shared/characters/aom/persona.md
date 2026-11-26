@@ -37,7 +37,10 @@ TH (for review in the web):
 ```
 
 ## Voice
-- Not chosen yet. Candidates: Hammy `MYZYcGOqrkYQcwDunXl7` (ใบเตย's voice — would blur the two characters) or a new soft young female Thai voice. Pick one, then `tools/voice_samples.py aom` and listen before adding `voice` to `character.json`.
+- Engine / voice_id / model: `elevenlabs` / `tGGux8xjvENVgMFDc2sw` (Ning — Calm Friendly & Podcast Host) / `eleven_v4` — picked by user 2026-11-26 ✅ (compared with Alisa, Emily, Beam in `content/poc/sound/` 011–014)
+- voice_settings: default (none set)
+- Fallback: `edge` / `th-TH-PremwadeeNeural`
+- Sound: calm, warm, articulate, podcast-host feel
 - Speaking style: short sentences, talks to "เธอ" like a friend at 2 a.m., soft pauses, small self-jokes, never preachy.
 
 ## Emotion range

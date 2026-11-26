@@ -9,5 +9,14 @@
     "warm": "[softly] คืนนี้ใครยังไม่นอน มานั่งคุยกันก่อนนะ",
     "sad": "[softly] บางวันก็แค่… เหนื่อยเฉย ๆ",
     "amused": "ตีสองแล้ว ยังเปิดตู้เย็นอยู่อีก ใช่เราเลย"
+  },
+  "voice": {
+    "tts": "elevenlabs",
+    "voice": "tGGux8xjvENVgMFDc2sw",
+    "model": "eleven_v4",
+    "fallback": {
+      "tts": "edge",
+      "voice": "th-TH-PremwadeeNeural"
+    }
   }
 }
