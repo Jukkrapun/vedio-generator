@@ -9,7 +9,7 @@ Example:
 
 Episode folders are named NNN-YYYY-MM-DD-<slug>: NNN is a running number per series so the
 production order is obvious; rendered files in output/<series>/ reuse the same name.
---mode post copies shared/templates/post/ (single-image quote post) and takes "font" and
+--mode post copies shared/templates/post/ (single-image quote post) and takes
 "image_style" from the series template so the post matches the series look.
 """
 import datetime
@@ -46,7 +46,7 @@ def new_episode(series: str, slug: str, mode: str | None = None) -> Path:
         series_ep = json.loads((template / "episode.json").read_text(encoding="utf-8"))
         ep_file = target / "episode.json"
         episode = json.loads(ep_file.read_text(encoding="utf-8"))
-        episode.update({k: series_ep[k] for k in ("font", "image_style") if series_ep.get(k)})
+        episode.update({k: series_ep[k] for k in ("image_style",) if series_ep.get(k)})
         ep_file.write_text(json.dumps(episode, ensure_ascii=False, indent=2), encoding="utf-8")
     else:
         shutil.copytree(template, target, ignore=shutil.ignore_patterns(".gitkeep"))

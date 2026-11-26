@@ -6,7 +6,7 @@
   "quote": ["บรรทัดที่หนึ่ง", "บรรทัดที่สอง"],
   "signature": "ตอนตีสอง",
   "quote_position": "center",
-  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "font": "shared/fonts/Mali-Medium.ttf",
   "image_style": "soft cinematic night photography, dim warm light, gentle grain, shallow depth of field",
   "image_rules": "photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, no recognizable real people or celebrities, large calm darker empty area in the middle of the frame for a quote",
   "music": {
