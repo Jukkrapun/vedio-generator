@@ -29,6 +29,12 @@ Then: "Start the test in Studio after upload. Read the result by watch time shar
 
 **Short-form (TikTok / Shorts / Reels)** — main title/caption/cover text, plus 2 alternative `hook_text` lines for later hook tests, each with its angle + payoff segment.
 
+**Quote post (mode `post`, single image + music picked in the app)**: the quote itself is the hook.
+- Quote: 2–4 short lines (≤ ~14 Thai chars per line reads best), one idea, readable in 1 second at feed size; it must be true to the series tone, not a generic internet quote.
+- Write 2 alternative quote phrasings in `script.md` (different angles) for later tests.
+- Music: 2–3 picks + one instrumental fallback, each with the part to use (usually the hook/chorus) and why it fits the quote's emotion. Pick songs that are likely in the TikTok/Meta libraries; never promise a song in the caption.
+- Caption: does not repeat the quote word for word; adds one line + a question (FB/IG) or a share/save CTA (TikTok).
+
 ## QA checklist (✅/⚠️/❌ table)
 - [ ] Every variant is paid off in the video (note the segment/timestamp)
 - [ ] The variants use different angles

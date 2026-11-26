@@ -85,6 +85,8 @@ python tools/produce.py content/<series>/episodes/<episode>   # does everything 
 ```
 `produce.py` = `images.py` (missing images only) → `tts.py` → `lipsync.py` (video mode) → `render_reel.py`. Every step is cached.
 
+- `"post"` (added 2026-11-26, user): single-image quote post, music picked in the platform app (licensed library), not baked in. `new_episode.py <series> <slug> --mode post` copies `shared/templates/post/` (keys `quote` lines, `signature`, `quote_position`, `music.picks`, one segment with `image_prompt`/`image_prompt_th`) and takes `font`/`image_style` from the series template. `produce.py` = `images.py` → `tools/render_post.py` (libass draws the Thai text, Pillow has no raqm) → `output/<series>/<ep>-post.png` 1080x1920. No voice/depth. Posting is manual (TikTok Photo Mode, FB/IG photo + music); web/worker support not added yet.
+
 ## Rendering
 
 ```powershell

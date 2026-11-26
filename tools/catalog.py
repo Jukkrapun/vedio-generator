@@ -35,10 +35,12 @@ def load_episode(folder: Path, output_dir: Path) -> dict:
     mode = data.get("mode", "image")
     suffix = "story-th" if mode == "story" else mode  # story mode renders one file per language
     video = output_dir / f"{folder.name}-{suffix}.mp4"  # current mode's render
+    if mode == "post":  # single image, no duration
+        video = output_dir / f"{folder.name}-post.png"
     posts = data.get("posts") or []
     status = "posted" if posts else "rendered" if video.exists() else "draft"
     try:
-        duration = f"{probe_duration(video):.1f}s" if video.exists() else "-"
+        duration = "-" if mode == "post" or not video.exists() else f"{probe_duration(video):.1f}s"
     except Exception as exc:  # broken/partial render shouldn't stop the catalog
         print(f"warning: cannot read duration of {video.name}: {exc}", file=sys.stderr)
         duration = "?"
@@ -48,7 +50,8 @@ def load_episode(folder: Path, output_dir: Path) -> dict:
         "title": data.get("title", ""),
         "mode": data.get("mode", "image"),
         "tags": data.get("tags") or [],
-        "lines": [spoken(s["text"]) for s in data.get("segments", []) if not s.get("skip")],
+        "lines": ([" / ".join(data.get("quote") or [])] if mode == "post" else
+                  [spoken(s["text"]) for s in data.get("segments", []) if not s.get("skip") and s.get("text")]),
         "status": status,
         "duration": duration,
         "posts": posts,
