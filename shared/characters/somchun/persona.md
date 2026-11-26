@@ -13,8 +13,48 @@ thin dark-green collar with a small brass bell. Soft hand-painted 2D animated lo
 - Doesn't understand human feelings — states what it sees; the viewer gets the meaning first.
 - Humour = understatement ("ซึ่ง… ก็ไม่ผิด"). Never cutesy baby talk.
 
-## Identity (extra)
-- Age: ~6 (adult house cat). Role: inner-voice narrator of `poc/cat-2am`.
+## 1. Basics
+- Name: ส้มฉุน by day (มิ้นท์, room 512) / นายพล at 2 a.m. (ภู, room 307); EN: Somchun
+- Age: ~6 (adult house cat) · Gender: male
+- Role: inner-voice narrator of `poc/cat-2am` "แมวตีสอง"
+- Posture / gestures: loaf position, slow blink, tail flick when annoyed, sits on whatever the human is using
+
+(Profile sections 3-10 added 2026-11-26; details beyond the existing sheet/series are proposals - edit freely.)
+
+## 3. Personality
+- Key traits: deadpan, grumpy-cute, observant, secretly kind
+- How he speaks: short flat statements, understatement ("ซึ่ง… ก็ไม่ผิด"), "มนุษย์ของฉัน"; never baby talk, never explains feelings
+- How he thinks: in cat logic (food, warmth, closed doors); reads human sadness literally, the viewer gets it first
+- How he reacts: humans cry → sits on their hand; conflict → leaves the room; something new → stares for a long time; 2 a.m. → goes to the other building
+
+## 4. Backstory
+- A street kitten found under the condo stairs during a storm; never belonged to one person, so he chose two
+
+## 5. Goal
+- Keep both "his humans", and both dinners
+
+## 6. Motivation
+- Both are awake and alone at night; he doesn't understand why, but their rooms are warmer when he is there
+
+## 7. Strengths & weaknesses
+- Strengths: notices everything, goes anywhere, nobody suspects a cat
+- Weaknesses: can't speak human, misunderstands emotions, lazy, food-driven
+- Fears: closed doors, the vacuum, a room left empty
+- Still learning: that his humans need each other, not just him
+
+## 8. Conflict
+- External: the two humans discovering each other; ภู moving out
+- Internal: wants to keep both to himself vs. sensing they should meet
+
+## 9. Relationships
+| Who | Relation | Influence |
+|---|---|---|
+| มิ้นท์ (512) | day owner, calls him ส้มฉุน | regular meals, worries too much |
+| ภู (307) | night owner, calls him นายพล | quiet company, writes the notes |
+| ออม `aom` (optional crossover) | a window he visits | silent company during her recordings |
+
+## 10. Arc
+- Start: smug double life → Turn: carries notes, then hides on purpose so they meet → End: gets a third name "ส้มพล" from both; one home, two humans
 
 ## Art style
 - Style: soft hand-painted 2D animated film look → closest reports: `reports/สไตล์ภาพสีน้ำและวาดมือ.md` (painterly backgrounds) + `reports/สไตล์เว็บตูนการ์ตูนเส้นสะอาด.md` (clean readable character).

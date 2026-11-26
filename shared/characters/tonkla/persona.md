@@ -3,15 +3,49 @@
 Fictional, original character. Must not resemble any real person, celebrity or existing famous character.
 Created: 2026-11-26 · Used in: night-stories (series plan: `content/night-stories/tonkla.md`)
 
-## Identity
+## 1. Basics
 - Name (on-screen): ต้นกล้า (EN: Tonkla)
-- Age: 28
-- Role / job: office worker (marketing coordinator), lives alone in a small rented condo in the city
-- Personality (3–5 words): well-meaning, easily distracted, optimistic, mildly dramatic, kind
-- Backstory: Every evening he promises himself "tonight I'll sleep at ten, for sure", and every night something tiny and silly
-  keeps him up until 2 a.m. He is not sad about it; he is the hero of his own very small adventures.
-- Relationships: พี่หนาม (Pi Nam), a small round cactus in a pot on his desk, is his only roommate and silent judge.
-  His mother sends voice messages at 6 a.m. Colleagues appear only as chat bubbles (no faces).
+- Age: 28 · Gender: male
+- Job / role: marketing coordinator, lives alone in a small rented condo; lead of the night-stories comedy "คืนนี้นอนเร็วแน่นอน"
+
+(Profile sections 3-10 added 2026-11-26; details beyond the existing sheet/series are proposals - edit freely.)
+
+## 3. Personality
+- Key traits: well-meaning, easily distracted, optimistic, mildly dramatic, kind
+- How he speaks (quoted by the narrator): big promises in short lines ("คืนนี้ นอนสี่ทุ่ม แน่นอน"), bargains with himself, talks to พี่หนาม the cactus
+- How he thinks: "just one more" logic; every rabbit hole feels important at 1 a.m.
+- How he reacts: stress → scrolls; good news → tells the cactus; conflict → drafts the perfect reply and never sends it; 2 a.m. → finally sleepy, in a silly pose
+
+## 4. Backstory
+- Family: from Ratchaburi; his mother sends voice messages at 6 a.m.; a younger sister teases him in the family chat
+- Shaping events: moved to Bangkok for work; the night became the only time nobody asks anything of him
+
+## 5. Goal
+- Sleep at 22:00, just once
+
+## 6. Motivation
+- Wants to be a "functional adult" (and stop being late on Mondays)
+
+## 7. Strengths & weaknesses
+- Strengths: curious, kind, finds joy in tiny things, resilient
+- Weaknesses: procrastinates, zero self-control with a phone, overcommits
+- Fears: being boring; missing out; the 9 a.m. meeting
+- Still learning: the night is his own time and that's OK; rest is not a contest
+
+## 8. Conflict
+- External: phone, hunger, work chats, mosquitoes; one small distraction per night
+- Internal: wants to be disciplined vs. needs time that is only his
+
+## 9. Relationships
+| Who | Relation | Influence |
+|---|---|---|
+| พี่หนาม | cactus roommate, silent judge | his conscience |
+| แม่ | 6 a.m. voice messages | home, worry, love |
+| colleagues (chat bubbles only) | work | the 1 a.m. pressure |
+| neighbour (episode 2) | also awake | proof he isn't the only one |
+
+## 10. Arc
+- Every episode: plan → distraction → gentle turn → asleep. Season: from guilt about staying up to accepting the night as his own, still "นอนเร็วแน่นอน… มั้ง"
 
 ## Art style
 - Style: clean-line webtoon → report: `reports/สไตล์เว็บตูนการ์ตูนเส้นสะอาด.md`
@@ -31,6 +65,7 @@ Created: 2026-11-26 · Used in: night-stories (series plan: `content/night-stori
 - Hair: short messy black hair with ONE tall curly cowlick sprouting up from the crown like a seedling (signature)
 - Skin: light tan
 - Default outfit: oversized faded mustard-yellow hoodie, grey sweatpants, mismatched socks (one teal, one terracotta)
+- Posture / gestures: slightly hunched phone posture; fist up when promising; hand on forehead when dramatic
 - Signature details: the seedling cowlick; round glasses; mismatched socks
 - Never: realistic skin texture, a beard, a different hairstyle, a different hoodie colour
 

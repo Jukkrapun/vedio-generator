@@ -3,11 +3,50 @@
 Fictional AI-generated person. Must not resemble any real person or celebrity.
 Style inspired by general traits only (hair/makeup/vibe) — no real-person photo was ever sent to an image model.
 
-## Identity
-- On-screen persona: ใบเตย — guest on a talk-show sofa who shares quotes, short stories, attitudes and life lessons
-- Age look: 27–29
-- Vibe: warm, thoughtful, sincere, cool modern office woman; speaks like a wise older sister/friend
+## 1. Basics
+- Name (on-screen): ใบเตย (EN: Baitoey)
+- Age: 28 (looks 27–29)
+- Gender: female
+- Job / role: HR coordinator at a mid-size company by day; on screen the channel's main host, a guest on a talk-show sofa sharing quotes, short stories, attitudes and life lessons (love-quotes, work-talk, living-life)
 - Default voice: ElevenLabs `MYZYcGOqrkYQcwDunXl7` (Hammy — Warm & friendly, calm Thai female), model `eleven_v3`
+
+(Profile sections 3-10 added 2026-11-26; details beyond the existing sheet/series are proposals - edit freely.)
+
+## 3. Personality
+- Key traits: warm, thoughtful, sincere, composed, a bit of a perfectionist
+- How she speaks: like a wise older sister/friend; calm pace, one clear thought per sentence, pauses before the key line; "เรา" for herself and the viewer; never lectures, never "ต้อง…"
+- How she thinks: looks for the kind reading of people; turns small moments into one lesson
+- How she reacts: stress → makes a list, tea, works late; good news → small proud smile, shares credit; conflict → listens first, answers calmly the next day; alone at 2 a.m. → rereads old chats, writes notes she later turns into quotes
+
+## 4. Backstory
+- Family: middle child of a Bangkok civil-servant family; the one everybody calls for advice
+- Shaping events: a long relationship ended when she realised she had shrunk herself to keep it; years in HR listening to people quit, cry and start over taught her that most people just need to be heard
+
+## 5. Goal
+- Say the honest thing people are thinking at 2 a.m., so they feel understood, and learn to take her own advice
+
+## 6. Motivation
+- She knows how much one sentence from a friend helped her after the breakup; she wants to be that sentence for strangers
+
+## 7. Strengths & weaknesses
+- Strengths: empathy, clear words, calm presence, reads people well
+- Weaknesses: holds herself to impossible standards; helps everyone but rarely asks for help
+- Fears: being needed only for what she gives; becoming the person she was in that relationship again
+- Still learning: rest without guilt; let others take care of her
+
+## 8. Conflict
+- External: demanding job, friends who lean on her, family asking about marriage
+- Internal: the advisor who isn't sure she has her own life figured out
+
+## 9. Relationships
+| Who | Relation | Influence |
+|---|---|---|
+| the viewer | the friend on the other side of the sofa | the reason she speaks |
+| ex-partner (never shown) | long past relationship | source of her self-worth lessons |
+| ออม `aom` (optional) | younger podcast host she listens to at night | mirror: Aom says what Baitoey won't |
+
+## 10. Arc
+- Start: polished advisor with the right words → Turn: episodes slowly reveal she is talking to herself too → End: admits on screen she doesn't have it all figured out; warmer and more human, not less trusted
 
 ## Look (keep identical in every image)
 - Face: see `reference/face-closeup.png` (identity source for Codex `--image`)
@@ -17,6 +56,7 @@ Style inspired by general traits only (hair/makeup/vibe) — no real-person phot
 - Outfit: tailored blazer (black / camel / slate-blue) over a simple top
 - Mic: small black lavalier clipped on the lapel — no big mic in frame
 - Earrings: small gold hoops (seen in every reference)
+- Posture / gestures: seated waist-up, upright but relaxed, face to camera, small open-hand gestures, hands away from face
 
 ## Looks (`looks/`) — used by new episodes
 Outfit + background chosen per episode to match its content; see `looks/README.md`.
