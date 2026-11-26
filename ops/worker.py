@@ -526,7 +526,7 @@ STALE_SEC = 30
 # episode). Remove the ones older than a week so the Codex history stays readable. Only sessions whose
 # prompt came from tools/images.py are touched - the user's own Codex sessions are left alone.
 CODEX_HOME = Path.home() / ".codex"
-CODEX_KEEP_DAYS = 7
+CODEX_KEEP_DAYS = 3  # images are copied into the episode, Codex keeps only duplicates (user, 2026-11-26)
 IMAGES_PY_MARKERS = ("[images.py job ", "Use your image generation tool to create")
 
 
@@ -659,6 +659,27 @@ def chat_run(user: Path, reply: Path) -> None:
     write(reply, {**state, "status": "done" if code == 0 else "failed", "finished_at": now()})
 
 
+CHAT_KEEP_DAYS = 30  # web chats unused this long are deleted with their Claude session (user, 2026-11-26)
+
+
+def cleanup_chats() -> int:
+    cutoff, removed = time.time() - CHAT_KEEP_DAYS * 86400, 0
+    for d in CHATS.glob("*/"):
+        files = list(d.iterdir())
+        last = max((f.stat().st_mtime for f in files), default=d.stat().st_mtime)
+        if last >= cutoff or any(f.name.endswith("-user.json") and not (d / f.name.replace("-user", "-reply")).exists() for f in files):
+            continue
+        sid = str(uuid.uuid5(uuid.NAMESPACE_URL, "tonteesong-chat:" + d.name))
+        for account in account_dirs():
+            for t in Path(account or Path.home() / ".claude").glob(f"projects/*/{sid}.jsonl"):
+                t.unlink(missing_ok=True)
+        shutil.rmtree(d, ignore_errors=True)
+        removed += 1
+    if removed:
+        print(f"chat cleanup: removed {removed} chats unused for {CHAT_KEEP_DAYS} days", flush=True)
+    return removed
+
+
 def chat_watch_cancel(proc: subprocess.Popen, cancel: Path) -> None:
     while proc.poll() is None:
         if cancel.exists():
@@ -726,6 +747,7 @@ def main() -> None:
         if time.time() - last_cleanup > 3600:
             try:
                 cleanup_codex_sessions()
+                cleanup_chats()
             except OSError as error:
                 print(f"codex cleanup failed: {error}", flush=True)
             last_cleanup = time.time()
