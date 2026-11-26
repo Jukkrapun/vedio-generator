@@ -1,0 +1,13 @@
+{
+  "name": "Aom",
+  "image_block": "Aom: a super-deformed chibi young Thai woman, exactly 2.5 heads tall (head as large as the rest of the body), soft-shaded 2D cartoon with clean consistent dark-brown lineart, round cheeks with a light pink blush, flat soft chin, large low-set dark-brown eyes with two white highlights, dot nose, small mouth, a tiny beauty mark on her left cheek beside the nose, glossy black hair pulled up into a high round top bun with two long thin strands framing her face, no neck, bean-shaped body, short stubby limbs, mitten hands, oversized slate-blue blazer #6B7E95 over a beige knit sweater #CDB596, dark trousers, black over-ear headphones always resting around her neck. Do not redesign the character.",
+  "refs": [
+    "reference/sheet.png",
+    "reference/expressions.png"
+  ],
+  "samples": {
+    "warm": "[softly] คืนนี้ใครยังไม่นอน มานั่งคุยกันก่อนนะ",
+    "sad": "[softly] บางวันก็แค่… เหนื่อยเฉย ๆ",
+    "amused": "ตีสองแล้ว ยังเปิดตู้เย็นอยู่อีก ใช่เราเลย"
+  }
+}
