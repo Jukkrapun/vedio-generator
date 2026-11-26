@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #2: มาม่ากับศักดิ์ศรี / Early Night, Definitely #2: Noodles and Dignity
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 390 # seconds (~3.3k TH chars + 65 x 1.0s pauses = about 6.5 min; series line allows 6–8)
 publish_date:
 ---
