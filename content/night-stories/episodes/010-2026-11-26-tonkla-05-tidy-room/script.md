@@ -1,6 +1,6 @@
 ---
 title: คืนนี้นอนเร็วแน่นอน #5: จัดห้องก่อนนอน / Early Night, Definitely #5: Tidying Before Bed
-status: draft        # draft | ready | rendered | published
+status: rendered        # draft | ready | rendered | published
 duration_target: 375 # seconds (~3.2k TH chars + 57 x 1.0s pauses = about 6.2 min; series line allows 6–8)
 publish_date:
 ---
