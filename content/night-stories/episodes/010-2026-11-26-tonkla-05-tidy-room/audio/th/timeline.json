@@ -1,0 +1,533 @@
+{
+  "total": 353.44,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คำสัญญาตอนสี่ทุ่ม",
+        "en": "The 10 p.m. Promise"
+      },
+      "image": "images/01-promise.png",
+      "image_prompt": "Tonkla standing in his tidy-looking room at 10 p.m. giving a confident thumbs-up, the giant penguin pillow on the bed, a small sticky note doodle of a sun and coffee cup on the closed laptop, Pi Nam the cactus on the desk, warm lamp, dusty-blue window, medium-wide shot",
+      "image_prompt_th": "ต้นกล้ายืนในห้องที่ดูเรียบร้อยตอนสี่ทุ่ม ชูนิ้วโป้งอย่างมั่นใจ หมอนเพนกวินยักษ์บนเตียง โน้ตรูปพระอาทิตย์กับแก้วกาแฟแปะบนโน้ตบุ๊กที่ปิดอยู่ พี่หนามบนโต๊ะ โคมไฟอุ่น หน้าต่างฟ้าหม่น ภาพระยะกลางค่อนกว้าง",
+      "text": "สี่ทุ่มตรง ต้นกล้าประกาศว่า…\nคืนนี้ นอนเร็วแน่นอน",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 5.9
+    },
+    {
+      "id": "s02",
+      "image": "images/01-promise.png",
+      "text": "คืนนี้หัวหน้าถูกย้ายออกจากรายชื่อสำคัญแล้ว\nแอปช้อปปิ้งถูกลบ มาม่าหมดบ้าน",
+      "audio": "01-s02.mp3",
+      "start": 6.9,
+      "end": 13.62
+    },
+    {
+      "id": "s03",
+      "image": "images/01-promise.png",
+      "text": "ไม่มีอะไรในห้องนี้ จะทำให้เขานอนดึกได้อีกแล้ว",
+      "audio": "02-s03.mp3",
+      "start": 14.62,
+      "end": 18.62
+    },
+    {
+      "id": "s04",
+      "image": "images/02-the-chair.png",
+      "image_prompt": "close-up of a wooden chair in the corner piled high with clothes, a hoodie, jeans and towels draped over it like a sleeping creature, warm lamp light, Tonkla peeking at it from the bed in the background",
+      "image_prompt_th": "ภาพใกล้เก้าอี้ไม้ที่มุมห้อง มีเสื้อผ้ากองสูง ฮู้ด กางเกงยีนส์ ผ้าขนหนูพาดอยู่เหมือนสัตว์ที่กำลังนอน แสงโคมไฟอุ่น ต้นกล้าแอบมองจากเตียงอยู่ด้านหลัง",
+      "text": "ยกเว้น… เก้าอี้ตัวนั้น",
+      "audio": "03-s04.mp3",
+      "start": 19.62,
+      "end": 22.26
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "เก้าอี้ตัวนั้น",
+        "en": "That Chair"
+      },
+      "image": "images/02-the-chair.png",
+      "text": "ทุกบ้านมีเก้าอี้แบบนี้หนึ่งตัว\nเก้าอี้ที่ไม่มีใครนั่ง เพราะมีเสื้อผ้านั่งอยู่แทน",
+      "audio": "04-s05.mp3",
+      "start": 23.26,
+      "end": 29.82
+    },
+    {
+      "id": "s06",
+      "image": "images/02-the-chair.png",
+      "text": "ของต้นกล้ามีฮู้ดสามตัว กางเกงยีนส์สองตัว\nผ้าขนหนู และอะไรบางอย่างที่เขาจำไม่ได้แล้วว่าคืออะไร",
+      "audio": "05-s06.mp3",
+      "start": 30.82,
+      "end": 39.54
+    },
+    {
+      "id": "s07",
+      "image": "images/03-one-shirt.png",
+      "image_prompt": "Tonkla carefully folding one single t-shirt on the bed with great ceremony, tongue slightly out in concentration, the clothes chair looming behind him, lamp light",
+      "image_prompt_th": "ต้นกล้าพับเสื้อยืดตัวเดียวบนเตียงอย่างตั้งใจราวกับพิธีกรรม แลบลิ้นนิด ๆ ด้วยความตั้งใจ เก้าอี้กองเสื้อผ้าตั้งตระหง่านอยู่ด้านหลัง แสงโคมไฟ",
+      "text": "สี่ทุ่มยี่สิบ เขาตัดสินใจว่า\nจะพับเสื้อแค่ตัวเดียว ให้ใจสบายก่อนนอน",
+      "audio": "06-s07.mp3",
+      "start": 40.54,
+      "end": 47.18
+    },
+    {
+      "id": "s08",
+      "image": "images/03-one-shirt.png",
+      "text": "เสื้อตัวเดียว\nพับอย่างตั้งใจที่สุดในชีวิต",
+      "audio": "07-s08.mp3",
+      "start": 48.18,
+      "end": 52.18
+    },
+    {
+      "id": "s09",
+      "image": "images/03-one-shirt.png",
+      "text": "แต่พอยกเสื้อตัวนั้นขึ้นมา\nก็เห็นเสื้ออีกตัวที่อยู่ข้างใต้",
+      "audio": "08-s09.mp3",
+      "start": 53.18,
+      "end": 57.66
+    },
+    {
+      "id": "s10",
+      "image": "images/03-one-shirt.png",
+      "text": "แล้วก็อีกตัว\nแล้วก็อีกตัว",
+      "audio": "09-s10.mp3",
+      "start": 58.66,
+      "end": 61.62
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "ตู้เสื้อผ้า",
+        "en": "The Wardrobe"
+      },
+      "image": "images/04-avalanche.png",
+      "image_prompt": "Tonkla opening his wardrobe as an avalanche of clothes, bags and boxes pours out onto him, comic motion lines, cowlick springing up, wide shot, very funny",
+      "image_prompt_th": "ต้นกล้าเปิดตู้เสื้อผ้าแล้วเสื้อผ้า กระเป๋า กล่องถล่มลงมาใส่ เส้นการเคลื่อนไหวแบบการ์ตูน ผมปอยชี้เด้งขึ้น ภาพกว้าง ตลกมาก",
+      "text": "ห้าทุ่ม เก้าอี้ว่างแล้ว\nต้นกล้าภูมิใจมาก จนตัดสินใจเปิดตู้เสื้อผ้าต่อ",
+      "audio": "10-s11.mp3",
+      "start": 62.62,
+      "end": 69.5
+    },
+    {
+      "id": "s12",
+      "image": "images/04-avalanche.png",
+      "text": "นั่นคือความผิดพลาดครั้งใหญ่",
+      "audio": "11-s12.mp3",
+      "start": 70.5,
+      "end": 72.74
+    },
+    {
+      "id": "s13",
+      "image": "images/04-avalanche.png",
+      "text": "ของในตู้ไหลออกมาเหมือนหิมะถล่ม\nเสื้อผ้า กระเป๋า กล่องรองเท้า ที่เก็บไว้ตั้งแต่ย้ายเข้ามา",
+      "audio": "12-s13.mp3",
+      "start": 73.74,
+      "end": 81.82
+    },
+    {
+      "id": "s14",
+      "image": "images/05-joy-test.png",
+      "image_prompt": "Tonkla sitting on the floor among piles of clothes, holding up an old faded t-shirt with both hands and staring at it seriously as if asking it a question, Pi Nam on the desk watching, lamp light",
+      "image_prompt_th": "ต้นกล้านั่งบนพื้นท่ามกลางกองเสื้อผ้า ชูเสื้อยืดเก่าซีด ๆ ด้วยสองมือแล้วจ้องอย่างจริงจังเหมือนกำลังถามคำถามมัน พี่หนามบนโต๊ะมองอยู่ แสงโคมไฟ",
+      "text": "เขาเคยดูคลิปว่า ให้ถือของแต่ละชิ้นไว้\nแล้วถามตัวเองว่า ยังทำให้มีความสุขอยู่ไหม",
+      "audio": "13-s14.mp3",
+      "start": 82.82,
+      "end": 90.1
+    },
+    {
+      "id": "s15",
+      "image": "images/05-joy-test.png",
+      "text": "เขาถือเสื้อยืดตัวเก่าที่ซีดจนมองไม่ออกว่าเคยเป็นสีอะไร\nแล้วจ้องมันอยู่นาน",
+      "audio": "14-s15.mp3",
+      "start": 91.1,
+      "end": 97.26
+    },
+    {
+      "id": "s16",
+      "image": "images/05-joy-test.png",
+      "text": "เสื้อไม่ได้ตอบ\nพี่หนามก็ไม่ได้ตอบ",
+      "audio": "15-s16.mp3",
+      "start": 98.26,
+      "end": 101.46
+    },
+    {
+      "id": "s17",
+      "image": "images/05-joy-test.png",
+      "text": "ต้นกล้าเก็บเสื้อตัวนั้นไว้\nเผื่อมันตอบทีหลัง",
+      "audio": "16-s17.mp3",
+      "start": 102.46,
+      "end": 105.82
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ย้ายโต๊ะตอนเที่ยงคืน",
+        "en": "Moving the Desk at Midnight"
+      },
+      "image": "images/06-desk-move.png",
+      "image_prompt": "Tonkla pushing his desk across the floor with all his strength, Pi Nam the cactus wobbling on top, the lamp swaying, the giant penguin pillow watching from the bed, comedic effort",
+      "image_prompt_th": "ต้นกล้าดันโต๊ะข้ามห้องสุดแรง พี่หนามโยกเยกอยู่บนโต๊ะ โคมไฟแกว่ง หมอนเพนกวินยักษ์มองอยู่จากบนเตียง พยายามแบบตลก ๆ",
+      "text": "ห้าทุ่มครึ่ง เขาเริ่มรู้สึกว่า\nปัญหาไม่ได้อยู่ที่ของ แต่อยู่ที่ตำแหน่งของเฟอร์นิเจอร์",
+      "audio": "17-s18.mp3",
+      "start": 106.82,
+      "end": 114.1
+    },
+    {
+      "id": "s19",
+      "image": "images/06-desk-move.png",
+      "text": "เขาดันโต๊ะข้ามห้อง\nพี่หนามโยกไปมาอยู่บนโต๊ะ เหมือนนั่งรถไฟเหาะ",
+      "audio": "18-s19.mp3",
+      "start": 115.1,
+      "end": 120.78
+    },
+    {
+      "id": "s20",
+      "image": "images/06-desk-move.png",
+      "text": "ห้องข้าง ๆ เคาะผนังมาหนึ่งครั้ง\nต้นกล้าดันเบาลง แต่ไม่ได้หยุด",
+      "audio": "19-s20.mp3",
+      "start": 121.78,
+      "end": 127.3
+    },
+    {
+      "id": "s21",
+      "image": "images/07-bed-middle.png",
+      "image_prompt": "wide overhead view of the small room at night in total chaos: the bed pushed to the middle of the room, the desk at an odd angle, clothes everywhere, the penguin pillow on the floor, Tonkla standing in the middle with hands on hips, proud and confused",
+      "image_prompt_th": "ภาพกว้างมุมบนของห้องเล็กตอนกลางคืนที่วุ่นวายสุด ๆ: เตียงถูกดันมากลางห้อง โต๊ะเอียงทำมุมแปลก ๆ เสื้อผ้าเต็มพื้น หมอนเพนกวินตกพื้น ต้นกล้ายืนกลางห้องเท้าสะเอว ภูมิใจปนงง",
+      "text": "เที่ยงคืนสิบห้า เตียงอยู่กลางห้อง\nโต๊ะเอียงทำมุมสี่สิบห้าองศา เสื้อผ้าอยู่ทุกที่",
+      "audio": "20-s21.mp3",
+      "start": 128.3,
+      "end": 135.98
+    },
+    {
+      "id": "s22",
+      "image": "images/07-bed-middle.png",
+      "text": "เพนกวินยักษ์ตกอยู่บนพื้น\nมองต้นกล้าแบบไม่เข้าใจ",
+      "audio": "21-s22.mp3",
+      "start": 136.98,
+      "end": 141.22
+    },
+    {
+      "id": "s23",
+      "image": "images/07-bed-middle.png",
+      "text": "ห้องรกกว่าตอนสี่ทุ่ม\nประมาณห้าเท่า",
+      "audio": "22-s23.mp3",
+      "start": 142.22,
+      "end": 145.58
+    },
+    {
+      "id": "s24",
+      "chapter": {
+        "th": "กล่องใต้เตียง",
+        "en": "The Box Under the Bed"
+      },
+      "image": "images/08-box-under-bed.png",
+      "image_prompt": "Tonkla on his knees pulling a dusty old cardboard box out from under the bed, a small dust cloud, his face curious, phone flashlight lying on the floor lighting the box",
+      "image_prompt_th": "ต้นกล้าคุกเข่าดึงกล่องกระดาษเก่าฝุ่นเขรอะออกมาจากใต้เตียง มีฝุ่นฟุ้งเล็ก ๆ หน้าสงสัย ไฟฉายมือถือวางบนพื้นส่องไปที่กล่อง",
+      "text": "ตอนดันเตียง มีกล่องใบหนึ่งโผล่ออกมาจากใต้เตียง\nกล่องที่เขาลืมไปแล้วว่ามี",
+      "audio": "23-s24.mp3",
+      "start": 146.58,
+      "end": 153.06
+    },
+    {
+      "id": "s25",
+      "image": "images/09-old-things.png",
+      "image_prompt": "close-up of the open old box: a university lanyard with a blank card, a torn concert ticket stub with no text, a small plastic trophy, a folded blank paper star, photos face-down, warm lamp light, nostalgic",
+      "image_prompt_th": "ภาพใกล้กล่องเก่าที่เปิดอยู่: สายคล้องบัตรมหาลัยกับบัตรเปล่า ต้นขั้วตั๋วคอนเสิร์ตขาด ๆ ไม่มีตัวหนังสือ ถ้วยรางวัลพลาสติกเล็ก ๆ ดาวกระดาษพับ รูปถ่ายคว่ำหน้า แสงโคมไฟอุ่น ให้ความรู้สึกคิดถึง",
+      "text": "ข้างในมีสายคล้องบัตรสมัยมหาลัย\nตั๋วคอนเสิร์ตที่ขาดไปครึ่งใบ ถ้วยรางวัลพลาสติกที่ไม่รู้ว่าได้มาจากอะไร",
+      "audio": "24-s25.mp3",
+      "start": 154.06,
+      "end": 162.62
+    },
+    {
+      "id": "s26",
+      "image": "images/09-old-things.png",
+      "text": "ถ้วยรางวัลเขียนว่าอันดับสาม\nต้นกล้าจำไม่ได้ว่าแข่งอะไร แต่จำได้ว่าดีใจมาก",
+      "audio": "25-s26.mp3",
+      "start": 163.62,
+      "end": 171.14
+    },
+    {
+      "id": "s27",
+      "image": "images/09-old-things.png",
+      "text": "ตอนนั้นอันดับสามก็ดีใจได้\nไม่รู้ว่าโตมาแล้วลืมไปตอนไหน",
+      "audio": "26-s27.mp3",
+      "start": 172.14,
+      "end": 177.42
+    },
+    {
+      "id": "s28",
+      "image": "images/10-memory.png",
+      "image_prompt": "Tonkla sitting on the floor holding the torn ticket stub, a soft dreamy thought cloud above him showing two young friends seen from behind cheering in a crowd at a small concert, warm nostalgic colours",
+      "image_prompt_th": "ต้นกล้านั่งบนพื้นถือต้นขั้วตั๋ว เหนือหัวมีเมฆความคิดนุ่ม ๆ เป็นภาพเพื่อนวัยรุ่นสองคนหันหลังกำลังเชียร์ในฝูงคนที่คอนเสิร์ตเล็ก ๆ สีอบอุ่นแบบความทรงจำ",
+      "text": "ตั๋วใบนั้นคือคอนเสิร์ตเล็ก ๆ ที่ไปกับเพื่อนสนิท\nยืนตะโกนตามเพลงจนเสียงแหบไปสามวัน",
+      "audio": "27-s28.mp3",
+      "start": 178.42,
+      "end": 185.54
+    },
+    {
+      "id": "s29",
+      "image": "images/10-memory.png",
+      "text": "ต้นกล้านั่งลงบนพื้นตรงนั้น\nห้องรกอยู่รอบตัว แต่เขาไม่ได้มองมันแล้ว",
+      "audio": "28-s29.mp3",
+      "start": 186.54,
+      "end": 192.62
+    },
+    {
+      "id": "s30",
+      "image": "images/11-postcard.png",
+      "image_prompt": "close-up of Tonkla's hands holding an old postcard: the front shows a hand-drawn doodle of a small round cactus in a pot, the back faces away, no readable text, warm lamp light",
+      "image_prompt_th": "ภาพใกล้มือต้นกล้าถือโปสการ์ดเก่า ด้านหน้าเป็นรูปวาดมือกระบองเพชรกลมเล็กในกระถาง ด้านหลังหันออกไป ไม่มีตัวหนังสืออ่านได้ แสงโคมไฟอุ่น",
+      "text": "ล่างสุดของกล่อง มีโปสการ์ดหนึ่งใบ\nด้านหน้าเป็นรูปวาดกระบองเพชรกลม ๆ",
+      "audio": "29-s30.mp3",
+      "start": 193.62,
+      "end": 199.94
+    },
+    {
+      "id": "s31",
+      "image": "images/12-pi-nam-postcard.png",
+      "image_prompt": "Pi Nam the real round cactus on the desk next to the postcard with the cactus doodle, the two looking almost identical, a soft spotlight of lamp light, gentle and funny",
+      "image_prompt_th": "พี่หนามกระบองเพชรตัวจริงบนโต๊ะข้างโปสการ์ดรูปวาดกระบองเพชร ทั้งสองดูเกือบเหมือนกัน แสงโคมไฟส่องนุ่ม ๆ อบอุ่นและตลก",
+      "text": "ต้นกล้าหันไปมองพี่หนาม\nแล้วมองโปสการ์ด",
+      "audio": "30-s31.mp3",
+      "start": 200.94,
+      "end": 204.38
+    },
+    {
+      "id": "s32",
+      "image": "images/12-pi-nam-postcard.png",
+      "text": "หน้าเหมือนกันเลย",
+      "audio": "31-s32.mp3",
+      "start": 205.38,
+      "end": 206.9
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "โปสการ์ดจากเพื่อน",
+        "en": "The Postcard"
+      },
+      "image": "images/13-flashback-move.png",
+      "image_prompt": "flashback in a bright daytime palette: young Tonkla with a big backpack at a bus station, a friend seen only from behind handing him a small potted round cactus, warm sunlight, nostalgic",
+      "image_prompt_th": "ภาพย้อนอดีตโทนกลางวันสว่าง: ต้นกล้าตอนหนุ่มกว่านี้สะพายเป้ใบใหญ่ที่สถานีขนส่ง เพื่อนที่เห็นแค่ด้านหลังยื่นกระถางกระบองเพชรกลมเล็กให้ แสงแดดอุ่น ให้ความรู้สึกคิดถึง",
+      "text": "เขานึกออกแล้ว\nหกปีก่อน วันที่ย้ายเข้ามาทำงานในเมือง",
+      "audio": "32-s33.mp3",
+      "start": 207.9,
+      "end": 212.78
+    },
+    {
+      "id": "s34",
+      "image": "images/13-flashback-move.png",
+      "text": "เพื่อนสนิทมาส่งที่สถานีขนส่ง\nยื่นกระถางกระบองเพชรเล็ก ๆ ให้หนึ่งต้น",
+      "audio": "33-s34.mp3",
+      "start": 213.78,
+      "end": 219.38
+    },
+    {
+      "id": "s35",
+      "image": "images/13-flashback-move.png",
+      "text": "\"เอาไปไว้เป็นเพื่อน\nต้นนี้ไม่ต้องรดน้ำบ่อย เหมาะกับคนขี้ลืมอย่างแก\"",
+      "audio": "34-s35.mp3",
+      "start": 220.38,
+      "end": 225.9
+    },
+    {
+      "id": "s36",
+      "image": "images/14-reading.png",
+      "image_prompt": "Tonkla sitting among the mess with his back against the bed, reading the back of the postcard (text not visible to the viewer), a slow smile spreading, lamp light, quiet",
+      "image_prompt_th": "ต้นกล้านั่งพิงเตียงท่ามกลางห้องรก อ่านด้านหลังโปสการ์ด (คนดูไม่เห็นตัวหนังสือ) ค่อย ๆ ยิ้มออกมา แสงโคมไฟ เงียบ ๆ",
+      "text": "ต้นกล้าพลิกโปสการ์ดอ่านด้านหลัง\nลายมือเพื่อนยังเบี้ยวเหมือนเดิม",
+      "audio": "35-s36.mp3",
+      "start": 226.9,
+      "end": 231.78
+    },
+    {
+      "id": "s37",
+      "image": "images/14-reading.png",
+      "text": "\"ห้องจะรกแค่ไหนก็ได้\nขอให้มีที่ให้นอน กับมีใครสักคนให้ทักก็พอ\"",
+      "audio": "36-s37.mp3",
+      "start": 232.78,
+      "end": 238.54
+    },
+    {
+      "id": "s38",
+      "image": "images/14-reading.png",
+      "text": "ต้นกล้าหัวเราะออกมาเบา ๆ\nเพื่อนรู้จักเขาดีเกินไป",
+      "audio": "37-s38.mp3",
+      "start": 239.54,
+      "end": 243.94
+    },
+    {
+      "id": "s39",
+      "image": "images/15-message-friend.png",
+      "image_prompt": "Tonkla lying on the floor among clothes typing on his phone, the screen showing only blank chat bubbles, his face hopeful, the postcard on his chest",
+      "image_prompt_th": "ต้นกล้านอนบนพื้นท่ามกลางเสื้อผ้าพิมพ์มือถือ บนจอมีแค่กล่องแชทเปล่า ๆ หน้ามีความหวัง โปสการ์ดวางบนอก",
+      "text": "เขาหยิบมือถือขึ้นมา\nพิมพ์ไปว่า \"เจอโปสการ์ดแกว่ะ\"",
+      "audio": "38-s39.mp3",
+      "start": 244.94,
+      "end": 249.5
+    },
+    {
+      "id": "s40",
+      "image": "images/15-message-friend.png",
+      "text": "ตอนนั้นเที่ยงคืนครึ่ง\nเขาไม่คิดว่าจะมีใครตอบ",
+      "audio": "39-s40.mp3",
+      "start": 250.5,
+      "end": 254.42
+    },
+    {
+      "id": "s41",
+      "image": "images/16-two-windows.png",
+      "image_prompt": "split composition: on the left Tonkla in his dim messy room at night smiling at his phone, on the right a friend seen from behind in a bright daytime office far away abroad, also holding a phone, connected by a thin dotted line",
+      "image_prompt_th": "ภาพแบ่งสองฝั่ง: ซ้ายคือต้นกล้าในห้องรกสลัวตอนกลางคืน ยิ้มให้มือถือ ขวาคือเพื่อนที่เห็นแค่ด้านหลังในออฟฟิศตอนกลางวันที่ต่างประเทศ ถือมือถือเหมือนกัน มีเส้นประบาง ๆ เชื่อมกัน",
+      "text": "แต่เพื่อนตอบกลับมาภายในหนึ่งนาที\nเพราะเพื่อนทำงานอยู่อีกซีกโลก ที่นั่นเพิ่งบ่ายโมง",
+      "audio": "40-s41.mp3",
+      "start": 255.42,
+      "end": 261.66
+    },
+    {
+      "id": "s42",
+      "image": "images/16-two-windows.png",
+      "text": "\"ยังไม่นอนอีกแล้วเหรอแก\"",
+      "audio": "41-s42.mp3",
+      "start": 262.66,
+      "end": 264.74
+    },
+    {
+      "id": "s43",
+      "image": "images/16-two-windows.png",
+      "text": "ทั้งสองคุยกันอยู่สิบห้านาที\nเรื่องคอนเสิร์ตครั้งนั้น เรื่องเสียงที่แหบไปสามวัน",
+      "audio": "42-s43.mp3",
+      "start": 265.74,
+      "end": 272.3
+    },
+    {
+      "id": "s44",
+      "image": "images/16-two-windows.png",
+      "text": "เพื่อนส่งรูปมาหนึ่งรูป\nกระบองเพชรอีกต้นบนโต๊ะทำงานของเพื่อน ต้นเดียวกันกับพี่หนาม",
+      "audio": "43-s44.mp3",
+      "start": 273.3,
+      "end": 279.86
+    },
+    {
+      "id": "s45",
+      "image": "images/16-two-windows.png",
+      "text": "\"ซื้อมาสองต้นตั้งแต่ตอนนั้น\nต้นนี้ชื่อน้องหนาม\"",
+      "audio": "44-s45.mp3",
+      "start": 280.86,
+      "end": 285.02
+    },
+    {
+      "id": "s46",
+      "image": "images/16-two-windows.png",
+      "text": "แล้วเพื่อนก็พิมพ์มาว่า\n\"ไปนอนได้แล้ว พี่หนามจะได้นอนด้วย\"",
+      "audio": "45-s46.mp3",
+      "start": 286.02,
+      "end": 290.9
+    },
+    {
+      "id": "s47",
+      "chapter": {
+        "th": "ห้องที่ไม่ต้องเรียบร้อย",
+        "en": "A Room That Doesn't Need to Be Tidy"
+      },
+      "image": "images/17-half-tidy.png",
+      "image_prompt": "the small room half tidied: clothes in two neat piles and one messy pile, the bed pushed halfway back crooked, the desk straight again, Pi Nam and the postcard side by side on the desk, warm lamp",
+      "image_prompt_th": "ห้องเล็กที่เก็บไปได้ครึ่งหนึ่ง: เสื้อผ้าพับเรียบสองกอง กองรกอีกหนึ่ง เตียงถูกดันกลับไปครึ่งทางแบบเบี้ยว ๆ โต๊ะตรงแล้ว พี่หนามกับโปสการ์ดวางคู่กันบนโต๊ะ โคมไฟอุ่น",
+      "text": "ต้นกล้ามองห้องที่รกกว่าเดิมห้าเท่า\nแล้วตัดสินใจว่า แค่นี้ก็พอแล้ว",
+      "audio": "46-s47.mp3",
+      "start": 291.9,
+      "end": 297.9
+    },
+    {
+      "id": "s48",
+      "image": "images/17-half-tidy.png",
+      "text": "ดันเตียงกลับไปได้ครึ่งทาง\nเอาพี่หนามไปวางคู่กับโปสการ์ด",
+      "audio": "47-s48.mp3",
+      "start": 298.9,
+      "end": 303.46
+    },
+    {
+      "id": "s49",
+      "image": "images/18-diagonal-sleep.png",
+      "image_prompt": "Tonkla asleep diagonally across the crooked bed hugging the giant penguin pillow, one leg off the edge, a pile of clothes as a footrest, glasses on the floor beside a folded shirt, cowlick flat, funny and peaceful",
+      "image_prompt_th": "ต้นกล้าหลับเฉียง ๆ บนเตียงที่เบี้ยว กอดหมอนเพนกวินยักษ์ ขาข้างหนึ่งห้อยออกนอกเตียง มีกองเสื้อผ้าเป็นที่วางเท้า แว่นวางบนพื้นข้างเสื้อที่พับไว้ ผมปอยชี้นอนราบ ตลกและสงบ",
+      "text": "แล้วก็นอนลงบนเตียงที่เบี้ยว ๆ\nในแนวทแยง ขาข้างหนึ่งพาดกองเสื้อผ้า",
+      "audio": "48-s49.mp3",
+      "start": 304.46,
+      "end": 310.06
+    },
+    {
+      "id": "s50",
+      "image": "images/18-diagonal-sleep.png",
+      "text": "กอดเพนกวินยักษ์ไว้\nห้องยังรกอยู่ แต่ใจเรียบร้อยแล้ว",
+      "audio": "49-s50.mp3",
+      "start": 311.06,
+      "end": 316.1
+    },
+    {
+      "id": "s51",
+      "image": "images/19-desk-close.png",
+      "image_prompt": "close-up of the desk at night: Pi Nam the cactus next to the old postcard with the cactus doodle, the clock with no numbers behind showing about twenty-five to two, dusty-blue window light, peaceful",
+      "image_prompt_th": "ภาพใกล้โต๊ะตอนกลางคืน: พี่หนามข้างโปสการ์ดเก่ารูปกระบองเพชร นาฬิกาไม่มีตัวเลขด้านหลังชี้ประมาณตีหนึ่งสามสิบห้า แสงหน้าต่างฟ้าหม่น สงบ",
+      "text": "ตอนนั้นเป็นเวลา…\nตีหนึ่งสามสิบห้า",
+      "audio": "50-s51.mp3",
+      "start": 317.1,
+      "end": 320.78
+    },
+    {
+      "id": "s52",
+      "image": "images/19-desk-close.png",
+      "text": "พี่หนามกับกระบองเพชรในโปสการ์ด\nเฝ้ากันอยู่บนโต๊ะ ทั้งคืน",
+      "audio": "51-s52.mp3",
+      "start": 321.78,
+      "end": 326.82
+    },
+    {
+      "id": "s53",
+      "chapter": {
+        "th": "ก่อนหลับ",
+        "en": "Before You Sleep"
+      },
+      "image": "images/20-room-night.png",
+      "image_prompt": "wide shot of the half-tidied small room at night, lamp off, Tonkla asleep diagonally on the crooked bed hugging the penguin pillow, clothes piles on the floor, Pi Nam and the postcard on the desk, dusty-blue window light, no pets, very calm",
+      "image_prompt_th": "ภาพกว้างห้องเล็กที่เก็บไปครึ่งหนึ่งตอนกลางคืน ปิดโคมไฟ ต้นกล้าหลับเฉียงบนเตียงเบี้ยวกอดหมอนเพนกวิน กองเสื้อผ้าบนพื้น พี่หนามกับโปสการ์ดบนโต๊ะ แสงหน้าต่างฟ้าหม่น ไม่มีสัตว์เลี้ยง สงบมาก",
+      "text": "ถ้าคืนนี้เธอก็บอกตัวเองว่าจะนอนเร็ว…\nแล้วยังไม่ได้นอน ไม่เป็นไรนะ",
+      "audio": "52-s53.mp3",
+      "start": 327.82,
+      "end": 333.98
+    },
+    {
+      "id": "s54",
+      "image": "images/17-half-tidy.png",
+      "text": "ห้องไม่ต้องเรียบร้อยก็หลับได้\nเก็บต่อพรุ่งนี้ก็ยังทัน",
+      "audio": "53-s54.mp3",
+      "start": 334.98,
+      "end": 339.22
+    },
+    {
+      "id": "s55",
+      "image": "images/11-postcard.png",
+      "text": "และถ้าคิดถึงใครขึ้นมา…\nทักไปหาเขาสักหน่อยก็ได้นะ",
+      "audio": "54-s55.mp3",
+      "start": 340.22,
+      "end": 344.38
+    },
+    {
+      "id": "s56",
+      "image": "images/20-room-night.png",
+      "text": "คืนนี้นอนเร็วแน่นอน…\nมั้ง",
+      "audio": "55-s56.mp3",
+      "start": 345.38,
+      "end": 348.58
+    },
+    {
+      "id": "s57",
+      "image": "images/20-room-night.png",
+      "text": "หลับฝันดีนะ",
+      "audio": "56-s57.mp3",
+      "start": 349.58,
+      "end": 350.94
+    }
+  ]
+}
