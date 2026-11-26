@@ -1,0 +1,521 @@
+{
+  "total": 350.56,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คำสัญญาตอนสี่ทุ่ม",
+        "en": "The 10 p.m. Promise"
+      },
+      "image": "images/01-promise.png",
+      "image_prompt": "Tonkla standing by his bed at 10 p.m. in his half-tidied room giving a calm small thumbs-up, the giant penguin pillow on the bed, Pi Nam the cactus and the old cactus postcard side by side on the desk, warm lamp, dusty-blue window, medium-wide shot",
+      "image_prompt_th": "ต้นกล้ายืนข้างเตียงตอนสี่ทุ่มในห้องที่เก็บไปครึ่งหนึ่ง ชูนิ้วโป้งเล็ก ๆ อย่างสงบ หมอนเพนกวินยักษ์บนเตียง พี่หนามกับโปสการ์ดกระบองเพชรวางคู่กันบนโต๊ะ โคมไฟอุ่น หน้าต่างฟ้าหม่น ภาพระยะกลางค่อนกว้าง",
+      "text": "สี่ทุ่มตรง ต้นกล้าประกาศว่า…\nคืนนี้ นอนเร็วแน่นอน",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 6.22
+    },
+    {
+      "id": "s02",
+      "image": "images/01-promise.png",
+      "text": "เขาพูดประโยคนี้มาห้าคืนแล้ว\nพี่หนามได้ยินมาห้าคืนแล้วเหมือนกัน",
+      "audio": "01-s02.mp3",
+      "start": 7.22,
+      "end": 12.58
+    },
+    {
+      "id": "s03",
+      "image": "images/01-promise.png",
+      "text": "แต่คืนนี้มีบางอย่างไม่เหมือนเดิม",
+      "audio": "02-s03.mp3",
+      "start": 13.58,
+      "end": 16.46
+    },
+    {
+      "id": "s04",
+      "image": "images/01-promise.png",
+      "text": "คืนนี้… มันได้ผล",
+      "audio": "03-s04.mp3",
+      "start": 17.46,
+      "end": 20.02
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "สี่ทุ่มสี่นาที",
+        "en": "Four Past Ten"
+      },
+      "image": "images/02-instant-sleep.png",
+      "image_prompt": "Tonkla already fast asleep in bed hugging the giant penguin pillow, glasses folded on the bedside table, lamp just switched off, a plain wall clock with no numbers showing about four minutes past ten, peaceful",
+      "image_prompt_th": "ต้นกล้าหลับสนิทแล้วบนเตียงกอดหมอนเพนกวินยักษ์ แว่นพับวางบนโต๊ะข้างเตียง เพิ่งปิดโคมไฟ นาฬิกาแขวนเรียบ ๆ ไม่มีตัวเลขชี้ประมาณสี่ทุ่มสี่นาที สงบ",
+      "text": "สี่ทุ่มสี่นาที ต้นกล้าหลับ\nหลับจริง ๆ ไม่มีคลิป ไม่มีมาม่า ไม่มีตะกร้าสินค้า",
+      "audio": "04-s05.mp3",
+      "start": 21.02,
+      "end": 29.18
+    },
+    {
+      "id": "s06",
+      "image": "images/03-pi-nam-shocked.png",
+      "image_prompt": "close-up of Pi Nam the small round cactus on the desk in the dark with a tiny comic shocked expression and a little exclamation mark above, the sleeping Tonkla blurred in the background",
+      "image_prompt_th": "ภาพใกล้พี่หนามบนโต๊ะในความมืด ทำหน้าตกใจแบบการ์ตูนเล็ก ๆ มีเครื่องหมายตกใจลอยอยู่ด้านบน ต้นกล้าที่หลับอยู่เบลออยู่ด้านหลัง",
+      "text": "พี่หนามตกใจมาก\nเท่าที่กระบองเพชรจะตกใจได้",
+      "audio": "05-s06.mp3",
+      "start": 30.18,
+      "end": 34.42
+    },
+    {
+      "id": "s07",
+      "image": "images/03-pi-nam-shocked.png",
+      "text": "เรื่องเล่าก่อนนอนเรื่องนี้\nเกือบจะจบตรงนี้แล้ว",
+      "audio": "06-s07.mp3",
+      "start": 35.42,
+      "end": 39.34
+    },
+    {
+      "id": "s08",
+      "image": "images/03-pi-nam-shocked.png",
+      "text": "เกือบ",
+      "audio": "07-s08.mp3",
+      "start": 40.34,
+      "end": 41.22
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "ตีสองตรง",
+        "en": "Two A.M. Exactly"
+      },
+      "image": "images/04-eyes-open.png",
+      "image_prompt": "Tonkla lying in bed at 2 a.m. with eyes suddenly wide open and very bright, cowlick springing straight up, looking completely refreshed, the dark room in dusty blue, the clock with no numbers showing two o'clock",
+      "image_prompt_th": "ต้นกล้านอนบนเตียงตอนตีสอง ลืมตาโพลงสดใสขึ้นมาทันที ผมปอยชี้เด้งตั้งตรง ดูสดชื่นเต็มที่ ห้องมืดสีฟ้าหม่น นาฬิกาไม่มีตัวเลขชี้ตีสอง",
+      "text": "ตีสองตรง\nต้นกล้าลืมตาขึ้นมา",
+      "audio": "08-s09.mp3",
+      "start": 42.22,
+      "end": 45.34
+    },
+    {
+      "id": "s10",
+      "image": "images/04-eyes-open.png",
+      "text": "ไม่ใช่ลืมตาแบบงัวเงีย\nแต่ลืมตาแบบคนที่นอนครบแล้ว พร้อมเริ่มวันใหม่",
+      "audio": "09-s10.mp3",
+      "start": 46.34,
+      "end": 52.5
+    },
+    {
+      "id": "s11",
+      "image": "images/04-eyes-open.png",
+      "text": "สดชื่นที่สุดในรอบสัปดาห์\nตอนตีสอง",
+      "audio": "10-s11.mp3",
+      "start": 53.5,
+      "end": 57.1
+    },
+    {
+      "id": "s12",
+      "image": "images/05-counting-penguins.png",
+      "image_prompt": "Tonkla lying in bed with eyes squeezed shut, above his head a thought cloud of little penguins jumping over a fence, the penguins wide awake and waving at him, funny",
+      "image_prompt_th": "ต้นกล้านอนบนเตียงหลับตาปี๋ เหนือหัวมีเมฆความคิดเป็นเพนกวินตัวเล็ก ๆ กระโดดข้ามรั้ว แต่เพนกวินตาสว่างและโบกมือให้เขา ตลก ๆ",
+      "text": "เขาลองหลับตาใหม่\nนับเพนกวินแทนแกะ",
+      "audio": "11-s12.mp3",
+      "start": 58.1,
+      "end": 61.38
+    },
+    {
+      "id": "s13",
+      "image": "images/05-counting-penguins.png",
+      "text": "แต่เพนกวินคืนนี้ก็ตาสว่าง\nกระโดดข้ามรั้วแล้วหันมาโบกมือให้",
+      "audio": "12-s13.mp3",
+      "start": 62.38,
+      "end": 67.82
+    },
+    {
+      "id": "s14",
+      "image": "images/05-counting-penguins.png",
+      "text": "ความเคยชินเก่า ๆ ค่อย ๆ โผล่มาทีละอย่าง\nมือเอื้อมไปหามือถือ… แต่มือถืออยู่อีกฝั่งห้อง",
+      "audio": "13-s14.mp3",
+      "start": 68.82,
+      "end": 76.66
+    },
+    {
+      "id": "s15",
+      "image": "images/05-counting-penguins.png",
+      "text": "นึกถึงคลิปเพนกวิน… ดูไปหมดแล้ว\nนึกถึงแอปช้อปปิ้ง… ลบไปแล้ว",
+      "audio": "14-s15.mp3",
+      "start": 77.66,
+      "end": 83.66
+    },
+    {
+      "id": "s16",
+      "image": "images/05-counting-penguins.png",
+      "text": "นึกถึงเก้าอี้ตัวนั้น…\nยังว่างอยู่ อย่างน่าประหลาดใจ",
+      "audio": "15-s16.mp3",
+      "start": 84.66,
+      "end": 89.78
+    },
+    {
+      "id": "s17",
+      "image": "images/05-counting-penguins.png",
+      "text": "เป็นครั้งแรกที่ตอนตีสอง\nต้นกล้าไม่มีอะไรจะทำเลย",
+      "audio": "16-s17.mp3",
+      "start": 90.78,
+      "end": 95.1
+    },
+    {
+      "id": "s18",
+      "image": "images/05-counting-penguins.png",
+      "text": "ต้นกล้ายอมแพ้\nแต่คราวนี้ เขาไม่ได้หยิบมือถือ",
+      "audio": "17-s18.mp3",
+      "start": 96.1,
+      "end": 100.58
+    },
+    {
+      "id": "s19",
+      "chapter": {
+        "th": "นมอุ่น ๆ",
+        "en": "Warm Milk"
+      },
+      "image": "images/06-warm-milk.png",
+      "image_prompt": "Tonkla in the small dark kitchen warming a mug of milk in a little pot, soft stove glow, an untouched instant noodle pack on the shelf behind him that he ignores, calm",
+      "image_prompt_th": "ต้นกล้าในครัวเล็กที่มืด อุ่นนมในหม้อเล็ก แสงเตานุ่ม ๆ ซองบะหมี่กึ่งสำเร็จรูปวางบนชั้นด้านหลังที่เขาไม่สนใจ สงบ",
+      "text": "เขาเดินเข้าครัว\nซองมาม่าบนชั้นมองตามเขาอยู่",
+      "audio": "18-s19.mp3",
+      "start": 101.58,
+      "end": 105.9
+    },
+    {
+      "id": "s20",
+      "image": "images/06-warm-milk.png",
+      "text": "แต่ต้นกล้าเลือกนมอุ่น ๆ หนึ่งแก้ว\nเพื่อศักดิ์ศรีที่เหลืออยู่",
+      "audio": "19-s20.mp3",
+      "start": 106.9,
+      "end": 111.54
+    },
+    {
+      "id": "s21",
+      "image": "images/07-window-seat.png",
+      "image_prompt": "Tonkla sitting on the windowsill bench in a blanket holding a mug of warm milk, Pi Nam the cactus next to him on the sill, looking out at the quiet 2 a.m. city in dusty blue, seen from inside the room, calm",
+      "image_prompt_th": "ต้นกล้านั่งที่ขอบหน้าต่างห่มผ้า ถือแก้วนมอุ่น พี่หนามวางข้าง ๆ บนขอบหน้าต่าง มองออกไปที่เมืองเงียบตอนตีสองสีฟ้าหม่น มองจากในห้อง สงบ",
+      "text": "แล้วเขาก็ทำในสิ่งที่ไม่เคยทำมาก่อน\nนั่งลงที่ขอบหน้าต่าง เฉย ๆ",
+      "audio": "20-s21.mp3",
+      "start": 112.54,
+      "end": 118.46
+    },
+    {
+      "id": "s22",
+      "image": "images/07-window-seat.png",
+      "text": "ไม่ดูคลิป ไม่สั่งของ ไม่จัดห้อง\nแค่นั่ง ห่มผ้า กับพี่หนาม",
+      "audio": "21-s22.mp3",
+      "start": 119.46,
+      "end": 126.02
+    },
+    {
+      "id": "s23",
+      "image": "images/07-window-seat.png",
+      "text": "นมอุ่นกำลังดี หวานนิด ๆ\nไอร้อนลอยขึ้นมาเกาะแว่นเป็นฝ้าบาง ๆ",
+      "audio": "22-s23.mp3",
+      "start": 127.02,
+      "end": 133.26
+    },
+    {
+      "id": "s24",
+      "image": "images/07-window-seat.png",
+      "text": "ลมเย็นพัดผ้าม่านขยับช้า ๆ\nเหมือนห้องกำลังหายใจไปพร้อมกับเขา",
+      "audio": "23-s24.mp3",
+      "start": 134.26,
+      "end": 139.86
+    },
+    {
+      "id": "s25",
+      "chapter": {
+        "th": "เมืองตอนตีสอง",
+        "en": "The City at Two"
+      },
+      "image": "images/08-city-sounds.png",
+      "image_prompt": "wide view of the sleeping city at 2 a.m. from Tonkla's window: an empty road with one orange streetlight, a street sweeper far away, a cat on a wall, a single bus with warm windows passing, dusty-blue night",
+      "image_prompt_th": "ภาพกว้างเมืองที่กำลังหลับตอนตีสองจากหน้าต่างต้นกล้า ถนนว่างมีไฟถนนสีส้มดวงเดียว คนกวาดถนนอยู่ไกล ๆ แมวบนกำแพง รถเมล์คันเดียวหน้าต่างสีอุ่นวิ่งผ่าน กลางคืนฟ้าหม่น",
+      "text": "ตีสองตอนที่ไม่ง่วง\nเมืองดูไม่เหมือนเดิมเลย",
+      "audio": "24-s25.mp3",
+      "start": 140.86,
+      "end": 145.26
+    },
+    {
+      "id": "s26",
+      "image": "images/08-city-sounds.png",
+      "text": "ถนนว่างจนได้ยินไฟจราจรเปลี่ยนสี\nคนกวาดถนนเริ่มงานอยู่ไกล ๆ",
+      "audio": "25-s26.mp3",
+      "start": 146.26,
+      "end": 152.26
+    },
+    {
+      "id": "s27",
+      "image": "images/08-city-sounds.png",
+      "text": "แมวตัวหนึ่งเดินบนกำแพง เหมือนเดินตรวจเมือง\nรถเมล์เที่ยวดึกวิ่งผ่าน ไฟในรถสีส้มอุ่น ๆ",
+      "audio": "26-s27.mp3",
+      "start": 153.26,
+      "end": 161.98
+    },
+    {
+      "id": "s28",
+      "image": "images/09-rider-wave.png",
+      "image_prompt": "view down from the window to the condo entrance: the rider neighbour in his jacket seen from behind and small, raising one hand in a wave toward the window, a motorbike parked, a soft streetlight",
+      "image_prompt_th": "มองลงจากหน้าต่างไปที่ทางเข้าคอนโด ไรเดอร์เพื่อนบ้านในแจ็กเก็ตเห็นจากด้านหลังตัวเล็ก ๆ ยกมือโบกขึ้นมาทางหน้าต่าง มอเตอร์ไซค์จอดอยู่ ไฟถนนนุ่ม ๆ",
+      "text": "ที่หน้าคอนโด ไรเดอร์ห้องตรงข้ามเพิ่งกลับมาถึง\nเขาเงยหน้าขึ้นมาเห็นต้นกล้า แล้วโบกมือ",
+      "audio": "27-s28.mp3",
+      "start": 162.98,
+      "end": 170.34
+    },
+    {
+      "id": "s29",
+      "image": "images/09-rider-wave.png",
+      "text": "ต้นกล้าโบกกลับ\nสองคนที่ตื่นตอนตีสอง ด้วยเหตุผลคนละอย่าง",
+      "audio": "28-s29.mp3",
+      "start": 171.34,
+      "end": 176.54
+    },
+    {
+      "id": "s30",
+      "image": "images/10-office-dark.png",
+      "image_prompt": "the distant office building across the city at night with every window dark now, including the one that was lit before, a few stars above, peaceful",
+      "image_prompt_th": "ตึกออฟฟิศไกล ๆ ข้ามเมืองตอนกลางคืน ตอนนี้ทุกหน้าต่างมืดหมด รวมถึงบานที่เคยเปิดไฟ มีดาวไม่กี่ดวงด้านบน สงบ",
+      "text": "ไกลออกไป ตึกออฟฟิศที่เคยมีไฟห้องเดียว\nคืนนี้มืดสนิท",
+      "audio": "29-s30.mp3",
+      "start": 177.54,
+      "end": 183.62
+    },
+    {
+      "id": "s31",
+      "image": "images/10-office-dark.png",
+      "text": "หัวหน้าคงได้นอนแล้ว\nต้นกล้าดีใจแทน อย่างงง ๆ",
+      "audio": "30-s31.mp3",
+      "start": 184.62,
+      "end": 189.66
+    },
+    {
+      "id": "s32",
+      "image": "images/11-lit-windows.png",
+      "image_prompt": "the apartment buildings across the street at night with only three or four small windows still lit warm yellow, each with a tiny silhouette doing something different (reading, cooking, looking at a phone), dusty-blue night",
+      "image_prompt_th": "ตึกอพาร์ตเมนต์ฝั่งตรงข้ามตอนกลางคืน มีหน้าต่างเล็ก ๆ ไม่กี่บานยังเปิดไฟสีเหลืองอุ่น แต่ละบานมีเงาคนตัวเล็กทำอย่างอื่นต่างกัน (อ่านหนังสือ ทำอาหาร ดูมือถือ) กลางคืนฟ้าหม่น",
+      "text": "ตึกฝั่งตรงข้าม ยังมีหน้าต่างเปิดไฟอยู่สามสี่บาน\nคนหนึ่งอ่านหนังสือ คนหนึ่งทำอาหาร คนหนึ่งนั่งดูมือถือ",
+      "audio": "31-s32.mp3",
+      "start": 190.66,
+      "end": 200.26
+    },
+    {
+      "id": "s33",
+      "image": "images/11-lit-windows.png",
+      "text": "ต้นกล้าเพิ่งรู้ว่า ทุกคืนที่ผ่านมา\nเขาไม่เคยตื่นอยู่คนเดียวเลย",
+      "audio": "32-s33.mp3",
+      "start": 201.26,
+      "end": 206.86
+    },
+    {
+      "id": "s34",
+      "chapter": {
+        "th": "ตีสองไม่ใช่ศัตรู",
+        "en": "Two A.M. Isn't the Enemy"
+      },
+      "image": "images/12-quiet-face.png",
+      "image_prompt": "close-up of Tonkla's face by the window, a calm soft smile, glasses reflecting the small city lights, the mug's steam rising, very peaceful",
+      "image_prompt_th": "ภาพใกล้หน้าต้นกล้าที่หน้าต่าง ยิ้มบาง ๆ สงบ แว่นสะท้อนไฟเมืองเล็ก ๆ ไอร้อนจากแก้วลอยขึ้น สงบมาก",
+      "text": "แล้วเขาก็นึกขึ้นได้อีกอย่าง",
+      "audio": "33-s34.mp3",
+      "start": 207.86,
+      "end": 209.86
+    },
+    {
+      "id": "s35",
+      "image": "images/13-season-memories.png",
+      "image_prompt": "a soft dreamy thought cloud above Tonkla at the window showing small flat vignettes from earlier nights: penguins on ice, a bowl of noodles, a giant penguin parcel, a phone with a bowing-bear sticker shape, an open box with a postcard; gentle nostalgic, no text",
+      "image_prompt_th": "เมฆความคิดนุ่ม ๆ เหนือต้นกล้าที่หน้าต่าง เป็นภาพเล็ก ๆ จากคืนก่อน ๆ: เพนกวินบนน้ำแข็ง ชามบะหมี่ พัสดุเพนกวินยักษ์ มือถือที่มีรูปสติกเกอร์หมีโค้ง กล่องเปิดที่มีโปสการ์ด อบอุ่นแบบคิดถึง ไม่มีตัวหนังสือ",
+      "text": "ทุกคืนที่ผ่านมา เขาสู้กับตีสอง\nเอาคลิป เอามาม่า เอาตะกร้าสินค้า เอาเสื้อผ้าทั้งตู้ มาถมมันจนเต็ม",
+      "audio": "34-s35.mp3",
+      "start": 210.86,
+      "end": 220.78
+    },
+    {
+      "id": "s36",
+      "image": "images/13-season-memories.png",
+      "text": "เพราะคิดว่ามันว่างเปล่า\nคิดว่ามันเหงา",
+      "audio": "35-s36.mp3",
+      "start": 221.78,
+      "end": 224.98
+    },
+    {
+      "id": "s37",
+      "image": "images/12-quiet-face.png",
+      "text": "แต่คืนนี้ ตอนที่ไม่มีอะไรต้องทำ\nตีสองกลับเงียบ แบบที่ไม่เหงาเลย",
+      "audio": "36-s37.mp3",
+      "start": 225.98,
+      "end": 232.46
+    },
+    {
+      "id": "s38",
+      "image": "images/12-quiet-face.png",
+      "text": "มันเป็นเวลาเดียวทั้งวัน\nที่ใจได้ยินเสียงตัวเองชัด ๆ",
+      "audio": "37-s38.mp3",
+      "start": 233.46,
+      "end": 238.02
+    },
+    {
+      "id": "s39",
+      "image": "images/12-quiet-face.png",
+      "text": "ต้นกล้ายิ้ม\nเขาอาจจะชอบตีสองมาตลอด แค่ไม่เคยรู้ตัว",
+      "audio": "38-s39.mp3",
+      "start": 239.02,
+      "end": 244.22
+    },
+    {
+      "id": "s40",
+      "chapter": {
+        "th": "บ่ายสองอีกซีกโลก",
+        "en": "Two P.M. Somewhere Else"
+      },
+      "image": "images/14-friend-message.png",
+      "image_prompt": "Tonkla on the window seat smiling at his phone, the screen showing only blank chat bubbles, Pi Nam beside him, the postcard leaning on the window frame, soft moonlight",
+      "image_prompt_th": "ต้นกล้านั่งที่ขอบหน้าต่างยิ้มให้มือถือ บนจอมีแค่กล่องแชทเปล่า ๆ พี่หนามอยู่ข้าง ๆ โปสการ์ดพิงอยู่ที่กรอบหน้าต่าง แสงจันทร์นุ่ม ๆ",
+      "text": "มือถือสั่นเบา ๆ\nข้อความจากเพื่อนที่อยู่อีกซีกโลก ที่นั่นบ่ายสอง",
+      "audio": "39-s40.mp3",
+      "start": 245.22,
+      "end": 251.22
+    },
+    {
+      "id": "s41",
+      "image": "images/14-friend-message.png",
+      "text": "\"ยังไม่นอนอีกแล้วเหรอแก\"",
+      "audio": "40-s41.mp3",
+      "start": 252.22,
+      "end": 254.22
+    },
+    {
+      "id": "s42",
+      "image": "images/14-friend-message.png",
+      "text": "ต้นกล้าพิมพ์ตอบอย่างภูมิใจที่สุดในชีวิต\n\"นอนแล้ว เพิ่งตื่น\"",
+      "audio": "41-s42.mp3",
+      "start": 255.22,
+      "end": 260.58
+    },
+    {
+      "id": "s43",
+      "image": "images/15-twin-cactus.png",
+      "image_prompt": "split composition: on the left Pi Nam on Tonkla's night windowsill, on the right its twin cactus on a sunny office desk far away, both in matching terracotta pots, connected by a thin dotted line, sweet and funny",
+      "image_prompt_th": "ภาพแบ่งสองฝั่ง: ซ้ายคือพี่หนามบนขอบหน้าต่างตอนกลางคืนของต้นกล้า ขวาคือกระบองเพชรฝาแฝดบนโต๊ะทำงานกลางแดดที่ไกลออกไป อยู่ในกระถางดินเผาเหมือนกัน มีเส้นประบาง ๆ เชื่อมกัน น่ารักและตลก",
+      "text": "เพื่อนส่งรูปน้องหนามมาให้\nกระบองเพชรฝาแฝด กำลังตากแดดบ่ายสองอยู่บนโต๊ะทำงาน",
+      "audio": "42-s43.mp3",
+      "start": 261.58,
+      "end": 268.62
+    },
+    {
+      "id": "s44",
+      "image": "images/15-twin-cactus.png",
+      "text": "ต้นกล้าถ่ายรูปพี่หนามใต้แสงจันทร์ส่งกลับไป\nกระบองเพชรสองต้น คนละเวลา แต่เป็นเพื่อนกันเหมือนเดิม",
+      "audio": "43-s44.mp3",
+      "start": 269.62,
+      "end": 277.7
+    },
+    {
+      "id": "s45",
+      "chapter": {
+        "th": "หลับอีกรอบ",
+        "en": "Asleep Again"
+      },
+      "image": "images/16-drowsy-window.png",
+      "image_prompt": "Tonkla leaning his head against the window frame, eyes half closed and sleepy again, the empty mug in his lap, Pi Nam beside him, blanket around his shoulders, very calm",
+      "image_prompt_th": "ต้นกล้าเอนหัวพิงกรอบหน้าต่าง ตาปรือง่วงอีกครั้ง แก้วเปล่าวางบนตัก พี่หนามอยู่ข้าง ๆ ผ้าห่มคลุมไหล่ สงบมาก",
+      "text": "นมหมดแก้ว ลมเย็นพัดเข้ามาเบา ๆ\nตาเริ่มหนักขึ้นอีกครั้ง",
+      "audio": "44-s45.mp3",
+      "start": 278.7,
+      "end": 284.62
+    },
+    {
+      "id": "s46",
+      "image": "images/16-drowsy-window.png",
+      "text": "ต้นกล้าไม่ได้ลุกไปที่เตียง\nเขาดึงเพนกวินยักษ์มาพิงหน้าต่าง แล้วเอนหัวลงไป",
+      "audio": "45-s46.mp3",
+      "start": 285.62,
+      "end": 291.78
+    },
+    {
+      "id": "s47",
+      "image": "images/17-asleep-window.png",
+      "image_prompt": "Tonkla asleep sitting on the window seat wrapped in the blanket, head resting on the giant penguin pillow propped against the window, glasses slipping, cowlick flat, Pi Nam on the sill, the sky just beginning to turn pale blue",
+      "image_prompt_th": "ต้นกล้าหลับคานั่งที่ขอบหน้าต่าง ห่มผ้าห่ม หัวพิงหมอนเพนกวินยักษ์ที่ตั้งพิงหน้าต่าง แว่นเลื่อน ผมปอยชี้นอนราบ พี่หนามบนขอบหน้าต่าง ฟ้าเริ่มเป็นสีฟ้าซีด",
+      "text": "ตอนนั้นเป็นเวลา…\nตีสามสิบนาที",
+      "audio": "46-s47.mp3",
+      "start": 292.78,
+      "end": 296.3
+    },
+    {
+      "id": "s48",
+      "image": "images/17-asleep-window.png",
+      "text": "ผมที่ชี้มาทั้งซีซัน\nก็นอนราบลงอีกครั้ง",
+      "audio": "47-s48.mp3",
+      "start": 297.3,
+      "end": 301.14
+    },
+    {
+      "id": "s49",
+      "image": "images/18-dawn.png",
+      "image_prompt": "soft dawn over the city seen through Tonkla's window, pink and pale gold sky, the first sunlight touching Pi Nam the cactus on the sill and Tonkla's sleeping head, daytime palette beginning",
+      "image_prompt_th": "รุ่งสางนุ่ม ๆ เหนือเมืองมองผ่านหน้าต่างต้นกล้า ฟ้าสีชมพูกับทองอ่อน แสงแรกของวันแตะพี่หนามบนขอบหน้าต่างกับหัวต้นกล้าที่หลับอยู่ เริ่มเป็นโทนสีกลางวัน",
+      "text": "ตอนเช้า แสงแรกของวันส่องมาที่ขอบหน้าต่าง\nโดนพี่หนาม โดนโปสการ์ด แล้วก็โดนหัวต้นกล้า",
+      "audio": "48-s49.mp3",
+      "start": 302.14,
+      "end": 310.22
+    },
+    {
+      "id": "s50",
+      "image": "images/19-postcard-light.png",
+      "image_prompt": "close-up of the old cactus postcard leaning on the window frame in the first morning light, Pi Nam beside it casting a soft shadow, peaceful still life, no text",
+      "image_prompt_th": "ภาพใกล้โปสการ์ดกระบองเพชรเก่าพิงกรอบหน้าต่างในแสงเช้าแรก พี่หนามข้าง ๆ ทอดเงานุ่ม ๆ ภาพนิ่งสงบ ไม่มีตัวหนังสือ",
+      "text": "ต้นกล้าไม่ได้นอนเร็ว\nแต่คืนนั้น เขานอนหลับได้ดีที่สุดในรอบหลายปี",
+      "audio": "49-s50.mp3",
+      "start": 311.22,
+      "end": 317.38
+    },
+    {
+      "id": "s51",
+      "chapter": {
+        "th": "ก่อนหลับ",
+        "en": "Before You Sleep"
+      },
+      "image": "images/20-room-night.png",
+      "image_prompt": "wide shot of the small condo at night, lamp off, the window seat with a folded blanket and the giant penguin pillow, Pi Nam and the postcard on the sill, the dusty-blue city outside with a few warm windows, no people, no pets, very calm",
+      "image_prompt_th": "ภาพกว้างห้องคอนโดเล็กตอนกลางคืน ปิดโคมไฟ ขอบหน้าต่างมีผ้าห่มพับกับหมอนเพนกวินยักษ์ พี่หนามกับโปสการ์ดบนขอบหน้าต่าง เมืองสีฟ้าหม่นข้างนอกมีหน้าต่างไฟอุ่นไม่กี่บาน ไม่มีคน ไม่มีสัตว์เลี้ยง สงบมาก",
+      "text": "ถ้าคืนนี้เธอก็บอกตัวเองว่าจะนอนเร็ว…\nแล้วยังไม่ได้นอน ไม่เป็นไรนะ",
+      "audio": "50-s51.mp3",
+      "start": 318.38,
+      "end": 324.54
+    },
+    {
+      "id": "s52",
+      "image": "images/20-room-night.png",
+      "text": "ตีสองไม่ใช่ศัตรู\nมันแค่เป็นเวลาที่เงียบที่สุดของวัน",
+      "audio": "51-s52.mp3",
+      "start": 325.54,
+      "end": 330.26
+    },
+    {
+      "id": "s53",
+      "image": "images/11-lit-windows.png",
+      "text": "และตอนนี้ ข้างนอกนั่น\nก็ยังมีหน้าต่างอีกหลายบานที่ตื่นอยู่เป็นเพื่อนเธอ",
+      "audio": "52-s53.mp3",
+      "start": 331.26,
+      "end": 337.26
+    },
+    {
+      "id": "s54",
+      "image": "images/20-room-night.png",
+      "text": "ต้นกล้าจะกลับมาพร้อมคำสัญญาเดิม ในซีซันหน้า\nคืนนี้นอนเร็วแน่นอน…\nมั้ง",
+      "audio": "53-s54.mp3",
+      "start": 338.26,
+      "end": 345.7
+    },
+    {
+      "id": "s55",
+      "image": "images/20-room-night.png",
+      "text": "หลับฝันดีนะ",
+      "audio": "54-s55.mp3",
+      "start": 346.7,
+      "end": 348.06
+    }
+  ]
+}
