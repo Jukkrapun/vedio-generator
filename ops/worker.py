@@ -43,7 +43,7 @@ def read(path: Path) -> dict | None:
 def write(path: Path, data: dict) -> None:
     """Atomic write. On Windows os.replace fails with "Access is denied" while another process (the web
     container via the bind mount, antivirus, an editor) has the target open - retry briefly instead of crashing."""
-    tmp = path.with_suffix(f".{os.getpid()}.tmp")
+    tmp = path.with_suffix(f".{os.getpid()}-{threading.get_ident()}.tmp")  # lanes write from several threads
     tmp.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     for attempt in range(20):
         try:
@@ -458,7 +458,9 @@ def after(job: dict, code: int) -> None:
 
 
 def run(path: Path) -> None:
-    job = update(path, status="running", started_at=now())
+    job = read(path) or {}
+    if job.get("status") != "running":  # --once mode picks jobs without the lane lock
+        job = update(path, status="running", started_at=now())
     log_path = LOGS / f"{job['id']}.log"
     env = claude_env(PYTHONUNBUFFERED="1", PYTHONIOENCODING="utf-8")
     with log_path.open("a", encoding="utf-8") as log:
@@ -481,7 +483,6 @@ def run(path: Path) -> None:
         proc =subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=env)
         while proc.poll() is None:
             time.sleep(1)
-            heartbeat()
             if (read(path) or {}).get("cancel_requested"):
                 log.write("\n[cancelled by user]\n")
                 log.flush()
@@ -503,6 +504,62 @@ def run(path: Path) -> None:
 
 def queued() -> list[Path]:
     return sorted(p for p in JOBS.glob("*.json") if (read(p) or {}).get("status") == "queued")
+
+
+# ---- lanes: one job at a time PER LANE, lanes run in parallel (user, 2026-11-27) ----
+# Codex images, Claude writing and CPU work (render/voice) use different resources, so a long image batch
+# no longer blocks a script or a render. Jobs of the same episode still run strictly in queue order.
+LANES = {
+    "codex": {"images", "regen_image"},
+    "claude": {"claude", "revise"},
+    "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples"},
+}  # anything else (publish_fb, catalog, new_episode, ...) -> "misc"
+PICK_LOCK = threading.Lock()
+LANE_BUSY: dict[str, str] = {}  # lane -> running job id
+
+
+def lane_of(job: dict) -> str:
+    return next((lane for lane, types in LANES.items() if job.get("type") in types), "misc")
+
+
+def next_job(lane: str) -> Path | None:
+    """Oldest queued job of this lane whose episode has no earlier queued or running job in any lane.
+    Marks it running while holding the lock so two lanes never interleave one episode."""
+    with PICK_LOCK:
+        jobs = [(p, read(p) or {}) for p in sorted(JOBS.glob("*.json"))]
+        blocked: set[str] = set()  # episodes with an earlier unfinished job
+        for p, job in jobs:
+            status, episode = job.get("status"), (job.get("args") or {}).get("episode")
+            if status == "running":
+                if episode:
+                    blocked.add(episode)
+                continue
+            if status != "queued":
+                continue
+            if lane_of(job) == lane and episode not in blocked:
+                update(p, status="running", started_at=now())
+                return p
+            if episode:
+                blocked.add(episode)
+    return None
+
+
+def lane_loop(lane: str) -> None:
+    while True:
+        try:
+            if WORKER_ACTIVE.is_set() and not RELOADING.is_set() and (p := next_job(lane)):
+                LANE_BUSY[lane] = p.stem
+                print(f"[{lane}] run {p.stem}", flush=True)
+                try:
+                    run(p)
+                finally:
+                    LANE_BUSY.pop(lane, None)
+                continue
+        except Exception as error:  # never let a lane die; the job is marked failed
+            print(f"[{lane}] lane error: {error!r}", flush=True)
+            if (p := Path(JOBS / f"{LANE_BUSY.get(lane, '')}.json")).is_file():
+                update(p, status="failed", exit_code=-1, finished_at=now())
+        time.sleep(POLL_SEC)
 
 
 def recover() -> None:
@@ -705,6 +762,7 @@ def chat_loop() -> None:
 
 
 WORKER_ACTIVE = threading.Event()
+RELOADING = threading.Event()  # code changed: lanes take no new jobs, main exits once they are idle
 
 
 RELOAD_EXIT = 3  # start-worker.ps1 relaunches the worker on this exit code
@@ -720,9 +778,14 @@ def main() -> None:
     code_mtime = Path(__file__).stat().st_mtime
     threading.Thread(target=chat_loop, daemon=True).start()
     threading.Thread(target=account_loop, daemon=True).start()
+    if not once:
+        for lane in [*LANES, "misc"]:
+            threading.Thread(target=lane_loop, args=(lane,), daemon=True, name=f"lane-{lane}").start()
     while True:
         # code updated (e.g. a new job feature): exit between jobs; start-worker.ps1 relaunches with the new code
-        if Path(__file__).stat().st_mtime != code_mtime and not CHAT_BUSY.is_set():
+        if Path(__file__).stat().st_mtime != code_mtime and not once:
+            RELOADING.set()
+        if RELOADING.is_set() and not CHAT_BUSY.is_set() and not LANE_BUSY:
             print("worker.py changed - restarting with the new code", flush=True)
             WORKER_FILE.unlink(missing_ok=True)  # let the relaunched worker take over at once
             sys.exit(RELOAD_EXIT)
@@ -751,15 +814,13 @@ def main() -> None:
             except OSError as error:
                 print(f"codex cleanup failed: {error}", flush=True)
             last_cleanup = time.time()
-        jobs = queued()
-        for p in jobs:
-            if (read(p) or {}).get("status") != "queued":  # cancelled while waiting
-                continue
-            print(f"run {p.stem}", flush=True)
-            run(p)
-            heartbeat()
-        if once and not jobs:
-            return
+        if once:  # sequential, for debugging
+            jobs = queued()
+            for p in jobs:
+                if (read(p) or {}).get("status") == "queued":
+                    run(p)
+            if not jobs:
+                return
         time.sleep(POLL_SEC)
 
 
