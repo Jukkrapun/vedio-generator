@@ -3,26 +3,33 @@
   "title": "ชื่อโพสต์",
   "tags": [],
   "posts": [],
-  "quote": ["บรรทัดที่หนึ่ง", "บรรทัดที่สอง"],
+  "quote": [
+    "บรรทัดที่หนึ่ง",
+    "บรรทัดที่สอง"
+  ],
   "signature": "ตอนตีสอง",
   "quote_position": "center",
+  "background": "season",
   "font": "shared/fonts/Mali-Medium.ttf",
-  "image_style": "soft cinematic night photography, dim warm light, gentle grain, shallow depth of field",
-  "image_rules": "photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, no recognizable real people or celebrities, large calm darker empty area in the middle of the frame for a quote",
   "music": {
     "mood": "อารมณ์เพลงที่ต้องการ เช่น เหงา เบา ๆ เปียโน",
     "picks": [
-      {"song": "ชื่อเพลง - ศิลปิน", "part": "ท่อนที่ใช้ เช่น ฮุก 0:45-1:00", "why": "ทำไมเข้ากับคำคม"},
-      {"song": "ชื่อเพลง - ศิลปิน", "part": "", "why": ""},
-      {"song": "ทางเลือกไม่มีเนื้อร้อง (instrumental) ในคลังแพลตฟอร์ม", "part": "", "why": ""}
+      {
+        "song": "ชื่อเพลง - ศิลปิน",
+        "part": "ท่อนที่ใช้ เช่น ฮุก 0:45-1:00",
+        "why": "ทำไมเข้ากับคำคม"
+      },
+      {
+        "song": "ชื่อเพลง - ศิลปิน",
+        "part": "",
+        "why": ""
+      },
+      {
+        "song": "ทางเลือกไม่มีเนื้อร้อง (instrumental) ในคลังแพลตฟอร์ม",
+        "part": "",
+        "why": ""
+      }
     ]
   },
-  "segments": [
-    {
-      "id": "post",
-      "image": "images/01-post.png",
-      "image_prompt": "a quiet scene that fits the quote, e.g. a phone glowing on an unmade bed at 2 a.m.",
-      "image_prompt_th": "ฉากเงียบ ๆ ที่เข้ากับคำคม เช่น มือถือเรืองแสงบนเตียงที่ยังไม่ได้เก็บ ตอนตีสอง"
-    }
-  ]
+  "segments": []
 }

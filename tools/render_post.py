@@ -16,6 +16,7 @@ blurred shadow, size auto-fitted so the widest line fills ~80% of the width.
 Text is drawn with libass (ffmpeg "ass" filter) because Pillow here has no raqm, which
 misplaces Thai vowels/tone marks. Output: output/<series>/<episode>-post.png (1080x1920).
 """
+import datetime
 import json
 import shutil
 import sys
@@ -31,6 +32,12 @@ CENTER_Y = {"upper": 640, "center": 840, "lower": 1240}  # quote block centre pe
 TARGET_W = 860   # widest quote line fills ~80% of the 1080 frame
 MAX_SIZE = 150
 B = "\\"
+BG_DIR = ROOT / "shared" / "brand" / "post-bg"
+# text colour, soft shadow/glow colour, signature colour (ASS &HAABBGGRR)
+THEMES = {
+    "light": ("&H00F5F8FA", "&H60000000", "&H50FFFFFF"),  # white text on dark images
+    "dark": ("&H00523C3A", "&H40FFFFFF", "&H50523C3A"),   # deep navy-plum text on soft pastel images
+}
 
 
 def post_path(episode_dir: Path) -> Path:
@@ -70,15 +77,31 @@ def measure(text: str, font_name: str, work: Path) -> tuple[int, int]:
     return (box[2] - box[0], box[3] - box[1]) if box else (TARGET_W, 200)
 
 
-def build_ass(quote: list[str], signature: str | None, position: str, font_name: str, work: Path) -> str:
+def season_background() -> tuple[Path, str]:
+    """Channel background for today's Thai season (shared/brand/post-bg/backgrounds.json)."""
+    config = json.loads((BG_DIR / "backgrounds.json").read_text(encoding="utf-8"))
+    month = datetime.date.today().month
+    for name, bg in config.items():
+        if name.startswith("_") or month not in bg["months"]:
+            continue
+        image = BG_DIR / bg["image"]
+        if not image.exists():
+            raise FileNotFoundError(f"No {name} background yet: {image} (or set \"background\" per post)")
+        return image, bg.get("text", "light")
+    raise ValueError(f"No season in backgrounds.json covers month {month}")
+
+
+def build_ass(quote: list[str], signature: str | None, position: str, font_name: str, work: Path,
+              theme: str = "light") -> str:
     text = (B + "N").join(quote)
     w, h = measure(text, font_name, work)
     scale = min(TARGET_W / w, MAX_SIZE / 100)
     size, height = int(100 * scale), int(h * scale)
     y = CENTER_Y[position]
-    styles = "\n".join([style("Q", font_name, size, "&H00F5F8FA"),
-                         style("G", font_name, size, "&H60000000"),
-                         style("S", font_name, max(34, size // 3), "&H50FFFFFF")])
+    text_c, glow_c, sig_c = THEMES[theme]
+    styles = "\n".join([style("Q", font_name, size, text_c),
+                         style("G", font_name, size, glow_c),
+                         style("S", font_name, max(34, size // 3), sig_c)])
     events = [f"0,0:00:00.00,0:00:01.00,G,,0,0,0,,{{{B}blur14{B}pos(543,{y + 5})}}{text}",
               f"1,0:00:00.00,0:00:01.00,Q,,0,0,0,,{{{B}pos(540,{y})}}{text}"]
     if signature:
@@ -93,9 +116,14 @@ def render_post(episode_dir: Path) -> Path:
         quote = quote.split("\n")
     if not quote:
         raise ValueError('mode "post" needs "quote" (list of lines) in episode.json')
-    image = episode_dir / episode["segments"][0]["image"]
-    if not image.exists():
-        raise FileNotFoundError(f"Missing background image (run tools/images.py): {image}")
+    background = episode.get("background", "season")
+    if background == "season":  # channel background of the current Thai season
+        image, theme = season_background()
+    else:  # this post's own image (e.g. "images/01-post.png" made by images.py)
+        image, theme = episode_dir / background, "light"
+        if not image.exists():
+            raise FileNotFoundError(f"Missing background image (run tools/images.py): {image}")
+    theme = episode.get("text_theme", theme)
 
     work = episode_dir / ".build"
     shutil.rmtree(work, ignore_errors=True)
@@ -104,14 +132,15 @@ def render_post(episode_dir: Path) -> Path:
     shutil.copy(font_file, work / "fonts")
     shutil.copy(image, work / "bg.png")
     ass = build_ass(quote, episode.get("signature", "ตอนตีสอง"),
-                    episode.get("quote_position", "center"), font_family(font_file), work)
+                    episode.get("quote_position", "center"), font_family(font_file), work, theme)
     (work / "post.ass").write_text(ass, encoding="utf-8")
 
     out = post_path(episode_dir)
     out.parent.mkdir(parents=True, exist_ok=True)
     # dim the image so the outline-free text always reads; run in work dir for plain relative paths
     run(["ffmpeg", "-y", "-loop", "1", "-i", "bg.png", "-frames:v", "1",
-         "-vf", f"{COVER},eq=brightness=-0.10,ass=post.ass:fontsdir=fonts", str(out)], cwd=work)
+         "-vf", f"{COVER},eq=brightness={-0.10 if theme == 'light' else 0},ass=post.ass:fontsdir=fonts",
+         "-update", "1", str(out)], cwd=work)
     print(f"Rendered {out}")
     return out
 

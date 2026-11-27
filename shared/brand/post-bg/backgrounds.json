@@ -1,0 +1,6 @@
+{
+  "_note": "Channel background for quote posts (mode post), one per Thai season. render_post.py picks by today's month. text = light (white + dark shadow) or dark (navy + soft white glow).",
+  "winter": {"months": [11, 12, 1, 2], "image": "winter.png", "text": "dark"},
+  "summer": {"months": [3, 4, 5], "image": "summer.png", "text": "dark"},
+  "rainy": {"months": [6, 7, 8, 9, 10], "image": "rainy.png", "text": "dark"}
+}

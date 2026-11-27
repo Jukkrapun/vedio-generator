@@ -1,0 +1,34 @@
+{
+  "mode": "image",
+  "title": "post background POC (soft tone, winter)",
+  "tags": [],
+  "posts": [],
+  "image_style": "soft light pastel tone, airy and gentle, pale lavender, powder blue and cream palette, low contrast, dreamy soft focus, fine film grain, calm and comforting late-night mood",
+  "image_rules": "photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, no people, large calm softly-lit empty area in the upper and middle part of the frame (wall or curtain) for a quote",
+  "segments": [
+    {
+      "id": "01-winter-moon",
+      "image": "images/01-winter-moon.png",
+      "image_prompt": "the same quiet bedroom window corner at 2 a.m., no people: a wide window with sheer white linen curtains, a low wooden windowsill with a small ceramic lamp, a soft unmade bed edge in the lower corner, fixed eye-level camera, cool season in Thailand: a light knitted blanket, faint mist on the glass, pale moonlight pouring through the curtains, a mug of warm cocoa on the sill, lamp off",
+      "text": ""
+    },
+    {
+      "id": "02-winter-lamp",
+      "image": "images/02-winter-lamp.png",
+      "image_prompt": "the same quiet bedroom window corner at 2 a.m., no people: a wide window with sheer white linen curtains, a low wooden windowsill with a small ceramic lamp, a soft unmade bed edge in the lower corner, fixed eye-level camera, cool season in Thailand: a light knitted blanket, faint mist on the glass, the small lamp on with a gentle peach glow mixing with soft blue moonlight, a closed book on the sill",
+      "text": ""
+    },
+    {
+      "id": "03-winter-phone",
+      "image": "images/03-winter-phone.png",
+      "image_prompt": "the same quiet bedroom window corner at 2 a.m., no people: a wide window with sheer white linen curtains, a low wooden windowsill with a small ceramic lamp, a soft unmade bed edge in the lower corner, fixed eye-level camera, cool season in Thailand: a light knitted blanket, faint mist on the glass, a phone lying face down on the sill next to a glass of water, curtains slightly open showing a soft hazy night sky",
+      "text": ""
+    },
+    {
+      "id": "04-winter-plant",
+      "image": "images/04-winter-plant.png",
+      "image_prompt": "the same quiet bedroom window corner at 2 a.m., no people: a wide window with sheer white linen curtains, a low wooden windowsill with a small ceramic lamp, a soft unmade bed edge in the lower corner, fixed eye-level camera, cool season in Thailand: a light knitted blanket, faint mist on the glass, a small potted plant and a folded cardigan on the sill, curtains drawn halfway, soft moon halo",
+      "text": ""
+    }
+  ]
+}
