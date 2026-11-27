@@ -1,6 +1,6 @@
 {
   "mode": "image",
-  "title": "post background POC (soft tone, winter)",
+  "title": "post background POC (soft tone, all seasons)",
   "tags": [],
   "posts": [],
   "image_style": "soft light pastel tone, airy and gentle, pale lavender, powder blue and cream palette, low contrast, dreamy soft focus, fine film grain, calm and comforting late-night mood",
@@ -29,6 +29,33 @@
       "image": "images/04-winter-plant.png",
       "image_prompt": "the same quiet bedroom window corner at 2 a.m., no people: a wide window with sheer white linen curtains, a low wooden windowsill with a small ceramic lamp, a soft unmade bed edge in the lower corner, fixed eye-level camera, cool season in Thailand: a light knitted blanket, faint mist on the glass, a small potted plant and a folded cardigan on the sill, curtains drawn halfway, soft moon halo",
       "text": ""
+    },
+    {
+      "id": "05-summer-fan",
+      "image": "images/05-summer-fan.png",
+      "text": "",
+      "image_prompt": "Recreate EXACTLY the same bedroom window corner as the attached reference image: same camera angle and framing, same sheer white curtains, same wooden windowsill, same small white ceramic lamp turned on with a gentle peach glow, same bed edge in the lower left, same soft pastel lavender/powder-blue/cream palette and soft light. Only change the season details: hot season in Thailand at 2 a.m.: the window open, curtains gently lifted by a breeze, a small white electric fan on the sill, a thin cotton sheet instead of the knitted blanket, a glass of iced water with condensation, faint warm city glow outside"
+    },
+    {
+      "id": "06-summer-open",
+      "image": "images/06-summer-open.png",
+      "text": "",
+      "image_prompt": "Recreate EXACTLY the same bedroom window corner as the attached reference image: same camera angle and framing, same sheer white curtains, same wooden windowsill, same small white ceramic lamp turned on with a gentle peach glow, same bed edge in the lower left, same soft pastel lavender/powder-blue/cream palette and soft light. Only change the season details: hot season in Thailand at 2 a.m.: window wide open, curtains drifting inward, a paper hand fan and a glass of iced tea on the sill, clear warm night sky with a soft moon"
+    },
+    {
+      "id": "07-rainy-drops",
+      "image": "images/07-rainy-drops.png",
+      "text": "",
+      "image_prompt": "Recreate EXACTLY the same bedroom window corner as the attached reference image: same camera angle and framing, same sheer white curtains, same wooden windowsill, same small white ceramic lamp turned on with a gentle peach glow, same bed edge in the lower left, same soft pastel lavender/powder-blue/cream palette and soft light. Only change the season details: rainy season in Thailand at 2 a.m.: window closed, raindrops and streaks on the glass behind the curtains, a cup of hot tea with soft steam on the sill, a light blanket, soft misty blue night outside"
+    },
+    {
+      "id": "08-rainy-umbrella",
+      "image": "images/08-rainy-umbrella.png",
+      "text": "",
+      "image_prompt": "Recreate EXACTLY the same bedroom window corner as the attached reference image: same camera angle and framing, same sheer white curtains, same wooden windowsill, same small white ceramic lamp turned on with a gentle peach glow, same bed edge in the lower left, same soft pastel lavender/powder-blue/cream palette and soft light. Only change the season details: rainy season in Thailand at 2 a.m.: heavy rain streaks on the glass, a small folded pastel umbrella leaning by the sill, a mug of warm milk, gentle reflections of the lamp in the wet window"
     }
+  ],
+  "image_refs": [
+    "shared/brand/post-bg/winter.png"
   ]
 }
