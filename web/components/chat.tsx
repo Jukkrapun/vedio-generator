@@ -35,7 +35,8 @@ export function ChatScreen({ initial }: { initial: Summary[] }) {
     return () => { window.clearInterval(timer); refreshList(); };
   }, [busy, load, refreshList]);
   const parts = chat?.turns.reduce((sum, t) => sum + t.reply.parts.length, 0);
-  useEffect(() => { end.current?.scrollIntoView({ behavior: "smooth", block: "end" }); }, [chat?.turns.length, parts]);
+  // scroll only the message list (not the page) to the newest message
+  useEffect(() => { const log = end.current?.parentElement; if (log) log.scrollTo({ top: log.scrollHeight, behavior: "smooth" }); }, [chat?.turns.length, parts]);
 
   async function send() {
     if (!text.trim()) return;

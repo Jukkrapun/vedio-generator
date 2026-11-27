@@ -453,10 +453,13 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .language-option input { width: 18px; height: 18px; min-height: 0; accent-color: var(--accent); }
 
 /* ---- chat ---- */
-.chat-page { display: flex; flex-direction: column; gap: 12px; min-height: calc(100dvh - 170px); }
+/* fixed to the screen height: the message list scrolls inside, the chat picker and composer stay put */
+.chat-page { display: flex; flex-direction: column; gap: 10px; height: calc(100dvh - 67px - 24px - 88px - env(safe-area-inset-bottom)); min-height: 360px; }
+@media (min-width: 1024px) { .chat-page { height: calc(100dvh - 67px - 28px - 40px); } }
 .chat-head { display: flex; gap: 8px; align-items: center; }
 .chat-head select { flex: 1; min-width: 0; }
-.chat-log { flex: 1; display: flex; flex-direction: column; gap: 14px; }
+.chat-log { flex: 1; min-height: 0; overflow-y: auto; overscroll-behavior: contain; display: flex; flex-direction: column; gap: 14px; padding: 4px 6px 4px 0; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); }
+.chat-log > * { flex-shrink: 0; }
 .chat-empty { display: flex; gap: 12px; padding: 16px; }
 .chat-hints { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .chat-hints button { border: 1px solid var(--border); background: var(--surface); color: var(--foreground); border-radius: 999px; padding: 6px 10px; font-size: 13px; text-align: left; }
@@ -465,9 +468,8 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .chat-user { align-self: flex-end; background: color-mix(in srgb, var(--accent) 20%, var(--card)); color: var(--foreground); border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); }
 .chat-bot { align-self: flex-start; background: var(--card); border: 1px solid var(--border); display: flex; flex-direction: column; gap: 6px; }
 .chat-tool { display: flex; gap: 6px; align-items: center; font-size: 12px; color: var(--muted); font-family: ui-monospace, monospace; overflow-wrap: anywhere; }
-.chat-compose { position: sticky; bottom: 0; display: flex; gap: 8px; align-items: flex-end; background: var(--background); padding: 8px 0; }
-.chat-compose textarea { flex: 1; min-width: 0; resize: vertical; }
-@media (max-width: 1023px) { .chat-compose { bottom: calc(64px + env(safe-area-inset-bottom)); } }
+.chat-compose { display: flex; gap: 8px; align-items: flex-end; }
+.chat-compose textarea { flex: 1; min-width: 0; resize: none; max-height: 30vh; }
 .worker-ok { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .worker-account { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
 .worker-account select { width: auto; min-height: 32px; padding: 3px 8px; font-size: .8rem; }
