@@ -1,0 +1,390 @@
+{
+  "total": 372.2,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนนี้ฟังนิทาน"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "คืนนี้… เป็นนิทานของคนที่นอนไม่หลับ\nเหมือนใครบางคน… ที่อาจกำลังฟังอยู่ตอนนี้",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 7.42
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": "ที่เมืองริมแม่น้ำ ตะเกียงดับไปเกือบหมดแล้ว\nชาวบ้านหลับกันหมด\nแต่ในวัง… ยังมีหน้าต่างบานหนึ่งที่สว่างอยู่",
+      "audio": "01-s02.mp3",
+      "start": 8.42,
+      "end": 18.18
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "พระราชานอนไม่หลับ"
+      },
+      "image": "images/02-king-awake.png",
+      "image_prompt": "deep night inside a royal bedchamber, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) sitting up on the edge of a large ornate bed with silk curtains, shoulders slumped, many lamps still burning, a big full moon in the window, wide shot, quiet and a little lonely",
+      "image_prompt_th": "ดึกมากในห้องบรรทม พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองเรียบ ๆ ไม่เห็นพระพักตร์) ประทับนั่งที่ขอบพระแท่นบรรทมหลังใหญ่ม่านไหม ไหล่ห่อ ตะเกียงหลายดวงยังสว่าง พระจันทร์เต็มดวงที่หน้าต่าง ภาพมุมกว้าง เงียบและเหงานิด ๆ",
+      "text": "พระราชาบรรทมไม่หลับ\nไม่ใช่คืนเดียว\nแต่หลายคืนติดกันแล้ว",
+      "audio": "02-s03.mp3",
+      "start": 19.18,
+      "end": 24.46
+    },
+    {
+      "id": "s04",
+      "image": "images/02-king-awake.png",
+      "text": "พระองค์ประทับนั่งที่ขอบพระแท่น\nฟังเสียงจิ้งหรีด นับเสาในห้อง\nนับไปนับมา… ได้สิบสองต้น ทุกคืน",
+      "audio": "03-s04.mp3",
+      "start": 25.46,
+      "end": 35.86
+    },
+    {
+      "id": "s05",
+      "image": "images/02-king-awake.png",
+      "text": "บางคืนก็คิดเรื่องบ้านเมือง\nบางคืนก็คิดเรื่องที่พูดไปเมื่อกลางวัน\nบางคืน… ก็ไม่รู้ว่าคิดเรื่องอะไรอยู่",
+      "audio": "04-s05.mp3",
+      "start": 36.86,
+      "end": 46.06
+    },
+    {
+      "id": "s06",
+      "chapter": {
+        "th": "หมอหลวงทั้งวัง"
+      },
+      "image": "images/03-doctors.png",
+      "image_prompt": "a palace hall at night, a line of royal physicians and wise men in robes carrying herbal bowls, a lute, a fan and a thick book, all looking tired and worried, one old physician yawning behind his sleeve, lanterns, wide shot, gently funny. Sri Thanonchai, the monkey and the dog are NOT in this image",
+      "image_prompt_th": "ท้องพระโรงตอนกลางคืน หมอหลวงและผู้รู้ในเสื้อคลุมเข้าแถวถือถ้วยยาสมุนไพร พิณ พัด และหนังสือเล่มหนา ทุกคนดูเหนื่อยและกังวล หมอแก่คนหนึ่งหาวหลังแขนเสื้อ ตะเกียง ภาพมุมกว้าง ขำเบา ๆ ไม่มีศรีธนญชัย ลิง และหมาในภาพนี้",
+      "text": "หมอหลวงต้มยาสมุนไพรถวาย\nขมจนพระพักตร์เหยเก\nแต่ก็ยังไม่หลับ",
+      "audio": "05-s06.mp3",
+      "start": 47.06,
+      "end": 53.3
+    },
+    {
+      "id": "s07",
+      "image": "images/03-doctors.png",
+      "text": "นักดนตรีมาดีดพิณกล่อม\nดีดจนนิ้วเจ็บ\nคนที่หลับไปก่อน… คือนักดนตรีเอง",
+      "audio": "06-s07.mp3",
+      "start": 54.3,
+      "end": 61.5
+    },
+    {
+      "id": "s08",
+      "image": "images/03-doctors.png",
+      "text": "ผู้รู้มาอ่านหนังสือเล่มหนาให้ฟัง\nอ่านทั้งคืนจนเสียงแหบ\nพระราชายังลืมตาโพลง ส่วนหมอหลวงแก่ ๆ ยืนหาวอยู่ข้างหลัง",
+      "audio": "07-s08.mp3",
+      "start": 62.5,
+      "end": 73.14
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "คำสั่งแปลก ๆ"
+      },
+      "image": "images/04-the-order.png",
+      "image_prompt": "palace hall in the afternoon, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) on his golden seat pointing at Sri Thanonchai who kneels in the middle of the hall, Ling Noi beside him scratching her head, courtiers whispering, warm light, wide shot",
+      "image_prompt_th": "ท้องพระโรงยามบ่าย พระราชาเห็นจากด้านหลังบนแท่นทอง ชี้ไปที่ศรีธนญชัยที่หมอบกลางห้อง ลิงน้อยข้าง ๆ เกาหัว ขุนนางกระซิบกัน แสงอุ่น ภาพมุมกว้าง",
+      "text": "บ่ายวันหนึ่ง พระราชารับสั่งให้ศรีธนญชัยเข้าเฝ้า\nเสียงของพระองค์เหนื่อยมาก",
+      "audio": "08-s09.mp3",
+      "start": 74.14,
+      "end": 80.86
+    },
+    {
+      "id": "s10",
+      "image": "images/04-the-order.png",
+      "text": "\"ศรีธนญชัย… เจ้าฉลาดนักใช่ไหม\nคืนนี้ จงนำพระจันทร์มาถวายเรา\"",
+      "audio": "09-s10.mp3",
+      "start": 81.86,
+      "end": 88.42
+    },
+    {
+      "id": "s11",
+      "image": "images/04-the-order.png",
+      "text": "\"และเจ้าต้องมาตอนที่ไม่ใช่กลางวัน\nแต่ก็ไม่ใช่กลางคืน\nถ้าทำไม่ได้… เราจะลงโทษ\"",
+      "audio": "10-s11.mp3",
+      "start": 89.42,
+      "end": 96.46
+    },
+    {
+      "id": "s12",
+      "image": "images/04-the-order.png",
+      "text": "ขุนนางมองหน้ากันอย่างสงสาร\nเอาพระจันทร์มาได้ยังไง\nลิงน้อยเกาหัว… หมาดำนอนลงเฉย ๆ",
+      "audio": "11-s12.mp3",
+      "start": 97.46,
+      "end": 105.94
+    },
+    {
+      "id": "s13",
+      "image": "images/04-the-order.png",
+      "text": "ศรีธนญชัยก้มกราบ\n\"ได้พ่ะย่ะค่ะ\"\nแล้วก็เดินกลับบ้าน ไปหาขันเงินใบใหญ่ที่สุดที่มี",
+      "audio": "12-s13.mp3",
+      "start": 106.94,
+      "end": 114.7
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "ไม่ใช่กลางวัน ไม่ใช่กลางคืน"
+      },
+      "image": "images/05-twilight-arrival.png",
+      "image_prompt": "the palace gate exactly at twilight, half the sky orange with the setting sun and half deep blue with the first stars, Sri Thanonchai walking in carrying a large silver bowl with both hands, Ling Noi on his shoulder, Maa Dum trotting behind, guards lighting the first lanterns, wide shot, magical",
+      "image_prompt_th": "ประตูวังตอนโพล้เพล้พอดี ฟ้าครึ่งหนึ่งสีส้มจากพระอาทิตย์ตก อีกครึ่งสีน้ำเงินเข้มมีดาวดวงแรก ศรีธนญชัยเดินเข้ามาถือขันเงินใบใหญ่ด้วยสองมือ ลิงน้อยบนบ่า หมาดำเดินเหยาะตามหลัง ทหารกำลังจุดตะเกียงดวงแรก ภาพมุมกว้าง มีมนตร์",
+      "text": "เย็นวันนั้น ตอนที่พระอาทิตย์เพิ่งลับ\nฟ้าครึ่งหนึ่งยังเป็นสีส้ม\nอีกครึ่งหนึ่งเริ่มมีดาวดวงแรก",
+      "audio": "13-s14.mp3",
+      "start": 115.7,
+      "end": 123.78
+    },
+    {
+      "id": "s15",
+      "image": "images/05-twilight-arrival.png",
+      "text": "ศรีธนญชัยเดินเข้าประตูวังพอดี\nถือขันเงินใบใหญ่ด้วยสองมือ\n\"ขอเดชะ… ข้าพระองค์มาตอนโพล้เพล้ ไม่ใช่กลางวัน ไม่ใช่กลางคืนพ่ะย่ะค่ะ\"",
+      "audio": "14-s15.mp3",
+      "start": 124.78,
+      "end": 136.86
+    },
+    {
+      "id": "s16",
+      "image": "images/05-twilight-arrival.png",
+      "text": "ทหารเฝ้าประตูหัวเราะเบา ๆ\nข้อแรก… ผ่านแล้ว\nแต่พระจันทร์ล่ะ ขันใบนั้นยังว่างเปล่า",
+      "audio": "15-s16.mp3",
+      "start": 137.86,
+      "end": 146.34
+    },
+    {
+      "id": "s17",
+      "chapter": {
+        "th": "ดับตะเกียง"
+      },
+      "image": "images/06-blow-out-lamps.png",
+      "image_prompt": "a palace courtyard at night, Sri Thanonchai gently blowing out lanterns one by one, Ling Noi copying him and blowing out a small candle, courtiers watching nervously, the courtyard getting darker and the moonlight getting brighter, wide shot, calm",
+      "image_prompt_th": "ลานวังตอนกลางคืน ศรีธนญชัยค่อย ๆ เป่าตะเกียงดับทีละดวง ลิงน้อยเป่าเทียนเล่มเล็กตาม ขุนนางมองอย่างกังวล ลานค่อย ๆ มืดลงและแสงจันทร์สว่างขึ้น ภาพมุมกว้าง สงบ",
+      "text": "ศรีธนญชัยขอเพียงอย่างเดียว\n\"ขอให้ดับตะเกียงในลานนี้ทั้งหมดพ่ะย่ะค่ะ\"",
+      "audio": "16-s17.mp3",
+      "start": 147.34,
+      "end": 153.34
+    },
+    {
+      "id": "s18",
+      "image": "images/06-blow-out-lamps.png",
+      "text": "เขาเดินเป่าตะเกียงทีละดวง\nฟู่… ดับ\nฟู่… ดับ",
+      "audio": "17-s18.mp3",
+      "start": 154.34,
+      "end": 160.42
+    },
+    {
+      "id": "s19",
+      "image": "images/06-blow-out-lamps.png",
+      "text": "ลิงน้อยเป่าเทียนเล่มเล็กตาม\nเป่าสามครั้งกว่าจะดับ\nลานวังค่อย ๆ มืดลง… มืดลง",
+      "audio": "18-s19.mp3",
+      "start": 161.42,
+      "end": 170.14
+    },
+    {
+      "id": "s20",
+      "image": "images/06-blow-out-lamps.png",
+      "text": "แล้วสิ่งที่ไม่มีใครสังเกตมาหลายคืน\nก็ค่อย ๆ ชัดขึ้น\nแสงจันทร์… ที่ส่องอยู่ตรงนั้นมาตลอด",
+      "audio": "19-s20.mp3",
+      "start": 171.14,
+      "end": 179.38
+    },
+    {
+      "id": "s21",
+      "chapter": {
+        "th": "พระจันทร์ในขัน"
+      },
+      "image": "images/07-moon-in-bowl.png",
+      "image_prompt": "close-up of a large silver bowl full of still water on a stone floor at night, a perfect bright full moon reflected in the water, Sri Thanonchai's hands just letting go of the rim, Ling Noi's small face peeking over the edge in wonder, moonlight, magical and quiet, close shot",
+      "image_prompt_th": "ภาพใกล้ขันเงินใบใหญ่ใส่น้ำนิ่งวางบนพื้นหินตอนกลางคืน พระจันทร์เต็มดวงสว่างสะท้อนอยู่ในน้ำ มือศรีธนญชัยเพิ่งปล่อยขอบขัน หน้าเล็ก ๆ ของลิงน้อยชะโงกดูขอบขันอย่างทึ่ง แสงจันทร์ มีมนตร์และเงียบ ภาพระยะใกล้",
+      "text": "ศรีธนญชัยตักน้ำใส่ขันจนเต็ม\nวางลงบนพื้นหินกลางลาน\nแล้วก็ปล่อยมือ… ช้า ๆ",
+      "audio": "20-s21.mp3",
+      "start": 180.38,
+      "end": 188.7
+    },
+    {
+      "id": "s22",
+      "image": "images/07-moon-in-bowl.png",
+      "text": "น้ำค่อย ๆ นิ่ง\nนิ่งลง… นิ่งลงอีก\nแล้วพระจันทร์ดวงกลมก็ลงมาอยู่ในขันพอดี",
+      "audio": "21-s22.mp3",
+      "start": 189.7,
+      "end": 197.54
+    },
+    {
+      "id": "s23",
+      "image": "images/07-moon-in-bowl.png",
+      "text": "ลิงน้อยชะโงกดู ตาโต\nเอื้อมมือจะไปจับ\nศรีธนญชัยจับมือมันไว้เบา ๆ \"อย่าเพิ่ง… เดี๋ยวพระจันทร์ตกใจ\"",
+      "audio": "22-s23.mp3",
+      "start": 198.54,
+      "end": 208.46
+    },
+    {
+      "id": "s24",
+      "chapter": {
+        "th": "พระราชากับพระจันทร์"
+      },
+      "image": "images/08-king-and-bowl.png",
+      "image_prompt": "a dark palace terrace lit only by the moon, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) sitting on a cushion beside the silver bowl of water looking down at the reflected moon, Sri Thanonchai sitting a little behind him quietly, Ling Noi and Maa Dum lying on the floor, wide shot, very calm",
+      "image_prompt_th": "ระเบียงวังมืดมีเพียงแสงจันทร์ พระราชาเห็นจากด้านหลังประทับบนเบาะข้างขันเงินใส่น้ำ ทอดพระเนตรพระจันทร์ในน้ำ ศรีธนญชัยนั่งเงียบ ๆ อยู่ด้านหลังเล็กน้อย ลิงน้อยกับหมาดำนอนบนพื้น ภาพมุมกว้าง สงบมาก",
+      "text": "\"ขอเดชะ พระจันทร์ของพระองค์พ่ะย่ะค่ะ\"\nพระราชาเสด็จลงมาประทับข้างขัน\nทอดพระเนตรลงไปในน้ำ",
+      "audio": "23-s24.mp3",
+      "start": 209.46,
+      "end": 217.54
+    },
+    {
+      "id": "s25",
+      "image": "images/08-king-and-bowl.png",
+      "text": "\"นี่มันแค่เงา\"\n\"พ่ะย่ะค่ะ แต่เป็นเงาที่อยู่ใกล้พระองค์ที่สุดในคืนนี้\nทอดพระเนตรไว้เถิด… จนกว่าน้ำจะนิ่งที่สุด\"",
+      "audio": "24-s25.mp3",
+      "start": 218.54,
+      "end": 228.3
+    },
+    {
+      "id": "s26",
+      "image": "images/08-king-and-bowl.png",
+      "text": "พระราชาไม่ได้ตรัสอะไรอีก\nพระองค์มองพระจันทร์ในน้ำ\nหายใจเข้า… หายใจออก",
+      "audio": "25-s26.mp3",
+      "start": 229.3,
+      "end": 237.3
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "ระลอกน้ำ"
+      },
+      "image": "images/09-ripples.png",
+      "image_prompt": "close-up of the silver bowl of water, a single small leaf has fallen onto the surface making gentle circular ripples, the reflected full moon broken into soft wobbling pieces of light, moonlight, dreamy, close shot",
+      "image_prompt_th": "ภาพใกล้ขันเงินใส่น้ำ ใบไม้ใบเล็กใบหนึ่งร่วงลงบนผิวน้ำทำให้เกิดระลอกเป็นวงเบา ๆ พระจันทร์ที่สะท้อนแตกเป็นแสงชิ้นเล็ก ๆ สั่นไหวนุ่มนวล แสงจันทร์ เหมือนฝัน ภาพระยะใกล้",
+      "text": "ใบไม้ใบหนึ่งร่วงลงในขัน\nน้ำกระเพื่อมเป็นวงเล็ก ๆ\nพระจันทร์แตกเป็นแสงชิ้นเล็ก ๆ… สั่นไหว",
+      "audio": "26-s27.mp3",
+      "start": 238.3,
+      "end": 247.02
+    },
+    {
+      "id": "s28",
+      "image": "images/09-ripples.png",
+      "text": "พระราชาขมวดพระขนง\nศรีธนญชัยกระซิบเบา ๆ\n\"ไม่ต้องทำอะไรพ่ะย่ะค่ะ… รอเฉย ๆ เดี๋ยวน้ำก็นิ่งเอง\"",
+      "audio": "27-s28.mp3",
+      "start": 248.02,
+      "end": 257.14
+    },
+    {
+      "id": "s29",
+      "image": "images/09-ripples.png",
+      "text": "แล้วน้ำก็ค่อย ๆ นิ่งจริง ๆ\nแสงชิ้นเล็ก ๆ ค่อย ๆ กลับมาต่อกัน\nจนพระจันทร์กลับมากลมเหมือนเดิม",
+      "audio": "28-s29.mp3",
+      "start": 258.14,
+      "end": 266.14
+    },
+    {
+      "id": "s30",
+      "image": "images/09-ripples.png",
+      "text": "ไม่มีใครต้องเอามือไปจัด\nไม่มีใครต้องเป่า ต้องคน\nแค่รอ… น้ำก็รู้ทางกลับมานิ่งของมันเอง",
+      "audio": "29-s30.mp3",
+      "start": 267.14,
+      "end": 276.18
+    },
+    {
+      "id": "s31",
+      "chapter": {
+        "th": "หลับ"
+      },
+      "image": "images/11-king-sleeps.png",
+      "image_prompt": "the moonlit terrace, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) now lying asleep on cushions beside the silver bowl, a light blanket over him, Sri Thanonchai standing up quietly with a finger to his lips to the courtiers peeking from the doorway, Ling Noi asleep against Maa Dum, the moon still in the bowl, wide shot, tender and peaceful",
+      "image_prompt_th": "ระเบียงใต้แสงจันทร์ พระราชาเห็นจากด้านหลังบรรทมหลับบนเบาะข้างขันเงิน มีผ้าห่มบาง ๆ คลุม ศรีธนญชัยลุกขึ้นยืนเงียบ ๆ เอานิ้วแตะปากบอกขุนนางที่แอบมองจากประตู ลิงน้อยหลับพิงหมาดำ พระจันทร์ยังอยู่ในขัน ภาพมุมกว้าง อ่อนโยนสงบ",
+      "text": "ไม่รู้ตอนไหน\nพระเนตรของพระราชาก็ค่อย ๆ ปิดลง\nพระองค์บรรทมหลับไปข้างขัน ตรงนั้นเลย",
+      "audio": "30-s31.mp3",
+      "start": 277.18,
+      "end": 285.5
+    },
+    {
+      "id": "s32",
+      "image": "images/11-king-sleeps.png",
+      "text": "ศรีธนญชัยหยิบผ้าห่มบาง ๆ คลุมให้\nแล้วหันไปเอานิ้วแตะปาก บอกขุนนางที่แอบดูอยู่หน้าประตู\nชู่ว…",
+      "audio": "31-s32.mp3",
+      "start": 286.5,
+      "end": 295.38
+    },
+    {
+      "id": "s33",
+      "image": "images/11-king-sleeps.png",
+      "text": "ลิงน้อยหลับพิงท้องหมาดำ\nหมาดำหลับพิงเสา\nพระจันทร์ยังอยู่ในขัน… เฝ้าทุกคนไว้เงียบ ๆ",
+      "audio": "32-s33.mp3",
+      "start": 296.38,
+      "end": 304.78
+    },
+    {
+      "id": "s34",
+      "chapter": {
+        "th": "เช้าวันใหม่"
+      },
+      "image": "images/12-morning-gift.png",
+      "image_prompt": "early morning on the palace terrace in soft pink light, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) standing and stretching happily, holding out the empty silver bowl to Sri Thanonchai as a gift, Sri bowing, Ling Noi looking at her reflection in the bowl, Maa Dum yawning, wide shot, warm",
+      "image_prompt_th": "เช้าตรู่บนระเบียงวังแสงชมพูอ่อน พระราชาเห็นจากด้านหลังประทับยืนบิดพระวรกายอย่างสดชื่น ยื่นขันเงินเปล่าพระราชทานให้ศรีธนญชัย ศรีธนญชัยก้มรับ ลิงน้อยส่องเงาตัวเองในขัน หมาดำหาว ภาพมุมกว้าง อบอุ่น",
+      "text": "เช้าวันต่อมา พระราชาตื่นขึ้นมาพร้อมแสงสีชมพู\nบิดพระวรกาย แล้วทรงพระสรวลเบา ๆ\n\"หลับสบายที่สุดในรอบเดือน\"",
+      "audio": "33-s34.mp3",
+      "start": 305.78,
+      "end": 316.5
+    },
+    {
+      "id": "s35",
+      "image": "images/12-morning-gift.png",
+      "text": "พระองค์ยื่นขันเงินใบนั้นพระราชทานให้ศรีธนญชัย\n\"เอาพระจันทร์ของเรากลับไปด้วย\nคืนไหนเรานอนไม่หลับ เจ้าค่อยเอามาคืน\"",
+      "audio": "34-s35.mp3",
+      "start": 317.5,
+      "end": 326.86
+    },
+    {
+      "id": "s36",
+      "chapter": {
+        "th": "พระจันทร์ที่บ้าน"
+      },
+      "image": "images/13-bowl-at-home.png",
+      "image_prompt": "night at Sri Thanonchai's wooden house, the silver bowl of water placed on the porch reflecting the moon, Sri Thanonchai lying beside it on a mat with eyes half closed, Ling Noi asleep in the crook of his arm, Maa Dum asleep at his feet, fireflies, wide shot, very calm",
+      "image_prompt_th": "กลางคืนที่บ้านไม้ของศรีธนญชัย ขันเงินใส่น้ำวางบนชานบ้านสะท้อนพระจันทร์ ศรีธนญชัยนอนข้าง ๆ บนเสื่อตาปรือ ลิงน้อยหลับในอ้อมแขน หมาดำหลับที่ปลายเท้า หิ่งห้อย ภาพมุมกว้าง สงบมาก",
+      "text": "คืนนั้นที่บ้านริมแม่น้ำ\nศรีธนญชัยวางขันเงินใส่น้ำไว้ที่ชานบ้าน\nพระจันทร์ลงมาอยู่ในนั้นเหมือนเดิม",
+      "audio": "35-s36.mp3",
+      "start": 327.86,
+      "end": 336.42
+    },
+    {
+      "id": "s37",
+      "image": "images/13-bowl-at-home.png",
+      "text": "ลิงน้อยหลับในอ้อมแขน\nหมาดำหลับที่ปลายเท้า\nศรีธนญชัยมองพระจันทร์ในน้ำ… จนตาปรือ",
+      "audio": "36-s37.mp3",
+      "start": 337.42,
+      "end": 346.22
+    },
+    {
+      "id": "s38",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "ถ้าคืนนี้ใจเธอยังกระเพื่อมอยู่\nคิดเรื่องนั้นที เรื่องนี้ที\nก็ไม่เป็นไรนะ",
+      "audio": "37-s38.mp3",
+      "start": 347.22,
+      "end": 353.78
+    },
+    {
+      "id": "s39",
+      "image": "images/10-closing-river.png",
+      "text": "ไม่ต้องรีบทำให้มันนิ่ง\nไม่ต้องเอามือไปจัด\nแค่รอเฉย ๆ… เหมือนน้ำในขัน",
+      "audio": "38-s39.mp3",
+      "start": 354.78,
+      "end": 361.98
+    },
+    {
+      "id": "s40",
+      "image": "images/10-closing-river.png",
+      "text": "เดี๋ยวพระจันทร์ก็กลับมากลมเอง\nคืนนี้… หายใจช้า ๆ\nหลับฝันดีนะ",
+      "audio": "39-s40.mp3",
+      "start": 362.98,
+      "end": 369.7
+    }
+  ]
+}

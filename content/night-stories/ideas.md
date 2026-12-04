@@ -15,6 +15,6 @@
 - คืนนี้นอนเร็วแน่นอน (tonkla): light comedy, Tonkla never sleeps early; season plan in tonkla.md (006 = #1 penguins)
 
 ## นิทานพื้นบ้านไทย (main line from 012, user 2026-12-03)
-- ศรีธนญชัย: #1 ลิงอ่านหนังสือ + ทูลเชิญลงจากแท่น (012); #2 ยืนคร่อมธรณี + ดินยืม (013); #3 ห้ามเห็นหน้า + ปราชญ์ใบ้ (014); #4 ขี่หมาแข่งม้า (015); #5 ปั้นวัวปั้นควาย (016, TH only); next: (pick gentle ones, no cruelty). Since 016: Thai only until the user says otherwise.
+- ศรีธนญชัย: #1 ลิงอ่านหนังสือ + ทูลเชิญลงจากแท่น (012); #2 ยืนคร่อมธรณี + ดินยืม (013); #3 ห้ามเห็นหน้า + ปราชญ์ใบ้ (014); #4 ขี่หมาแข่งม้า (015); #5 ปั้นวัวปั้นควาย (016, TH only); #6 ตักพระจันทร์ใส่ขัน (017, TH only); next: (pick gentle ones, no cruelty). Since 016: Thai only until the user says otherwise.
 - ดาวลูกไก่ (soften the sad part) · ปลาบู่ทอง (multi-part) · ตาม่องล่าย · ผาแดงนางไอ่ · พระรถเมรี (เขานางนอน) · ยายกะตาปลูกถั่วปลูกงา
 - No ghost tales (แม่นาค, กระสือ) for bedtime.
