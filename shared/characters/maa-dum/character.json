@@ -1,0 +1,8 @@
+{
+  "name": "Maa Dum",
+  "image_block": "When the dog Maa Dum appears, draw him exactly as in his reference sheet: skinny scruffy dark-brown village dog, one upright ear and one floppy ear, small white star on the chest, white sock on the front left paw, faded red cloth tied around the neck, cheerful tongue out. Do not redesign him.",
+  "refs": [
+    "reference/sheet.png"
+  ],
+  "voice": {}
+}

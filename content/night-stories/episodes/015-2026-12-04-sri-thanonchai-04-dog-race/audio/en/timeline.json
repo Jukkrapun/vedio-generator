@@ -1,0 +1,369 @@
+{
+  "total": 423.64,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "เพื่อนใหม่",
+        "en": "A New Friend"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "Tonight… Sri Thanonchai is back,\nwith Ling Noi… and the laziest new friend in town.",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 9.18
+    },
+    {
+      "id": "s02",
+      "image": "images/02-meet-maa-dum.png",
+      "image_prompt": "morning under Sri Thanonchai's wooden stilt house, the scruffy dog Maa Dum lying flat on the cool ground yawning, Sri Thanonchai squatting beside him offering a sticky rice ball, Ling Noi sitting on the dog's back, chickens nearby, soft early light, medium-wide shot, cozy and funny",
+      "image_prompt_th": "ยามเช้าใต้ถุนบ้านไม้ของศรีธนญชัย หมาดำนอนแผ่บนพื้นเย็น ๆ หาวอยู่ ศรีธนญชัยนั่งยอง ๆ ยื่นข้าวเหนียวปั้นให้ ลิงน้อยนั่งบนหลังหมา มีไก่อยู่ใกล้ ๆ แสงเช้านุ่ม ภาพระยะกลางค่อนกว้าง อบอุ่นและตลก",
+      "text": "Under his house lived a dog named Maa Dum,\none ear up, one ear flopped down,\nan old red cloth tied around his neck.",
+      "audio": "01-s02.mp3",
+      "start": 10.18,
+      "end": 19.22
+    },
+    {
+      "id": "s03",
+      "image": "images/02-meet-maa-dum.png",
+      "text": "Maa Dum wasn't fast.\nHe wasn't much of a barker.\nHe had exactly one special talent… sleeping.",
+      "audio": "02-s03.mp3",
+      "start": 20.22,
+      "end": 28.7
+    },
+    {
+      "id": "s04",
+      "image": "images/02-meet-maa-dum.png",
+      "text": "Oh… and one more thing.\nHe knew a shortcut to every kitchen in town.\nWherever rice was cooking, Maa Dum always got there first.",
+      "audio": "03-s04.mp3",
+      "start": 29.7,
+      "end": 40.26
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "ประกาศแข่งม้า",
+        "en": "The Race"
+      },
+      "image": "images/03-race-announced.png",
+      "image_prompt": "the palace courtyard in afternoon light, a royal herald unrolling a long cloth banner with no readable writing, noblemen proudly standing beside tall shining racehorses with gold saddles, villagers gathering, the palace roofs behind. Sri Thanonchai, the monkey and the dog are NOT in this image. Wide shot, festive",
+      "image_prompt_th": "ลานหน้าวังแสงบ่าย ทหารประกาศคลี่ผ้ายาวที่ไม่มีตัวหนังสืออ่านได้ ขุนนางยืนภูมิใจข้างม้าแข่งตัวสูงเงางามอานทอง ชาวบ้านมามุง หลังคาวังด้านหลัง ไม่มีศรีธนญชัย ลิง และหมาในภาพนี้ ภาพมุมกว้าง บรรยากาศงานรื่นเริง",
+      "text": "One day, the palace made an announcement.\nThe king would hold a horse race, from the city gate to the palace.\nWhoever arrived first would win a great prize.",
+      "audio": "04-s05.mp3",
+      "start": 41.26,
+      "end": 53.5
+    },
+    {
+      "id": "s06",
+      "image": "images/03-race-announced.png",
+      "text": "Every nobleman brought out his finest horse:\ntall horses with slender legs and coats like silk,\ngold saddles gleaming across the courtyard.",
+      "audio": "05-s06.mp3",
+      "start": 54.5,
+      "end": 64.98
+    },
+    {
+      "id": "s07",
+      "image": "images/04-sign-up.png",
+      "image_prompt": "the palace courtyard, Sri Thanonchai stepping forward with one hand raised to enter the race, the scruffy dog Maa Dum beside him wagging his tail with tongue out, Ling Noi on Sri's shoulder, the tall racehorses and noblemen laughing behind, the king seen from behind on a shaded platform, wide shot, comedic",
+      "image_prompt_th": "ลานหน้าวัง ศรีธนญชัยก้าวออกมายกมือสมัครแข่ง หมาดำข้าง ๆ แกว่งหางแลบลิ้น ลิงน้อยบนบ่า ม้าแข่งตัวสูงกับขุนนางหัวเราะอยู่ด้านหลัง พระราชาประทับบนแท่นในร่มเห็นจากด้านหลัง ภาพมุมกว้าง ขำ ๆ",
+      "text": "Then a hand went up at the back.\n\"I'd like to race too.\"\nThe whole courtyard turned to look… Sri Thanonchai.",
+      "audio": "06-s07.mp3",
+      "start": 65.98,
+      "end": 75.98
+    },
+    {
+      "id": "s08",
+      "image": "images/04-sign-up.png",
+      "text": "The noblemen laughed. \"Where's your horse?\"\nSri Thanonchai pointed at the ground.\nMaa Dum wagged his tail… stuck out his tongue… and lay down.",
+      "audio": "07-s08.mp3",
+      "start": 76.98,
+      "end": 87.86
+    },
+    {
+      "id": "s09",
+      "image": "images/04-sign-up.png",
+      "text": "The king raised an eyebrow.\n\"The rule says whoever reaches the palace first wins.\nIt doesn't say you must ride a horse… let him race.\"",
+      "audio": "08-s09.mp3",
+      "start": 88.86,
+      "end": 99.66
+    },
+    {
+      "id": "s10",
+      "chapter": {
+        "th": "ซ้อมวิ่ง",
+        "en": "Training"
+      },
+      "image": "images/05-training.png",
+      "image_prompt": "evening on the riverside path, Sri Thanonchai jogging and waving a sticky rice ball on a stick in front of the dog Maa Dum to make him run, but the dog is sitting down scratching his ear, Ling Noi riding on the dog's back holding the red neck cloth like reins, sunset over the river, wide shot, funny",
+      "image_prompt_th": "ยามเย็นบนทางริมแม่น้ำ ศรีธนญชัยวิ่งเหยาะโบกข้าวเหนียวปั้นเสียบไม้ล่อหน้าหมาดำให้วิ่ง แต่หมานั่งลงเกาหู ลิงน้อยขี่หลังหมาจับผ้าแดงที่คอเหมือนบังเหียน พระอาทิตย์ตกเหนือแม่น้ำ ภาพมุมกว้าง ตลก",
+      "text": "Every evening before the race, Sri Thanonchai trained Maa Dum by the river.\nHe stuck a sticky rice ball on the end of a stick\nand waved it in front of him.",
+      "audio": "09-s10.mp3",
+      "start": 100.66,
+      "end": 110.82
+    },
+    {
+      "id": "s11",
+      "image": "images/05-training.png",
+      "text": "Maa Dum ran three steps,\nthen sat down… and scratched his ear,\nand looked at the rice ball as if to say, \"Could you just bring it here?\"",
+      "audio": "10-s11.mp3",
+      "start": 111.82,
+      "end": 121.26
+    },
+    {
+      "id": "s12",
+      "image": "images/05-training.png",
+      "text": "Ling Noi rode on his back, holding the red cloth like reins,\nwith a very serious face,\nlike a jockey whose horse refuses to start.",
+      "audio": "11-s12.mp3",
+      "start": 122.26,
+      "end": 130.9
+    },
+    {
+      "id": "s13",
+      "image": "images/05-training.png",
+      "text": "The riverside villagers laughed every evening.\nSri Thanonchai didn't mind.\nHe just paid attention… to where Maa Dum liked to turn.",
+      "audio": "12-s13.mp3",
+      "start": 131.9,
+      "end": 141.98
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "วันแข่ง",
+        "en": "Race Day"
+      },
+      "image": "images/06-start-line.png",
+      "image_prompt": "race day morning at the city gate, a line of tall racehorses with noblemen in shining clothes ready at the start, and at the very end of the line Sri Thanonchai sitting on the small scruffy dog Maa Dum with his feet touching the ground, Ling Noi on his head, crowd cheering and laughing, flags, wide shot, comedic",
+      "image_prompt_th": "เช้าวันแข่งที่ประตูเมือง ม้าแข่งตัวสูงเรียงแถวพร้อมขุนนางชุดเงางามที่เส้นเริ่ม ปลายแถวสุดศรีธนญชัยนั่งบนหลังหมาดำตัวเล็กจนเท้าแตะพื้น ลิงน้อยบนหัว ฝูงชนเชียร์และหัวเราะ ธงทิว ภาพมุมกว้าง ขำ ๆ",
+      "text": "On race morning, at the city gate,\nthe horses stood in a row, stamping and snorting,\nthe noblemen sitting tall on golden saddles.",
+      "audio": "13-s14.mp3",
+      "start": 142.98,
+      "end": 152.34
+    },
+    {
+      "id": "s15",
+      "image": "images/06-start-line.png",
+      "text": "At the very end of the line… Sri Thanonchai sat on Maa Dum's back,\nlegs so long both feet touched the ground,\nwith Ling Noi sitting on top of his head.",
+      "audio": "14-s15.mp3",
+      "start": 153.34,
+      "end": 163.98
+    },
+    {
+      "id": "s16",
+      "image": "images/06-start-line.png",
+      "text": "The drum sounded once.\nBoom!\nEvery horse shot forward, and dust filled the whole road.",
+      "audio": "15-s16.mp3",
+      "start": 164.98,
+      "end": 171.54
+    },
+    {
+      "id": "s17",
+      "image": "images/07-horses-gone.png",
+      "image_prompt": "a long dusty road between rice fields, the racehorses tiny in the far distance in a cloud of dust, in the foreground the dog Maa Dum trotting slowly with Sri Thanonchai walking beside him holding the red cloth, Ling Noi on the dog's back looking at the dust cloud, wide shot, gently funny",
+      "image_prompt_th": "ถนนฝุ่นยาวระหว่างทุ่งนา ม้าแข่งตัวจิ๋วอยู่ไกลลิบในกลุ่มฝุ่น ด้านหน้าหมาดำเดินเหยาะช้า ๆ ศรีธนญชัยเดินข้าง ๆ จับผ้าแดง ลิงน้อยบนหลังหมามองกลุ่มฝุ่น ภาพมุมกว้าง ตลกเบา ๆ",
+      "text": "Maa Dum… slowly stood up,\nstretched,\nand set off at the speed of a dog with nowhere special to be.",
+      "audio": "16-s17.mp3",
+      "start": 172.54,
+      "end": 180.7
+    },
+    {
+      "id": "s18",
+      "image": "images/07-horses-gone.png",
+      "text": "Sri Thanonchai got off and walked beside him.\nClip… clop… clip… clop…\nThe sound of the horses faded away, until only the crickets were left.",
+      "audio": "17-s18.mp3",
+      "start": 181.7,
+      "end": 193.14
+    },
+    {
+      "id": "s19",
+      "image": "images/07-horses-gone.png",
+      "text": "The crowd at the gate shook their heads.\n\"He's definitely lost.\"\nLing Noi looked back at the dust… then turned around and yawned.",
+      "audio": "18-s19.mp3",
+      "start": 194.14,
+      "end": 203.5
+    },
+    {
+      "id": "s20",
+      "chapter": {
+        "th": "ทางลัด",
+        "en": "The Shortcut"
+      },
+      "image": "images/08-shortcut.png",
+      "image_prompt": "a narrow shady village alley between wooden houses, the dog Maa Dum trotting confidently through it with nose up sniffing, Sri Thanonchai ducking under hanging laundry behind him, Ling Noi grabbing a banana from a basket as they pass, a cat watching from a fence, dappled light, medium-wide shot, funny and lively",
+      "image_prompt_th": "ซอยแคบร่มรื่นระหว่างบ้านไม้ หมาดำเดินเหยาะอย่างมั่นใจเชิดจมูกดมกลิ่น ศรีธนญชัยก้มหลบผ้าที่ตากอยู่ตามหลัง ลิงน้อยหยิบกล้วยจากตะกร้าตอนเดินผ่าน แมวมองจากรั้ว แสงลอดใบไม้ ภาพระยะกลางค่อนกว้าง ตลกมีชีวิตชีวา",
+      "text": "But at the first bend,\nMaa Dum lifted his nose, sniffed the air…\nand turned off into a narrow little alley.",
+      "audio": "19-s20.mp3",
+      "start": 204.5,
+      "end": 211.78
+    },
+    {
+      "id": "s21",
+      "image": "images/08-shortcut.png",
+      "text": "The alley was too narrow for any horse.\nUnder the laundry lines,\npast grandma's back door, past a fence with a cat sitting on it.",
+      "audio": "20-s21.mp3",
+      "start": 212.78,
+      "end": 221.1
+    },
+    {
+      "id": "s22",
+      "image": "images/08-shortcut.png",
+      "text": "Ling Noi grabbed a banana from a basket on the way.\nSri Thanonchai called to its owner, \"I'll pay you later!\"\nMaa Dum didn't stop… he knew the way better than anyone.",
+      "audio": "21-s22.mp3",
+      "start": 222.1,
+      "end": 235.86
+    },
+    {
+      "id": "s23",
+      "image": "images/08-shortcut.png",
+      "text": "Because every day, at noon,\nMaa Dum walked this alley to the same place.\nTo… the back door of the palace kitchen.",
+      "audio": "22-s23.mp3",
+      "start": 236.86,
+      "end": 246.38
+    },
+    {
+      "id": "s24",
+      "image": "images/09-horses-lost.png",
+      "image_prompt": "a crossroads in open country with three roads, the noblemen on their tall horses stopped and confused, pointing in different directions, one horse eating grass, a scarecrow in the field, afternoon light. Sri Thanonchai, the monkey and the dog are NOT in this image. Wide shot, comedic",
+      "image_prompt_th": "ทางสามแพร่งกลางทุ่ง ขุนนางบนม้าตัวสูงหยุดงง ชี้ไปคนละทาง ม้าตัวหนึ่งก้มกินหญ้า หุ่นไล่กาในทุ่ง แสงบ่าย ไม่มีศรีธนญชัย ลิง และหมาในภาพนี้ ภาพมุมกว้าง ขำ ๆ",
+      "text": "Meanwhile, on the main road,\nthe horses ran very fast… so fast they missed the turn.\nThe noblemen had to stop, look left, look right.",
+      "audio": "23-s24.mp3",
+      "start": 247.38,
+      "end": 258.1
+    },
+    {
+      "id": "s25",
+      "image": "images/09-horses-lost.png",
+      "text": "One pointed left. Another pointed right.\nAnother asked the scarecrow for directions.\nOne horse bent down to eat grass… because horses get tired too.",
+      "audio": "24-s25.mp3",
+      "start": 259.1,
+      "end": 271.42
+    },
+    {
+      "id": "s26",
+      "chapter": {
+        "th": "ถึงก่อน",
+        "en": "First to Arrive"
+      },
+      "image": "images/11-kitchen-door.png",
+      "image_prompt": "the palace back courtyard by the royal kitchen with steaming pots and baskets of food, the dog Maa Dum arriving first and sitting politely at the kitchen door with tongue out, Sri Thanonchai right behind him smiling, Ling Noi waving, surprised palace cooks, the king seen from behind on a balcony above, wide shot, comedic",
+      "image_prompt_th": "ลานหลังวังข้างห้องเครื่องที่มีหม้อควันกรุ่นและตะกร้าอาหาร หมาดำมาถึงก่อนนั่งเรียบร้อยหน้าประตูครัวแลบลิ้น ศรีธนญชัยตามมาติด ๆ ยิ้ม ลิงน้อยโบกมือ พ่อครัวตกใจ พระราชาบนระเบียงด้านบนเห็นจากด้านหลัง ภาพมุมกว้าง ขำ ๆ",
+      "text": "In the palace back courtyard, a cook was lifting a pot of curry\nwhen he saw a dog sitting politely at the kitchen door,\ntongue out… panting… smiling.",
+      "audio": "25-s26.mp3",
+      "start": 272.42,
+      "end": 283.94
+    },
+    {
+      "id": "s27",
+      "image": "images/11-kitchen-door.png",
+      "text": "Right behind him came Sri Thanonchai,\nwith Ling Noi holding a half-eaten banana.\n\"Hello… this is the palace, isn't it?\"",
+      "audio": "26-s27.mp3",
+      "start": 284.94,
+      "end": 294.22
+    },
+    {
+      "id": "s28",
+      "image": "images/11-kitchen-door.png",
+      "text": "The king looked down from his balcony\nand laughed until he had to hold the railing again,\nfor the fourth time in a life with Sri Thanonchai in it.",
+      "audio": "27-s28.mp3",
+      "start": 295.22,
+      "end": 303.86
+    },
+    {
+      "id": "s29",
+      "image": "images/12-king-feast.png",
+      "image_prompt": "evening in the palace courtyard, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) standing on the palace steps laughing with his shoulders shaking, in front of him the dog Maa Dum happily eating from a big bowl of rice, Sri Thanonchai bowing beside the dog, Ling Noi eating a banana, the noblemen arriving late and dusty on tired horses in the background, lanterns being lit, wide shot, warm and funny",
+      "image_prompt_th": "ยามเย็นที่ลานวัง พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ประทับยืนบนบันไดวังทรงพระสรวลจนไหล่สั่น ตรงหน้าหมาดำกินข้าวจากชามใหญ่อย่างมีความสุข ศรีธนญชัยก้มคำนับข้างหมา ลิงน้อยกินกล้วย ขุนนางมาถึงทีหลังตัวมอมฝุ่นบนม้าที่เหนื่อยอยู่ด้านหลัง ตะเกียงเพิ่งจุด ภาพมุมกว้าง อบอุ่นและตลก",
+      "text": "It was a long while before the horses arrived,\nnoblemen covered in dust, horses out of breath.\nBut no one could argue… the rule said whoever reached the palace first.",
+      "audio": "28-s29.mp3",
+      "start": 304.86,
+      "end": 316.54
+    },
+    {
+      "id": "s30",
+      "image": "images/12-king-feast.png",
+      "text": "The great prize was a bag of gold.\nBut Sri Thanonchai asked to change it.\n\"Could it be one big bowl of rice for Maa Dum instead?\nHe did the running, not me.\"",
+      "audio": "29-s30.mp3",
+      "start": 317.54,
+      "end": 329.94
+    },
+    {
+      "id": "s31",
+      "image": "images/12-king-feast.png",
+      "text": "Maa Dum ate every grain in that bowl,\nwagging his tail with every bite.\nAnd the king quietly sent half the gold along anyway… to pay for one banana.",
+      "audio": "30-s31.mp3",
+      "start": 330.94,
+      "end": 343.02
+    },
+    {
+      "id": "s32",
+      "chapter": {
+        "th": "ทางของเรา",
+        "en": "Our Own Way"
+      },
+      "image": "images/13-walk-home.png",
+      "image_prompt": "night on the riverside path, Sri Thanonchai walking slowly home with the dog Maa Dum trotting beside him, Ling Noi asleep on the dog's back, fireflies, the big moon reflected in the river, wooden houses with lamps ahead, wide shot, very peaceful",
+      "image_prompt_th": "กลางคืนบนทางริมแม่น้ำ ศรีธนญชัยเดินกลับบ้านช้า ๆ หมาดำเดินเหยาะข้าง ๆ ลิงน้อยหลับอยู่บนหลังหมา หิ่งห้อย พระจันทร์ดวงโตสะท้อนในแม่น้ำ บ้านไม้จุดตะเกียงอยู่ข้างหน้า ภาพมุมกว้าง สงบมาก",
+      "text": "That night, the three of them walked home along the river.\nNo hurry… no one had to race anyone anymore.\nFireflies drifted ahead, showing the way.",
+      "audio": "31-s32.mp3",
+      "start": 344.02,
+      "end": 355.14
+    },
+    {
+      "id": "s33",
+      "image": "images/13-walk-home.png",
+      "text": "Sri Thanonchai stopped to pay grandma for the banana.\nShe laughed. \"I heard. A dog beat the horses.\"\nMaa Dum wagged his tail, as if he knew they were talking about him.",
+      "audio": "32-s33.mp3",
+      "start": 356.14,
+      "end": 369.02
+    },
+    {
+      "id": "s34",
+      "image": "images/13-walk-home.png",
+      "text": "Maa Dum wasn't the fastest.\nHe just knew his own way,\nthe little path he walked every day, until he knew every step.",
+      "audio": "33-s34.mp3",
+      "start": 370.02,
+      "end": 379.06
+    },
+    {
+      "id": "s35",
+      "image": "images/14-sleep-under-house.png",
+      "image_prompt": "late night under the wooden stilt house, the dog Maa Dum asleep curled on a mat, Ling Noi asleep against his belly, Sri Thanonchai lying beside them with one hand resting on the dog's head, a lamp turned low, crickets, wide shot, very calm",
+      "image_prompt_th": "ดึกมากใต้ถุนบ้านไม้ หมาดำนอนขดบนเสื่อ ลิงน้อยหลับพิงท้องหมา ศรีธนญชัยนอนข้าง ๆ วางมือบนหัวหมา ตะเกียงหรี่ จิ้งหรีด ภาพมุมกว้าง สงบมาก",
+      "text": "Under the house, the lamp burned low.\nMaa Dum curled up on the mat, Ling Noi asleep against his belly.\nSri Thanonchai rested a hand on the dog's head, and fell asleep too.",
+      "audio": "34-s35.mp3",
+      "start": 380.06,
+      "end": 393.82
+    },
+    {
+      "id": "s36",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "If today you felt like everyone else was running faster…\ngoing further, getting there first…\nthat's okay.",
+      "audio": "35-s36.mp3",
+      "start": 394.82,
+      "end": 403.7
+    },
+    {
+      "id": "s37",
+      "image": "images/10-closing-river.png",
+      "text": "Some people have tall horses.\nSome have one lazy dog and a shortcut only they know.\nBoth… can get there.",
+      "audio": "36-s37.mp3",
+      "start": 404.7,
+      "end": 413.82
+    },
+    {
+      "id": "s38",
+      "image": "images/10-closing-river.png",
+      "text": "Tonight, you don't have to race anyone.\nWalk slowly back to bed.\nSleep well.",
+      "audio": "37-s38.mp3",
+      "start": 414.82,
+      "end": 421.14
+    }
+  ]
+}
