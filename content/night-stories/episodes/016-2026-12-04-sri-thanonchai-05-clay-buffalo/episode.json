@@ -1,0 +1,388 @@
+{
+  "mode": "story",
+  "title": "ศรีธนญชัย #5: ปั้นวัวปั้นควาย",
+  "tags": [
+    "sri-thanonchai",
+    "thai-folk-tale",
+    "comedy",
+    "bedtime-story",
+    "trickster",
+    "child",
+    "play",
+    "clay",
+    "th-only"
+  ],
+  "posts": [],
+  "review": {
+    "stage": "done"
+  },
+  "languages": {
+    "th": {
+      "title": "ศรีธนญชัย #5: ปั้นวัวปั้นควาย",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 1,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "soft storybook illustration inspired by old Thai temple mural painting (not a copy of any real mural): flat gentle figures with graceful curved outlines, muted gouache colors on warm aged-paper texture, palette of deep night indigo #2B3A55, faded gold #C9A54C, terracotta red #B5563C, sage green #8A9A6B, cream #EFE6D2, small gold dot patterns in the sky, soft lantern and moonlight as the only light sources, calm humorous cozy mood, wide 16:9 composition, original characters, no readable text, no real temple or real person, no photorealism, keep all characters and key objects well inside the frame with generous empty space around them, nothing touching or cut off by the image edges",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนนี้ฟังนิทาน"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": {
+        "th": "คืนนี้… ศรีธนญชัยกลับมาอีกแล้ว\nคราวนี้ไม่ได้เข้าวัง\nแต่ได้งานใหม่… งานเลี้ยงเด็ก"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": {
+        "th": "ที่เมืองริมแม่น้ำ ตะเกียงยังจุดหลังละดวง\nลิงน้อยยังอ่านหนังสือไม่ออก\nหมาดำยังขี้เกียจเหมือนเดิม"
+      }
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "งานใหม่"
+      },
+      "image": "images/02-khun-house.png",
+      "image_prompt": "a grand teak house of a rich nobleman in the afternoon, a plump nobleman in fine silk standing on the veranda giving orders with a raised finger, Sri Thanonchai standing below the steps listening politely, the boy Nong Pun peeking from behind a pillar with a bored pout, wide shot, gently funny",
+      "image_prompt_th": "บ้านไม้สักหลังใหญ่ของท่านขุนผู้ร่ำรวยยามบ่าย ท่านขุนร่างท้วมในชุดไหมยืนบนระเบียงชี้นิ้วสั่งงาน ศรีธนญชัยยืนฟังอย่างสุภาพที่ตีนบันได น้องปั้นแอบมองจากหลังเสาทำปากยื่นเบื่อ ๆ ภาพมุมกว้าง ขำเบา ๆ",
+      "text": {
+        "th": "ในเมืองมีท่านขุนคนหนึ่ง รวยมาก\nบ้านไม้สักหลังใหญ่ เสาใหญ่จนกอดไม่รอบ\nแต่ท่านขุนมีเรื่องกลุ้มใจอยู่เรื่องเดียว"
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/02-khun-house.png",
+      "text": {
+        "th": "ลูกชายของท่านชื่อ น้องปั้น อายุหกขวบ\nน้องปั้นไม่ยิ้มมาหลายวันแล้ว\nเบื่อ… เบื่อทุกอย่าง"
+      }
+    },
+    {
+      "id": "s05",
+      "image": "images/02-khun-house.png",
+      "text": {
+        "th": "ท่านขุนจึงจ้างศรีธนญชัยมาเลี้ยงลูก\nแล้วสั่งไว้คำเดียว\n\"เลี้ยงให้ดี อย่าให้ลูกข้าร้องไห้ เข้าใจไหม\""
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/02-khun-house.png",
+      "text": {
+        "th": "ศรีธนญชัยก้มรับคำ\n\"อย่าให้ร้องไห้… เข้าใจแล้วครับ\"\nเขาจำคำนั้นไว้ คำต่อคำ เหมือนทุกครั้ง"
+      }
+    },
+    {
+      "id": "s07",
+      "chapter": {
+        "th": "ของเล่นราคาแพง"
+      },
+      "image": "images/03-fancy-toys.png",
+      "image_prompt": "inside a rich child's room full of expensive toys (a gold toy elephant, a carved wooden boat, silk kites, a lacquered drum), the boy Nong Pun sitting in the middle with his chin in his hands looking very bored, Sri Thanonchai sitting cross-legged opposite him thinking, Ling Noi poking the toy drum, medium-wide shot, funny",
+      "image_prompt_th": "ในห้องเด็กบ้านรวยเต็มไปด้วยของเล่นราคาแพง (ช้างทองของเล่น เรือไม้แกะสลัก ว่าวไหม กลองลงรัก) น้องปั้นนั่งกลางห้องเท้าคางเบื่อมาก ศรีธนญชัยนั่งขัดสมาธิตรงข้ามกำลังคิด ลิงน้อยจิ้มกลองของเล่น ภาพระยะกลางค่อนกว้าง ตลก",
+      "text": {
+        "th": "ห้องของน้องปั้นเต็มไปด้วยของเล่นราคาแพง\nช้างทองตัวเล็ก เรือไม้แกะสลัก\nว่าวไหม กลองลงรักสีแดง"
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/03-fancy-toys.png",
+      "text": {
+        "th": "แต่น้องปั้นนั่งเท้าคางอยู่กลางห้อง\nไม่แตะของเล่นสักชิ้น\n\"เล่นหมดแล้ว… เบื่อแล้ว\""
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/03-fancy-toys.png",
+      "text": {
+        "th": "ลิงน้อยลองตีกลองให้ดู ตุ้ม… ตุ้ม…\nน้องปั้นมองแวบหนึ่ง\nแล้วก็ถอนหายใจยาวเหมือนผู้ใหญ่"
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/03-fancy-toys.png",
+      "text": {
+        "th": "ศรีธนญชัยนั่งคิดอยู่นาน\nแล้วก็ลุกขึ้นยืน\n\"ไปริมแม่น้ำกันไหม\""
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "ริมแม่น้ำ"
+      },
+      "image": "images/04-to-the-river.png",
+      "image_prompt": "a sunny riverbank with soft grey-brown mud, Sri Thanonchai rolling up his trousers and kneeling at the water's edge, the boy Nong Pun standing hesitantly with clean clothes, Maa Dum the dog already lying happily in the mud, Ling Noi sitting on a rock, reeds and a wooden boat, wide shot, warm",
+      "image_prompt_th": "ริมแม่น้ำแดดอุ่นมีโคลนนุ่มสีเทาน้ำตาล ศรีธนญชัยพับขากางเกงคุกเข่าริมน้ำ น้องปั้นยืนลังเลในชุดสะอาด หมาดำนอนกลิ้งในโคลนอย่างมีความสุขไปก่อนแล้ว ลิงน้อยนั่งบนก้อนหิน ต้นกกกับเรือไม้ ภาพมุมกว้าง อบอุ่น",
+      "text": {
+        "th": "ริมแม่น้ำบ่ายวันนั้น แดดอุ่น ๆ\nโคลนสีเทานุ่ม ๆ เย็น ๆ\nหมาดำวิ่งลงไปนอนกลิ้งในโคลนเป็นคนแรก"
+      }
+    },
+    {
+      "id": "s12",
+      "image": "images/04-to-the-river.png",
+      "text": {
+        "th": "น้องปั้นยืนนิ่งอยู่บนฝั่ง\nในชุดไหมสะอาดเอี่ยม\n\"พ่อบอกว่าห้ามเลอะ\""
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/04-to-the-river.png",
+      "text": {
+        "th": "ศรีธนญชัยไม่ได้ตอบอะไร\nเขาพับขากางเกง คุกเข่าลงริมน้ำ\nแล้วควักโคลนขึ้นมาหนึ่งกำมือ"
+      }
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "ปั้นวัวปั้นควาย"
+      },
+      "image": "images/05-shaping-buffalo.png",
+      "image_prompt": "close medium shot at the riverbank, Sri Thanonchai's muddy hands shaping a small clay water buffalo with curved horns, the boy Nong Pun leaning in very close with wide amazed eyes, a finished little clay cow beside them drying on a leaf, warm light, funny and tender",
+      "image_prompt_th": "ภาพระยะกลางค่อนใกล้ริมแม่น้ำ มือเปื้อนโคลนของศรีธนญชัยกำลังปั้นควายดินตัวเล็กเขาโค้ง น้องปั้นชะโงกเข้ามาใกล้มากตาโตทึ่ง ข้าง ๆ มีวัวดินตัวเล็กที่ปั้นเสร็จวางตากบนใบตอง แสงอุ่น ตลกและอ่อนโยน",
+      "text": {
+        "th": "เขาค่อย ๆ ปั้น…\nตัวกลม ๆ ขาสั้น ๆ สี่ขา\nแล้วก็เขาโค้ง ๆ สองข้าง"
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/05-shaping-buffalo.png",
+      "text": {
+        "th": "\"นี่ควาย\"\nแล้วเขาก็ปั้นอีกตัว เขาสั้นกว่า หูตั้ง\n\"นี่วัว\""
+      }
+    },
+    {
+      "id": "s16",
+      "image": "images/05-shaping-buffalo.png",
+      "text": {
+        "th": "น้องปั้นค่อย ๆ ขยับเข้ามาทีละก้าว\nจากยืนบนฝั่ง… มานั่งยอง ๆ\nจากนั่งยอง ๆ… มาชะโงกจนจมูกเกือบแตะควายดิน"
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/05-shaping-buffalo.png",
+      "text": {
+        "th": "\"ทำยังไง…\"\nศรีธนญชัยยื่นโคลนให้หนึ่งก้อน\n\"ลองเองสิ\""
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/06-boy-muddy.png",
+      "image_prompt": "the riverbank in late afternoon, the boy Nong Pun sitting in the mud laughing with mud on his cheeks and his silk shirt, proudly holding up a lumpy clay buffalo with one horn longer than the other, Sri Thanonchai laughing beside him, Maa Dum covered in mud wagging, Ling Noi shaping a tiny clay banana, wide shot, joyful",
+      "image_prompt_th": "ริมแม่น้ำยามบ่ายแก่ น้องปั้นนั่งในโคลนหัวเราะ แก้มกับเสื้อไหมเปื้อนโคลน ชูควายดินบูดเบี้ยวเขายาวไม่เท่ากันอย่างภูมิใจ ศรีธนญชัยหัวเราะข้าง ๆ หมาดำเปื้อนโคลนกระดิกหาง ลิงน้อยปั้นกล้วยดินลูกจิ๋ว ภาพมุมกว้าง สนุกสดใส",
+      "text": {
+        "th": "ควายตัวแรกของน้องปั้น เขายาวไม่เท่ากัน\nขาข้างหนึ่งสั้นกว่าอีกสามข้าง\nยืนแล้วก็ล้ม… ยืนแล้วก็ล้ม"
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/06-boy-muddy.png",
+      "text": {
+        "th": "แล้วน้องปั้นก็หัวเราะ\nหัวเราะครั้งแรกในรอบหลายวัน\nหัวเราะจนโคลนติดแก้มทั้งสองข้าง"
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/06-boy-muddy.png",
+      "text": {
+        "th": "ลิงน้อยปั้นกล้วยดินลูกจิ๋ว\nหมาดำกระดิกหางจนโคลนกระเด็น\nศรีธนญชัยหัวเราะตามไปด้วย"
+      }
+    },
+    {
+      "id": "s21",
+      "chapter": {
+        "th": "ฝูงสัตว์ดิน"
+      },
+      "image": "images/07-clay-herd.png",
+      "image_prompt": "a row of many small clay animals drying in the sun on banana leaves along the riverbank: buffaloes, cows, a lopsided elephant, a dog that looks like Maa Dum, a monkey, the real Maa Dum sniffing the clay dog suspiciously, the boy Nong Pun lying on his stomach arranging them, wide shot, sweet and funny",
+      "image_prompt_th": "สัตว์ดินปั้นตัวเล็ก ๆ หลายตัวเรียงตากแดดบนใบตองริมแม่น้ำ มีควาย วัว ช้างเบี้ยว ๆ หมาดินที่หน้าเหมือนหมาดำ ลิง หมาดำตัวจริงดมหมาดินอย่างสงสัย น้องปั้นนอนคว่ำจัดแถวสัตว์ ภาพมุมกว้าง น่ารักและตลก",
+      "text": {
+        "th": "ทั้งบ่าย ริมแม่น้ำกลายเป็นทุ่งเลี้ยงสัตว์\nควายสามตัว วัวสองตัว\nช้างหนึ่งตัว… ที่ดูเหมือนหมูมากกว่าช้าง"
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/07-clay-herd.png",
+      "text": {
+        "th": "น้องปั้นปั้นหมาดินหนึ่งตัว หูตั้งข้างหนึ่ง พับข้างหนึ่ง\nหมาดำตัวจริงเดินมาดม…\nแล้วก็เห่าใส่หนึ่งที เหมือนเจอคู่แข่ง"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/07-clay-herd.png",
+      "text": {
+        "th": "น้องปั้นนอนคว่ำ จัดสัตว์ดินเรียงเป็นแถว\nตากแดดบนใบตอง\nเสียงน้ำไหลเบา ๆ… เสียงหัวเราะเบา ๆ"
+      }
+    },
+    {
+      "id": "s24",
+      "chapter": {
+        "th": "ท่านขุนกลับบ้าน"
+      },
+      "image": "images/08-khun-angry.png",
+      "image_prompt": "evening at the nobleman's house steps, the plump nobleman throwing up his hands in shock at the sight of his mud-covered son, Sri Thanonchai standing beside the boy calmly with muddy hands together in a polite greeting, the boy hugging his clay buffalo, Maa Dum leaving muddy paw prints on the clean steps, lanterns, wide shot, comedic",
+      "image_prompt_th": "ยามเย็นที่บันไดบ้านท่านขุน ท่านขุนร่างท้วมยกมือตกใจเมื่อเห็นลูกชายเปื้อนโคลนทั้งตัว ศรีธนญชัยยืนข้างเด็กอย่างใจเย็นมือเปื้อนโคลนพนมไหว้ เด็กกอดควายดินไว้แน่น หมาดำทิ้งรอยเท้าโคลนบนบันไดสะอาด ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "ตกเย็น ศรีธนญชัยพาน้องปั้นกลับบ้าน\nน้องปั้นเปื้อนโคลนตั้งแต่หัวจรดเท้า\nกอดควายดินตัวเบี้ยวไว้แน่น"
+      }
+    },
+    {
+      "id": "s25",
+      "image": "images/08-khun-angry.png",
+      "text": {
+        "th": "ท่านขุนยืนอยู่หน้าบันได\nเห็นลูกแล้วยกมือขึ้นทั้งสองข้าง\n\"ศรีธนญชัย! ลูกข้าเลอะไปหมดแล้ว!\""
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/08-khun-angry.png",
+      "text": {
+        "th": "ศรีธนญชัยพนมมือที่เปื้อนโคลน\n\"ท่านสั่งว่าอย่าให้ร้องไห้ครับ\nไม่ได้สั่งว่าอย่าให้เลอะ\""
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/08-khun-angry.png",
+      "text": {
+        "th": "\"แล้ววันนี้… น้องปั้นไม่ได้ร้องไห้เลยสักครั้ง\nหัวเราะทั้งบ่ายเลยครับ\"\nหมาดำเดินขึ้นบันได ทิ้งรอยเท้าโคลนไว้สี่รอย"
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/08-khun-angry.png",
+      "text": {
+        "th": "ท่านขุนอ้าปากจะว่า…\nแล้วก็มองหน้าลูก\nที่ยิ้มกว้างที่สุด เท่าที่ท่านเคยเห็นมาในรอบปี"
+      }
+    },
+    {
+      "id": "s29",
+      "chapter": {
+        "th": "คืนนั้น"
+      },
+      "image": "images/09-boy-asleep.png",
+      "image_prompt": "night in the rich child's room, the boy Nong Pun fast asleep with a smile on a big silk mattress, freshly washed, hugging the lumpy clay buffalo, the expensive toys pushed aside in the corner, the plump nobleman seen from behind standing in the doorway quietly watching, a lamp turned low, wide shot, tender",
+      "image_prompt_th": "กลางคืนในห้องเด็กบ้านรวย น้องปั้นหลับยิ้มบนที่นอนไหมผืนใหญ่ อาบน้ำสะอาดแล้ว กอดควายดินบูดเบี้ยวไว้ ของเล่นราคาแพงถูกดันไปกองที่มุมห้อง ท่านขุนร่างท้วมยืนเงียบ ๆ ที่ประตูเห็นจากด้านหลัง ตะเกียงหรี่ ภาพมุมกว้าง อ่อนโยน",
+      "text": {
+        "th": "คืนนั้น น้องปั้นอาบน้ำจนสะอาด\nแล้วหลับไปบนที่นอนไหมผืนใหญ่\nกอดควายดินตัวเบี้ยวไว้ในอ้อมแขน"
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/09-boy-asleep.png",
+      "text": {
+        "th": "ช้างทอง เรือแกะสลัก ว่าวไหม\nถูกดันไปกองอยู่มุมห้อง\nไม่มีใครน้อยใจ… ของเล่นก็คงอยากพักบ้าง"
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/09-boy-asleep.png",
+      "text": {
+        "th": "ท่านขุนยืนดูลูกอยู่ที่ประตูนานมาก\nแล้วก็นึกขึ้นได้ว่า…\nตอนเด็ก ๆ ท่านก็เคยปั้นควายดินริมแม่น้ำเหมือนกัน"
+      }
+    },
+    {
+      "id": "s32",
+      "chapter": {
+        "th": "เช้าวันต่อมา"
+      },
+      "image": "images/11-khun-in-mud.png",
+      "image_prompt": "the next morning at the riverbank, the plump nobleman sitting awkwardly in the mud with his silk trousers rolled up, trying to shape a clay cow with a serious frown, the boy Nong Pun laughing and helping him, Sri Thanonchai watching from a little distance with a sly smile, Ling Noi and Maa Dum beside him, soft morning mist, wide shot, warm and funny",
+      "image_prompt_th": "เช้าวันต่อมาที่ริมแม่น้ำ ท่านขุนร่างท้วมนั่งในโคลนอย่างเก้ ๆ กัง ๆ พับขากางเกงไหม ขมวดคิ้วตั้งใจปั้นวัวดิน น้องปั้นหัวเราะช่วยพ่อปั้น ศรีธนญชัยยืนดูอยู่ห่าง ๆ ยิ้มเจ้าเล่ห์ ลิงน้อยกับหมาดำอยู่ข้าง ๆ หมอกเช้าบาง ๆ ภาพมุมกว้าง อบอุ่นและตลก",
+      "text": {
+        "th": "เช้าวันต่อมา มีคนเห็นภาพแปลก ๆ ที่ริมแม่น้ำ\nท่านขุนผู้ร่ำรวย พับขากางเกงไหม\nนั่งอยู่ในโคลน"
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/11-khun-in-mud.png",
+      "text": {
+        "th": "ท่านขมวดคิ้ว ตั้งใจปั้นวัวหนึ่งตัว\nออกมาหน้าตาเหมือนหมอนข้าง\nน้องปั้นหัวเราะจนตัวงอ แล้วช่วยต่อเขาให้"
+      }
+    },
+    {
+      "id": "s34",
+      "image": "images/11-khun-in-mud.png",
+      "text": {
+        "th": "ศรีธนญชัยยืนดูอยู่ห่าง ๆ\nยิ้มมุมปาก แบบคนที่รู้ว่าวันนี้ตัวเองไม่ต้องทำงาน\nแล้วก็เดินกลับบ้าน"
+      }
+    },
+    {
+      "id": "s35",
+      "chapter": {
+        "th": "ล้างเท้า"
+      },
+      "image": "images/12-sri-home-washing.png",
+      "image_prompt": "night at Sri Thanonchai's wooden house, Sri Thanonchai sitting on the steps washing mud off his feet from a clay water jar, Maa Dum shaking water off, Ling Noi asleep in a basket holding her tiny clay banana, a small clay buffalo standing on the step beside him, crescent moon, fireflies, wide shot, very calm",
+      "image_prompt_th": "กลางคืนที่บ้านไม้ของศรีธนญชัย ศรีธนญชัยนั่งบนบันไดล้างโคลนที่เท้าจากโอ่งดิน หมาดำสะบัดน้ำ ลิงน้อยหลับในตะกร้ากอดกล้วยดินลูกจิ๋ว ควายดินตัวเล็กยืนบนขั้นบันไดข้าง ๆ พระจันทร์เสี้ยว หิ่งห้อย ภาพมุมกว้าง สงบมาก",
+      "text": {
+        "th": "คืนนั้น ศรีธนญชัยนั่งล้างเท้าที่บันไดบ้าน\nน้ำเย็น ๆ จากโอ่งดิน\nโคลนค่อย ๆ หลุดออก… ทีละนิด"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/12-sri-home-washing.png",
+      "text": {
+        "th": "บนขั้นบันไดข้าง ๆ มีควายดินตัวเล็กหนึ่งตัว\nน้องปั้นปั้นให้เป็นของขวัญ\nเขาสั้นข้าง ยาวข้าง… สวยที่สุดในเมือง"
+      }
+    },
+    {
+      "id": "s37",
+      "image": "images/12-sri-home-washing.png",
+      "text": {
+        "th": "ลิงน้อยหลับอยู่ในตะกร้า กอดกล้วยดินลูกจิ๋ว\nหมาดำสะบัดน้ำใส่ทุกคน แล้วก็นอนลง\nจิ้งหรีดร้องเบา ๆ… ช้า ๆ"
+      }
+    },
+    {
+      "id": "s38",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": {
+        "th": "ผู้ใหญ่อย่างเรา บางทีก็ลืมไปว่า\nความสุขบางอย่าง… เลอะนิดหน่อย\nบูดเบี้ยวนิดหน่อย"
+      }
+    },
+    {
+      "id": "s39",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "ถ้าวันนี้ทุกอย่างไม่เรียบร้อยอย่างที่ตั้งใจ\nห้องรก งานยังไม่เสร็จ\nก็ไม่เป็นไรนะ"
+      }
+    },
+    {
+      "id": "s40",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "พรุ่งนี้ค่อยล้างโคลน\nคืนนี้… วางมือลง ให้ใจได้พัก\nหลับฝันดีนะ"
+      }
+    }
+  ],
+  "characters": [
+    "srithanonchai",
+    "ling-noi",
+    "maa-dum",
+    "nong-pun"
+  ],
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  }
+}

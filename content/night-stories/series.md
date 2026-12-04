@@ -42,6 +42,7 @@ made from the same images. Plan: `docs/long-form/PLAN.md`.
     (`style_anchor: false` until `style-anchor-folk.png` exists). Backlog in `ideas.md`.
     Framing (user, 2026-12-04: "ภาพติดขอบเกินไป"): `"parallax": {"margin": 0.04, "zoom": 0.05, "pan": 0.015}`
     (default margin 0.18 cropped too much) + image_style asks for empty space around characters.
+    **Thai only from 016 (user, 2026-12-04):** `languages` has only `th`, segments `text: {"th"}`; English later.
   - Lots of sense detail: sounds, smells, warm light, blankets. A repeated sound motif works well (e.g. "กึก… กัก…").
   - No shocks, no strong twist. The turn is a gentle reframe at about 70% of the story.
   - Pace slows in the second half: shorter lines, `pause_sec` about 1.0.
