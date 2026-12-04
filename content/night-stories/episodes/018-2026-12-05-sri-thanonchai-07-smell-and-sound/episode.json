@@ -1,0 +1,360 @@
+{
+  "mode": "story",
+  "title": "ศรีธนญชัย #7: ค่ากลิ่นปลาย่าง",
+  "tags": [
+    "sri-thanonchai",
+    "thai-folk-tale",
+    "comedy",
+    "bedtime-story",
+    "trickster",
+    "market",
+    "free-things",
+    "th-only"
+  ],
+  "posts": [],
+  "review": {
+    "stage": "done"
+  },
+  "languages": {
+    "th": {
+      "title": "ศรีธนญชัย #7: ค่ากลิ่นปลาย่าง",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 1,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "soft storybook illustration inspired by old Thai temple mural painting (not a copy of any real mural): flat gentle figures with graceful curved outlines, muted gouache colors on warm aged-paper texture, palette of deep night indigo #2B3A55, faded gold #C9A54C, terracotta red #B5563C, sage green #8A9A6B, cream #EFE6D2, small gold dot patterns in the sky, soft lantern and moonlight as the only light sources, calm humorous cozy mood, wide 16:9 composition, original characters, no readable text, no real temple or real person, no photorealism, keep all characters and key objects well inside the frame with generous empty space around them, nothing touching or cut off by the image edges",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนนี้ฟังนิทาน"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": {
+        "th": "คืนนี้… ศรีธนญชัยไม่ได้เข้าวัง\nไม่ได้เลี้ยงเด็ก\nแค่อยากไปเดินตลาดนัดตอนกลางคืน"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": {
+        "th": "ในกระเป๋าเขามีข้าวเหนียวหนึ่งปั้น\nกับเหรียญไม่กี่เหรียญ\nพอซื้อปลาได้หนึ่งตัว… ถ้าไม่ซื้ออย่างอื่นเลย"
+      }
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "ตลาดนัดกลางคืน"
+      },
+      "image": "images/02-night-market.png",
+      "image_prompt": "a lively riverside night market, rows of stalls with lanterns, smoke rising from grills, baskets of fruit, boats tied at the pier selling noodles, villagers strolling, warm lantern glow against the dark blue sky, wide shot, cozy and busy. Sri Thanonchai, the monkey and the dog are NOT in this image",
+      "image_prompt_th": "ตลาดนัดกลางคืนริมแม่น้ำคึกคัก แผงร้านเรียงแถวจุดตะเกียง ควันลอยจากเตาย่าง ตะกร้าผลไม้ เรือขายก๋วยเตี๋ยวจอดที่ท่า ชาวบ้านเดินเล่น แสงตะเกียงอุ่นตัดกับฟ้าน้ำเงินเข้ม ภาพมุมกว้าง อบอุ่นคึกคัก ไม่มีศรีธนญชัย ลิง และหมาในภาพนี้",
+      "text": {
+        "th": "ตลาดนัดริมแม่น้ำคืนนั้นคึกคัก\nตะเกียงจุดเรียงยาวไปตามแผง\nเรือขายก๋วยเตี๋ยวจอดเรียงที่ท่า"
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/02-night-market.png",
+      "text": {
+        "th": "มีกลิ่นหลายอย่างลอยมาพร้อมกัน\nกลิ่นข้าวหลาม กลิ่นมะม่วงสุก\nกลิ่นกาแฟโบราณ… กลิ่นดอกมะลิจากแผงพวงมาลัย"
+      }
+    },
+    {
+      "id": "s05",
+      "image": "images/03-fish-stall.png",
+      "image_prompt": "a grilled-fish stall at the night market, the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) fanning a charcoal grill full of salt-crusted fish on sticks, smoke curling up, a sign board with no readable text, a coin box beside him, lanterns, medium shot, gently funny. Sri Thanonchai, the monkey and the dog are NOT in this image",
+      "image_prompt_th": "แผงปลาย่างในตลาดนัดกลางคืน ลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่) กำลังพัดเตาถ่านที่มีปลาเผาเกลือเสียบไม้เต็มเตา ควันลอยเป็นเกลียว ป้ายไม่มีตัวหนังสืออ่านได้ กล่องใส่เงินข้าง ๆ ตะเกียง ภาพระยะกลาง ขำเบา ๆ ไม่มีศรีธนญชัย ลิง และหมาในภาพนี้",
+      "text": {
+        "th": "แต่มีกลิ่นหนึ่งที่ชนะทุกกลิ่น\nกลิ่นปลาเผาเกลือ จากแผงของลุงปล้อง\nควันลอยไปไกล… ไกลถึงอีกฝั่งแม่น้ำ"
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/03-fish-stall.png",
+      "text": {
+        "th": "ลุงปล้องตัวใหญ่ หัวล้าน หนวดดำหนา\nขายปลาอร่อยที่สุดในตลาด\nและงก… ที่สุดในตลาดด้วย"
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/03-fish-stall.png",
+      "text": {
+        "th": "ใครซื้อปลาลุงปล้อง ต้องจ่ายครบทุกเหรียญ\nไม่มีลด ไม่มีแถม\nขอน้ำจิ้มเพิ่มหนึ่งถ้วย ก็คิดเงินเพิ่ม"
+      }
+    },
+    {
+      "id": "s08",
+      "chapter": {
+        "th": "กลิ่นปลา"
+      },
+      "image": "images/04-sniffing.png",
+      "image_prompt": "at the fish stall, Sri Thanonchai sitting on a low stool next to the grill eating a plain sticky rice ball with his eyes closed, breathing in the smoke happily, Ling Noi and Maa Dum beside him with noses up sniffing too, the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) glaring at them with arms crossed, lanterns, medium-wide shot, comedic",
+      "image_prompt_th": "ที่แผงปลาย่าง ศรีธนญชัยนั่งเก้าอี้เตี้ยข้างเตา กินข้าวเหนียวเปล่า ๆ หลับตาสูดควันอย่างมีความสุข ลิงน้อยกับหมาดำข้าง ๆ เชิดจมูกดมตาม ลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่) กอดอกจ้องเขม็ง ตะเกียง ภาพระยะกลางค่อนกว้าง ขำ ๆ",
+      "text": {
+        "th": "ศรีธนญชัยเดินผ่านแผงนั้น\nแล้วก็หยุด… สูดหายใจลึก ๆ\nหอม… หอมจนต้องหลับตา"
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/04-sniffing.png",
+      "text": {
+        "th": "เขานั่งลงบนเก้าอี้เตี้ยข้างเตา\nหยิบข้าวเหนียวเปล่า ๆ ออกมาปั้นกิน\nกินข้าวหนึ่งคำ… สูดกลิ่นปลาหนึ่งที"
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/04-sniffing.png",
+      "text": {
+        "th": "ลิงน้อยเชิดจมูกดมตาม\nหมาดำดมจนน้ำลายหยด\nทั้งสามนั่งกินข้าวเหนียวกับกลิ่นปลา อย่างมีความสุขที่สุด"
+      }
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "ค่ากลิ่น"
+      },
+      "image": "images/05-pay-up.png",
+      "image_prompt": "at the fish stall, the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) pointing angrily at Sri Thanonchai and holding out his open palm demanding money, Sri Thanonchai looking up innocently still holding his rice ball, Ling Noi hiding behind Maa Dum, curious villagers gathering, lanterns, medium-wide shot, comedic",
+      "image_prompt_th": "ที่แผงปลาย่าง ลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่) ชี้หน้าศรีธนญชัยอย่างโมโห แบมือทวงเงิน ศรีธนญชัยเงยหน้าทำหน้าซื่อยังถือข้าวเหนียวอยู่ ลิงน้อยหลบหลังหมาดำ ชาวบ้านมามุง ตะเกียง ภาพระยะกลางค่อนกว้าง ขำ ๆ",
+      "text": {
+        "th": "ลุงปล้องเห็นเข้า หน้าแดงขึ้นทันที\n\"เฮ้ย! ศรีธนญชัย!\nเจ้ากินข้าวกับกลิ่นปลาข้า ต้องจ่ายเงินค่ากลิ่นมา!\""
+      }
+    },
+    {
+      "id": "s12",
+      "image": "images/05-pay-up.png",
+      "text": {
+        "th": "ศรีธนญชัยลืมตา\n\"ค่ากลิ่นเหรอครับลุง\"\n\"ใช่! กลิ่นนี้ข้าย่างมาตั้งแต่บ่าย ไม่ใช่ของฟรี!\""
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/05-pay-up.png",
+      "text": {
+        "th": "ชาวบ้านเริ่มมามุงดู\nบางคนสงสารศรีธนญชัย\nบางคนแอบดมกลิ่นปลาไปด้วย แล้วรีบปิดจมูก กลัวโดนเก็บเงิน"
+      }
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "ผู้ใหญ่บ้าน"
+      },
+      "image": "images/06-headman.png",
+      "image_prompt": "in the middle of the night market, the village headman (a thin old man with a white goatee, cream shirt, holding a carved walking stick) standing between the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) and Sri Thanonchai, raising his walking stick to calm them, a ring of villagers watching with lanterns, Ling Noi and Maa Dum sitting at Sri's feet, wide shot, comedic",
+      "image_prompt_th": "กลางตลาดนัดกลางคืน ผู้ใหญ่บ้าน (ชายแก่ผอม เคราแพะสีขาว เสื้อสีครีม ถือไม้เท้าแกะสลัก) ยืนอยู่ระหว่างลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่)กับศรีธนญชัย ยกไม้เท้าห้ามทั้งสองคน ชาวบ้านถือตะเกียงยืนล้อมดู ลิงน้อยกับหมาดำนั่งที่เท้าศรีธนญชัย ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "เสียงดังไปถึงผู้ใหญ่บ้าน\nชายแก่ผอม ๆ เคราขาว ถือไม้เท้า\nเดินมายืนตรงกลาง \"เกิดอะไรขึ้น\""
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/06-headman.png",
+      "text": {
+        "th": "ลุงปล้องเล่าเสียงดัง\nศรีธนญชัยฟังเงียบ ๆ\nพอเล่าจบ เขาก็ตอบสั้น ๆ \"ได้ครับ ข้าจะจ่าย\""
+      }
+    },
+    {
+      "id": "s16",
+      "image": "images/06-headman.png",
+      "text": {
+        "th": "ทั้งตลาดเงียบ\nลุงปล้องยิ้มกว้าง แบมือรอ\nลิงน้อยมองหน้าเจ้านาย… อย่างไม่เชื่อ"
+      }
+    },
+    {
+      "id": "s17",
+      "chapter": {
+        "th": "เสียงเหรียญ"
+      },
+      "image": "images/07-coin-pouch.png",
+      "image_prompt": "close medium shot, Sri Thanonchai holding a small cloth pouch of coins up next to his ear and shaking it gently, a soft jingle shown by tiny motion lines, his eyes closed with a calm smile, Ling Noi beside him also holding a single coin up to her ear, lantern light, funny",
+      "image_prompt_th": "ภาพระยะกลางค่อนใกล้ ศรีธนญชัยยกถุงผ้าใส่เหรียญขึ้นมาข้างหูแล้วเขย่าเบา ๆ มีเส้นเล็ก ๆ แสดงเสียงกรุ๊งกริ๊ง หลับตายิ้มสงบ ลิงน้อยข้าง ๆ ก็ยกเหรียญเดียวขึ้นมาข้างหูตาม แสงตะเกียง ตลก",
+      "text": {
+        "th": "ศรีธนญชัยล้วงถุงผ้าใส่เหรียญออกมา\nแต่ไม่ได้เปิดถุง\nเขายกมันขึ้นมาข้างหู… แล้วเขย่าเบา ๆ"
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/07-coin-pouch.png",
+      "text": {
+        "th": "กรุ๊ง… กริ๊ง…\nกรุ๊ง… กริ๊ง…\nลิงน้อยยกเหรียญเดียวของมันขึ้นมาเขย่าตาม กริ๊ง"
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/08-shaking-coins.png",
+      "image_prompt": "at the fish stall, Sri Thanonchai shaking the coin pouch right next to the ear of the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) who looks stunned with his mouth open, the village headman (a thin old man with a white goatee, cream shirt, holding a carved walking stick) trying hard not to laugh, villagers laughing behind their hands, Maa Dum wagging his tail, lanterns, wide shot, comedic",
+      "image_prompt_th": "ที่แผงปลาย่าง ศรีธนญชัยเขย่าถุงเหรียญข้างหูลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่)ที่อ้าปากค้าง ผู้ใหญ่บ้าน (ชายแก่ผอม เคราแพะสีขาว เสื้อสีครีม ถือไม้เท้าแกะสลัก) พยายามกลั้นหัวเราะ ชาวบ้านเอามือปิดปากหัวเราะ หมาดำกระดิกหาง ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "แล้วเขาก็ยื่นถุงไปเขย่าข้างหูลุงปล้อง\nกรุ๊ง… กริ๊ง…\n\"ได้ยินไหมครับลุง\""
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/08-shaking-coins.png",
+      "text": {
+        "th": "\"ข้ากินกลิ่นปลาของลุง\nข้าก็จ่ายด้วยเสียงเงินของข้า\nกลิ่นแลกเสียง… ยุติธรรมดีครับ\""
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/08-shaking-coins.png",
+      "text": {
+        "th": "ลุงปล้องอ้าปากค้าง\nผู้ใหญ่บ้านกัดริมฝีปากจนหนวดสั่น\nหมาดำกระดิกหาง เหมือนรู้ว่าเจ้านายชนะอีกแล้ว"
+      }
+    },
+    {
+      "id": "s22",
+      "chapter": {
+        "th": "หัวเราะทั้งตลาด"
+      },
+      "image": "images/09-market-laughs.png",
+      "image_prompt": "the whole night market laughing together, villagers holding their stomachs, children jumping, the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) in the middle finally laughing too with his hands on his big belly, Sri Thanonchai bowing to him, lanterns swaying, wide shot, joyful",
+      "image_prompt_th": "ทั้งตลาดนัดหัวเราะพร้อมกัน ชาวบ้านกุมท้อง เด็ก ๆ กระโดด ลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่) อยู่ตรงกลางในที่สุดก็หัวเราะด้วย มือกุมพุงใหญ่ ศรีธนญชัยก้มคำนับให้ ตะเกียงแกว่งไหว ภาพมุมกว้าง สนุกสนาน",
+      "text": {
+        "th": "ผู้ใหญ่บ้านพยักหน้าช้า ๆ\n\"กลิ่นแลกเสียง… หายกันแล้ว\"\nแล้วทั้งตลาดก็หัวเราะลั่น"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/09-market-laughs.png",
+      "text": {
+        "th": "เด็ก ๆ วิ่งไปเขย่าเหรียญข้างหูกัน\nแม่ค้าข้าวหลามเขย่ากระบอกไม้ไผ่\nตะเกียงทั้งตลาดแกว่งไหวไปกับเสียงหัวเราะ"
+      }
+    },
+    {
+      "id": "s24",
+      "image": "images/09-market-laughs.png",
+      "text": {
+        "th": "แล้วคนที่หัวเราะดังที่สุดตอนท้าย…\nก็คือลุงปล้องเอง\nหัวเราะจนต้องกุมพุงใหญ่ไว้สองมือ"
+      }
+    },
+    {
+      "id": "s25",
+      "chapter": {
+        "th": "หลังตลาดวาย"
+      },
+      "image": "images/11-share-fish.png",
+      "image_prompt": "late at night after the market closed, the fish seller Uncle Plong (a stout bald middle-aged man with a thick black moustache, a striped indigo-and-white loincloth, a red cloth tied around his head, a big belly) sitting on an upturned basket by his cooling grill sharing one grilled fish with Sri Thanonchai, both eating with their fingers on a banana leaf, Ling Noi nibbling rice, Maa Dum getting the fish head, one lantern left, wide shot, warm and quiet",
+      "image_prompt_th": "ดึกหลังตลาดวาย ลุงปล้อง คนขายปลาย่าง (ชายวัยกลางคนร่างท้วมหัวล้าน หนวดดำหนา นุ่งผ้าขาวม้าลายครามขาว ผ้าแดงโพกหัว พุงใหญ่) นั่งบนตะกร้าคว่ำข้างเตาที่เริ่มเย็น แบ่งปลาย่างหนึ่งตัวกับศรีธนญชัย ทั้งสองกินด้วยมือบนใบตอง ลิงน้อยแทะข้าว หมาดำได้หัวปลา เหลือตะเกียงดวงเดียว ภาพมุมกว้าง อบอุ่นเงียบ",
+      "text": {
+        "th": "ดึกแล้ว ตลาดวาย\nแผงอื่นเก็บกันหมด\nเหลือแต่เตาของลุงปล้อง ที่ถ่านยังแดงอยู่นิด ๆ"
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/11-share-fish.png",
+      "text": {
+        "th": "ลุงปล้องหยิบปลาที่เหลือตัวสุดท้าย\nวางบนใบตอง แล้วยื่นให้ศรีธนญชัย\n\"มา… นั่งกินด้วยกัน คราวนี้ไม่คิดเงิน\""
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/11-share-fish.png",
+      "text": {
+        "th": "สองคนนั่งกินปลาด้วยมือ\nลิงน้อยแทะข้าวเหนียว หมาดำได้หัวปลาไปทั้งหัว\nลุงปล้องบอกว่า… ไม่เคยกินปลาตัวเองอร่อยขนาดนี้มาก่อน"
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/11-share-fish.png",
+      "text": {
+        "th": "\"ทุกวันข้าแต่นับเงิน\nไม่เคยนั่งดมกลิ่นปลาตัวเองเลยสักครั้ง\nหอมขนาดนี้เชียวเหรอ\""
+      }
+    },
+    {
+      "id": "s29",
+      "chapter": {
+        "th": "ของฟรี"
+      },
+      "image": "images/12-free-things.png",
+      "image_prompt": "night on the riverside path, Sri Thanonchai walking home slowly with his eyes half closed and his face turned up to the breeze, Ling Noi on his shoulder listening with one hand behind her ear, Maa Dum sniffing a night-blooming jasmine bush, fireflies, frogs on lily pads, the big moon, wide shot, peaceful",
+      "image_prompt_th": "กลางคืนบนทางริมแม่น้ำ ศรีธนญชัยเดินกลับบ้านช้า ๆ ตาปรือ เงยหน้ารับลม ลิงน้อยบนบ่าเอามือป้องหูฟัง หมาดำดมพุ่มมะลิที่บานกลางคืน หิ่งห้อย กบบนใบบัว พระจันทร์ดวงโต ภาพมุมกว้าง สงบ",
+      "text": {
+        "th": "ศรีธนญชัยเดินกลับบ้านทางริมแม่น้ำ\nช้า ๆ ตาปรือ\nเงยหน้ารับลมเย็น ๆ"
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/12-free-things.png",
+      "text": {
+        "th": "กลิ่นดอกมะลิจากพุ่มข้างทาง\nเสียงกบร้องบนใบบัว\nแสงหิ่งห้อย… ไม่มีใครเก็บเงินสักบาท"
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/12-free-things.png",
+      "text": {
+        "th": "ลิงน้อยเอามือป้องหูฟังเสียงกบ\nหมาดำแวะดมมะลิทุกพุ่ม\nไม่มีใครรีบ… ทุกอย่างฟรีหมดเลยคืนนี้"
+      }
+    },
+    {
+      "id": "s32",
+      "chapter": {
+        "th": "ฝนปรอย"
+      },
+      "image": "images/13-sleep-porch.png",
+      "image_prompt": "late night on the porch of Sri Thanonchai's wooden house, Sri Thanonchai asleep on a mat with a small smile, Ling Noi asleep on his chest, Maa Dum asleep by the steps, a jar of jasmine flowers beside them, rain beginning to fall softly beyond the eaves, a lamp turned low, wide shot, very calm",
+      "image_prompt_th": "ดึกมากที่ชานบ้านไม้ของศรีธนญชัย ศรีธนญชัยหลับยิ้มบนเสื่อ ลิงน้อยหลับบนอก หมาดำหลับข้างบันได โถดอกมะลิวางข้าง ๆ ฝนเริ่มตกปรอย ๆ นอกชายคา ตะเกียงหรี่ ภาพมุมกว้าง สงบมาก",
+      "text": {
+        "th": "ถึงบ้าน ฝนเริ่มตกปรอย ๆ\nเสียงฝนบนหลังคา… แปะ… แปะ…\nกลิ่นดินหลังฝนลอยขึ้นมาจาง ๆ"
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/13-sleep-porch.png",
+      "text": {
+        "th": "ศรีธนญชัยนอนลงบนเสื่อ\nลิงน้อยหลับบนอก หมาดำหลับข้างบันได\nเขายิ้ม… แล้วก็หลับตามเสียงฝน"
+      }
+    },
+    {
+      "id": "s34",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": {
+        "th": "บางคืน เราอาจรู้สึกว่าไม่มีอะไรเลย\nเงินก็น้อย เวลาก็น้อย\nก็ไม่เป็นไรนะ"
+      }
+    },
+    {
+      "id": "s35",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "ยังมีของบางอย่างที่ไม่มีใครเก็บเงินได้\nเสียงฝน เสียงจิ้งหรีด\nกลิ่นผ้าห่มที่เพิ่งตากแดด"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "คืนนี้ลองฟังเสียงรอบตัวเงียบ ๆ\nฟังจนเสียงค่อย ๆ ไกลออกไป\nหลับฝันดีนะ"
+      }
+    }
+  ],
+  "characters": [
+    "srithanonchai",
+    "ling-noi",
+    "maa-dum"
+  ],
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  }
+}
