@@ -1,0 +1,451 @@
+{
+  "mode": "story",
+  "title": "ศรีธนญชัย #3: ปราชญ์ใบ้",
+  "tags": [
+    "sri-thanonchai",
+    "thai-folk-tale",
+    "comedy",
+    "bedtime-story",
+    "trickster",
+    "sign-language",
+    "misunderstanding",
+    "two-tales"
+  ],
+  "posts": [],
+  "review": {
+    "stage": "done"
+  },
+  "languages": {
+    "th": {
+      "title": "ศรีธนญชัย #3: ปราชญ์ใบ้",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    },
+    "en": {
+      "title": "Sri Thanonchai #3: The Silent Debate",
+      "tts": "elevenlabs",
+      "voice": "Z3R5wn05IrDiVCyEkUrK",
+      "model": "eleven_v3",
+      "language": "en",
+      "fallback": {
+        "tts": "edge",
+        "voice": "en-US-AvaNeural",
+        "rate": "-8%"
+      }
+    }
+  },
+  "pause_sec": 1,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "soft storybook illustration inspired by old Thai temple mural painting (not a copy of any real mural): flat gentle figures with graceful curved outlines, muted gouache colors on warm aged-paper texture, palette of deep night indigo #2B3A55, faded gold #C9A54C, terracotta red #B5563C, sage green #8A9A6B, cream #EFE6D2, small gold dot patterns in the sky, soft lantern and moonlight as the only light sources, calm humorous cozy mood, wide 16:9 composition, original characters, no readable text, no real temple or real person, no photorealism, keep all characters and key objects well inside the frame with generous empty space around them, nothing touching or cut off by the image edges",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนที่สาม",
+        "en": "The Third Night"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": {
+        "th": "คืนนี้… เมืองริมแม่น้ำยังจุดตะเกียงหลังละดวงเหมือนเดิม\nและศรีธนญชัย… ก็ยังทำให้พระราชาปวดหัวเหมือนเดิม",
+        "en": "Tonight… the town by the river still lights one lamp in every house,\nand Sri Thanonchai… still gives the king a headache."
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": {
+        "th": "ลิงน้อยยังอ่านหนังสือไม่ออก\nแปลงผักข้างบ้านมีต้นกล้าขึ้นมาอีกสามต้น\nทุกอย่างเรียบร้อยดี… จนถึงวันที่เขาทำให้พระราชาหงุดหงิดอีกครั้ง",
+        "en": "Ling Noi still can't read.\nThe little garden by the house has three new sprouts.\nEverything was fine… until the day he annoyed the king once again."
+      }
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "ห้ามเห็นหน้า",
+        "en": "Not Your Face"
+      },
+      "image": "images/02-no-face-order.png",
+      "image_prompt": "palace hall in lantern light, the king seen from behind on his golden seat pointing toward the door with a stern but tired gesture, Sri Thanonchai in the middle of the hall frozen mid-bow, Ling Noi covering her own eyes with her paws, courtiers kneeling, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรงใต้แสงตะเกียง พระราชาประทับบนแท่นทองเห็นจากด้านหลัง ชี้ไปทางประตูแบบดุแต่เหนื่อย ศรีธนญชัยกลางห้องค้างอยู่ในท่าก้มกราบ ลิงน้อยเอามือปิดตาตัวเอง ขุนนางหมอบ ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "วันนั้นพระราชาชี้ไปที่ประตู\n\"ศรีธนญชัย! เราไม่อยากเห็นหน้าเจ้าอีก!\"",
+        "en": "That day the king pointed at the door.\n\"Sri Thanonchai! I never want to see your face again!\""
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/02-no-face-order.png",
+      "text": {
+        "th": "ศรีธนญชัยค้างอยู่ในท่าก้มกราบ\nลิงน้อยรีบเอามือปิดตาตัวเอง\nเหมือนกลัวว่าพระราชาจะไม่อยากเห็นหน้ามันด้วย",
+        "en": "Sri Thanonchai froze mid-bow.\nLing Noi quickly covered her own eyes,\nas if the king might not want to see her face either."
+      }
+    },
+    {
+      "id": "s05",
+      "image": "images/03-walking-backward.png",
+      "image_prompt": "a market street in the riverside town at dusk, Sri Thanonchai walking carefully backward through the crowd with his back toward the palace, Ling Noi on his shoulder facing forward and guiding him with one pointing paw, market sellers watching amused, lanterns, wide shot, funny",
+      "image_prompt_th": "ถนนตลาดในเมืองริมน้ำยามโพล้เพล้ ศรีธนญชัยเดินถอยหลังอย่างระวังผ่านฝูงคน หันหลังให้วัง ลิงน้อยบนบ่าหันหน้าไปข้างหน้าชี้ทางให้ แม่ค้ามองอย่างขำ ๆ ตะเกียง ภาพมุมกว้าง ตลก",
+      "text": {
+        "th": "ตั้งแต่วันนั้น ศรีธนญชัยก็เดินถอยหลังทุกครั้งที่ผ่านหน้าวัง\nช้า ๆ… ระวัง ๆ\nหันหลังให้วังตลอดเวลา",
+        "en": "From that day on, Sri Thanonchai walked backward every time he passed the palace,\nslowly… carefully…\nalways with his back to it."
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/03-walking-backward.png",
+      "text": {
+        "th": "ลิงน้อยนั่งบนบ่า หันหน้าไปข้างหน้า\nชี้ทางให้ทีละนิด\nซ้าย… ซ้ายอีก… ระวังหม้อแกงแม่ค้า",
+        "en": "Ling Noi sat on his shoulder, facing forward,\npointing the way a little at a time.\nLeft… more left… careful, the curry pot."
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/03-walking-backward.png",
+      "text": {
+        "th": "แม่ค้าในตลาดหัวเราะกันทั้งแถว\nเด็ก ๆ เดินถอยหลังตามเป็นขบวน\nทั้งตลาดเลยเดินถอยหลังกันไปครึ่งวัน",
+        "en": "The market sellers laughed all down the row.\nChildren walked backward behind him in a little parade.\nFor half a day, the whole market walked backward."
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/04-back-of-head.png",
+      "image_prompt": "palace hall, the king seen from behind on his raised golden seat, below him Sri Thanonchai kneeling politely with his whole body and face turned away from the king so the king sees only the back of his head and his hair bun, Ling Noi beside him also sitting with her back to the king copying him, courtiers on both sides biting their lips trying not to laugh, lantern light, medium-wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรง พระราชาประทับบนแท่นทองยกสูงเห็นจากด้านหลัง ด้านล่างศรีธนญชัยหมอบอย่างสุภาพแต่หันทั้งตัวและหน้าออกจากพระราชา พระราชาเห็นแค่ท้ายทอยกับมวยผม ลิงน้อยข้าง ๆ ก็นั่งหันหลังให้ตาม ขุนนางสองข้างกัดริมฝีปากกลั้นหัวเราะ แสงตะเกียง ภาพระยะกลางค่อนกว้าง ขำ ๆ",
+      "text": {
+        "th": "แล้ววันหนึ่ง พระราชารับสั่งให้เขาเข้าเฝ้า\nศรีธนญชัยก็เข้ามา… แล้วหมอบหันหลังให้",
+        "en": "Then one day, the king summoned him.\nSri Thanonchai came in… and knelt with his back to the throne."
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/04-back-of-head.png",
+      "text": {
+        "th": "\"ศรีธนญชัย! ทำไมหันหลังให้เรา!\"\n\"ขอเดชะ พระองค์รับสั่งว่าไม่อยากเห็นหน้าข้าพระองค์อีก\nข้าพระองค์จึงถวายแต่ท้ายทอยพ่ะย่ะค่ะ\"",
+        "en": "\"Sri Thanonchai! Why is your back to me?\"\n\"Your Majesty said you never wanted to see my face again,\nso I'm offering only the back of my head.\""
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/04-back-of-head.png",
+      "text": {
+        "th": "ลิงน้อยก็นั่งหันหลังตามด้วย\nขุนนางทั้งห้องกัดริมฝีปาก\nส่วนพระราชา… เอามือปิดพระพักตร์ ไม่ให้ใครเห็นว่าทรงยิ้มอยู่",
+        "en": "Ling Noi sat backward too.\nEvery courtier bit their lip.\nAnd the king… covered his face so nobody could see him smiling."
+      }
+    },
+    {
+      "id": "s11",
+      "image": "images/04-back-of-head.png",
+      "text": {
+        "th": "\"หันมาเถอะ… หันมา\nเพราะวันนี้ เราต้องการหน้าเจ้าจริง ๆ\"",
+        "en": "\"Turn around… just turn around.\nBecause today, I really do need your face.\""
+      }
+    },
+    {
+      "id": "s12",
+      "chapter": {
+        "th": "ปราชญ์จากเมืองไกล",
+        "en": "The Sage from Afar"
+      },
+      "image": "images/05-sage-arrives.png",
+      "image_prompt": "the foreign sage from his reference sheet arriving at the palace gate at evening, walking with his staff, followed by two quiet young students with shaved heads in plain grey robes (they are NOT Sri Thanonchai, no hair bun, no red shirt), Sri Thanonchai and the monkey are NOT in this image, the palace golden roofs behind, lanterns being lit, wide shot, calm and dignified",
+      "image_prompt_th": "ปราชญ์ต่างเมืองตาม sheet มาถึงประตูวังยามเย็น เดินถือไม้เท้า ตามด้วยลูกศิษย์หนุ่มสองคนหัวโล้นใส่เสื้อคลุมสีเทาเรียบ ๆ (ไม่ใช่ศรีธนญชัย ไม่มีมวยผม ไม่ใส่เสื้อแดง) ในภาพนี้ไม่มีศรีธนญชัยและลิง หลังคาทองของวังด้านหลัง ตะเกียงเพิ่งจุด ภาพมุมกว้าง สงบน่าเกรงขาม",
+      "text": {
+        "th": "เย็นวันนั้นมีแขกมาถึงหน้าวัง\nเป็นปราชญ์จากเมืองไกล เคราขาวยาวถึงอก\nใส่หมวกทรงสูง ถือไม้เท้า",
+        "en": "That evening, a guest arrived at the palace gate:\na sage from a distant land, with a white beard down to his chest,\na tall hat, and a walking staff."
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/05-sage-arrives.png",
+      "text": {
+        "th": "เขาเดินทางไปทุกเมือง\nเพื่อท้าโต้วาทีกับคนที่ฉลาดที่สุด\nและยังไม่เคยแพ้ใครเลย",
+        "en": "He traveled from land to land\nchallenging the wisest person in each to a debate,\nand he had never lost."
+      }
+    },
+    {
+      "id": "s14",
+      "image": "images/05-sage-arrives.png",
+      "text": {
+        "th": "แต่ครั้งนี้มีเงื่อนไขแปลก ๆ\nห้ามพูดสักคำ\nโต้กันด้วยมือ… กับสิ่งของเท่านั้น",
+        "en": "But this time, there was a strange rule.\nNot a single word could be spoken.\nThe debate would be in gestures… and objects only."
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/06-worried-court.png",
+      "image_prompt": "the king seen from behind on his seat, worried courtiers whispering to each other in small groups, every head slowly turning toward Sri Thanonchai at the edge of the hall who is quietly eating a sticky rice ball, Ling Noi beside him eating a banana, lanterns, wide shot, comedic",
+      "image_prompt_th": "พระราชาประทับบนแท่นเห็นจากด้านหลัง ขุนนางกังวลจับกลุ่มกระซิบกัน ทุกหัวค่อย ๆ หันไปทางศรีธนญชัยที่ขอบห้องซึ่งกำลังนั่งกินข้าวเหนียวปั้นเงียบ ๆ ลิงน้อยข้าง ๆ กินกล้วย ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "ขุนนางในวังกระซิบกันทั้งคืน\nใครจะไปสู้… ใครจะกล้า\nถ้าแพ้ ทั้งเมืองจะอายไปอีกนาน",
+        "en": "The courtiers whispered all night.\nWho would face him… who would dare?\nIf we lose, the whole town will be embarrassed for years."
+      }
+    },
+    {
+      "id": "s16",
+      "image": "images/06-worried-court.png",
+      "text": {
+        "th": "แล้วทุกหัวก็ค่อย ๆ หันไปทางเดียวกัน\nไปที่ชายหนุ่มตรงมุมห้อง\nที่กำลังนั่งกินข้าวเหนียวปั้นอยู่เงียบ ๆ",
+        "en": "Then, slowly, every head turned the same way,\ntoward a young man in the corner\nquietly eating a ball of sticky rice."
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/06-worried-court.png",
+      "text": {
+        "th": "ลิงน้อยข้าง ๆ กำลังปอกกล้วย\nทั้งสองคนเงยหน้าขึ้น…\nแล้วก็เคี้ยวต่อ",
+        "en": "Beside him, Ling Noi was peeling a banana.\nThey both looked up…\nand kept chewing."
+      }
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "โต้วาทีเงียบ",
+        "en": "The Silent Debate"
+      },
+      "image": "images/07-one-finger.png",
+      "image_prompt": "in the middle of the palace hall the white-bearded sage and Sri Thanonchai sit facing each other on two mats, the sage solemnly raising one finger toward the sky, Sri Thanonchai confidently raising two fingers back, Ling Noi between them looking from one to the other, courtiers in a silent ring, lanterns, wide shot",
+      "image_prompt_th": "กลางท้องพระโรง ปราชญ์เคราขาวกับศรีธนญชัยนั่งเผชิญหน้ากันบนเสื่อสองผืน ปราชญ์ชูนิ้วเดียวขึ้นฟ้าอย่างขรึม ศรีธนญชัยชูสองนิ้วกลับอย่างมั่นใจ ลิงน้อยอยู่ตรงกลางมองซ้ายทีขวาที ขุนนางนั่งล้อมเป็นวงเงียบ ตะเกียง ภาพมุมกว้าง",
+      "text": {
+        "th": "เช้าวันต่อมา กลางท้องพระโรง\nปราชญ์กับศรีธนญชัยนั่งเผชิญหน้ากันบนเสื่อคนละผืน\nเงียบ… จนได้ยินเสียงตะเกียงไหว",
+        "en": "The next morning, in the middle of the hall,\nthe sage and Sri Thanonchai sat facing each other on two mats.\nSo quiet… you could hear the lanterns flicker."
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/07-one-finger.png",
+      "text": {
+        "th": "ปราชญ์ค่อย ๆ ชูนิ้วขึ้นหนึ่งนิ้ว\nชี้ขึ้นฟ้า\nช้า ๆ… อย่างมีความหมาย",
+        "en": "The sage slowly raised one finger,\npointing toward the sky,\nslowly… full of meaning."
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/07-one-finger.png",
+      "text": {
+        "th": "ศรีธนญชัยมองนิ้วนั้นครู่หนึ่ง\nแล้วชูกลับไปสองนิ้ว\nมั่นใจมาก",
+        "en": "Sri Thanonchai looked at that finger for a moment,\nthen raised two fingers back,\nvery confidently."
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/07-one-finger.png",
+      "text": {
+        "th": "ปราชญ์เบิกตากว้าง\nพยักหน้าช้า ๆ… เหมือนเพิ่งได้ยินคำตอบที่ลึกซึ้ง\nขุนนางทั้งห้องกลั้นหายใจ",
+        "en": "The sage's eyes widened.\nHe nodded slowly… as if he'd just heard something profound.\nThe whole hall held its breath."
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/08-round-fruit.png",
+      "image_prompt": "close medium shot, the white-bearded sage holding up a round orange fruit with great meaning, Sri Thanonchai across from him calmly holding up a lumpy sticky rice ball, Ling Noi staring hungrily at both, lantern light, funny",
+      "image_prompt_th": "ภาพระยะกลางค่อนใกล้ ปราชญ์เคราขาวชูส้มลูกกลมขึ้นอย่างมีความหมาย ศรีธนญชัยฝั่งตรงข้ามชูข้าวเหนียวปั้นก้อนบูดบี้อย่างใจเย็น ลิงน้อยจ้องทั้งสองอย่างหิว ๆ แสงตะเกียง ตลก",
+      "text": {
+        "th": "ปราชญ์หยิบส้มลูกกลมออกมาจากแขนเสื้อ\nชูขึ้นสูง\nส้มลูกกลม… กลมมาก",
+        "en": "Then the sage took a round orange from his sleeve\nand held it up high.\nA round orange… very round."
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/08-round-fruit.png",
+      "text": {
+        "th": "ศรีธนญชัยล้วงย่าม\nหยิบข้าวเหนียวปั้นออกมาหนึ่งก้อน\nไม่กลมเท่าไร… บูดบี้นิดหน่อย… แต่ชูขึ้นอย่างภูมิใจ",
+        "en": "Sri Thanonchai reached into his bag\nand pulled out a ball of sticky rice,\nnot very round… a bit squashed… but held up with great pride."
+      }
+    },
+    {
+      "id": "s24",
+      "image": "images/08-round-fruit.png",
+      "text": {
+        "th": "ลิงน้อยมองส้ม… มองข้าวเหนียว\nมองส้ม… มองข้าวเหนียว\nแล้วก็กลืนน้ำลาย",
+        "en": "Ling Noi looked at the orange… then the sticky rice.\nThe orange… the sticky rice.\nAnd swallowed."
+      }
+    },
+    {
+      "id": "s25",
+      "image": "images/09-sage-bows.png",
+      "image_prompt": "the white-bearded sage standing and bowing deeply with palms together toward Sri Thanonchai, his students amazed, Sri Thanonchai looking a little confused while still holding the rice ball, Ling Noi eating the orange, the king seen from behind leaning forward, wide shot, warm comedic",
+      "image_prompt_th": "ปราชญ์เคราขาวลุกขึ้นยืนประนมมือก้มคำนับศรีธนญชัยอย่างนอบน้อม ลูกศิษย์ทึ่ง ศรีธนญชัยทำหน้างง ๆ ยังถือข้าวเหนียวปั้นอยู่ ลิงน้อยกินส้ม พระราชาเห็นจากด้านหลังโน้มพระองค์มาข้างหน้า ภาพมุมกว้าง อบอุ่นและขำ",
+      "text": {
+        "th": "ปราชญ์นิ่งไปนาน\nแล้วก็ลุกขึ้นยืน ประนมมือ\nก้มคำนับศรีธนญชัยอย่างนอบน้อมที่สุด",
+        "en": "The sage was still for a long time.\nThen he stood, pressed his palms together,\nand bowed to Sri Thanonchai as deeply as he could."
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/09-sage-bows.png",
+      "text": {
+        "th": "\"ข้าแพ้แล้ว\nเมืองนี้มีคนฉลาดจริง ๆ\"\nนั่นคือคำแรกที่เขาพูด ตั้งแต่ก้าวเข้าวัง",
+        "en": "\"I have lost.\nThis land truly has a wise man.\"\nThose were his first words since entering the palace."
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/09-sage-bows.png",
+      "text": {
+        "th": "ศรีธนญชัยยิ้มรับ\nแต่หน้าก็ยังงง ๆ อยู่นิดหนึ่ง\nส่วนลิงน้อย… ได้ส้มไปกินแล้วเรียบร้อย",
+        "en": "Sri Thanonchai smiled back,\nstill looking a little puzzled.\nAnd Ling Noi… had already got the orange."
+      }
+    },
+    {
+      "id": "s28",
+      "chapter": {
+        "th": "สองคำอธิบาย",
+        "en": "Two Explanations"
+      },
+      "image": "images/11-sage-explains.png",
+      "image_prompt": "night in the palace garden, the white-bearded sage sitting on a stone bench explaining with his hands to the king seen from behind, pointing up at the moon and stars, lotus pond, lanterns, wide shot, calm and wondering",
+      "image_prompt_th": "กลางคืนในสวนวัง ปราชญ์เคราขาวนั่งบนม้านั่งหินอธิบายด้วยมือกับพระราชาที่เห็นจากด้านหลัง ชี้ขึ้นไปที่พระจันทร์กับดวงดาว สระบัว ตะเกียง ภาพมุมกว้าง สงบน่าทึ่ง",
+      "text": {
+        "th": "คืนนั้น ในสวนวัง\nพระราชาถามปราชญ์ว่า \"เมื่อเช้า เกิดอะไรขึ้นกันแน่\"",
+        "en": "That night, in the palace garden,\nthe king asked the sage, \"What actually happened this morning?\""
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/11-sage-explains.png",
+      "text": {
+        "th": "ปราชญ์ชี้ขึ้นฟ้า\n\"ข้าชูหนึ่งนิ้ว ถามว่า ฟ้ามีหนึ่งเดียวใช่ไหม\nเขาชูสองนิ้ว ตอบว่า มีฟ้า ก็ต้องมีดิน คู่กันเสมอ\"",
+        "en": "The sage pointed up.\n\"I raised one finger: is there only one sky?\nHe raised two: where there is sky, there is always earth beside it.\""
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/11-sage-explains.png",
+      "text": {
+        "th": "\"ข้าชูส้มกลม ๆ ถามว่า โลกนี้กลมใช่ไหม\nเขาชูข้าวเหนียว ตอบว่า โลกกลมก็จริง\nแต่ชีวิตคนนั้น บูดบี้ และเหนียวแน่น\"",
+        "en": "\"I held up a round orange: is the world round?\nHe held up sticky rice: the world may be round,\nbut a life is lumpy… and it holds together.\""
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/11-sage-explains.png",
+      "text": {
+        "th": "ปราชญ์ส่ายหน้าช้า ๆ อย่างทึ่ง\n\"ข้าเดินทางมาทั่วโลก\nยังไม่เคยเจอคำตอบที่งามขนาดนี้\"",
+        "en": "The sage shook his head slowly in wonder.\n\"I have traveled the whole world,\nand never met an answer so beautiful.\""
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/12-sri-explains.png",
+      "image_prompt": "another corner of the same moonlit garden, Sri Thanonchai sitting cross-legged on the grass laughing and explaining to a group of courtiers with his fingers and a rice ball, the courtiers holding their stomachs laughing, Ling Noi asleep on a fallen orange peel, lanterns, wide shot, funny and warm",
+      "image_prompt_th": "อีกมุมหนึ่งของสวนใต้แสงจันทร์ ศรีธนญชัยนั่งขัดสมาธิบนหญ้าหัวเราะอธิบายกับกลุ่มขุนนางด้วยนิ้วและข้าวเหนียวปั้น ขุนนางกุมท้องหัวเราะ ลิงน้อยหลับบนเปลือกส้ม ตะเกียง ภาพมุมกว้าง ตลกและอบอุ่น",
+      "text": {
+        "th": "ส่วนอีกมุมหนึ่งของสวน\nขุนนางก็ถามศรีธนญชัยเหมือนกัน\n\"เมื่อเช้า ท่านคิดอะไรอยู่\"",
+        "en": "Meanwhile, in another corner of the garden,\nthe courtiers asked Sri Thanonchai the same thing.\n\"What were you thinking this morning?\""
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/12-sri-explains.png",
+      "text": {
+        "th": "ศรีธนญชัยหัวเราะ\n\"เขาชูหนึ่งนิ้ว ข้านึกว่าเขาจะขอข้าวเหนียวหนึ่งปั้น\nข้าเลยชูสองนิ้ว ว่าข้าจะกินสองปั้น ไม่แบ่ง\"",
+        "en": "Sri Thanonchai laughed.\n\"He held up one finger. I thought he wanted one rice ball.\nSo I held up two: I'm having two, and I'm not sharing.\""
+      }
+    },
+    {
+      "id": "s34",
+      "image": "images/12-sri-explains.png",
+      "text": {
+        "th": "\"แล้วเขาก็อวดส้ม\nข้าก็อวดข้าวเหนียวกลับไป\nใครจะยอมให้ใครอวดของกินอยู่ฝ่ายเดียว\"",
+        "en": "\"Then he showed off his orange,\nso I showed off my sticky rice.\nWho lets someone else show off their snack alone?\""
+      }
+    },
+    {
+      "id": "s35",
+      "image": "images/12-sri-explains.png",
+      "text": {
+        "th": "ขุนนางหัวเราะจนต้องกุมท้อง\nบางคนหัวเราะจนน้ำตาไหล\nลิงน้อยหลับไปแล้ว บนเปลือกส้ม",
+        "en": "The courtiers laughed until they held their stomachs.\nSome laughed until they cried.\nLing Noi had already fallen asleep on the orange peel."
+      }
+    },
+    {
+      "id": "s36",
+      "chapter": {
+        "th": "สะพานไม้",
+        "en": "The Wooden Bridge"
+      },
+      "image": "images/13-two-on-the-bridge.png",
+      "image_prompt": "late night on a small wooden bridge over the river, the white-bearded sage and Sri Thanonchai sitting side by side with their legs hanging over the water, sharing a sticky rice ball and an orange without talking, Ling Noi asleep between them, big moon reflected in the river, wide shot, very peaceful",
+      "image_prompt_th": "ดึกมากบนสะพานไม้เล็ก ๆ ข้ามแม่น้ำ ปราชญ์เคราขาวกับศรีธนญชัยนั่งข้างกันห้อยขาเหนือน้ำ แบ่งข้าวเหนียวปั้นกับส้มกินกันโดยไม่พูดอะไร ลิงน้อยหลับอยู่ตรงกลาง พระจันทร์ดวงโตสะท้อนในแม่น้ำ ภาพมุมกว้าง สงบมาก",
+      "text": {
+        "th": "คืนนั้นดึกมากแล้ว\nปราชญ์กับศรีธนญชัยบังเอิญมาเจอกันบนสะพานไม้ริมแม่น้ำ",
+        "en": "Late that night,\nthe sage and Sri Thanonchai happened to meet on the little wooden bridge by the river."
+      }
+    },
+    {
+      "id": "s37",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": {
+        "th": "ไม่มีใครพูดอะไร\nศรีธนญชัยยื่นข้าวเหนียวให้ครึ่งปั้น\nปราชญ์ยื่นส้มให้ครึ่งลูก",
+        "en": "Neither of them said a word.\nSri Thanonchai offered half a rice ball.\nThe sage offered half an orange."
+      }
+    },
+    {
+      "id": "s38",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": {
+        "th": "สองคนนั่งห้อยขาเหนือน้ำ\nเข้าใจกันคนละแบบ…\nแต่ก็นั่งด้วยกันได้ดีกว่าที่คิด",
+        "en": "The two of them sat with their feet over the water,\neach understanding things his own way…\nand still sitting together better than either expected."
+      }
+    },
+    {
+      "id": "s39",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": {
+        "th": "ลิงน้อยหลับอยู่ตรงกลาง\nพระจันทร์ดวงโตลอยอยู่ในแม่น้ำ\nน้ำไหลช้า ๆ… ช้ามาก",
+        "en": "Ling Noi slept between them.\nA big moon floated in the river.\nThe water moved slowly… very slowly."
+      }
+    },
+    {
+      "id": "s40",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": {
+        "th": "บางทีคนอื่นอาจเข้าใจเราผิดไปนิดหน่อย\nบางทีเราก็เข้าใจคนอื่นผิดไปเหมือนกัน",
+        "en": "Sometimes people understand us a little wrong.\nSometimes we understand them a little wrong too."
+      }
+    },
+    {
+      "id": "s41",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "แต่บางครั้ง… คนอื่นก็มองเห็นเราสวยกว่าที่เราคิด\nเหมือนข้าวเหนียวบูดบี้ปั้นนั้น\nที่มีคนมองว่าเป็นคำตอบที่งามที่สุดในโลก",
+        "en": "But sometimes… people see us more beautifully than we think,\nlike that lumpy little rice ball\nthat someone thought was the most beautiful answer in the world."
+      }
+    },
+    {
+      "id": "s42",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "คืนนี้ไม่ต้องอธิบายอะไรให้ใครฟังแล้วนะ\nปล่อยให้คำพูดพักบ้าง\nหลับฝันดีนะ",
+        "en": "Tonight, you don't have to explain anything to anyone.\nLet the words rest for a while.\nSleep well."
+      }
+    }
+  ],
+  "characters": [
+    "srithanonchai",
+    "ling-noi",
+    "sage-afar"
+  ],
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  }
+}

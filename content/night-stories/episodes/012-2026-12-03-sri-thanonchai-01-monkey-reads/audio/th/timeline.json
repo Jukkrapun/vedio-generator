@@ -1,0 +1,455 @@
+{
+  "total": 435.28,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนนี้ฟังนิทาน",
+        "en": "A Story for Tonight"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงอุ่นหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทองเล็ก ๆ แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้างเปิดเรื่อง",
+      "text": "คืนนี้… ไม่ต้องรีบหลับนะ\nเรามาฟังนิทานเรื่องคนที่ฉลาดแกมโกงที่สุดในเมืองไทยกัน",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 8.14
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": "นานมาแล้ว ในเมืองริมแม่น้ำ\nบ้านไม้ทุกหลังจุดตะเกียงดวงเล็ก ๆ หลังละดวง\nน้ำไหลช้า ๆ… จิ้งหรีดร้องเบา ๆ",
+      "audio": "01-s02.mp3",
+      "start": 9.14,
+      "end": 19.86
+    },
+    {
+      "id": "s03",
+      "image": "images/02-sri-portrait.png",
+      "image_prompt": "Sri Thanonchai as a young man in simple old Thai clothes, a cloth tied at the waist, sitting cross-legged on a wooden porch under a lantern, a sly but kind half-smile, one eyebrow slightly raised, medium shot",
+      "image_prompt_th": "ศรีธนญชัยหนุ่มในชุดไทยโบราณเรียบ ๆ มีผ้าคาดเอว นั่งขัดสมาธิบนชานบ้านไม้ใต้ตะเกียง ยิ้มมุมปากแบบเจ้าเล่ห์แต่ใจดี คิ้วข้างหนึ่งยกเล็กน้อย ภาพระยะกลาง",
+      "text": "ในเมืองนั้นมีชายหนุ่มคนหนึ่ง ชื่อ ศรีธนญชัย\nคนที่ไม่เคยเถียงแพ้ใคร… เพราะเขาฟังคำพูดตรงตัวอักษรทุกคำ",
+      "audio": "02-s03.mp3",
+      "start": 20.86,
+      "end": 31.18
+    },
+    {
+      "id": "s04",
+      "image": "images/02-sri-portrait.png",
+      "text": "ถ้าใครบอกให้เขา \"ไปให้พ้นหน้า\"\nเขาก็จะไปยืนอยู่ข้างหลังแทน",
+      "audio": "03-s04.mp3",
+      "start": 32.18,
+      "end": 37.3
+    },
+    {
+      "id": "s05",
+      "image": "images/02-sri-portrait.png",
+      "text": "ถ้าแม่ค้าบอกว่า \"กินให้อิ่มเลยนะ\"\nเขาก็จะนั่งกินจนแม่ค้าต้องรีบเก็บร้าน",
+      "audio": "04-s05.mp3",
+      "start": 38.3,
+      "end": 44.54
+    },
+    {
+      "id": "s06",
+      "image": "images/02-sri-portrait.png",
+      "text": "ชาวบ้านเหนื่อยใจกับเขา\nแต่ก็แอบหัวเราะทุกครั้ง ที่มีเรื่องใหม่ ๆ ลอยมาตามลม",
+      "audio": "05-s06.mp3",
+      "start": 45.54,
+      "end": 51.78
+    },
+    {
+      "id": "s07",
+      "chapter": {
+        "th": "คำท้าของพระราชา",
+        "en": "The King's Challenge"
+      },
+      "image": "images/03-palace-hall.png",
+      "image_prompt": "a calm royal hall in a storybook Thai palace at evening, a king seen from behind on a raised golden seat, courtiers kneeling in neat rows, tall lanterns, gold patterns on dark red walls, wide shot, faces small and not detailed",
+      "image_prompt_th": "ท้องพระโรงในวังแบบนิทานไทยยามเย็น พระราชาประทับบนแท่นทองยกสูงเห็นจากด้านหลัง ขุนนางหมอบเรียงเป็นแถว ตะเกียงสูง ลายทองบนผนังสีแดงเข้ม ภาพมุมกว้าง ใบหน้าเล็กไม่เห็นรายละเอียด",
+      "text": "เรื่องของเขาลอยไปไกล… จนถึงในวัง\nพระราชาได้ยินแล้วก็ทรงสงสัย\nว่าคนคนนี้ฉลาดจริง หรือแค่ปากดี",
+      "audio": "06-s07.mp3",
+      "start": 52.78,
+      "end": 62.86
+    },
+    {
+      "id": "s08",
+      "image": "images/03-palace-hall.png",
+      "text": "วันหนึ่ง พระราชาจึงรับสั่งให้ศรีธนญชัยเข้าเฝ้า\nขุนนางหมอบเรียงกันเป็นแถว เงียบจนได้ยินเสียงตะเกียงไหว",
+      "audio": "07-s08.mp3",
+      "start": 63.86,
+      "end": 73.3
+    },
+    {
+      "id": "s09",
+      "image": "images/04-the-monkey.png",
+      "image_prompt": "Ling Noi the monkey sitting in a bamboo cage in a moonlit palace garden, scratching her head, looking up curiously, lanterns, gold leaves on the ground, medium shot, funny and cute",
+      "image_prompt_th": "ลิงน้อยนั่งในกรงไม้ไผ่ในสวนวังใต้แสงจันทร์ กำลังเกาหัว เงยหน้ามองอย่างสงสัย ตะเกียง ใบไม้สีทองบนพื้น ภาพระยะกลาง ตลกน่ารัก",
+      "text": "พระราชาชี้ไปที่ลิงตัวเล็ก ๆ ตัวหนึ่งในกรง\nมันชื่อ ลิงน้อย\nและตอนนั้น… มันกำลังเกาหัวอยู่",
+      "audio": "08-s09.mp3",
+      "start": 74.3,
+      "end": 82.86
+    },
+    {
+      "id": "s10",
+      "image": "images/04-the-monkey.png",
+      "text": "\"ศรีธนญชัย… ถ้าเจ้าฉลาดจริง\nจงสอนลิงตัวนี้ให้อ่านหนังสือให้ได้ ภายในหนึ่งเดือน\"",
+      "audio": "09-s10.mp3",
+      "start": 83.86,
+      "end": 91.22
+    },
+    {
+      "id": "s11",
+      "image": "images/04-the-monkey.png",
+      "text": "ทั้งท้องพระโรงเงียบกริบ\nลิงน้อยก็เงียบ… แล้วก็เกาหัวต่อ",
+      "audio": "10-s11.mp3",
+      "start": 92.22,
+      "end": 97.9
+    },
+    {
+      "id": "s12",
+      "image": "images/02-sri-portrait.png",
+      "text": "ศรีธนญชัยก้มกราบอย่างสงบ\n\"ได้พ่ะย่ะค่ะ หนึ่งเดือน\"\nแล้วก็อุ้มลิงน้อยกลับบ้าน เหมือนอุ้มแมวกลับจากตลาด",
+      "audio": "11-s12.mp3",
+      "start": 98.9,
+      "end": 107.78
+    },
+    {
+      "id": "s13",
+      "chapter": {
+        "th": "หนึ่งเดือนกับลิง",
+        "en": "One Month with a Monkey"
+      },
+      "image": "images/05-night-lessons.png",
+      "image_prompt": "night inside a simple wooden house, Sri Thanonchai sitting on a mat beside Ling Noi the monkey, a big blank book with no writing open between them, a small bowl of boiled beans, an oil lamp glowing, cozy and quiet, medium-wide shot",
+      "image_prompt_th": "กลางคืนในบ้านไม้เรียบง่าย ศรีธนญชัยนั่งบนเสื่อข้างลิงน้อย สมุดเล่มใหญ่ไม่มีตัวหนังสือเปิดอยู่ตรงกลาง ถ้วยถั่วต้มใบเล็ก ตะเกียงน้ำมันส่องแสงอุ่น อบอุ่นเงียบสงบ ภาพระยะกลางค่อนกว้าง",
+      "text": "คืนแรก ศรีธนญชัยจุดตะเกียงดวงเล็ก\nแล้ววางสมุดเล่มหนาไว้ตรงหน้าลิงน้อย\nสมุดเล่มนั้น… ไม่มีตัวหนังสือเลยสักตัว",
+      "audio": "12-s13.mp3",
+      "start": 108.78,
+      "end": 119.34
+    },
+    {
+      "id": "s14",
+      "image": "images/05-night-lessons.png",
+      "text": "เขาไม่ได้สอน ก ไก่ ข ไข่\nเขาแค่ต้มถั่วเม็ดเล็ก ๆ\nแล้วสอดไว้… ระหว่างหน้ากระดาษ ทีละเม็ด",
+      "audio": "13-s14.mp3",
+      "start": 120.34,
+      "end": 128.74
+    },
+    {
+      "id": "s15",
+      "image": "images/06-page-turning.png",
+      "image_prompt": "close-up of Ling Noi the monkey carefully turning a page of a big blank book, a boiled bean hidden in the fold, her serious little face lit by lamp light, gentle and funny, close shot",
+      "image_prompt_th": "ภาพใกล้ลิงน้อยค่อย ๆ พลิกหน้าสมุดเล่มใหญ่ที่ไม่มีตัวหนังสือ มีถั่วต้มซ่อนตรงรอยพับ หน้าตาตั้งใจจริงจังใต้แสงตะเกียง อ่อนโยนและตลก ภาพระยะใกล้",
+      "text": "ลิงน้อยพลิกหน้าหนึ่ง… เจอถั่ว\nพลิกอีกหน้า… เจออีกเม็ด\nพลิก… กิน… พลิก… กิน",
+      "audio": "14-s15.mp3",
+      "start": 129.74,
+      "end": 138.22
+    },
+    {
+      "id": "s16",
+      "image": "images/06-page-turning.png",
+      "text": "เสียงกระดาษดังแผ่ว ๆ\nแกรก… แกรก…\nข้างนอก จิ้งหรีดร้องคลอไปด้วย",
+      "audio": "15-s16.mp3",
+      "start": 139.22,
+      "end": 145.86
+    },
+    {
+      "id": "s17",
+      "image": "images/06-page-turning.png",
+      "text": "คืนที่สอง ลิงน้อยพลิกเร็วไปหน่อย\nกระดาษขาดไปครึ่งแผ่น\nศรีธนญชัยถอนหายใจ แล้วก็เย็บมันกลับเข้าไปใหม่",
+      "audio": "16-s17.mp3",
+      "start": 146.86,
+      "end": 156.22
+    },
+    {
+      "id": "s18",
+      "image": "images/05-night-lessons.png",
+      "text": "คืนที่ห้า มันเรียนรู้ว่า\nถ้าพลิกช้า ๆ… ถั่วจะไม่หล่นหาย\nมันเลยพลิกช้าลง ช้าลงอีก",
+      "audio": "17-s18.mp3",
+      "start": 157.22,
+      "end": 166.9
+    },
+    {
+      "id": "s19",
+      "image": "images/11-villagers-peek.png",
+      "image_prompt": "night, outside Sri Thanonchai's wooden stilt house, three curious villagers (an old woman, a boy, a fisherman) peeking through the window slats at the lamp light inside, fireflies, moon, wide shot, gently funny",
+      "image_prompt_th": "กลางคืนหน้าบ้านไม้ใต้ถุนสูงของศรีธนญชัย ชาวบ้านสามคน (ยายแก่ เด็กชาย ชาวประมง) แอบมองลอดร่องหน้าต่างเข้าไปเห็นแสงตะเกียงข้างใน หิ่งห้อย พระจันทร์ ภาพมุมกว้าง ขำเบา ๆ",
+      "text": "ไม่นาน ข่าวก็ลอยไปทั่วหมู่บ้าน\nว่าศรีธนญชัยกำลังสอนลิงอ่านหนังสือ\nคืนหนึ่ง จึงมีคนมาแอบดูที่หน้าต่าง",
+      "audio": "18-s19.mp3",
+      "start": 167.9,
+      "end": 177.82
+    },
+    {
+      "id": "s20",
+      "image": "images/11-villagers-peek.png",
+      "text": "ยายข้างบ้านกระซิบว่า \"มันอ่านจริงเหรอ\"\nเด็กผู้ชายกระซิบว่า \"มันอ่านเร็วกว่าผมอีก\"\nส่วนลุงชาวประมง… หลับไปตั้งแต่หน้าที่สาม",
+      "audio": "19-s20.mp3",
+      "start": 178.82,
+      "end": 190.02
+    },
+    {
+      "id": "s21",
+      "image": "images/05-night-lessons.png",
+      "text": "คืนแล้วคืนเล่า\nถั่วน้อยลง… ทีละเม็ด\nจากสามสิบเม็ด เหลือสิบ… เหลือห้า… เหลือหนึ่ง",
+      "audio": "20-s21.mp3",
+      "start": 191.02,
+      "end": 200.14
+    },
+    {
+      "id": "s22",
+      "image": "images/12-no-beans.png",
+      "image_prompt": "Ling Noi the monkey frowning grumpily at an empty page with no bean, arms crossed, while Sri Thanonchai beside her covers his mouth trying not to laugh, oil lamp, medium shot, funny",
+      "image_prompt_th": "ลิงน้อยขมวดคิ้วงอนใส่หน้ากระดาษที่ไม่มีถั่ว กอดอก ส่วนศรีธนญชัยข้าง ๆ เอามือปิดปากกลั้นหัวเราะ ตะเกียงน้ำมัน ภาพระยะกลาง ตลก",
+      "text": "แล้ววันหนึ่ง ก็ไม่มีถั่วเลย\nลิงน้อยพลิกไปเจอแต่กระดาษเปล่า\nมันกอดอก… หน้างอ… มองศรีธนญชัยแบบไม่พอใจที่สุดในชีวิต",
+      "audio": "21-s22.mp3",
+      "start": 201.14,
+      "end": 212.9
+    },
+    {
+      "id": "s23",
+      "image": "images/12-no-beans.png",
+      "text": "ศรีธนญชัยต้องเอามือปิดปาก\nกลั้นหัวเราะจนไหล่สั่น",
+      "audio": "22-s23.mp3",
+      "start": 213.9,
+      "end": 218.38
+    },
+    {
+      "id": "s24",
+      "image": "images/06-page-turning.png",
+      "text": "แต่คืนต่อมา… ลิงน้อยก็ยังพลิก\nพลิกช้า ๆ ทีละหน้า\nเผื่อว่าหน้าต่อไป… จะมีอะไรรออยู่",
+      "audio": "23-s24.mp3",
+      "start": 219.38,
+      "end": 228.5
+    },
+    {
+      "id": "s25",
+      "image": "images/05-night-lessons.png",
+      "text": "ด้วยหน้าตาตั้งใจ\nเหมือนกำลังอ่านเรื่องที่สนุกที่สุดในโลก",
+      "audio": "24-s25.mp3",
+      "start": 229.5,
+      "end": 234.06
+    },
+    {
+      "id": "s26",
+      "chapter": {
+        "th": "วันสอบ",
+        "en": "Exam Day"
+      },
+      "image": "images/07-monkey-reads-court.png",
+      "image_prompt": "the palace hall in soft lantern light, Ling Noi the monkey sitting upright on a red cushion in the center turning the pages of a big book very seriously, courtiers kneeling in a ring and leaning in with wide eyes, Sri Thanonchai kneeling at the side with a tiny smile, ornate floor pattern and lanterns filling the lower part of the frame, balanced composition, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรงใต้แสงตะเกียงนุ่ม ลิงน้อยนั่งตัวตรงบนเบาะแดงกลางห้อง พลิกสมุดเล่มใหญ่อย่างจริงจัง ขุนนางหมอบล้อมวงชะโงกตาโต ศรีธนญชัยหมอบด้านข้างยิ้มนิด ๆ ลายพื้นและตะเกียงเต็มส่วนล่างของภาพ องค์ประกอบสมดุล ภาพมุมกว้าง ขำ ๆ",
+      "text": "ครบหนึ่งเดือน ศรีธนญชัยอุ้มลิงน้อยเข้าวัง\nวางสมุดเล่มใหม่ลงบนเบาะแดง\nทุกคนชะโงกหน้าเข้ามาดู",
+      "audio": "25-s26.mp3",
+      "start": 235.06,
+      "end": 243.7
+    },
+    {
+      "id": "s27",
+      "image": "images/07-monkey-reads-court.png",
+      "text": "ลิงน้อยนั่งตัวตรง\nพลิก… หน้าหนึ่ง… พลิก… อีกหน้า\nตาจ้องกระดาษ ไม่วอกแวกเลย",
+      "audio": "26-s27.mp3",
+      "start": 244.7,
+      "end": 253.1
+    },
+    {
+      "id": "s28",
+      "image": "images/07-monkey-reads-court.png",
+      "text": "ขุนนางคนหนึ่งเผลออุทาน \"โอ้โห…\"\nอีกคนรีบเอามือปิดปากตัวเอง",
+      "audio": "27-s28.mp3",
+      "start": 254.1,
+      "end": 260.18
+    },
+    {
+      "id": "s29",
+      "image": "images/07-monkey-reads-court.png",
+      "text": "พระราชาขมวดคิ้ว\n\"มันพลิกหน้าก็จริง… แต่เราจะรู้ได้อย่างไร ว่ามันอ่านออก\"",
+      "audio": "28-s29.mp3",
+      "start": 261.18,
+      "end": 268.14
+    },
+    {
+      "id": "s30",
+      "image": "images/08-sri-answer.png",
+      "image_prompt": "Sri Thanonchai kneeling politely with palms together, looking up with an innocent wide-eyed face, Ling Noi beside him copying the same pose, the king seen from behind on a raised golden seat with one hand on his chin, warm lantern light, medium shot, funny",
+      "image_prompt_th": "ศรีธนญชัยหมอบประนมมือ เงยหน้าทำตาโตซื่อ ๆ ลิงน้อยข้าง ๆ ทำท่าเดียวกันตาม พระราชาประทับบนแท่นทองยกสูงเห็นจากด้านหลัง มือเท้าคาง แสงตะเกียงอุ่น ภาพระยะกลาง ตลก",
+      "text": "ศรีธนญชัยประนมมือ ทูลด้วยเสียงนุ่ม ๆ\n\"ขอเดชะ… แล้วเราจะรู้ได้อย่างไร ว่ามันอ่านไม่ออก พ่ะย่ะค่ะ\"",
+      "audio": "29-s30.mp3",
+      "start": 269.14,
+      "end": 278.74
+    },
+    {
+      "id": "s31",
+      "image": "images/08-sri-answer.png",
+      "text": "ลิงน้อยข้าง ๆ ก็ประนมมือตาม\nทำหน้าซื่อ… เหมือนเจ้านายเป๊ะ",
+      "audio": "30-s31.mp3",
+      "start": 279.74,
+      "end": 285.58
+    },
+    {
+      "id": "s32",
+      "image": "images/08-sri-answer.png",
+      "text": "ท้องพระโรงเงียบไปครู่หนึ่ง\nแล้วพระราชาก็ทรงพระสรวลออกมาดัง ๆ\nจนตะเกียงไหวไปทั้งห้อง",
+      "audio": "31-s32.mp3",
+      "start": 286.58,
+      "end": 294.18
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "คำท้าข้อที่สอง",
+        "en": "The Second Challenge"
+      },
+      "image": "images/13-throne-challenge.png",
+      "image_prompt": "the king seen from behind and slightly to the side sitting on a high golden seat at the top of a few steps, pointing down playfully, Sri Thanonchai kneeling at the bottom of the steps scratching his head as if thinking hard, Ling Noi beside him also scratching her head, lanterns, wide shot",
+      "image_prompt_th": "พระราชาประทับบนแท่นทองสูงบนยอดบันไดไม่กี่ขั้น เห็นจากด้านหลังเฉียงข้าง ชี้ลงมาอย่างหยอกเย้า ศรีธนญชัยหมอบอยู่ตีนบันไดเกาหัวทำท่าคิดหนัก ลิงน้อยข้าง ๆ เกาหัวตาม ตะเกียง ภาพมุมกว้าง",
+      "text": "แต่พระราชาก็ยังไม่ยอมแพ้ง่าย ๆ\nพระองค์ประทับขึ้นบนแท่นทองสูง แล้วชี้ลงมา",
+      "audio": "32-s33.mp3",
+      "start": 295.18,
+      "end": 302.22
+    },
+    {
+      "id": "s34",
+      "image": "images/13-throne-challenge.png",
+      "text": "\"ถ้าเจ้าเก่งนัก\nจงหาทางให้เราลงจากแท่นนี้ ด้วยคำพูดของเจ้าเอง\"",
+      "audio": "33-s34.mp3",
+      "start": 303.22,
+      "end": 308.74
+    },
+    {
+      "id": "s35",
+      "image": "images/13-throne-challenge.png",
+      "text": "ศรีธนญชัยเกาหัว\nลิงน้อยก็เกาหัวตาม\nทั้งสองคนทำหน้าคิดหนัก… คิดนานมาก",
+      "audio": "34-s35.mp3",
+      "start": 309.74,
+      "end": 318.06
+    },
+    {
+      "id": "s36",
+      "image": "images/13-throne-challenge.png",
+      "text": "แล้วศรีธนญชัยก็ทูลอย่างถ่อมตัว\n\"ขอเดชะ ทูลเชิญให้ลงนั้น ยากเหลือเกินพ่ะย่ะค่ะ\"",
+      "audio": "35-s36.mp3",
+      "start": 319.06,
+      "end": 326.9
+    },
+    {
+      "id": "s37",
+      "image": "images/13-throne-challenge.png",
+      "text": "\"แต่ถ้าพระองค์ประทับอยู่ข้างล่าง\nข้าพระองค์รับรองว่า ทูลเชิญให้เสด็จขึ้นได้แน่นอน\"",
+      "audio": "36-s37.mp3",
+      "start": 327.9,
+      "end": 334.46
+    },
+    {
+      "id": "s38",
+      "image": "images/14-king-steps-down.png",
+      "image_prompt": "the king seen from behind walking down the golden steps from his seat, robes flowing, while Sri Thanonchai at the bottom bows deeply with a sly smile hidden behind his hands, courtiers in the background covering their mouths, lanterns, wide shot, comedic moment",
+      "image_prompt_th": "พระราชาเสด็จลงบันไดทองจากแท่นเห็นจากด้านหลัง ฉลองพระองค์พลิ้ว ศรีธนญชัยตีนบันไดก้มกราบซ่อนยิ้มเจ้าเล่ห์ไว้หลังมือ ขุนนางด้านหลังเอามือปิดปาก ตะเกียง ภาพมุมกว้าง จังหวะตลก",
+      "text": "พระราชาทรงยิ้ม\n\"ดี… งั้นเราจะลงไปลองดู\"\nแล้วก็เสด็จลงบันไดมาทีละขั้น",
+      "audio": "37-s38.mp3",
+      "start": 335.46,
+      "end": 343.14
+    },
+    {
+      "id": "s39",
+      "image": "images/14-king-steps-down.png",
+      "text": "พอพระบาทแตะพื้น\nศรีธนญชัยก็ก้มกราบงาม ๆ\n\"ขอเดชะ… พระองค์เสด็จลงมาแล้วพ่ะย่ะค่ะ\"",
+      "audio": "38-s39.mp3",
+      "start": 344.14,
+      "end": 352.7
+    },
+    {
+      "id": "s40",
+      "image": "images/14-king-steps-down.png",
+      "text": "ขุนนางทั้งห้องรีบเอามือปิดปาก\nไม่มีใครกล้าหัวเราะก่อน",
+      "audio": "39-s40.mp3",
+      "start": 353.7,
+      "end": 358.34
+    },
+    {
+      "id": "s41",
+      "chapter": {
+        "th": "สิ่งที่ลิงรู้",
+        "en": "What the Monkey Knew"
+      },
+      "image": "images/15-moon-garden-laugh.png",
+      "image_prompt": "a moonlit palace garden with a lotus pond, the king seen from behind laughing with his head tilted back, Sri Thanonchai beside him laughing too, Ling Noi sitting on a stone hugging a small cloth bag of beans, lanterns reflected in the pond, wide shot, warm and happy",
+      "image_prompt_th": "สวนในวังใต้แสงจันทร์ มีสระบัว พระราชาเห็นจากด้านหลังทรงพระสรวลเงยพระพักตร์ ศรีธนญชัยหัวเราะอยู่ข้าง ๆ ลิงน้อยนั่งบนก้อนหินกอดถุงผ้าใส่ถั่วใบเล็ก ตะเกียงสะท้อนในสระ ภาพมุมกว้าง อบอุ่นมีความสุข",
+      "text": "คนที่หัวเราะก่อน… คือพระราชาเอง\nหัวเราะจนต้องเดินออกไปนั่งที่สวน\nริมสระบัว ใต้พระจันทร์",
+      "audio": "40-s41.mp3",
+      "start": 359.34,
+      "end": 368.06
+    },
+    {
+      "id": "s42",
+      "image": "images/15-moon-garden-laugh.png",
+      "text": "คืนนั้นพระราชาไม่ได้ลงโทษใคร\nพระองค์แค่พระราชทานถุงผ้าใบเล็กให้หนึ่งถุง\nในนั้นมีถั่วต้ม… สำหรับลิงน้อย",
+      "audio": "41-s42.mp3",
+      "start": 369.06,
+      "end": 379.38
+    },
+    {
+      "id": "s43",
+      "image": "images/09-moon-monkey-sleeps.png",
+      "image_prompt": "late night in the wooden house, Ling Noi the monkey curled up asleep on top of the closed big book beside a lamp turned low, the bag of beans under her arm, Sri Thanonchai lying on a mat nearby looking at a big soft moon through the open window, very calm, wide shot",
+      "image_prompt_th": "ดึกมากในบ้านไม้ ลิงน้อยนอนขดหลับบนสมุดเล่มใหญ่ที่ปิดแล้วข้างตะเกียงหรี่ไฟ ถุงถั่วอยู่ใต้แขน ศรีธนญชัยนอนบนเสื่อใกล้ ๆ มองพระจันทร์ดวงโตผ่านหน้าต่างที่เปิดอยู่ สงบมาก ภาพมุมกว้าง",
+      "text": "ศรีธนญชัยอุ้มลิงน้อยกลับบ้าน\nตะเกียงหรี่ลง\nลิงน้อยหลับอยู่บนสมุดเล่มเดิม กอดถุงถั่วไว้แน่น",
+      "audio": "42-s43.mp3",
+      "start": 380.38,
+      "end": 389.1
+    },
+    {
+      "id": "s44",
+      "image": "images/09-moon-monkey-sleeps.png",
+      "text": "มันไม่รู้หรอกว่าในสมุดเขียนว่าอะไร\nมันอ่านไม่ออก… และคงไม่มีวันอ่านออก",
+      "audio": "43-s44.mp3",
+      "start": 390.1,
+      "end": 396.74
+    },
+    {
+      "id": "s45",
+      "image": "images/09-moon-monkey-sleeps.png",
+      "text": "มันรู้แค่ว่า…\nถ้าพลิกไปช้า ๆ ทีละหน้า\nสักวันก็จะเจออะไรดี ๆ",
+      "audio": "44-s45.mp3",
+      "start": 397.74,
+      "end": 404.22
+    },
+    {
+      "id": "s46",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, now very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำอีกครั้งตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่างบ้านหนึ่ง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง นุ่มนวลชวนง่วง ภาพมุมกว้าง",
+      "text": "ข้างนอก ตะเกียงในหมู่บ้านดับไปทีละดวง\nแม่น้ำไหลช้า ๆ\nเหลือแค่พระจันทร์… กับเสียงจิ้งหรีด",
+      "audio": "45-s46.mp3",
+      "start": 405.22,
+      "end": 414.34
+    },
+    {
+      "id": "s47",
+      "image": "images/10-closing-river.png",
+      "text": "ถ้าคืนนี้เธอยังไม่เข้าใจอะไรบางอย่างในชีวิต…\nก็ไม่เป็นไรนะ",
+      "audio": "46-s47.mp3",
+      "start": 415.34,
+      "end": 420.38
+    },
+    {
+      "id": "s48",
+      "image": "images/10-closing-river.png",
+      "text": "บางหน้าก็ยังไม่มีอะไร\nบางหน้าก็มีถั่วรออยู่เม็ดหนึ่ง",
+      "audio": "47-s48.mp3",
+      "start": 421.38,
+      "end": 425.94
+    },
+    {
+      "id": "s49",
+      "image": "images/10-closing-river.png",
+      "text": "พรุ่งนี้ค่อยพลิกอีกหน้า\nคืนนี้… ปิดสมุดไว้ก่อน\nหลับฝันดีนะ",
+      "audio": "48-s49.mp3",
+      "start": 426.94,
+      "end": 432.78
+    }
+  ]
+}

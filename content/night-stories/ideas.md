@@ -13,3 +13,8 @@
 - ห้องสมุดหลังปิด: a librarian reshelving books, each with a tiny story (bedtime)
 - กระต่ายผู้ดูแลดวงจันทร์: moon rabbit gives moonlight away, the town lights up for her (005, user topic, fairy tale)
 - คืนนี้นอนเร็วแน่นอน (tonkla): light comedy, Tonkla never sleeps early; season plan in tonkla.md (006 = #1 penguins)
+
+## นิทานพื้นบ้านไทย (main line from 012, user 2026-12-03)
+- ศรีธนญชัย: #1 ลิงอ่านหนังสือ + ทูลเชิญลงจากแท่น (012); #2 ยืนคร่อมธรณี + ดินยืม (013); #3 ห้ามเห็นหน้า + ปราชญ์ใบ้ (014); next: ขี่หมาแข่งม้า, ปั้นวัวปั้นควาย (pick gentle ones, no cruelty)
+- ดาวลูกไก่ (soften the sad part) · ปลาบู่ทอง (multi-part) · ตาม่องล่าย · ผาแดงนางไอ่ · พระรถเมรี (เขานางนอน) · ยายกะตาปลูกถั่วปลูกงา
+- No ghost tales (แม่นาค, กระสือ) for bedtime.

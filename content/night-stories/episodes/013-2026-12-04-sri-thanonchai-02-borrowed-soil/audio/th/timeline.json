@@ -1,0 +1,407 @@
+{
+  "total": 394.96,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "กลับมาอีกคืน",
+        "en": "Back Again"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "คืนนี้… ศรีธนญชัยกลับมาอีกแล้ว\nกับลิงน้อย เพื่อนตัวเล็กที่ยังอ่านหนังสือไม่ออกเหมือนเดิม",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 8.22
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": "ที่เมืองริมแม่น้ำ ตะเกียงยังจุดหลังละดวง\nน้ำยังไหลช้า ๆ\nและพระราชา… ก็ยังไม่เลิกท้าเขา",
+      "audio": "01-s02.mp3",
+      "start": 9.22,
+      "end": 18.66
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "เข้าก็ไม่ใช่ ออกก็ไม่ใช่",
+        "en": "Neither In Nor Out"
+      },
+      "image": "images/02-doorway-dare.png",
+      "image_prompt": "palace hall at evening, Sri Thanonchai standing exactly on the threshold of a tall ornate golden doorway, one foot inside and one outside, arms folded with a sly smile, Ling Noi the monkey sitting on the threshold beside him, the king seen from behind on his seat inside, courtiers kneeling, lanterns, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรงยามเย็น ศรีธนญชัยยืนตรงธรณีประตูทองสูงพอดี เท้าข้างหนึ่งอยู่ในอีกข้างอยู่นอก กอดอกยิ้มเจ้าเล่ห์ ลิงน้อยนั่งบนธรณีข้าง ๆ พระราชาประทับข้างในเห็นจากด้านหลัง ขุนนางหมอบ ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": "เย็นวันหนึ่ง พระราชารับสั่งว่า\n\"ศรีธนญชัย เจ้าจงเข้ามาก็ไม่ใช่ ออกไปก็ไม่ใช่\nถ้าทำไม่ได้ เจ้าแพ้\"",
+      "audio": "02-s03.mp3",
+      "start": 19.66,
+      "end": 29.98
+    },
+    {
+      "id": "s04",
+      "image": "images/02-doorway-dare.png",
+      "text": "ขุนนางมองหน้ากัน\nเข้ามาก็ผิด ออกไปก็ผิด\nแล้วจะให้ยืนตรงไหน",
+      "audio": "03-s04.mp3",
+      "start": 30.98,
+      "end": 36.9
+    },
+    {
+      "id": "s05",
+      "image": "images/02-doorway-dare.png",
+      "text": "ศรีธนญชัยเดินไปที่ประตูช้า ๆ\nแล้วหยุด… ยืนคร่อมธรณีประตูพอดี\nเท้าหนึ่งอยู่ข้างใน อีกเท้าอยู่ข้างนอก",
+      "audio": "04-s05.mp3",
+      "start": 37.9,
+      "end": 47.9
+    },
+    {
+      "id": "s06",
+      "image": "images/02-doorway-dare.png",
+      "text": "ลิงน้อยวิ่งตามมา\nแล้วนั่งลงบนธรณีประตูด้วย\nทำหน้าเหมือนนี่คือที่นั่งประจำของมัน",
+      "audio": "05-s06.mp3",
+      "start": 48.9,
+      "end": 56.26
+    },
+    {
+      "id": "s07",
+      "image": "images/03-king-sighs.png",
+      "image_prompt": "the king seen from behind on his golden seat, rubbing his forehead with one hand in tired amusement, courtiers hiding smiles, a tall lantern, Sri Thanonchai and Ling Noi small in the doorway in the distance, medium-wide shot",
+      "image_prompt_th": "พระราชาประทับบนแท่นทองเห็นจากด้านหลัง เอามือนวดหน้าผากแบบเหนื่อยแต่ขำ ขุนนางแอบยิ้ม ตะเกียงสูง ศรีธนญชัยกับลิงน้อยตัวเล็ก ๆ อยู่ที่ประตูไกล ๆ ภาพระยะกลางค่อนกว้าง",
+      "text": "พระราชาเอามือนวดหน้าผาก\n\"ศรีธนญชัย… เจ้านี่มัน…\"\nแล้วก็หาคำต่อไม่เจอ",
+      "audio": "06-s07.mp3",
+      "start": 57.26,
+      "end": 65.02
+    },
+    {
+      "id": "s08",
+      "image": "images/03-king-sighs.png",
+      "text": "วันนั้นพระราชาไม่ได้ทรงพระสรวล\nพระองค์แค่ถอนหายใจยาว ๆ\nเพราะแพ้ศรีธนญชัยมาเป็นครั้งที่เท่าไรแล้วก็ไม่รู้",
+      "audio": "07-s08.mp3",
+      "start": 66.02,
+      "end": 75.14
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "คำสั่งห้าม",
+        "en": "The Order"
+      },
+      "image": "images/03-king-sighs.png",
+      "text": "แล้วพระองค์ก็รับสั่งออกมาในวันที่อารมณ์ไม่ดี\n\"ศรีธนญชัย… ตั้งแต่พรุ่งนี้\nห้ามเจ้าเหยียบแผ่นดินเมืองนี้อีก\"",
+      "audio": "08-s09.mp3",
+      "start": 76.14,
+      "end": 84.86
+    },
+    {
+      "id": "s10",
+      "image": "images/03-king-sighs.png",
+      "text": "ท้องพระโรงเงียบไปหมด\nครั้งนี้… ไม่มีใครหัวเราะเลย",
+      "audio": "09-s10.mp3",
+      "start": 85.86,
+      "end": 91.14
+    },
+    {
+      "id": "s11",
+      "image": "images/04-banished.png",
+      "image_prompt": "daybreak at the city gate, Sri Thanonchai walking out along a dirt road carrying a small cloth bundle on a stick over his shoulder, Ling Noi riding on his shoulder looking back, guards at the gate seen small, misty rice fields, soft pink dawn sky, wide shot, gently sad but not tragic",
+      "image_prompt_th": "รุ่งเช้าที่ประตูเมือง ศรีธนญชัยเดินออกไปตามถนนดิน แบกห่อผ้าเล็ก ๆ ปลายไม้พาดบ่า ลิงน้อยนั่งบนบ่าหันมองกลับ ทหารเฝ้าประตูตัวเล็ก ๆ ทุ่งนามีหมอก ฟ้ารุ่งสีชมพูอ่อน ภาพมุมกว้าง เศร้านิด ๆ แต่ไม่หดหู่",
+      "text": "เช้าวันต่อมา ศรีธนญชัยห่อผ้าผืนเล็ก\nใส่ข้าวเหนียวหนึ่งห่อ เสื้ออีกตัว\nแล้วก็ลิงน้อย… ที่ไม่ยอมลงจากบ่า",
+      "audio": "10-s11.mp3",
+      "start": 92.14,
+      "end": 102.06
+    },
+    {
+      "id": "s12",
+      "image": "images/04-banished.png",
+      "text": "เขาเดินออกจากประตูเมือง\nผ่านทุ่งนาที่ยังมีหมอก\nลิงน้อยหันกลับไปมองบ้าน… หลายครั้ง",
+      "audio": "11-s12.mp3",
+      "start": 103.06,
+      "end": 111.06
+    },
+    {
+      "id": "s13",
+      "image": "images/04-banished.png",
+      "text": "เขาเดินไปหลายวัน\nข้ามแม่น้ำ ข้ามทุ่ง ข้ามเนินเขา\nจนถึงเมืองที่ไกลมาก… ไกลจนลมมีกลิ่นต้นสน",
+      "audio": "12-s13.mp3",
+      "start": 112.06,
+      "end": 122.14
+    },
+    {
+      "id": "s14",
+      "image": "images/05-faraway-town.png",
+      "image_prompt": "night in a faraway mountain town with different houses (stone walls, round lanterns, pine trees), Sri Thanonchai sitting alone on a step eating from a small bowl, Ling Noi asleep in his lap, a big moon over the mountains, quiet and a little lonely, wide shot",
+      "image_prompt_th": "กลางคืนในเมืองบนเขาที่อยู่ไกล บ้านหน้าตาต่างออกไป (กำแพงหิน โคมกลม ต้นสน) ศรีธนญชัยนั่งกินข้าวถ้วยเล็กคนเดียวบนขั้นบันได ลิงน้อยหลับบนตัก พระจันทร์ดวงโตเหนือภูเขา เงียบและเหงานิด ๆ ภาพมุมกว้าง",
+      "text": "เมืองนั้นบ้านเป็นกำแพงหิน\nตะเกียงเป็นโคมกลม ๆ\nคนพูดสำเนียงแปลกหู แต่ใจดี",
+      "audio": "13-s14.mp3",
+      "start": 123.14,
+      "end": 130.98
+    },
+    {
+      "id": "s15",
+      "image": "images/05-faraway-town.png",
+      "text": "ศรีธนญชัยรับจ้างตักน้ำ ผ่าฟืน\nตกเย็นได้ข้าวหนึ่งถ้วย\nกินคนเดียว บนขั้นบันไดหน้าบ้านคนอื่น",
+      "audio": "14-s15.mp3",
+      "start": 131.98,
+      "end": 141.5
+    },
+    {
+      "id": "s16",
+      "image": "images/05-faraway-town.png",
+      "text": "คืนนั้นลิงน้อยหลับอยู่บนตัก\nส่วนเขานั่งมองพระจันทร์\nพระจันทร์ดวงเดียวกับที่บ้าน… แต่ไม่รู้ทำไม ดูไกลกว่า",
+      "audio": "15-s16.mp3",
+      "start": 142.5,
+      "end": 152.5
+    },
+    {
+      "id": "s17",
+      "image": "images/05-faraway-town.png",
+      "text": "คนที่ไม่เคยแพ้ใครเลยสักครั้ง\nคืนนั้นรู้สึกเหมือนแพ้อะไรบางอย่าง\nที่ไม่รู้จะเถียงกับใคร",
+      "audio": "16-s17.mp3",
+      "start": 153.5,
+      "end": 161.02
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ดินยืม",
+        "en": "Borrowed Soil"
+      },
+      "image": "images/06-digging-soil.png",
+      "image_prompt": "moonlit field outside the mountain town, Sri Thanonchai happily shoveling dark soil into a wooden ox cart, Ling Noi helping by carrying a tiny handful of soil, a patient grey ox waiting, pine trees, medium-wide shot, funny",
+      "image_prompt_th": "ทุ่งนอกเมืองบนเขาใต้แสงจันทร์ ศรีธนญชัยตักดินสีเข้มใส่เกวียนไม้อย่างอารมณ์ดี ลิงน้อยช่วยกำดินมาหยิบมือเล็ก ๆ วัวสีเทานั่งรออย่างอดทน ต้นสน ภาพระยะกลางค่อนกว้าง ตลก",
+      "text": "แล้วเช้าวันหนึ่ง เขาก็นึกถึงคำสั่งของพระราชาอีกครั้ง\nคำต่อคำ… แบบที่เขาชอบฟังเสมอ",
+      "audio": "17-s18.mp3",
+      "start": 162.02,
+      "end": 170.1
+    },
+    {
+      "id": "s19",
+      "image": "images/06-digging-soil.png",
+      "text": "\"ห้ามเหยียบแผ่นดินเมืองนี้\"\nเมืองนี้… คือเมืองของพระราชา\nไม่ใช่แผ่นดินของเมืองอื่น",
+      "audio": "18-s19.mp3",
+      "start": 171.1,
+      "end": 178.38
+    },
+    {
+      "id": "s20",
+      "image": "images/06-digging-soil.png",
+      "text": "ศรีธนญชัยยิ้มเป็นครั้งแรกในรอบหลายวัน\nเขาขอยืมเกวียนกับวัวหนึ่งตัว\nแล้วเริ่มตักดินของเมืองไกลใส่เกวียน",
+      "audio": "19-s20.mp3",
+      "start": 179.38,
+      "end": 188.1
+    },
+    {
+      "id": "s21",
+      "image": "images/06-digging-soil.png",
+      "text": "ลิงน้อยช่วยด้วย\nมันกำดินมาได้ทีละหยิบมือ\nแล้ววางลงในเกวียนอย่างภูมิใจที่สุด",
+      "audio": "20-s21.mp3",
+      "start": 189.1,
+      "end": 195.98
+    },
+    {
+      "id": "s22",
+      "image": "images/06-digging-soil.png",
+      "text": "ชาวเมืองมาถามว่า \"เอาดินไปทำอะไร\"\nเขาตอบว่า \"เอาไปยืนครับ\"\nชาวเมืองพยักหน้า… แต่ไม่เข้าใจเลย",
+      "audio": "21-s22.mp3",
+      "start": 196.98,
+      "end": 206.74
+    },
+    {
+      "id": "s23",
+      "image": "images/07-cart-journey.png",
+      "image_prompt": "a long country road under the stars, the ox cart full of soil rolling slowly, Sri Thanonchai standing on top of the soil like a captain, Ling Noi sitting on his head, fireflies along the road, distant hills, wide shot, whimsical",
+      "image_prompt_th": "ถนนชนบทยาวใต้ดวงดาว เกวียนบรรทุกดินเต็มคันค่อย ๆ เคลื่อนไป ศรีธนญชัยยืนบนกองดินเหมือนกัปตัน ลิงน้อยนั่งบนหัว หิ่งห้อยข้างทาง เนินเขาไกล ๆ ภาพมุมกว้าง แฟนตาซีน่ารัก",
+      "text": "เกวียนเต็มไปด้วยดิน\nศรีธนญชัยปีนขึ้นไปยืนข้างบน\nแล้วก็ไม่ลงมาอีกเลย ตลอดทาง",
+      "audio": "22-s23.mp3",
+      "start": 207.74,
+      "end": 214.94
+    },
+    {
+      "id": "s24",
+      "image": "images/07-cart-journey.png",
+      "text": "เกวียนค่อย ๆ เคลื่อน\nเอี๊ยด… อ๊าด…\nเอี๊ยด… อ๊าด…",
+      "audio": "23-s24.mp3",
+      "start": 215.94,
+      "end": 221.3
+    },
+    {
+      "id": "s25",
+      "image": "images/07-cart-journey.png",
+      "text": "กินข้าวก็กินบนกองดิน\nนอนก็นอนบนกองดิน\nลิงน้อยนั่งบนหัวเขา เหมือนกัปตันเรือตัวจิ๋ว",
+      "audio": "24-s25.mp3",
+      "start": 222.3,
+      "end": 230.38
+    },
+    {
+      "id": "s26",
+      "image": "images/07-cart-journey.png",
+      "text": "หิ่งห้อยบินตามข้างทาง\nวัวเดินช้า ๆ ไม่รีบ\nเพราะวัวก็ไม่รู้ว่าทำไมต้องรีบ",
+      "audio": "25-s26.mp3",
+      "start": 231.38,
+      "end": 238.98
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "กลับบ้าน",
+        "en": "Home"
+      },
+      "image": "images/08-cart-at-gate.png",
+      "image_prompt": "morning at the home city gate, the ox cart of soil parked in front of the palace, Sri Thanonchai standing on the soil bowing politely, guards and villagers staring with open mouths, the king seen from behind on a balcony above, wide shot, comedic",
+      "image_prompt_th": "เช้าที่ประตูเมืองบ้านเกิด เกวียนบรรทุกดินจอดหน้าวัง ศรีธนญชัยยืนบนกองดินก้มคำนับอย่างสุภาพ ทหารกับชาวบ้านอ้าปากค้าง พระราชาประทับบนระเบียงด้านบนเห็นจากด้านหลัง ภาพมุมกว้าง ขำ ๆ",
+      "text": "เช้าวันหนึ่ง เกวียนก็มาจอดหน้าวัง\nทหารชี้หน้า \"ศรีธนญชัย! พระราชาห้ามเจ้าเหยียบแผ่นดินนี้!\"",
+      "audio": "26-s27.mp3",
+      "start": 239.98,
+      "end": 248.38
+    },
+    {
+      "id": "s28",
+      "image": "images/08-cart-at-gate.png",
+      "text": "ศรีธนญชัยก้มคำนับอย่างสุภาพ\n\"ข้าไม่ได้เหยียบแผ่นดินนี้เลยสักก้าวครับ\nข้ายืนอยู่บนแผ่นดินเมืองอื่น\"",
+      "audio": "27-s28.mp3",
+      "start": 249.38,
+      "end": 257.46
+    },
+    {
+      "id": "s29",
+      "image": "images/08-cart-at-gate.png",
+      "text": "ชาวบ้านมามุงดูกันเต็มไปหมด\nยายข้างบ้านกระซิบว่า \"กลับมาแล้ว…\"\nเด็กผู้ชายกระซิบว่า \"มากับดินด้วย\"",
+      "audio": "28-s29.mp3",
+      "start": 258.46,
+      "end": 267.58
+    },
+    {
+      "id": "s30",
+      "image": "images/11-king-laughs-balcony.png",
+      "image_prompt": "the king on a palace balcony seen from behind and to the side, laughing with one hand on the railing, below him Sri Thanonchai and Ling Noi on the soil cart waving up, morning light turning gold, wide shot, warm",
+      "image_prompt_th": "พระราชาบนระเบียงวังเห็นจากด้านหลังเฉียงข้าง ทรงพระสรวลมือจับราว ด้านล่างศรีธนญชัยกับลิงน้อยบนเกวียนดินโบกมือขึ้นมา แสงเช้าเริ่มเป็นสีทอง ภาพมุมกว้าง อบอุ่น",
+      "text": "พระราชาออกมาที่ระเบียง\nทอดพระเนตรลงมา\nเห็นชายหนุ่มคนหนึ่ง ยืนอยู่บนกองดินกองโต กับลิงหนึ่งตัวบนหัว",
+      "audio": "29-s30.mp3",
+      "start": 268.58,
+      "end": 278.1
+    },
+    {
+      "id": "s31",
+      "image": "images/11-king-laughs-balcony.png",
+      "text": "พระองค์พยายามทำพระพักตร์ขรึม\nพยายามอยู่นานมาก…\nแล้วก็ทรงพระสรวลออกมาจนต้องจับราวระเบียงไว้",
+      "audio": "30-s31.mp3",
+      "start": 279.1,
+      "end": 287.66
+    },
+    {
+      "id": "s32",
+      "image": "images/11-king-laughs-balcony.png",
+      "text": "\"พอแล้ว ๆ ศรีธนญชัย ลงมาเถอะ\nเมืองนี้มันเงียบเกินไป ตอนที่ไม่มีเจ้า\"",
+      "audio": "31-s32.mp3",
+      "start": 288.66,
+      "end": 295.46
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "ดินสองแผ่น",
+        "en": "Two Kinds of Soil"
+      },
+      "image": "images/09-palm-of-soil.png",
+      "image_prompt": "close-up of Sri Thanonchai's open hands holding a small pile of dark soil, Ling Noi's little paw reaching to touch it, soft lantern light, warm and tender, close shot",
+      "image_prompt_th": "ภาพใกล้มือของศรีธนญชัยที่แบออกถือดินสีเข้มกองเล็ก ๆ อุ้งมือเล็ก ๆ ของลิงน้อยเอื้อมมาแตะ แสงตะเกียงนุ่ม อบอุ่นอ่อนโยน ภาพระยะใกล้",
+      "text": "ศรีธนญชัยกระโดดลงจากเกวียน\nเท้าแตะดินบ้านเกิด… เย็น ๆ ชื้น ๆ\nกลิ่นเหมือนแม่น้ำหลังฝนตก",
+      "audio": "32-s33.mp3",
+      "start": 296.46,
+      "end": 305.5
+    },
+    {
+      "id": "s34",
+      "image": "images/09-palm-of-soil.png",
+      "text": "แต่เขาไม่ได้ทิ้งดินจากเมืองไกล\nเขากำมันไว้หนึ่งกำมือ\nลิงน้อยเอื้อมมาแตะเบา ๆ เหมือนแตะของสำคัญ",
+      "audio": "33-s34.mp3",
+      "start": 306.5,
+      "end": 315.38
+    },
+    {
+      "id": "s35",
+      "image": "images/12-garden-of-two-soils.png",
+      "image_prompt": "night beside Sri Thanonchai's wooden house, a small vegetable garden where dark mountain soil and lighter river soil are mixed, tiny green sprouts, Sri Thanonchai watering it with a clay pot, Ling Noi sniffing a sprout, lantern, crescent moon, medium-wide shot, peaceful",
+      "image_prompt_th": "กลางคืนข้างบ้านไม้ของศรีธนญชัย แปลงผักเล็ก ๆ ที่ดินภูเขาสีเข้มผสมกับดินริมน้ำสีอ่อน ต้นกล้าเขียวเล็ก ๆ ศรีธนญชัยรดน้ำด้วยหม้อดิน ลิงน้อยดมต้นกล้า ตะเกียง พระจันทร์เสี้ยว ภาพระยะกลางค่อนกว้าง สงบ",
+      "text": "คืนนั้น เขาเอาดินจากเมืองไกล\nมาผสมกับดินริมแม่น้ำข้างบ้าน\nทำเป็นแปลงผักเล็ก ๆ หนึ่งแปลง",
+      "audio": "34-s35.mp3",
+      "start": 316.38,
+      "end": 324.22
+    },
+    {
+      "id": "s36",
+      "image": "images/12-garden-of-two-soils.png",
+      "text": "ดินเมืองไกลสีเข้ม ดินริมน้ำสีอ่อน\nอยู่ด้วยกันได้ดีกว่าที่คิด\nไม่กี่วัน ก็มีต้นกล้าเล็ก ๆ โผล่ขึ้นมา",
+      "audio": "35-s36.mp3",
+      "start": 325.22,
+      "end": 334.82
+    },
+    {
+      "id": "s37",
+      "image": "images/12-garden-of-two-soils.png",
+      "text": "ลิงน้อยดมต้นกล้าทุกเช้า\nเหมือนจะเช็กว่ามันยังอยู่ดีไหม",
+      "audio": "36-s37.mp3",
+      "start": 335.82,
+      "end": 340.78
+    },
+    {
+      "id": "s38",
+      "chapter": {
+        "th": "สิ่งที่ดินรู้",
+        "en": "What the Soil Knew"
+      },
+      "image": "images/13-sleep-by-garden.png",
+      "image_prompt": "late night, Sri Thanonchai asleep on a mat on his porch, one hand hanging down touching the soil of the little garden, Ling Noi asleep curled on his chest, lamp turned low, fireflies over the sprouts, wide shot, very calm",
+      "image_prompt_th": "ดึกมาก ศรีธนญชัยหลับบนเสื่อที่ชานบ้าน มือข้างหนึ่งห้อยลงแตะดินในแปลงผักเล็ก ๆ ลิงน้อยนอนขดบนอก ตะเกียงหรี่ หิ่งห้อยเหนือต้นกล้า ภาพมุมกว้าง สงบมาก",
+      "text": "คนที่ไม่เคยแพ้ใคร\nเรียนรู้อะไรบางอย่างจากการเดินทางครั้งนั้น",
+      "audio": "37-s38.mp3",
+      "start": 341.78,
+      "end": 346.9
+    },
+    {
+      "id": "s39",
+      "image": "images/13-sleep-by-garden.png",
+      "text": "ว่าบ้าน… ไม่ได้มีแค่ที่เดียว\nบางทีเราก็พกมันไปได้ ทีละกำมือ\nแล้วค่อย ๆ ปลูกใหม่ ตรงที่เรายืนอยู่",
+      "audio": "38-s39.mp3",
+      "start": 347.9,
+      "end": 358.14
+    },
+    {
+      "id": "s40",
+      "image": "images/13-sleep-by-garden.png",
+      "text": "คืนนั้นเขาหลับที่ชานบ้าน\nมือข้างหนึ่งห้อยลงแตะดินในแปลงผัก\nลิงน้อยนอนขดอยู่บนอก",
+      "audio": "39-s40.mp3",
+      "start": 359.14,
+      "end": 367.22
+    },
+    {
+      "id": "s41",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "ถ้าคืนนี้เธออยู่ไกลจากบ้าน…\nหรืออยู่ในที่ที่ยังไม่รู้สึกว่าเป็นบ้าน\nก็ไม่เป็นไรนะ",
+      "audio": "40-s41.mp3",
+      "start": 368.22,
+      "end": 375.34
+    },
+    {
+      "id": "s42",
+      "image": "images/10-closing-river.png",
+      "text": "เตียงที่เธอนอนอยู่ตอนนี้\nก็คือดินผืนเล็ก ๆ ของเธอ\nคืนนี้… ยืนบนมันไม่ได้ แต่นอนบนมันได้",
+      "audio": "41-s42.mp3",
+      "start": 376.34,
+      "end": 385.46
+    },
+    {
+      "id": "s43",
+      "image": "images/10-closing-river.png",
+      "text": "พรุ่งนี้ค่อยปลูกอะไรใหม่\nคืนนี้… หลับให้สบาย\nหลับฝันดีนะ",
+      "audio": "42-s43.mp3",
+      "start": 386.46,
+      "end": 392.46
+    }
+  ]
+}

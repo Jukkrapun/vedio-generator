@@ -1,0 +1,407 @@
+{
+  "total": 436.16,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "กลับมาอีกคืน",
+        "en": "Back Again"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "Tonight… Sri Thanonchai is back,\nwith Ling Noi, his little friend who still can't read.",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 6.46
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": "In the town by the river, every house still lit one lamp.\nThe water still moved slowly.\nAnd the king… still hadn't stopped challenging him.",
+      "audio": "01-s02.mp3",
+      "start": 7.46,
+      "end": 19.7
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "เข้าก็ไม่ใช่ ออกก็ไม่ใช่",
+        "en": "Neither In Nor Out"
+      },
+      "image": "images/02-doorway-dare.png",
+      "image_prompt": "palace hall at evening, Sri Thanonchai standing exactly on the threshold of a tall ornate golden doorway, one foot inside and one outside, arms folded with a sly smile, Ling Noi the monkey sitting on the threshold beside him, the king seen from behind on his seat inside, courtiers kneeling, lanterns, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรงยามเย็น ศรีธนญชัยยืนตรงธรณีประตูทองสูงพอดี เท้าข้างหนึ่งอยู่ในอีกข้างอยู่นอก กอดอกยิ้มเจ้าเล่ห์ ลิงน้อยนั่งบนธรณีข้าง ๆ พระราชาประทับข้างในเห็นจากด้านหลัง ขุนนางหมอบ ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": "One evening, the king declared,\n\"Sri Thanonchai, come in, but don't come in. Go out, but don't go out.\nIf you can't, you lose.\"",
+      "audio": "02-s03.mp3",
+      "start": 20.7,
+      "end": 33.66
+    },
+    {
+      "id": "s04",
+      "image": "images/02-doorway-dare.png",
+      "text": "The courtiers looked at each other.\nComing in was wrong. Going out was wrong.\nSo where could anyone stand?",
+      "audio": "03-s04.mp3",
+      "start": 34.66,
+      "end": 42.82
+    },
+    {
+      "id": "s05",
+      "image": "images/02-doorway-dare.png",
+      "text": "Sri Thanonchai walked slowly to the door\nand stopped… right on the threshold,\none foot inside, one foot outside.",
+      "audio": "04-s05.mp3",
+      "start": 43.82,
+      "end": 52.14
+    },
+    {
+      "id": "s06",
+      "image": "images/02-doorway-dare.png",
+      "text": "Ling Noi ran after him\nand sat right down on the threshold too,\nas if it had always been her seat.",
+      "audio": "05-s06.mp3",
+      "start": 53.14,
+      "end": 59.14
+    },
+    {
+      "id": "s07",
+      "image": "images/03-king-sighs.png",
+      "image_prompt": "the king seen from behind on his golden seat, rubbing his forehead with one hand in tired amusement, courtiers hiding smiles, a tall lantern, Sri Thanonchai and Ling Noi small in the doorway in the distance, medium-wide shot",
+      "image_prompt_th": "พระราชาประทับบนแท่นทองเห็นจากด้านหลัง เอามือนวดหน้าผากแบบเหนื่อยแต่ขำ ขุนนางแอบยิ้ม ตะเกียงสูง ศรีธนญชัยกับลิงน้อยตัวเล็ก ๆ อยู่ที่ประตูไกล ๆ ภาพระยะกลางค่อนกว้าง",
+      "text": "The king rubbed his forehead.\n\"Sri Thanonchai… you are…\"\nand he couldn't find the end of the sentence.",
+      "audio": "06-s07.mp3",
+      "start": 60.14,
+      "end": 68.86
+    },
+    {
+      "id": "s08",
+      "image": "images/03-king-sighs.png",
+      "text": "That day, the king didn't laugh.\nHe only sighed a long sigh,\nbecause he had lost to Sri Thanonchai more times than he could count.",
+      "audio": "07-s08.mp3",
+      "start": 69.86,
+      "end": 80.02
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "คำสั่งห้าม",
+        "en": "The Order"
+      },
+      "image": "images/03-king-sighs.png",
+      "text": "Then, on a grumpy day, he gave an order.\n\"Sri Thanonchai… from tomorrow on,\nyou may not set foot on the soil of this land.\"",
+      "audio": "08-s09.mp3",
+      "start": 81.02,
+      "end": 91.58
+    },
+    {
+      "id": "s10",
+      "image": "images/03-king-sighs.png",
+      "text": "The hall went completely still.\nThis time… nobody laughed.",
+      "audio": "09-s10.mp3",
+      "start": 92.58,
+      "end": 98.82
+    },
+    {
+      "id": "s11",
+      "image": "images/04-banished.png",
+      "image_prompt": "daybreak at the city gate, Sri Thanonchai walking out along a dirt road carrying a small cloth bundle on a stick over his shoulder, Ling Noi riding on his shoulder looking back, guards at the gate seen small, misty rice fields, soft pink dawn sky, wide shot, gently sad but not tragic",
+      "image_prompt_th": "รุ่งเช้าที่ประตูเมือง ศรีธนญชัยเดินออกไปตามถนนดิน แบกห่อผ้าเล็ก ๆ ปลายไม้พาดบ่า ลิงน้อยนั่งบนบ่าหันมองกลับ ทหารเฝ้าประตูตัวเล็ก ๆ ทุ่งนามีหมอก ฟ้ารุ่งสีชมพูอ่อน ภาพมุมกว้าง เศร้านิด ๆ แต่ไม่หดหู่",
+      "text": "The next morning, Sri Thanonchai packed a small cloth bundle:\none parcel of sticky rice, one spare shirt,\nand Ling Noi… who refused to get off his shoulder.",
+      "audio": "10-s11.mp3",
+      "start": 99.82,
+      "end": 112.94
+    },
+    {
+      "id": "s12",
+      "image": "images/04-banished.png",
+      "text": "He walked out through the city gate,\npast rice fields still wrapped in mist.\nLing Noi turned back to look at home… many times.",
+      "audio": "11-s12.mp3",
+      "start": 113.94,
+      "end": 124.18
+    },
+    {
+      "id": "s13",
+      "image": "images/04-banished.png",
+      "text": "He walked for many days,\nacross rivers, across fields, across hills,\nuntil he reached a town so far away… the wind smelled of pine.",
+      "audio": "12-s13.mp3",
+      "start": 125.18,
+      "end": 138.54
+    },
+    {
+      "id": "s14",
+      "image": "images/05-faraway-town.png",
+      "image_prompt": "night in a faraway mountain town with different houses (stone walls, round lanterns, pine trees), Sri Thanonchai sitting alone on a step eating from a small bowl, Ling Noi asleep in his lap, a big moon over the mountains, quiet and a little lonely, wide shot",
+      "image_prompt_th": "กลางคืนในเมืองบนเขาที่อยู่ไกล บ้านหน้าตาต่างออกไป (กำแพงหิน โคมกลม ต้นสน) ศรีธนญชัยนั่งกินข้าวถ้วยเล็กคนเดียวบนขั้นบันได ลิงน้อยหลับบนตัก พระจันทร์ดวงโตเหนือภูเขา เงียบและเหงานิด ๆ ภาพมุมกว้าง",
+      "text": "In that town, the houses had stone walls.\nThe lanterns were round.\nPeople spoke with a strange accent, but they were kind.",
+      "audio": "13-s14.mp3",
+      "start": 139.54,
+      "end": 147.94
+    },
+    {
+      "id": "s15",
+      "image": "images/05-faraway-town.png",
+      "text": "Sri Thanonchai fetched water and chopped wood for work.\nIn the evening he got one bowl of rice,\nand ate it alone, on the step of someone else's house.",
+      "audio": "14-s15.mp3",
+      "start": 148.94,
+      "end": 159.26
+    },
+    {
+      "id": "s16",
+      "image": "images/05-faraway-town.png",
+      "text": "That night, Ling Noi slept in his lap\nwhile he sat looking at the moon.\nThe same moon as at home… but somehow, it looked farther away.",
+      "audio": "15-s16.mp3",
+      "start": 160.26,
+      "end": 170.5
+    },
+    {
+      "id": "s17",
+      "image": "images/05-faraway-town.png",
+      "text": "The man who had never lost an argument\nfelt, that night, that he had lost something,\nand there was no one to argue with.",
+      "audio": "16-s17.mp3",
+      "start": 171.5,
+      "end": 179.9
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ดินยืม",
+        "en": "Borrowed Soil"
+      },
+      "image": "images/06-digging-soil.png",
+      "image_prompt": "moonlit field outside the mountain town, Sri Thanonchai happily shoveling dark soil into a wooden ox cart, Ling Noi helping by carrying a tiny handful of soil, a patient grey ox waiting, pine trees, medium-wide shot, funny",
+      "image_prompt_th": "ทุ่งนอกเมืองบนเขาใต้แสงจันทร์ ศรีธนญชัยตักดินสีเข้มใส่เกวียนไม้อย่างอารมณ์ดี ลิงน้อยช่วยกำดินมาหยิบมือเล็ก ๆ วัวสีเทานั่งรออย่างอดทน ต้นสน ภาพระยะกลางค่อนกว้าง ตลก",
+      "text": "Then one morning, he thought about the king's order again,\nword by word… the way he always listened.",
+      "audio": "17-s18.mp3",
+      "start": 180.9,
+      "end": 187.38
+    },
+    {
+      "id": "s19",
+      "image": "images/06-digging-soil.png",
+      "text": "\"You may not set foot on the soil of this land.\"\nThis land… meant the king's land.\nNot the soil of somewhere else.",
+      "audio": "18-s19.mp3",
+      "start": 188.38,
+      "end": 198.38
+    },
+    {
+      "id": "s20",
+      "image": "images/06-digging-soil.png",
+      "text": "Sri Thanonchai smiled for the first time in many days.\nHe borrowed an ox cart\nand started shoveling the faraway town's soil into it.",
+      "audio": "19-s20.mp3",
+      "start": 199.38,
+      "end": 208.5
+    },
+    {
+      "id": "s21",
+      "image": "images/06-digging-soil.png",
+      "text": "Ling Noi helped too.\nShe carried one tiny handful at a time\nand placed it in the cart with enormous pride.",
+      "audio": "20-s21.mp3",
+      "start": 209.5,
+      "end": 216.86
+    },
+    {
+      "id": "s22",
+      "image": "images/06-digging-soil.png",
+      "text": "The townspeople asked, \"What's the soil for?\"\nHe said, \"For standing on.\"\nThey nodded… without understanding at all.",
+      "audio": "21-s22.mp3",
+      "start": 217.86,
+      "end": 228.02
+    },
+    {
+      "id": "s23",
+      "image": "images/07-cart-journey.png",
+      "image_prompt": "a long country road under the stars, the ox cart full of soil rolling slowly, Sri Thanonchai standing on top of the soil like a captain, Ling Noi sitting on his head, fireflies along the road, distant hills, wide shot, whimsical",
+      "image_prompt_th": "ถนนชนบทยาวใต้ดวงดาว เกวียนบรรทุกดินเต็มคันค่อย ๆ เคลื่อนไป ศรีธนญชัยยืนบนกองดินเหมือนกัปตัน ลิงน้อยนั่งบนหัว หิ่งห้อยข้างทาง เนินเขาไกล ๆ ภาพมุมกว้าง แฟนตาซีน่ารัก",
+      "text": "When the cart was full of soil,\nSri Thanonchai climbed up and stood on top,\nand didn't come down again for the whole journey.",
+      "audio": "22-s23.mp3",
+      "start": 229.02,
+      "end": 236.14
+    },
+    {
+      "id": "s24",
+      "image": "images/07-cart-journey.png",
+      "text": "The cart rolled slowly.\nCreak… creak…\nCreak… creak…",
+      "audio": "23-s24.mp3",
+      "start": 237.14,
+      "end": 247.86
+    },
+    {
+      "id": "s25",
+      "image": "images/07-cart-journey.png",
+      "text": "He ate on top of the soil.\nHe slept on top of the soil.\nLing Noi sat on his head, like a tiny ship's captain.",
+      "audio": "24-s25.mp3",
+      "start": 248.86,
+      "end": 257.98
+    },
+    {
+      "id": "s26",
+      "image": "images/07-cart-journey.png",
+      "text": "Fireflies drifted along the road.\nThe ox walked slowly, in no hurry,\nbecause the ox didn't see why anyone should hurry.",
+      "audio": "25-s26.mp3",
+      "start": 258.98,
+      "end": 268.1
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "กลับบ้าน",
+        "en": "Home"
+      },
+      "image": "images/08-cart-at-gate.png",
+      "image_prompt": "morning at the home city gate, the ox cart of soil parked in front of the palace, Sri Thanonchai standing on the soil bowing politely, guards and villagers staring with open mouths, the king seen from behind on a balcony above, wide shot, comedic",
+      "image_prompt_th": "เช้าที่ประตูเมืองบ้านเกิด เกวียนบรรทุกดินจอดหน้าวัง ศรีธนญชัยยืนบนกองดินก้มคำนับอย่างสุภาพ ทหารกับชาวบ้านอ้าปากค้าง พระราชาประทับบนระเบียงด้านบนเห็นจากด้านหลัง ภาพมุมกว้าง ขำ ๆ",
+      "text": "One morning, the cart rolled to a stop in front of the palace.\nThe guards pointed. \"Sri Thanonchai! The king forbade you to set foot on this land!\"",
+      "audio": "26-s27.mp3",
+      "start": 269.1,
+      "end": 280.62
+    },
+    {
+      "id": "s28",
+      "image": "images/08-cart-at-gate.png",
+      "text": "Sri Thanonchai bowed politely.\n\"I haven't set a single foot on this land.\nI'm standing on the soil of another town.\"",
+      "audio": "27-s28.mp3",
+      "start": 281.62,
+      "end": 289.38
+    },
+    {
+      "id": "s29",
+      "image": "images/08-cart-at-gate.png",
+      "text": "Villagers crowded around.\nThe old neighbour whispered, \"He's back…\"\nThe little boy whispered, \"And he brought dirt.\"",
+      "audio": "28-s29.mp3",
+      "start": 290.38,
+      "end": 300.14
+    },
+    {
+      "id": "s30",
+      "image": "images/11-king-laughs-balcony.png",
+      "image_prompt": "the king on a palace balcony seen from behind and to the side, laughing with one hand on the railing, below him Sri Thanonchai and Ling Noi on the soil cart waving up, morning light turning gold, wide shot, warm",
+      "image_prompt_th": "พระราชาบนระเบียงวังเห็นจากด้านหลังเฉียงข้าง ทรงพระสรวลมือจับราว ด้านล่างศรีธนญชัยกับลิงน้อยบนเกวียนดินโบกมือขึ้นมา แสงเช้าเริ่มเป็นสีทอง ภาพมุมกว้าง อบอุ่น",
+      "text": "The king came out onto the balcony\nand looked down.\nThere stood a young man on a great heap of soil, with a monkey on his head.",
+      "audio": "29-s30.mp3",
+      "start": 301.14,
+      "end": 310.58
+    },
+    {
+      "id": "s31",
+      "image": "images/11-king-laughs-balcony.png",
+      "text": "He tried to keep a stern face.\nHe tried for a very long time…\nthen burst out laughing so hard he had to hold the railing.",
+      "audio": "30-s31.mp3",
+      "start": 311.58,
+      "end": 320.94
+    },
+    {
+      "id": "s32",
+      "image": "images/11-king-laughs-balcony.png",
+      "text": "\"Enough, enough, Sri Thanonchai. Come down.\nThis town has been far too quiet without you.\"",
+      "audio": "31-s32.mp3",
+      "start": 321.94,
+      "end": 329.3
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "ดินสองแผ่น",
+        "en": "Two Kinds of Soil"
+      },
+      "image": "images/09-palm-of-soil.png",
+      "image_prompt": "close-up of Sri Thanonchai's open hands holding a small pile of dark soil, Ling Noi's little paw reaching to touch it, soft lantern light, warm and tender, close shot",
+      "image_prompt_th": "ภาพใกล้มือของศรีธนญชัยที่แบออกถือดินสีเข้มกองเล็ก ๆ อุ้งมือเล็ก ๆ ของลิงน้อยเอื้อมมาแตะ แสงตะเกียงนุ่ม อบอุ่นอ่อนโยน ภาพระยะใกล้",
+      "text": "Sri Thanonchai jumped down from the cart.\nHis feet touched the soil of home… cool and damp,\nsmelling like the river after rain.",
+      "audio": "32-s33.mp3",
+      "start": 330.3,
+      "end": 339.02
+    },
+    {
+      "id": "s34",
+      "image": "images/09-palm-of-soil.png",
+      "text": "But he didn't throw away the soil from the faraway town.\nHe kept one handful.\nLing Noi reached out and touched it gently, as if it were something precious.",
+      "audio": "33-s34.mp3",
+      "start": 340.02,
+      "end": 352.66
+    },
+    {
+      "id": "s35",
+      "image": "images/12-garden-of-two-soils.png",
+      "image_prompt": "night beside Sri Thanonchai's wooden house, a small vegetable garden where dark mountain soil and lighter river soil are mixed, tiny green sprouts, Sri Thanonchai watering it with a clay pot, Ling Noi sniffing a sprout, lantern, crescent moon, medium-wide shot, peaceful",
+      "image_prompt_th": "กลางคืนข้างบ้านไม้ของศรีธนญชัย แปลงผักเล็ก ๆ ที่ดินภูเขาสีเข้มผสมกับดินริมน้ำสีอ่อน ต้นกล้าเขียวเล็ก ๆ ศรีธนญชัยรดน้ำด้วยหม้อดิน ลิงน้อยดมต้นกล้า ตะเกียง พระจันทร์เสี้ยว ภาพระยะกลางค่อนกว้าง สงบ",
+      "text": "That night, he mixed the faraway soil\nwith the river soil beside his house,\nand made one small vegetable patch.",
+      "audio": "34-s35.mp3",
+      "start": 353.66,
+      "end": 361.42
+    },
+    {
+      "id": "s36",
+      "image": "images/12-garden-of-two-soils.png",
+      "text": "The faraway soil was dark, the river soil was pale.\nThey got along better than expected.\nIn a few days, tiny green sprouts came up.",
+      "audio": "35-s36.mp3",
+      "start": 362.42,
+      "end": 372.66
+    },
+    {
+      "id": "s37",
+      "image": "images/12-garden-of-two-soils.png",
+      "text": "Every morning, Ling Noi sniffed the sprouts,\nas if checking that they were still all right.",
+      "audio": "36-s37.mp3",
+      "start": 373.66,
+      "end": 378.54
+    },
+    {
+      "id": "s38",
+      "chapter": {
+        "th": "สิ่งที่ดินรู้",
+        "en": "What the Soil Knew"
+      },
+      "image": "images/13-sleep-by-garden.png",
+      "image_prompt": "late night, Sri Thanonchai asleep on a mat on his porch, one hand hanging down touching the soil of the little garden, Ling Noi asleep curled on his chest, lamp turned low, fireflies over the sprouts, wide shot, very calm",
+      "image_prompt_th": "ดึกมาก ศรีธนญชัยหลับบนเสื่อที่ชานบ้าน มือข้างหนึ่งห้อยลงแตะดินในแปลงผักเล็ก ๆ ลิงน้อยนอนขดบนอก ตะเกียงหรี่ หิ่งห้อยเหนือต้นกล้า ภาพมุมกว้าง สงบมาก",
+      "text": "The man who never lost an argument\nlearned something from that journey.",
+      "audio": "37-s38.mp3",
+      "start": 379.54,
+      "end": 383.3
+    },
+    {
+      "id": "s39",
+      "image": "images/13-sleep-by-garden.png",
+      "text": "That home… isn't only one place.\nSometimes you can carry it with you, one handful at a time,\nand slowly plant it again, right where you're standing.",
+      "audio": "38-s39.mp3",
+      "start": 384.3,
+      "end": 395.74
+    },
+    {
+      "id": "s40",
+      "image": "images/13-sleep-by-garden.png",
+      "text": "That night, he fell asleep on the porch,\none hand hanging down to touch the soil of the garden,\nLing Noi curled up on his chest.",
+      "audio": "39-s40.mp3",
+      "start": 396.74,
+      "end": 404.74
+    },
+    {
+      "id": "s41",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "If tonight you're far from home…\nor somewhere that doesn't feel like home yet…\nthat's okay.",
+      "audio": "40-s41.mp3",
+      "start": 405.74,
+      "end": 411.9
+    },
+    {
+      "id": "s42",
+      "image": "images/10-closing-river.png",
+      "text": "The bed you're lying on right now\nis your own small patch of soil.\nTonight… you don't have to stand on it. You can just lie down.",
+      "audio": "41-s42.mp3",
+      "start": 412.9,
+      "end": 424.98
+    },
+    {
+      "id": "s43",
+      "image": "images/10-closing-river.png",
+      "text": "Tomorrow, you can plant something new.\nTonight… just rest.\nSleep well.",
+      "audio": "42-s43.mp3",
+      "start": 425.98,
+      "end": 433.66
+    }
+  ]
+}

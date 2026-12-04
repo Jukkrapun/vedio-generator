@@ -1,0 +1,395 @@
+{
+  "total": 393.88,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนที่สาม",
+        "en": "The Third Night"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "คืนนี้… เมืองริมแม่น้ำยังจุดตะเกียงหลังละดวงเหมือนเดิม\nและศรีธนญชัย… ก็ยังทำให้พระราชาปวดหัวเหมือนเดิม",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 10.06
+    },
+    {
+      "id": "s02",
+      "image": "images/01-lantern-village.png",
+      "text": "ลิงน้อยยังอ่านหนังสือไม่ออก\nแปลงผักข้างบ้านมีต้นกล้าขึ้นมาอีกสามต้น\nทุกอย่างเรียบร้อยดี… จนถึงวันที่เขาทำให้พระราชาหงุดหงิดอีกครั้ง",
+      "audio": "01-s02.mp3",
+      "start": 11.06,
+      "end": 22.98
+    },
+    {
+      "id": "s03",
+      "chapter": {
+        "th": "ห้ามเห็นหน้า",
+        "en": "Not Your Face"
+      },
+      "image": "images/02-no-face-order.png",
+      "image_prompt": "palace hall in lantern light, the king seen from behind on his golden seat pointing toward the door with a stern but tired gesture, Sri Thanonchai in the middle of the hall frozen mid-bow, Ling Noi covering her own eyes with her paws, courtiers kneeling, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรงใต้แสงตะเกียง พระราชาประทับบนแท่นทองเห็นจากด้านหลัง ชี้ไปทางประตูแบบดุแต่เหนื่อย ศรีธนญชัยกลางห้องค้างอยู่ในท่าก้มกราบ ลิงน้อยเอามือปิดตาตัวเอง ขุนนางหมอบ ภาพมุมกว้าง ขำ ๆ",
+      "text": "วันนั้นพระราชาชี้ไปที่ประตู\n\"ศรีธนญชัย! เราไม่อยากเห็นหน้าเจ้าอีก!\"",
+      "audio": "02-s03.mp3",
+      "start": 23.98,
+      "end": 30.14
+    },
+    {
+      "id": "s04",
+      "image": "images/02-no-face-order.png",
+      "text": "ศรีธนญชัยค้างอยู่ในท่าก้มกราบ\nลิงน้อยรีบเอามือปิดตาตัวเอง\nเหมือนกลัวว่าพระราชาจะไม่อยากเห็นหน้ามันด้วย",
+      "audio": "03-s04.mp3",
+      "start": 31.14,
+      "end": 39.62
+    },
+    {
+      "id": "s05",
+      "image": "images/03-walking-backward.png",
+      "image_prompt": "a market street in the riverside town at dusk, Sri Thanonchai walking carefully backward through the crowd with his back toward the palace, Ling Noi on his shoulder facing forward and guiding him with one pointing paw, market sellers watching amused, lanterns, wide shot, funny",
+      "image_prompt_th": "ถนนตลาดในเมืองริมน้ำยามโพล้เพล้ ศรีธนญชัยเดินถอยหลังอย่างระวังผ่านฝูงคน หันหลังให้วัง ลิงน้อยบนบ่าหันหน้าไปข้างหน้าชี้ทางให้ แม่ค้ามองอย่างขำ ๆ ตะเกียง ภาพมุมกว้าง ตลก",
+      "text": "ตั้งแต่วันนั้น ศรีธนญชัยก็เดินถอยหลังทุกครั้งที่ผ่านหน้าวัง\nช้า ๆ… ระวัง ๆ\nหันหลังให้วังตลอดเวลา",
+      "audio": "04-s05.mp3",
+      "start": 40.62,
+      "end": 50.54
+    },
+    {
+      "id": "s06",
+      "image": "images/03-walking-backward.png",
+      "text": "ลิงน้อยนั่งบนบ่า หันหน้าไปข้างหน้า\nชี้ทางให้ทีละนิด\nซ้าย… ซ้ายอีก… ระวังหม้อแกงแม่ค้า",
+      "audio": "05-s06.mp3",
+      "start": 51.54,
+      "end": 60.74
+    },
+    {
+      "id": "s07",
+      "image": "images/03-walking-backward.png",
+      "text": "แม่ค้าในตลาดหัวเราะกันทั้งแถว\nเด็ก ๆ เดินถอยหลังตามเป็นขบวน\nทั้งตลาดเลยเดินถอยหลังกันไปครึ่งวัน",
+      "audio": "06-s07.mp3",
+      "start": 61.74,
+      "end": 70.38
+    },
+    {
+      "id": "s08",
+      "image": "images/04-back-of-head.png",
+      "image_prompt": "palace hall, the king seen from behind on his raised golden seat, below him Sri Thanonchai kneeling politely with his whole body and face turned away from the king so the king sees only the back of his head and his hair bun, Ling Noi beside him also sitting with her back to the king copying him, courtiers on both sides biting their lips trying not to laugh, lantern light, medium-wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรง พระราชาประทับบนแท่นทองยกสูงเห็นจากด้านหลัง ด้านล่างศรีธนญชัยหมอบอย่างสุภาพแต่หันทั้งตัวและหน้าออกจากพระราชา พระราชาเห็นแค่ท้ายทอยกับมวยผม ลิงน้อยข้าง ๆ ก็นั่งหันหลังให้ตาม ขุนนางสองข้างกัดริมฝีปากกลั้นหัวเราะ แสงตะเกียง ภาพระยะกลางค่อนกว้าง ขำ ๆ",
+      "text": "แล้ววันหนึ่ง พระราชารับสั่งให้เขาเข้าเฝ้า\nศรีธนญชัยก็เข้ามา… แล้วหมอบหันหลังให้",
+      "audio": "07-s08.mp3",
+      "start": 71.38,
+      "end": 79.46
+    },
+    {
+      "id": "s09",
+      "image": "images/04-back-of-head.png",
+      "text": "\"ศรีธนญชัย! ทำไมหันหลังให้เรา!\"\n\"ขอเดชะ พระองค์รับสั่งว่าไม่อยากเห็นหน้าข้าพระองค์อีก\nข้าพระองค์จึงถวายแต่ท้ายทอยพ่ะย่ะค่ะ\"",
+      "audio": "08-s09.mp3",
+      "start": 80.46,
+      "end": 91.02
+    },
+    {
+      "id": "s10",
+      "image": "images/04-back-of-head.png",
+      "text": "ลิงน้อยก็นั่งหันหลังตามด้วย\nขุนนางทั้งห้องกัดริมฝีปาก\nส่วนพระราชา… เอามือปิดพระพักตร์ ไม่ให้ใครเห็นว่าทรงยิ้มอยู่",
+      "audio": "09-s10.mp3",
+      "start": 92.02,
+      "end": 102.66
+    },
+    {
+      "id": "s11",
+      "image": "images/04-back-of-head.png",
+      "text": "\"หันมาเถอะ… หันมา\nเพราะวันนี้ เราต้องการหน้าเจ้าจริง ๆ\"",
+      "audio": "10-s11.mp3",
+      "start": 103.66,
+      "end": 109.42
+    },
+    {
+      "id": "s12",
+      "chapter": {
+        "th": "ปราชญ์จากเมืองไกล",
+        "en": "The Sage from Afar"
+      },
+      "image": "images/05-sage-arrives.png",
+      "image_prompt": "the foreign sage from his reference sheet arriving at the palace gate at evening, walking with his staff, followed by two quiet young students with shaved heads in plain grey robes (they are NOT Sri Thanonchai, no hair bun, no red shirt), Sri Thanonchai and the monkey are NOT in this image, the palace golden roofs behind, lanterns being lit, wide shot, calm and dignified",
+      "image_prompt_th": "ปราชญ์ต่างเมืองตาม sheet มาถึงประตูวังยามเย็น เดินถือไม้เท้า ตามด้วยลูกศิษย์หนุ่มสองคนหัวโล้นใส่เสื้อคลุมสีเทาเรียบ ๆ (ไม่ใช่ศรีธนญชัย ไม่มีมวยผม ไม่ใส่เสื้อแดง) ในภาพนี้ไม่มีศรีธนญชัยและลิง หลังคาทองของวังด้านหลัง ตะเกียงเพิ่งจุด ภาพมุมกว้าง สงบน่าเกรงขาม",
+      "text": "เย็นวันนั้นมีแขกมาถึงหน้าวัง\nเป็นปราชญ์จากเมืองไกล เคราขาวยาวถึงอก\nใส่หมวกทรงสูง ถือไม้เท้า",
+      "audio": "11-s12.mp3",
+      "start": 110.42,
+      "end": 120.02
+    },
+    {
+      "id": "s13",
+      "image": "images/05-sage-arrives.png",
+      "text": "เขาเดินทางไปทุกเมือง\nเพื่อท้าโต้วาทีกับคนที่ฉลาดที่สุด\nและยังไม่เคยแพ้ใครเลย",
+      "audio": "12-s13.mp3",
+      "start": 121.02,
+      "end": 127.9
+    },
+    {
+      "id": "s14",
+      "image": "images/05-sage-arrives.png",
+      "text": "แต่ครั้งนี้มีเงื่อนไขแปลก ๆ\nห้ามพูดสักคำ\nโต้กันด้วยมือ… กับสิ่งของเท่านั้น",
+      "audio": "13-s14.mp3",
+      "start": 128.9,
+      "end": 136.58
+    },
+    {
+      "id": "s15",
+      "image": "images/06-worried-court.png",
+      "image_prompt": "the king seen from behind on his seat, worried courtiers whispering to each other in small groups, every head slowly turning toward Sri Thanonchai at the edge of the hall who is quietly eating a sticky rice ball, Ling Noi beside him eating a banana, lanterns, wide shot, comedic",
+      "image_prompt_th": "พระราชาประทับบนแท่นเห็นจากด้านหลัง ขุนนางกังวลจับกลุ่มกระซิบกัน ทุกหัวค่อย ๆ หันไปทางศรีธนญชัยที่ขอบห้องซึ่งกำลังนั่งกินข้าวเหนียวปั้นเงียบ ๆ ลิงน้อยข้าง ๆ กินกล้วย ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": "ขุนนางในวังกระซิบกันทั้งคืน\nใครจะไปสู้… ใครจะกล้า\nถ้าแพ้ ทั้งเมืองจะอายไปอีกนาน",
+      "audio": "14-s15.mp3",
+      "start": 137.58,
+      "end": 145.98
+    },
+    {
+      "id": "s16",
+      "image": "images/06-worried-court.png",
+      "text": "แล้วทุกหัวก็ค่อย ๆ หันไปทางเดียวกัน\nไปที่ชายหนุ่มตรงมุมห้อง\nที่กำลังนั่งกินข้าวเหนียวปั้นอยู่เงียบ ๆ",
+      "audio": "15-s16.mp3",
+      "start": 146.98,
+      "end": 154.98
+    },
+    {
+      "id": "s17",
+      "image": "images/06-worried-court.png",
+      "text": "ลิงน้อยข้าง ๆ กำลังปอกกล้วย\nทั้งสองคนเงยหน้าขึ้น…\nแล้วก็เคี้ยวต่อ",
+      "audio": "16-s17.mp3",
+      "start": 155.98,
+      "end": 162.22
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "โต้วาทีเงียบ",
+        "en": "The Silent Debate"
+      },
+      "image": "images/07-one-finger.png",
+      "image_prompt": "in the middle of the palace hall the white-bearded sage and Sri Thanonchai sit facing each other on two mats, the sage solemnly raising one finger toward the sky, Sri Thanonchai confidently raising two fingers back, Ling Noi between them looking from one to the other, courtiers in a silent ring, lanterns, wide shot",
+      "image_prompt_th": "กลางท้องพระโรง ปราชญ์เคราขาวกับศรีธนญชัยนั่งเผชิญหน้ากันบนเสื่อสองผืน ปราชญ์ชูนิ้วเดียวขึ้นฟ้าอย่างขรึม ศรีธนญชัยชูสองนิ้วกลับอย่างมั่นใจ ลิงน้อยอยู่ตรงกลางมองซ้ายทีขวาที ขุนนางนั่งล้อมเป็นวงเงียบ ตะเกียง ภาพมุมกว้าง",
+      "text": "เช้าวันต่อมา กลางท้องพระโรง\nปราชญ์กับศรีธนญชัยนั่งเผชิญหน้ากันบนเสื่อคนละผืน\nเงียบ… จนได้ยินเสียงตะเกียงไหว",
+      "audio": "17-s18.mp3",
+      "start": 163.22,
+      "end": 173.78
+    },
+    {
+      "id": "s19",
+      "image": "images/07-one-finger.png",
+      "text": "ปราชญ์ค่อย ๆ ชูนิ้วขึ้นหนึ่งนิ้ว\nชี้ขึ้นฟ้า\nช้า ๆ… อย่างมีความหมาย",
+      "audio": "18-s19.mp3",
+      "start": 174.78,
+      "end": 182.14
+    },
+    {
+      "id": "s20",
+      "image": "images/07-one-finger.png",
+      "text": "ศรีธนญชัยมองนิ้วนั้นครู่หนึ่ง\nแล้วชูกลับไปสองนิ้ว\nมั่นใจมาก",
+      "audio": "19-s20.mp3",
+      "start": 183.14,
+      "end": 188.98
+    },
+    {
+      "id": "s21",
+      "image": "images/07-one-finger.png",
+      "text": "ปราชญ์เบิกตากว้าง\nพยักหน้าช้า ๆ… เหมือนเพิ่งได้ยินคำตอบที่ลึกซึ้ง\nขุนนางทั้งห้องกลั้นหายใจ",
+      "audio": "20-s21.mp3",
+      "start": 189.98,
+      "end": 199.02
+    },
+    {
+      "id": "s22",
+      "image": "images/08-round-fruit.png",
+      "image_prompt": "close medium shot, the white-bearded sage holding up a round orange fruit with great meaning, Sri Thanonchai across from him calmly holding up a lumpy sticky rice ball, Ling Noi staring hungrily at both, lantern light, funny",
+      "image_prompt_th": "ภาพระยะกลางค่อนใกล้ ปราชญ์เคราขาวชูส้มลูกกลมขึ้นอย่างมีความหมาย ศรีธนญชัยฝั่งตรงข้ามชูข้าวเหนียวปั้นก้อนบูดบี้อย่างใจเย็น ลิงน้อยจ้องทั้งสองอย่างหิว ๆ แสงตะเกียง ตลก",
+      "text": "ปราชญ์หยิบส้มลูกกลมออกมาจากแขนเสื้อ\nชูขึ้นสูง\nส้มลูกกลม… กลมมาก",
+      "audio": "21-s22.mp3",
+      "start": 200.02,
+      "end": 207.46
+    },
+    {
+      "id": "s23",
+      "image": "images/08-round-fruit.png",
+      "text": "ศรีธนญชัยล้วงย่าม\nหยิบข้าวเหนียวปั้นออกมาหนึ่งก้อน\nไม่กลมเท่าไร… บูดบี้นิดหน่อย… แต่ชูขึ้นอย่างภูมิใจ",
+      "audio": "22-s23.mp3",
+      "start": 208.46,
+      "end": 217.98
+    },
+    {
+      "id": "s24",
+      "image": "images/08-round-fruit.png",
+      "text": "ลิงน้อยมองส้ม… มองข้าวเหนียว\nมองส้ม… มองข้าวเหนียว\nแล้วก็กลืนน้ำลาย",
+      "audio": "23-s24.mp3",
+      "start": 218.98,
+      "end": 226.26
+    },
+    {
+      "id": "s25",
+      "image": "images/09-sage-bows.png",
+      "image_prompt": "the white-bearded sage standing and bowing deeply with palms together toward Sri Thanonchai, his students amazed, Sri Thanonchai looking a little confused while still holding the rice ball, Ling Noi eating the orange, the king seen from behind leaning forward, wide shot, warm comedic",
+      "image_prompt_th": "ปราชญ์เคราขาวลุกขึ้นยืนประนมมือก้มคำนับศรีธนญชัยอย่างนอบน้อม ลูกศิษย์ทึ่ง ศรีธนญชัยทำหน้างง ๆ ยังถือข้าวเหนียวปั้นอยู่ ลิงน้อยกินส้ม พระราชาเห็นจากด้านหลังโน้มพระองค์มาข้างหน้า ภาพมุมกว้าง อบอุ่นและขำ",
+      "text": "ปราชญ์นิ่งไปนาน\nแล้วก็ลุกขึ้นยืน ประนมมือ\nก้มคำนับศรีธนญชัยอย่างนอบน้อมที่สุด",
+      "audio": "24-s25.mp3",
+      "start": 227.26,
+      "end": 235.1
+    },
+    {
+      "id": "s26",
+      "image": "images/09-sage-bows.png",
+      "text": "\"ข้าแพ้แล้ว\nเมืองนี้มีคนฉลาดจริง ๆ\"\nนั่นคือคำแรกที่เขาพูด ตั้งแต่ก้าวเข้าวัง",
+      "audio": "25-s26.mp3",
+      "start": 236.1,
+      "end": 243.3
+    },
+    {
+      "id": "s27",
+      "image": "images/09-sage-bows.png",
+      "text": "ศรีธนญชัยยิ้มรับ\nแต่หน้าก็ยังงง ๆ อยู่นิดหนึ่ง\nส่วนลิงน้อย… ได้ส้มไปกินแล้วเรียบร้อย",
+      "audio": "26-s27.mp3",
+      "start": 244.3,
+      "end": 252.38
+    },
+    {
+      "id": "s28",
+      "chapter": {
+        "th": "สองคำอธิบาย",
+        "en": "Two Explanations"
+      },
+      "image": "images/11-sage-explains.png",
+      "image_prompt": "night in the palace garden, the white-bearded sage sitting on a stone bench explaining with his hands to the king seen from behind, pointing up at the moon and stars, lotus pond, lanterns, wide shot, calm and wondering",
+      "image_prompt_th": "กลางคืนในสวนวัง ปราชญ์เคราขาวนั่งบนม้านั่งหินอธิบายด้วยมือกับพระราชาที่เห็นจากด้านหลัง ชี้ขึ้นไปที่พระจันทร์กับดวงดาว สระบัว ตะเกียง ภาพมุมกว้าง สงบน่าทึ่ง",
+      "text": "คืนนั้น ในสวนวัง\nพระราชาถามปราชญ์ว่า \"เมื่อเช้า เกิดอะไรขึ้นกันแน่\"",
+      "audio": "27-s28.mp3",
+      "start": 253.38,
+      "end": 260.34
+    },
+    {
+      "id": "s29",
+      "image": "images/11-sage-explains.png",
+      "text": "ปราชญ์ชี้ขึ้นฟ้า\n\"ข้าชูหนึ่งนิ้ว ถามว่า ฟ้ามีหนึ่งเดียวใช่ไหม\nเขาชูสองนิ้ว ตอบว่า มีฟ้า ก็ต้องมีดิน คู่กันเสมอ\"",
+      "audio": "28-s29.mp3",
+      "start": 261.34,
+      "end": 273.58
+    },
+    {
+      "id": "s30",
+      "image": "images/11-sage-explains.png",
+      "text": "\"ข้าชูส้มกลม ๆ ถามว่า โลกนี้กลมใช่ไหม\nเขาชูข้าวเหนียว ตอบว่า โลกกลมก็จริง\nแต่ชีวิตคนนั้น บูดบี้ และเหนียวแน่น\"",
+      "audio": "29-s30.mp3",
+      "start": 274.58,
+      "end": 286.5
+    },
+    {
+      "id": "s31",
+      "image": "images/11-sage-explains.png",
+      "text": "ปราชญ์ส่ายหน้าช้า ๆ อย่างทึ่ง\n\"ข้าเดินทางมาทั่วโลก\nยังไม่เคยเจอคำตอบที่งามขนาดนี้\"",
+      "audio": "30-s31.mp3",
+      "start": 287.5,
+      "end": 295.02
+    },
+    {
+      "id": "s32",
+      "image": "images/12-sri-explains.png",
+      "image_prompt": "another corner of the same moonlit garden, Sri Thanonchai sitting cross-legged on the grass laughing and explaining to a group of courtiers with his fingers and a rice ball, the courtiers holding their stomachs laughing, Ling Noi asleep on a fallen orange peel, lanterns, wide shot, funny and warm",
+      "image_prompt_th": "อีกมุมหนึ่งของสวนใต้แสงจันทร์ ศรีธนญชัยนั่งขัดสมาธิบนหญ้าหัวเราะอธิบายกับกลุ่มขุนนางด้วยนิ้วและข้าวเหนียวปั้น ขุนนางกุมท้องหัวเราะ ลิงน้อยหลับบนเปลือกส้ม ตะเกียง ภาพมุมกว้าง ตลกและอบอุ่น",
+      "text": "ส่วนอีกมุมหนึ่งของสวน\nขุนนางก็ถามศรีธนญชัยเหมือนกัน\n\"เมื่อเช้า ท่านคิดอะไรอยู่\"",
+      "audio": "31-s32.mp3",
+      "start": 296.02,
+      "end": 303.06
+    },
+    {
+      "id": "s33",
+      "image": "images/12-sri-explains.png",
+      "text": "ศรีธนญชัยหัวเราะ\n\"เขาชูหนึ่งนิ้ว ข้านึกว่าเขาจะขอข้าวเหนียวหนึ่งปั้น\nข้าเลยชูสองนิ้ว ว่าข้าจะกินสองปั้น ไม่แบ่ง\"",
+      "audio": "32-s33.mp3",
+      "start": 304.06,
+      "end": 314.38
+    },
+    {
+      "id": "s34",
+      "image": "images/12-sri-explains.png",
+      "text": "\"แล้วเขาก็อวดส้ม\nข้าก็อวดข้าวเหนียวกลับไป\nใครจะยอมให้ใครอวดของกินอยู่ฝ่ายเดียว\"",
+      "audio": "33-s34.mp3",
+      "start": 315.38,
+      "end": 322.1
+    },
+    {
+      "id": "s35",
+      "image": "images/12-sri-explains.png",
+      "text": "ขุนนางหัวเราะจนต้องกุมท้อง\nบางคนหัวเราะจนน้ำตาไหล\nลิงน้อยหลับไปแล้ว บนเปลือกส้ม",
+      "audio": "34-s35.mp3",
+      "start": 323.1,
+      "end": 331.5
+    },
+    {
+      "id": "s36",
+      "chapter": {
+        "th": "สะพานไม้",
+        "en": "The Wooden Bridge"
+      },
+      "image": "images/13-two-on-the-bridge.png",
+      "image_prompt": "late night on a small wooden bridge over the river, the white-bearded sage and Sri Thanonchai sitting side by side with their legs hanging over the water, sharing a sticky rice ball and an orange without talking, Ling Noi asleep between them, big moon reflected in the river, wide shot, very peaceful",
+      "image_prompt_th": "ดึกมากบนสะพานไม้เล็ก ๆ ข้ามแม่น้ำ ปราชญ์เคราขาวกับศรีธนญชัยนั่งข้างกันห้อยขาเหนือน้ำ แบ่งข้าวเหนียวปั้นกับส้มกินกันโดยไม่พูดอะไร ลิงน้อยหลับอยู่ตรงกลาง พระจันทร์ดวงโตสะท้อนในแม่น้ำ ภาพมุมกว้าง สงบมาก",
+      "text": "คืนนั้นดึกมากแล้ว\nปราชญ์กับศรีธนญชัยบังเอิญมาเจอกันบนสะพานไม้ริมแม่น้ำ",
+      "audio": "35-s36.mp3",
+      "start": 332.5,
+      "end": 339.06
+    },
+    {
+      "id": "s37",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": "ไม่มีใครพูดอะไร\nศรีธนญชัยยื่นข้าวเหนียวให้ครึ่งปั้น\nปราชญ์ยื่นส้มให้ครึ่งลูก",
+      "audio": "36-s37.mp3",
+      "start": 340.06,
+      "end": 347.1
+    },
+    {
+      "id": "s38",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": "สองคนนั่งห้อยขาเหนือน้ำ\nเข้าใจกันคนละแบบ…\nแต่ก็นั่งด้วยกันได้ดีกว่าที่คิด",
+      "audio": "37-s38.mp3",
+      "start": 348.1,
+      "end": 354.82
+    },
+    {
+      "id": "s39",
+      "image": "images/13-two-on-the-bridge.png",
+      "text": "ลิงน้อยหลับอยู่ตรงกลาง\nพระจันทร์ดวงโตลอยอยู่ในแม่น้ำ\nน้ำไหลช้า ๆ… ช้ามาก",
+      "audio": "38-s39.mp3",
+      "start": 355.82,
+      "end": 364.78
+    },
+    {
+      "id": "s40",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์",
+        "en": "Good Night"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "บางทีคนอื่นอาจเข้าใจเราผิดไปนิดหน่อย\nบางทีเราก็เข้าใจคนอื่นผิดไปเหมือนกัน",
+      "audio": "39-s40.mp3",
+      "start": 365.78,
+      "end": 372.58
+    },
+    {
+      "id": "s41",
+      "image": "images/10-closing-river.png",
+      "text": "แต่บางครั้ง… คนอื่นก็มองเห็นเราสวยกว่าที่เราคิด\nเหมือนข้าวเหนียวบูดบี้ปั้นนั้น\nที่มีคนมองว่าเป็นคำตอบที่งามที่สุดในโลก",
+      "audio": "40-s41.mp3",
+      "start": 373.58,
+      "end": 383.9
+    },
+    {
+      "id": "s42",
+      "image": "images/10-closing-river.png",
+      "text": "คืนนี้ไม่ต้องอธิบายอะไรให้ใครฟังแล้วนะ\nปล่อยให้คำพูดพักบ้าง\nหลับฝันดีนะ",
+      "audio": "41-s42.mp3",
+      "start": 384.9,
+      "end": 391.38
+    }
+  ]
+}

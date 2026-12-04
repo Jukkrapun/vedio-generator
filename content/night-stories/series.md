@@ -36,6 +36,12 @@ made from the same images. Plan: `docs/long-form/PLAN.md`.
   - **Main line from 006: "คืนนี้นอนเร็วแน่นอน"**, a recurring light comedy with ต้นกล้า `tonkla`
     (plan + fixed open/close: `tonkla.md`). Clean-line webtoon look, `"characters": ["tonkla"]`.
     **Length 6–8 min** for this comedy line (user, 2026-11-26): comic timing beats padding; #1 = 6.8 min.
+  - **Main line from 012 (user, 2026-12-03): Thai folk tales (นิทานพื้นบ้านไทย)**, starting with ศรีธนญชัย.
+    Public-domain tales retold in our own words (never copy a book/cartoon/TV version or its character designs);
+    soften cruelty for bedtime; no ghost tales. Look: soft Thai-mural-inspired storybook gouache
+    (`style_anchor: false` until `style-anchor-folk.png` exists). Backlog in `ideas.md`.
+    Framing (user, 2026-12-04: "ภาพติดขอบเกินไป"): `"parallax": {"margin": 0.04, "zoom": 0.05, "pan": 0.015}`
+    (default margin 0.18 cropped too much) + image_style asks for empty space around characters.
   - Lots of sense detail: sounds, smells, warm light, blankets. A repeated sound motif works well (e.g. "กึก… กัก…").
   - No shocks, no strong twist. The turn is a gentle reframe at about 70% of the story.
   - Pace slows in the second half: shorter lines, `pause_sec` about 1.0.

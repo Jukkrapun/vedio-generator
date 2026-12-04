@@ -1,0 +1,6 @@
+{
+  "name": "Ling Noi",
+  "image_block": "When the monkey Ling Noi appears, draw her exactly as in her reference sheet: small round-headed brown monkey, cream face, big round dark eyes, large cream ears, long curly tail, tiny terracotta vest with gold trim and gold dot pattern. Do not redesign her.",
+  "refs": ["reference/sheet.png"],
+  "voice": {}
+}
