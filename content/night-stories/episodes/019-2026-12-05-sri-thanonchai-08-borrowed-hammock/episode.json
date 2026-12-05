@@ -1,0 +1,359 @@
+{
+  "mode": "story",
+  "title": "ศรีธนญชัย #8: ยืมเปลยายจันทร์",
+  "tags": [
+    "sri-thanonchai",
+    "thai-folk-tale",
+    "bedtime-story",
+    "trickster",
+    "neighbour",
+    "loneliness",
+    "living-alone",
+    "hammock",
+    "th-only"
+  ],
+  "posts": [],
+  "review": {
+    "stage": "done"
+  },
+  "languages": {
+    "th": {
+      "title": "ศรีธนญชัย #8: ยืมเปลยายจันทร์",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 1,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "soft storybook illustration inspired by old Thai temple mural painting (not a copy of any real mural): flat gentle figures with graceful curved outlines, muted gouache colors on warm aged-paper texture, palette of deep night indigo #2B3A55, faded gold #C9A54C, terracotta red #B5563C, sage green #8A9A6B, cream #EFE6D2, small gold dot patterns in the sky, soft lantern and moonlight as the only light sources, calm humorous cozy mood, wide 16:9 composition, original characters, no readable text, no real temple or real person, no photorealism, keep all characters and key objects well inside the frame with generous empty space around them, nothing touching or cut off by the image edges",
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนที่ร้อนที่สุด"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": {
+        "th": "คืนนี้… เป็นคืนที่ร้อนที่สุดของปี\nลมไม่พัด ใบไม้ไม่ไหว\nทั้งเมืองริมแม่น้ำนอนพัดตัวเองอยู่ในบ้าน"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/02-hot-night.png",
+      "image_prompt": "a very hot night inside Sri Thanonchai's small wooden house, Sri Thanonchai lying on a mat fanning himself with a palm-leaf fan, sweaty and wide awake, Ling Noi lying flat on the cool floor like a starfish, Maa Dum panting by the open door, no breeze, a big moon, wide shot, funny",
+      "image_prompt_th": "คืนร้อนมากในบ้านไม้หลังเล็กของศรีธนญชัย ศรีธนญชัยนอนบนเสื่อพัดตัวเองด้วยพัดใบลาน เหงื่อซึมตาค้าง ลิงน้อยนอนแผ่บนพื้นเย็น ๆ เหมือนปลาดาว หมาดำหอบอยู่ที่ประตูที่เปิดไว้ ไม่มีลม พระจันทร์ดวงโต ภาพมุมกว้าง ตลก",
+      "text": {
+        "th": "ศรีธนญชัยนอนบนเสื่อ พัดตัวเองด้วยพัดใบลาน\nพัดซ้าย… พัดขวา\nพัดจนแขนเมื่อย… ก็ยังไม่หลับ"
+      }
+    },
+    {
+      "id": "s03",
+      "image": "images/02-hot-night.png",
+      "text": {
+        "th": "ลิงน้อยนอนแผ่บนพื้นเหมือนปลาดาว\nหาที่ตรงไหนเย็นที่สุด ก็ย้ายไปนอนตรงนั้น\nย้ายไปแล้วสามรอบ"
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/02-hot-night.png",
+      "text": {
+        "th": "หมาดำนอนหอบอยู่ที่ประตู\nแฮ่ก… แฮ่ก…\nลิ้นยาวจนเกือบแตะพื้น"
+      }
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "บ้านยายจันทร์"
+      },
+      "image": "images/03-yai-jan-house.png",
+      "image_prompt": "next door at night, an old wooden house on high stilts with a breezy open space underneath, a beautiful woven hammock with faded red, gold and indigo stripes hanging between two posts and swaying gently in the breeze, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) sitting alone on her top step looking out at the street, a single lantern, wide shot, quiet and a little lonely",
+      "image_prompt_th": "บ้านข้าง ๆ ตอนกลางคืน บ้านไม้เก่าใต้ถุนสูงลมโกรก มีเปลญวนถักลายทางสีแดงซีด ทอง และครามผูกระหว่างเสาสองต้นแกว่งเบา ๆ ตามลม ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) นั่งคนเดียวบนบันไดขั้นบนมองออกไปที่ถนน ตะเกียงดวงเดียว ภาพมุมกว้าง เงียบและเหงานิด ๆ",
+      "text": {
+        "th": "บ้านข้าง ๆ เป็นของยายจันทร์\nบ้านไม้เก่าใต้ถุนสูง\nลมโกรกใต้ถุนเย็นที่สุดในซอย"
+      }
+    },
+    {
+      "id": "s06",
+      "image": "images/03-yai-jan-house.png",
+      "text": {
+        "th": "และใต้ถุนบ้านนั้น มีเปลญวนถักผืนหนึ่ง\nลายทางสีแดง ทอง คราม ซีด ๆ\nแกว่งไหวเบา ๆ… ทั้งที่ข้างนอกไม่มีลมเลย"
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/03-yai-jan-house.png",
+      "text": {
+        "th": "ยายจันทร์อยู่คนเดียวมาหลายปีแล้ว\nลูกหลานไปทำงานต่างเมือง\nทุกคืนยายนั่งที่บันไดขั้นบน มองถนน… จนดึก"
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/03-yai-jan-house.png",
+      "text": {
+        "th": "ชาวบ้านบอกว่ายายดุ\nไม่ค่อยคุยกับใคร\nใครเดินผ่าน ยายก็แค่มองผ่านแว่น ไม่ได้ทัก"
+      }
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "ขอยืม"
+      },
+      "image": "images/04-asking.png",
+      "image_prompt": "under the stilt house at night, Sri Thanonchai standing politely with palms together asking, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) sitting on the steps above him raising one finger with a strict look through her glasses, a beautiful woven hammock with faded red, gold and indigo stripes hanging between them, Ling Noi peeking from behind a post, lantern, medium-wide shot, gently funny",
+      "image_prompt_th": "ใต้ถุนบ้านตอนกลางคืน ศรีธนญชัยยืนพนมมือขออย่างสุภาพ ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) นั่งบนบันไดเหนือเขาชูนิ้วหนึ่งนิ้ว มองผ่านแว่นอย่างเข้มงวด เปลญวนถักลายทางสีแดงซีด ทอง และครามแขวนอยู่ระหว่างสองคน ลิงน้อยแอบมองหลังเสา ตะเกียง ภาพระยะกลางค่อนกว้าง ขำเบา ๆ",
+      "text": {
+        "th": "ศรีธนญชัยทนร้อนไม่ไหว\nเดินไปยืนพนมมือที่ตีนบันไดบ้านยาย\n\"ยายครับ… ขอยืมเปลหน่อยได้ไหมครับ\""
+      }
+    },
+    {
+      "id": "s10",
+      "image": "images/04-asking.png",
+      "text": {
+        "th": "ยายจันทร์มองลอดแว่นลงมานาน\nแล้วชูนิ้วขึ้นหนึ่งนิ้ว\n\"ยืมได้… แต่ห้ามเอาออกไปจากบ้านข้า\""
+      }
+    },
+    {
+      "id": "s11",
+      "image": "images/04-asking.png",
+      "text": {
+        "th": "ยายคิดว่าแบบนี้ ศรีธนญชัยคงยอมแพ้\nจะยืมไปได้ยังไง ถ้าเอาออกไปไม่ได้\nแต่ศรีธนญชัยยิ้ม… แบบคนที่ฟังคำพูดครบทุกคำ"
+      }
+    },
+    {
+      "id": "s12",
+      "image": "images/04-asking.png",
+      "text": {
+        "th": "\"ได้ครับยาย ไม่เอาออกไปแน่นอน\"\nแล้วเขาก็เดินเข้าใต้ถุนบ้าน\nปีนขึ้นเปล… แล้วนอนลงตรงนั้นเลย"
+      }
+    },
+    {
+      "id": "s13",
+      "chapter": {
+        "th": "ไม่ได้เอาออกไปไหน"
+      },
+      "image": "images/05-sleeping-in-hammock.png",
+      "image_prompt": "under Grandma Jan's stilt house late at night, Sri Thanonchai fast asleep in a beautiful woven hammock with faded red, gold and indigo stripes, one leg hanging out, Ling Noi asleep on his belly, Maa Dum asleep on the cool ground beneath, a cool breeze moving the hammock, fireflies, wide shot, funny and peaceful",
+      "image_prompt_th": "ใต้ถุนบ้านยายจันทร์ตอนดึก ศรีธนญชัยหลับสนิทในเปลญวนถักลายทางสีแดงซีด ทอง และคราม ขาข้างหนึ่งห้อยออกมา ลิงน้อยหลับบนพุง หมาดำหลับบนพื้นเย็น ๆ ข้างใต้ ลมเย็นพัดเปลไหว หิ่งห้อย ภาพมุมกว้าง ตลกและสงบ",
+      "text": {
+        "th": "ลมใต้ถุนพัดผ่าน\nเปลแกว่ง… ไป… มา…\nไป… มา…"
+      }
+    },
+    {
+      "id": "s14",
+      "image": "images/05-sleeping-in-hammock.png",
+      "text": {
+        "th": "ลิงน้อยปีนขึ้นมานอนบนพุง\nหมาดำมุดลงนอนบนพื้นเย็น ๆ ข้างใต้\nไม่ถึงห้านาที ทั้งสามหลับสนิท"
+      }
+    },
+    {
+      "id": "s15",
+      "image": "images/05-sleeping-in-hammock.png",
+      "text": {
+        "th": "ศรีธนญชัยยืมเปลจริง\nและไม่ได้เอาออกไปจากบ้านยายเลยสักนิ้ว\nทำตามที่ยายสั่งทุกคำ"
+      }
+    },
+    {
+      "id": "s16",
+      "chapter": {
+        "th": "เช้าวันต่อมา"
+      },
+      "image": "images/06-yai-jan-surprised.png",
+      "image_prompt": "early morning under the stilt house, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) standing in her doorway at the top of the stairs holding a broom, looking down over her glasses in surprise at Sri Thanonchai still asleep in the hammock, the monkey and dog yawning, roosters, soft dawn light, wide shot, comedic",
+      "image_prompt_th": "เช้าตรู่ใต้ถุนบ้าน ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) ยืนที่ประตูบนหัวบันไดถือไม้กวาด มองลอดแว่นลงมาอย่างตกใจที่เห็นศรีธนญชัยยังหลับอยู่ในเปล ลิงกับหมาหาว ไก่ขัน แสงรุ่งอรุณนุ่ม ๆ ภาพมุมกว้าง ขำ ๆ",
+      "text": {
+        "th": "เช้าวันต่อมา ยายจันทร์ถือไม้กวาดออกมาที่ประตู\nแล้วก็หยุด… มองลอดแว่นลงมา\nศรีธนญชัยยังกรนอยู่ในเปล"
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/06-yai-jan-surprised.png",
+      "text": {
+        "th": "ยายอ้าปากจะว่า\nแต่นึกได้ว่า… ตัวเองพูดไว้เองว่าห้ามเอาออกไป\nไม่ได้พูดว่าห้ามมานอนที่นี่"
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/06-yai-jan-surprised.png",
+      "text": {
+        "th": "ยายปิดปาก\nเดินลงบันไดไปกวาดลานเงียบ ๆ\nกวาดอ้อมเปลไปทางหนึ่ง… แล้วก็อ้อมกลับมาอีกทาง"
+      }
+    },
+    {
+      "id": "s19",
+      "chapter": {
+        "th": "ทุกคืน"
+      },
+      "image": "images/07-every-night.png",
+      "image_prompt": "evening under the stilt house, Sri Thanonchai arriving with a pillow under his arm and a small pot of curry in his hand, Ling Noi carrying a banana, Maa Dum carrying a slipper in his mouth, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) on the steps pretending to frown but with a hidden small smile, lantern being lit, wide shot, warm and funny",
+      "image_prompt_th": "ยามเย็นใต้ถุนบ้าน ศรีธนญชัยมาถึงพร้อมหมอนใต้แขนและหม้อแกงใบเล็กในมือ ลิงน้อยถือกล้วย หมาดำคาบรองเท้าแตะ ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) นั่งบนบันไดทำหน้าบึ้งแต่แอบยิ้มนิด ๆ ตะเกียงเพิ่งจุด ภาพมุมกว้าง อบอุ่นและตลก",
+      "text": {
+        "th": "คืนต่อมา ศรีธนญชัยก็มาอีก\nคราวนี้มีหมอนมาด้วยหนึ่งใบ\nกับแกงหม้อเล็ก ๆ ที่ทำเผื่อมา"
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/07-every-night.png",
+      "text": {
+        "th": "ลิงน้อยถือกล้วยมาฝากหนึ่งลูก\nหมาดำคาบรองเท้าแตะมาหนึ่งข้าง… ไม่รู้ของใคร\nยายจันทร์ทำหน้าบึ้ง แต่มุมปากแอบขยับนิด ๆ"
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/07-every-night.png",
+      "text": {
+        "th": "\"แกงอะไร\"\n\"แกงฟักครับยาย ใส่ไก่\"\nยายเงียบไปครู่หนึ่ง… \"เอาลงมาวางตรงนี้\""
+      }
+    },
+    {
+      "id": "s22",
+      "chapter": {
+        "th": "กินข้าวด้วยกัน"
+      },
+      "image": "images/08-dinner-together.png",
+      "image_prompt": "night under the stilt house, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) and Sri Thanonchai sitting on a mat eating dinner together from shared bowls, she is laughing with her hand over her mouth, Ling Noi stealing a piece of fruit, Maa Dum waiting politely, a beautiful woven hammock with faded red, gold and indigo stripes swaying behind them, lantern, medium-wide shot, warm",
+      "image_prompt_th": "กลางคืนใต้ถุนบ้าน ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก)กับศรีธนญชัยนั่งกินข้าวเย็นด้วยกันบนเสื่อ ถ้วยกับข้าววางรวมกัน ยายหัวเราะเอามือปิดปาก ลิงน้อยแอบหยิบผลไม้ หมาดำนั่งรออย่างสุภาพ เปลญวนถักลายทางสีแดงซีด ทอง และครามแกว่งอยู่ด้านหลัง ตะเกียง ภาพระยะกลางค่อนกว้าง อบอุ่น",
+      "text": {
+        "th": "คืนนั้นยายจันทร์กินข้าวเย็นกับคนอื่นเป็นครั้งแรก\nในรอบหลายปี\nแกงฟักหม้อเล็ก ๆ กับน้ำพริกของยาย"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/08-dinner-together.png",
+      "text": {
+        "th": "ศรีธนญชัยเล่าเรื่องลิงที่อ่านหนังสือ\nเรื่องหมาที่ชนะม้า\nยายหัวเราะจนต้องเอามือปิดปาก แว่นเลื่อนลงมาถึงปลายจมูก"
+      }
+    },
+    {
+      "id": "s24",
+      "image": "images/08-dinner-together.png",
+      "text": {
+        "th": "ลิงน้อยแอบหยิบมะม่วงไปหนึ่งชิ้น\nยายเห็น… แต่ทำเป็นมองไม่เห็น\nแล้วแอบส่งให้อีกชิ้นหนึ่ง"
+      }
+    },
+    {
+      "id": "s25",
+      "chapter": {
+        "th": "เรื่องของยาย"
+      },
+      "image": "images/09-yai-jan-stories.png",
+      "image_prompt": "late night under the stilt house, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) sitting on a low stool telling a story with her hands, Sri Thanonchai lying in the hammock listening with his chin on his arm, Ling Noi and Maa Dum curled together on the mat, an old photo frame with no visible faces beside her, lantern turned low, wide shot, tender",
+      "image_prompt_th": "ดึกใต้ถุนบ้าน ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) นั่งเก้าอี้เตี้ยเล่าเรื่องพร้อมทำมือประกอบ ศรีธนญชัยนอนในเปลฟังเอาคางเกยแขน ลิงน้อยกับหมาดำนอนขดด้วยกันบนเสื่อ กรอบรูปเก่าที่มองไม่เห็นหน้าคนวางข้างยาย ตะเกียงหรี่ ภาพมุมกว้าง อ่อนโยน",
+      "text": {
+        "th": "คืนต่อ ๆ มา คนที่เล่าเรื่องกลายเป็นยาย\nเล่าเรื่องตอนยังสาว เรื่องตามี่ที่จากไปแล้ว\nเรื่องลูกหลานที่โทรมาหาไม่บ่อย"
+      }
+    },
+    {
+      "id": "s26",
+      "image": "images/09-yai-jan-stories.png",
+      "text": {
+        "th": "ศรีธนญชัยนอนฟังในเปล\nไม่ได้ตอบอะไรฉลาด ๆ เลยสักคำ\nแค่ฟัง… แล้วก็ \"ครับ… ครับ…\" ไปเรื่อย ๆ"
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/09-yai-jan-stories.png",
+      "text": {
+        "th": "บางคืนยายเล่าไปยังไม่ทันจบ\nศรีธนญชัยก็หลับไปก่อน\nยายก็ไม่ว่าอะไร แค่ห่มผ้าให้ แล้วเล่าต่อให้ลิงน้อยฟัง"
+      }
+    },
+    {
+      "id": "s28",
+      "chapter": {
+        "th": "ของขวัญ"
+      },
+      "image": "images/11-hammock-gift.png",
+      "image_prompt": "morning under the stilt house, Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) untying the striped hammock from the posts and holding it out to Sri Thanonchai as a gift, Sri Thanonchai shaking his head with both hands up, Ling Noi and Maa Dum watching, morning light, wide shot, warm",
+      "image_prompt_th": "เช้าใต้ถุนบ้าน ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก) แก้เปลลายทางออกจากเสาแล้วยื่นให้ศรีธนญชัยเป็นของขวัญ ศรีธนญชัยส่ายหน้ายกมือสองข้างปฏิเสธ ลิงน้อยกับหมาดำมองอยู่ แสงเช้า ภาพมุมกว้าง อบอุ่น",
+      "text": {
+        "th": "เช้าวันหนึ่ง ยายจันทร์แก้เปลออกจากเสา\nแล้วยื่นให้ศรีธนญชัย\n\"เอาไปเถอะ ยายให้ เอาไปแขวนที่บ้านเจ้าเลย\""
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/11-hammock-gift.png",
+      "text": {
+        "th": "ศรีธนญชัยส่ายหน้า ยกมือสองข้าง\n\"ไม่ได้ครับยาย\nยายสั่งไว้แล้ว ว่าห้ามเอาออกไปจากบ้านยาย\""
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/11-hammock-gift.png",
+      "text": {
+        "th": "ยายจันทร์มองหน้าเขานาน\nแล้วก็หัวเราะออกมา… หัวเราะทั้งน้ำตา\nเพราะรู้แล้วว่าเขาจะยังมาอีก ทุกคืน"
+      }
+    },
+    {
+      "id": "s31",
+      "chapter": {
+        "th": "เปลสองผืน"
+      },
+      "image": "images/12-two-hammocks.png",
+      "image_prompt": "night under Grandma Jan's stilt house, now two hammocks hanging side by side: a beautiful woven hammock with faded red, gold and indigo stripes with Sri Thanonchai asleep in it, and a new plain cream hammock with Grandma Jan (a small elderly Thai woman with short silver hair, round glasses on a cord, a plum-purple wrap skirt and a cream blouse, a betel-nut tin in her hand) resting in it with her eyes closed and a small smile, Ling Noi and Maa Dum asleep below, fireflies, lantern turned low, wide shot, very peaceful",
+      "image_prompt_th": "กลางคืนใต้ถุนบ้านยายจันทร์ ตอนนี้มีเปลสองผืนแขวนเคียงกัน เปลญวนถักลายทางสีแดงซีด ทอง และครามที่ศรีธนญชัยหลับอยู่ กับเปลผ้าสีครีมผืนใหม่ที่ยายจันทร์ (หญิงชราตัวเล็ก ผมสั้นสีเงิน แว่นกลมห้อยสาย นุ่งผ้าซิ่นสีม่วงพลัม เสื้อสีครีม ถือตลับหมาก)นอนหลับตายิ้มนิด ๆ ลิงน้อยกับหมาดำหลับอยู่ข้างล่าง หิ่งห้อย ตะเกียงหรี่ ภาพมุมกว้าง สงบมาก",
+      "text": {
+        "th": "คืนนั้น ใต้ถุนบ้านยายจันทร์มีเปลสองผืน\nผืนลายทางของศรีธนญชัย\nกับผืนผ้าสีครีมผืนใหม่ ที่ยายผูกไว้ให้ตัวเอง"
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/12-two-hammocks.png",
+      "text": {
+        "th": "ยายไม่ได้นั่งมองถนนคนเดียวอีกแล้ว\nยายนอนไกวเปลเบา ๆ ข้าง ๆ คนอื่น\nฟังเสียงกรนของศรีธนญชัย… เหมือนฟังเพลงกล่อม"
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/12-two-hammocks.png",
+      "text": {
+        "th": "เปลสองผืนแกว่งพร้อมกัน\nไป… มา…\nไป… มา…"
+      }
+    },
+    {
+      "id": "s34",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": {
+        "th": "ถ้าคืนนี้เธออยู่คนเดียว\nบ้านเงียบ ไม่มีใครให้คุยด้วย\nก็ไม่เป็นไรนะ"
+      }
+    },
+    {
+      "id": "s35",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "บางทีคนที่ดูดุที่สุดในซอย\nก็แค่รอให้ใครสักคนมาขอยืมอะไรสักอย่าง\nบางทีพรุ่งนี้… เธออาจเป็นคนที่เดินไปถามก่อนก็ได้"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/10-closing-river.png",
+      "text": {
+        "th": "แต่คืนนี้ นอนไกวเบา ๆ ไปก่อน\nไป… มา…\nหลับฝันดีนะ"
+      }
+    }
+  ],
+  "characters": [
+    "srithanonchai",
+    "ling-noi",
+    "maa-dum"
+  ],
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  }
+}
