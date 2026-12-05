@@ -1,0 +1,360 @@
+{
+  "total": 362.4,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "คืนสุดท้ายของปี"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "คืนนี้… เป็นคืนสุดท้ายของปี\nเมืองริมแม่น้ำไม่มีใครนอนเร็ว\nแม้แต่หมาดำ ก็ยังลืมตาอยู่",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 9.18
+    },
+    {
+      "id": "s02",
+      "image": "images/02-year-end-fair.png",
+      "image_prompt": "the last night of the year in the palace courtyard, a festive fair with hundreds of paper lanterns strung overhead, food stalls, children with sparklers, Uncle Plong (a stout bald man with a thick black moustache, a red cloth tied around his head, striped indigo-and-white loincloth, big belly) grilling fish at a stall, Grandma Jan (a small elderly woman with short silver hair, round glasses on a cord, plum-purple wrap skirt, cream blouse) sitting on a bench with a cup of tea, the boy Nong Pun holding a clay buffalo, Sri Thanonchai, Ling Noi in her knitted cap and Maa Dum walking through the crowd, cool misty night, wide shot, joyful and cozy",
+      "image_prompt_th": "คืนสุดท้ายของปีที่ลานวัง งานรื่นเริงมีโคมกระดาษนับร้อยแขวนเหนือหัว ร้านอาหาร เด็ก ๆ ถือดอกไม้ไฟ ลุงปล้องย่างปลาที่แผง ยายจันทร์นั่งจิบชาบนม้านั่ง น้องปั้นถือควายดิน ศรีธนญชัย ลิงน้อยใส่หมวกไหมพรม และหมาดำเดินผ่านฝูงคน คืนหนาวมีหมอก ภาพมุมกว้าง สนุกและอบอุ่น",
+      "text": "ที่ลานวัง มีงานรื่นเริงส่งท้ายปี\nโคมกระดาษนับร้อยดวงแขวนอยู่เหนือหัว\nหมอกบาง ๆ ลอยผ่านโคม จนแสงดูนุ่มเหมือนสำลี",
+      "audio": "01-s02.mp3",
+      "start": 10.18,
+      "end": 22.18
+    },
+    {
+      "id": "s03",
+      "image": "images/02-year-end-fair.png",
+      "text": "ลุงปล้องย่างปลาขายอยู่ที่แผงเดิม\nคราวนี้ใครดมกลิ่น ลุงไม่คิดเงิน\nแค่ขอให้เขย่าเหรียญให้ฟังหนึ่งที",
+      "audio": "02-s03.mp3",
+      "start": 23.18,
+      "end": 32.3
+    },
+    {
+      "id": "s04",
+      "image": "images/02-year-end-fair.png",
+      "text": "ยายจันทร์นั่งจิบชาอยู่บนม้านั่ง\nน้องปั้นถือควายดินตัวเบี้ยวมาอวดทุกคน\nทุกคนที่เคยเจอศรีธนญชัยตลอดปี… มาอยู่ที่นี่หมด",
+      "audio": "03-s04.mp3",
+      "start": 33.3,
+      "end": 44.18
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "สามคำถาม"
+      },
+      "image": "images/03-king-on-stage.png",
+      "image_prompt": "a raised wooden stage in the lantern-lit courtyard, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) standing on it raising three fingers to the crowd, the crowd below looking up excited, the sapling of a rain tree in a small fence at the side of the stage, wide shot, festive",
+      "image_prompt_th": "เวทีไม้ยกสูงกลางลานที่จุดโคม พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ประทับยืนบนเวทีชูสามนิ้วให้ฝูงชน ฝูงชนด้านล่างเงยหน้ามองอย่างตื่นเต้น ต้นกล้าจามจุรีในรั้วเล็ก ๆ อยู่ข้างเวที ภาพมุมกว้าง บรรยากาศงานรื่นเริง",
+      "text": "ตอนสี่ทุ่ม พระราชาเสด็จขึ้นเวที\nข้างเวทีมีต้นกล้าจามจุรีในรั้วเล็ก ๆ\nโตขึ้นมาอีกหนึ่งใบแล้ว",
+      "audio": "04-s05.mp3",
+      "start": 45.18,
+      "end": 54.22
+    },
+    {
+      "id": "s06",
+      "image": "images/03-king-on-stage.png",
+      "text": "พระราชาชูสามนิ้ว\n\"ปีนี้เราขอถามสามคำถาม\nใครตอบได้ทั้งสามข้อ เราจะให้พรหนึ่งข้อ\"",
+      "audio": "05-s06.mp3",
+      "start": 55.22,
+      "end": 64.1
+    },
+    {
+      "id": "s07",
+      "image": "images/03-king-on-stage.png",
+      "text": "\"ข้อแรก… อะไรเร็วที่สุดในโลก\"",
+      "audio": "06-s07.mp3",
+      "start": 65.1,
+      "end": 68.3
+    },
+    {
+      "id": "s08",
+      "chapter": {
+        "th": "คำตอบของฝูงชน"
+      },
+      "image": "images/04-crowd-guesses.png",
+      "image_prompt": "the crowd at the year-end fair shouting guesses with raised hands: a man pointing at a running horse, a woman pointing at an arrow, a child pointing at a lightning bolt in a painting, Ling Noi on Sri Thanonchai's shoulder covering her ears, lanterns, wide shot, lively and funny",
+      "image_prompt_th": "ฝูงชนในงานสิ้นปียกมือตะโกนทายกันใหญ่ ชายคนหนึ่งชี้ม้าที่กำลังวิ่ง ผู้หญิงชี้ลูกธนู เด็กชี้รูปฟ้าผ่าในภาพวาด ลิงน้อยบนบ่าศรีธนญชัยเอามือปิดหู โคมไฟ ภาพมุมกว้าง คึกคักและตลก",
+      "text": "ฝูงชนยกมือตะโกนกันใหญ่\n\"ม้าพ่ะย่ะค่ะ!\" \"ลูกธนู!\"\n\"ฟ้าผ่า!\" \"หมาดำตอนได้กลิ่นข้าว!\"",
+      "audio": "07-s08.mp3",
+      "start": 69.3,
+      "end": 77.22
+    },
+    {
+      "id": "s09",
+      "image": "images/04-crowd-guesses.png",
+      "text": "พระราชาส่ายพระเศียรยิ้ม ๆ\nลิงน้อยเอามือปิดหู เพราะเสียงดังเกิน\nแล้วทุกหัวก็หันไปทางเดียวกันอีกครั้ง",
+      "audio": "08-s09.mp3",
+      "start": 78.22,
+      "end": 86.94
+    },
+    {
+      "id": "s10",
+      "chapter": {
+        "th": "เร็วที่สุด"
+      },
+      "image": "images/05-fastest.png",
+      "image_prompt": "Sri Thanonchai standing at the front of the stage, one hand on his chest and one pointing at his own head, eyes closed with a gentle smile, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) on stage above listening, the crowd suddenly quiet, a few people nodding, lanterns, medium-wide shot, thoughtful",
+      "image_prompt_th": "ศรีธนญชัยยืนหน้าเวที มือหนึ่งแตะอก อีกมือชี้ที่หัวตัวเอง หลับตายิ้มอ่อนโยน พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) บนเวทีทรงสดับ ฝูงชนเงียบลงทันที บางคนพยักหน้า โคมไฟ ภาพระยะกลางค่อนกว้าง ชวนคิด",
+      "text": "ศรีธนญชัยเดินมาหน้าเวที\nชี้ที่หัวตัวเอง\n\"ความคิดตอนตีสองพ่ะย่ะค่ะ\"",
+      "audio": "09-s10.mp3",
+      "start": 87.94,
+      "end": 94.18
+    },
+    {
+      "id": "s11",
+      "image": "images/05-fastest.png",
+      "text": "\"ตัวยังนอนอยู่บนเตียง\nแต่ความคิดวิ่งไปถึงเรื่องเมื่อสิบปีก่อน\nวิ่งไปถึงเรื่องที่ยังไม่เกิด แล้ววิ่งกลับมา… ในพริบตาเดียว\"",
+      "audio": "10-s11.mp3",
+      "start": 95.18,
+      "end": 105.5
+    },
+    {
+      "id": "s12",
+      "image": "images/06-thoughts-running.png",
+      "image_prompt": "a whimsical dream-like illustration: a tiny glowing version of Sri Thanonchai lying awake in bed at night while dozens of small golden thought-spirits run out of his head in all directions over the sleeping town, across the river, up to the moon and back, playful and gentle, wide shot",
+      "image_prompt_th": "ภาพแฟนตาซีน่ารัก ศรีธนญชัยตัวเล็กเรืองแสงนอนตาค้างบนเตียงตอนกลางคืน ขณะที่ภูตความคิดสีทองตัวเล็ก ๆ หลายสิบตัววิ่งออกจากหัวไปทุกทิศ ข้ามเมืองที่หลับอยู่ ข้ามแม่น้ำ ขึ้นไปถึงพระจันทร์แล้ววิ่งกลับมา ขี้เล่นและอ่อนโยน ภาพมุมกว้าง",
+      "text": "ทั้งลานเงียบไปครู่หนึ่ง\nแล้วก็มีคนหัวเราะเบา ๆ\nหัวเราะแบบคนที่รู้ว่าตัวเองก็เป็น",
+      "audio": "11-s12.mp3",
+      "start": 106.5,
+      "end": 113.7
+    },
+    {
+      "id": "s13",
+      "image": "images/06-thoughts-running.png",
+      "text": "ม้าวิ่งเร็ว แต่ก็ต้องหยุดพัก\nลูกธนูเร็ว แต่ก็ต้องตกลงมา\nความคิดตอนตีสอง… ไม่เคยเหนื่อยเลย",
+      "audio": "12-s13.mp3",
+      "start": 114.7,
+      "end": 124.14
+    },
+    {
+      "id": "s14",
+      "image": "images/06-thoughts-running.png",
+      "text": "พระราชาพยักหน้าช้า ๆ\nพระองค์ก็เคยนอนไม่หลับหลายคืน\nรู้ดีกว่าใคร ว่ามันเร็วแค่ไหน",
+      "audio": "13-s14.mp3",
+      "start": 125.14,
+      "end": 133.3
+    },
+    {
+      "id": "s15",
+      "chapter": {
+        "th": "หนักที่สุด"
+      },
+      "image": "images/07-heaviest.png",
+      "image_prompt": "by the stage, Sri Thanonchai holding a small empty cloth bundle in both arms as if it were extremely heavy, knees bent, pretending to struggle, the crowd laughing, Grandma Jan (a small elderly woman with short silver hair, round glasses on a cord, plum-purple wrap skirt, cream blouse) in the front row nodding knowingly, Maa Dum trying to help push, lanterns, medium-wide shot, funny and touching",
+      "image_prompt_th": "ข้างเวที ศรีธนญชัยอุ้มห่อผ้าเปล่าเล็ก ๆ ด้วยสองแขนเหมือนหนักมาก เข่างอ ทำท่ายกไม่ไหว ฝูงชนหัวเราะ Grandma Jan (a small elderly woman with short silver hair, round glasses on a cord, plum-purple wrap skirt, cream blouse) แถวหน้าพยักหน้าเหมือนรู้ความ หมาดำพยายามช่วยดัน โคมไฟ ภาพระยะกลางค่อนกว้าง ตลกและซึ้ง",
+      "text": "\"ข้อสอง… อะไรหนักที่สุดในโลก\"\nศรีธนญชัยหยิบห่อผ้าเปล่า ๆ ขึ้นมาหนึ่งห่อ\nอุ้มไว้สองแขน เข่างอ… ทำท่ายกไม่ไหว",
+      "audio": "14-s15.mp3",
+      "start": 134.3,
+      "end": 145.58
+    },
+    {
+      "id": "s16",
+      "image": "images/07-heaviest.png",
+      "text": "ฝูงชนหัวเราะ\n\"ห่อนั้นมันว่างเปล่า!\"\nศรีธนญชัยตอบเบา ๆ \"ใช่… แต่ข้าแบกมันมาทั้งปี\"",
+      "audio": "15-s16.mp3",
+      "start": 146.58,
+      "end": 155.86
+    },
+    {
+      "id": "s17",
+      "image": "images/07-heaviest.png",
+      "text": "\"ในห่อนี้ไม่มีอะไรที่จับต้องได้\nมีแต่เรื่องที่ยังไม่ได้วาง\nคำที่ยังไม่ได้พูด เรื่องที่ยังไม่ให้อภัย\"",
+      "audio": "16-s17.mp3",
+      "start": 156.86,
+      "end": 165.74
+    },
+    {
+      "id": "s18",
+      "image": "images/07-heaviest.png",
+      "text": "\"มันไม่มีน้ำหนักบนตาชั่ง\nแต่หนักที่สุด… ตอนกลางคืน\"\nยายจันทร์แถวหน้าพยักหน้าช้า ๆ",
+      "audio": "17-s18.mp3",
+      "start": 166.74,
+      "end": 174.58
+    },
+    {
+      "id": "s19",
+      "chapter": {
+        "th": "เบาที่สุด"
+      },
+      "image": "images/08-put-it-down.png",
+      "image_prompt": "Sri Thanonchai gently setting the cloth bundle down on the ground and stretching his arms up in relief with a big breath, the crowd copying him and stretching too, Uncle Plong (a stout bald man with a thick black moustache, a red cloth tied around his head, striped indigo-and-white loincloth, big belly) stretching with his big belly, the boy Nong Pun stretching on tiptoe, Ling Noi stretching on Maa Dum's back, lanterns, wide shot, warm and funny",
+      "image_prompt_th": "ศรีธนญชัยค่อย ๆ วางห่อผ้าลงบนพื้นแล้วยืดแขนขึ้นสูดหายใจโล่ง ฝูงชนทำตามยืดตัวกันทั้งลาน Uncle Plong (a stout bald man with a thick black moustache, a red cloth tied around his head, striped indigo-and-white loincloth, big belly) ยืดตัวพร้อมพุงใหญ่ น้องปั้นเขย่งยืด ลิงน้อยยืดตัวบนหลังหมาดำ โคมไฟ ภาพมุมกว้าง อบอุ่นและตลก",
+      "text": "\"แล้วข้อสาม… อะไรเบาที่สุดในโลก\"\nศรีธนญชัยไม่ได้ตอบ\nเขาแค่ค่อย ๆ วางห่อผ้าลงบนพื้น",
+      "audio": "18-s19.mp3",
+      "start": 175.58,
+      "end": 184.3
+    },
+    {
+      "id": "s20",
+      "image": "images/08-put-it-down.png",
+      "text": "แล้วยืดแขนขึ้นสูง\nหายใจเข้าลึก ๆ… หายใจออกยาว ๆ\n\"นี่แหละพ่ะย่ะค่ะ… ตอนที่ได้วางลง\"",
+      "audio": "19-s20.mp3",
+      "start": 185.3,
+      "end": 194.9
+    },
+    {
+      "id": "s21",
+      "image": "images/08-put-it-down.png",
+      "text": "ฝูงชนยืดแขนตามกันทั้งลาน\nลุงปล้องยืดจนพุงเด้ง\nน้องปั้นเขย่งยืดจนเกือบล้ม ลิงน้อยยืดบนหลังหมาดำ",
+      "audio": "20-s21.mp3",
+      "start": 195.9,
+      "end": 206.22
+    },
+    {
+      "id": "s22",
+      "image": "images/08-put-it-down.png",
+      "text": "ทั้งลานหายใจเข้า… พร้อมกัน\nหายใจออก… พร้อมกัน\nเป็นเสียงที่เบาที่สุดที่ทุกคนเคยได้ยิน",
+      "audio": "21-s22.mp3",
+      "start": 207.22,
+      "end": 216.42
+    },
+    {
+      "id": "s23",
+      "chapter": {
+        "th": "พรหนึ่งข้อ"
+      },
+      "image": "images/09-best-thing.png",
+      "image_prompt": "on the stage, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) sitting down on the edge of the stage beside Sri Thanonchai, both of them looking up at the lanterns and the moon, the boy Nong Pun leaning on Sri's arm half asleep, Ling Noi asleep in the king's lap, Maa Dum lying at their feet, the crowd quieting below, wide shot, tender",
+      "image_prompt_th": "บนเวที พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ประทับนั่งที่ขอบเวทีข้างศรีธนญชัย ทั้งสองเงยหน้ามองโคมไฟกับพระจันทร์ น้องปั้นพิงแขนศรีธนญชัยครึ่งหลับ ลิงน้อยหลับบนตักพระราชา หมาดำนอนที่ปลายเท้า ฝูงชนด้านล่างเริ่มเงียบ ภาพมุมกว้าง อ่อนโยน",
+      "text": "พระราชาลงมานั่งที่ขอบเวที\n\"ตอบได้ทั้งสามข้อ… ขอพรมาเถิด ศรีธนญชัย\"",
+      "audio": "22-s23.mp3",
+      "start": 217.42,
+      "end": 225.26
+    },
+    {
+      "id": "s24",
+      "image": "images/09-best-thing.png",
+      "text": "ศรีธนญชัยคิดอยู่นาน\nแล้วก็ยิ้ม\n\"ขอให้ปีหน้า… ทุกคนในเมืองได้นอนหลับสบายพ่ะย่ะค่ะ\"",
+      "audio": "23-s24.mp3",
+      "start": 226.26,
+      "end": 234.58
+    },
+    {
+      "id": "s25",
+      "image": "images/09-best-thing.png",
+      "text": "พระราชาหัวเราะเบา ๆ\n\"พรข้อนี้เราให้ไม่ได้หรอก\nแต่เราจะลองดู… ด้วยกัน\"",
+      "audio": "24-s25.mp3",
+      "start": 235.58,
+      "end": 243.1
+    },
+    {
+      "id": "s26",
+      "image": "images/09-best-thing.png",
+      "text": "น้องปั้นพิงแขนศรีธนญชัย ตาปรือ\nลิงน้อยหลับไปบนตักพระราชา\nไม่มีใครกล้าปลุก… รวมทั้งพระราชาเอง",
+      "audio": "25-s26.mp3",
+      "start": 244.1,
+      "end": 254.02
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "โคมลอย"
+      },
+      "image": "images/11-lanterns-rise.png",
+      "image_prompt": "midnight at the year-end fair, everyone in the courtyard releasing glowing paper sky lanterns that float up together into the misty night sky over the palace and the river, faces lit warm from below seen from behind, wide shot, magical and peaceful",
+      "image_prompt_th": "เที่ยงคืนในงานสิ้นปี ทุกคนในลานปล่อยโคมลอยกระดาษเรืองแสงลอยขึ้นพร้อมกันสู่ฟ้าคืนที่มีหมอก เหนือวังและแม่น้ำ คนทั้งหมดเห็นจากด้านหลัง แสงอุ่นส่องจากด้านล่าง ภาพมุมกว้าง มีมนตร์และสงบ",
+      "text": "พอเที่ยงคืน ทุกคนจุดโคมลอย\nแล้วปล่อยขึ้นฟ้าพร้อมกัน\nโคมนับร้อยลอยขึ้นช้า ๆ ผ่านหมอก",
+      "audio": "26-s27.mp3",
+      "start": 255.02,
+      "end": 263.9
+    },
+    {
+      "id": "s28",
+      "image": "images/11-lanterns-rise.png",
+      "text": "บางคนใส่คำอธิษฐานไว้ในโคม\nบางคน… ใส่ห่อผ้าที่แบกมาทั้งปี\nแล้วปล่อยให้มันลอยไป",
+      "audio": "27-s28.mp3",
+      "start": 264.9,
+      "end": 273.22
+    },
+    {
+      "id": "s29",
+      "image": "images/11-lanterns-rise.png",
+      "text": "โคมลอยสูงขึ้น… สูงขึ้น\nจนกลายเป็นดาวดวงเล็ก ๆ\nปนอยู่กับดาวจริง จนแยกไม่ออก",
+      "audio": "28-s29.mp3",
+      "start": 274.22,
+      "end": 281.98
+    },
+    {
+      "id": "s30",
+      "chapter": {
+        "th": "ทางกลับบ้าน"
+      },
+      "image": "images/12-walk-home-all.png",
+      "image_prompt": "after midnight on the riverside path, a small group walking home slowly together under the moon: Sri Thanonchai carrying the sleeping boy Nong Pun on his back, Grandma Jan (a small elderly woman with short silver hair, round glasses on a cord, plum-purple wrap skirt, cream blouse) holding Ling Noi wrapped in a shawl, Uncle Plong (a stout bald man with a thick black moustache, a red cloth tied around his head, striped indigo-and-white loincloth, big belly) carrying a lantern, Maa Dum trotting ahead, paper lanterns far up in the sky, wide shot, warm and quiet",
+      "image_prompt_th": "หลังเที่ยงคืนบนทางริมแม่น้ำ กลุ่มเล็ก ๆ เดินกลับบ้านช้า ๆ ด้วยกันใต้แสงจันทร์ ศรีธนญชัยแบกน้องปั้นที่หลับอยู่บนหลัง ยายจันทร์อุ้มลิงน้อยห่อผ้าคลุม ลุงปล้องถือตะเกียง หมาดำเดินเหยาะนำหน้า โคมลอยอยู่สูงบนฟ้า ภาพมุมกว้าง อบอุ่นและเงียบ",
+      "text": "หลังเที่ยงคืน ทุกคนเดินกลับบ้านทางริมแม่น้ำ\nศรีธนญชัยแบกน้องปั้นที่หลับไปแล้วไว้บนหลัง\nยายจันทร์อุ้มลิงน้อยห่อผ้าไว้",
+      "audio": "29-s30.mp3",
+      "start": 282.98,
+      "end": 293.78
+    },
+    {
+      "id": "s31",
+      "image": "images/12-walk-home-all.png",
+      "text": "ลุงปล้องถือตะเกียงเดินนำ\nหมาดำวิ่งเหยาะไปข้างหน้า แล้ววิ่งกลับมา\nไม่มีใครพูดอะไรมาก… ไม่ต้องพูด",
+      "audio": "30-s31.mp3",
+      "start": 294.78,
+      "end": 303.82
+    },
+    {
+      "id": "s32",
+      "image": "images/12-walk-home-all.png",
+      "text": "ปีนี้ศรีธนญชัยเถียงชนะทุกคน\nแต่สิ่งที่เขาได้มาจริง ๆ\nคือคนกลุ่มนี้… ที่เดินกลับบ้านด้วยกัน",
+      "audio": "31-s32.mp3",
+      "start": 304.82,
+      "end": 313.46
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "คืนแรกของปีใหม่"
+      },
+      "image": "images/13-first-sleep-of-year.png",
+      "image_prompt": "the first night of the new year at Sri Thanonchai's wooden house, Sri Thanonchai asleep under a quilt by the window, Ling Noi in her knitted cap asleep on his chest, Maa Dum curled at his feet, the silver bowl with the moon reflected in it on the windowsill, the small sprout in a clay pot beside it, one paper lantern drifting far away in the sky, wide shot, very calm",
+      "image_prompt_th": "คืนแรกของปีใหม่ที่บ้านไม้ของศรีธนญชัย ศรีธนญชัยหลับใต้ผ้านวมข้างหน้าต่าง ลิงน้อยใส่หมวกไหมพรมหลับบนอก หมาดำนอนขดที่ปลายเท้า ขันเงินที่มีพระจันทร์สะท้อนวางบนขอบหน้าต่าง ต้นกล้าในกระถางดินอยู่ข้าง ๆ โคมลอยดวงหนึ่งลอยไกลอยู่บนฟ้า ภาพมุมกว้าง สงบมาก",
+      "text": "คืนแรกของปีใหม่\nศรีธนญชัยนอนอยู่ข้างหน้าต่าง\nขันเงินที่มีพระจันทร์อยู่ข้างใน วางอยู่บนขอบหน้าต่าง",
+      "audio": "32-s33.mp3",
+      "start": 314.46,
+      "end": 322.86
+    },
+    {
+      "id": "s34",
+      "image": "images/13-first-sleep-of-year.png",
+      "text": "ต้นกล้าในกระถางดินอยู่ข้าง ๆ\nลิงน้อยหลับบนอก หมาดำหลับที่ปลายเท้า\nบนฟ้าไกล ๆ… ยังมีโคมลอยอยู่ดวงหนึ่ง",
+      "audio": "33-s34.mp3",
+      "start": 323.86,
+      "end": 334.9
+    },
+    {
+      "id": "s35",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "ถ้าปีนี้เธอแบกอะไรมาเยอะ\nเรื่องที่ยังไม่ได้วาง คำที่ยังไม่ได้พูด\nก็ไม่เป็นไรนะ",
+      "audio": "34-s35.mp3",
+      "start": 335.9,
+      "end": 342.54
+    },
+    {
+      "id": "s36",
+      "image": "images/10-closing-river.png",
+      "text": "คืนนี้ลองวางมันลงข้างเตียงสักครู่\nไม่ต้องทิ้ง… แค่วางไว้ก่อน\nพรุ่งนี้ค่อยว่ากัน",
+      "audio": "35-s36.mp3",
+      "start": 343.54,
+      "end": 350.66
+    },
+    {
+      "id": "s37",
+      "image": "images/10-closing-river.png",
+      "text": "หายใจเข้า… ช้า ๆ\nหายใจออก… เบาที่สุดในโลก\nหลับฝันดีนะ",
+      "audio": "36-s37.mp3",
+      "start": 351.66,
+      "end": 359.9
+    }
+  ]
+}
