@@ -1,0 +1,363 @@
+{
+  "total": 356.24,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "ลมหนาวแรก"
+      },
+      "image": "images/01-lantern-village.png",
+      "image_prompt": "an old Thai riverside village at night seen from far away, wooden stilt houses with one warm lantern each, a crescent moon and tiny gold dot stars, calm river reflecting the lanterns, wide establishing shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำแบบไทยโบราณยามค่ำคืนมองจากไกล ๆ บ้านไม้ใต้ถุนสูงจุดตะเกียงหลังละดวง พระจันทร์เสี้ยวกับดาวจุดสีทอง แม่น้ำนิ่งสะท้อนแสงตะเกียง ภาพมุมกว้าง",
+      "text": "คืนนี้… ลมหนาวแรกของปีมาถึงเมืองริมแม่น้ำ\nหมอกลอยบนผิวน้ำ\nตะเกียงทุกดวงดูอุ่นกว่าทุกคืน",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 10.3
+    },
+    {
+      "id": "s02",
+      "image": "images/02-cool-season.png",
+      "image_prompt": "the first cool-season evening in the riverside town, mist on the river, villagers wrapped in cotton shawls, a vendor selling hot soy milk with steam rising, Sri Thanonchai wrapped in a cream shawl holding a warm cup, Ling Noi wearing a tiny knitted cap, Maa Dum curled by a charcoal stove, lanterns, wide shot, cozy",
+      "image_prompt_th": "เย็นแรกของหน้าหนาวในเมืองริมแม่น้ำ หมอกบนแม่น้ำ ชาวบ้านห่มผ้าขาวม้าผ้าฝ้าย แม่ค้าขายน้ำเต้าหู้ร้อนไอลอย ศรีธนญชัยห่มผ้าสีครีมถือถ้วยอุ่น ๆ ลิงน้อยใส่หมวกไหมพรมใบจิ๋ว หมาดำนอนขดข้างเตาถ่าน ตะเกียง ภาพมุมกว้าง อบอุ่น",
+      "text": "ชาวบ้านเอาผ้าห่มผ้าฝ้ายออกมาห่ม\nแม่ค้าน้ำเต้าหู้ขายดีจนไอร้อนลอยทั้งซอย\nศรีธนญชัยถือถ้วยอุ่น ๆ ไว้สองมือ",
+      "audio": "01-s02.mp3",
+      "start": 11.3,
+      "end": 21.54
+    },
+    {
+      "id": "s03",
+      "image": "images/02-cool-season.png",
+      "text": "ลิงน้อยได้หมวกไหมพรมใบจิ๋วจากยายจันทร์\nใส่แล้วไม่ยอมถอด\nหมาดำนอนขดข้างเตาถ่าน ไม่ยอมขยับไปไหนเลย",
+      "audio": "02-s03.mp3",
+      "start": 22.54,
+      "end": 32.22
+    },
+    {
+      "id": "s04",
+      "chapter": {
+        "th": "ปริศนาของพระราชา"
+      },
+      "image": "images/03-the-riddle.png",
+      "image_prompt": "the palace hall in the evening, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) on his golden seat holding up one closed hand as if hiding something, a crowd of noblemen and wise men kneeling in rows, Sri Thanonchai at the back with Ling Noi on his shoulder, lanterns, wide shot",
+      "image_prompt_th": "ท้องพระโรงยามเย็น พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ประทับบนแท่นทองชูกำปั้นข้างหนึ่งขึ้นเหมือนซ่อนอะไรไว้ ขุนนางกับผู้รู้หมอบเรียงแถว ศรีธนญชัยอยู่ท้ายสุดมีลิงน้อยบนบ่า ตะเกียง ภาพมุมกว้าง",
+      "text": "เย็นวันนั้น ในวังมีประกาศ\nพระราชาจะถามปริศนาข้อหนึ่ง\nใครตอบได้ จะได้รางวัล",
+      "audio": "03-s04.mp3",
+      "start": 33.22,
+      "end": 41.06
+    },
+    {
+      "id": "s05",
+      "image": "images/03-the-riddle.png",
+      "text": "พระราชาชูกำปั้นขึ้น\n\"จงนำของที่ใหญ่กว่าวังของเรามาถวาย\nแต่ต้องเล็กพอ… ให้เราถือไว้ในมือเดียวได้\"",
+      "audio": "04-s05.mp3",
+      "start": 42.06,
+      "end": 51.66
+    },
+    {
+      "id": "s06",
+      "image": "images/03-the-riddle.png",
+      "text": "ทั้งท้องพระโรงเงียบ\nใหญ่กว่าวัง แต่ถือได้ในมือเดียว\nขุนนางมองหน้ากัน แล้วรีบกลับบ้านไปคิด",
+      "audio": "05-s06.mp3",
+      "start": 52.66,
+      "end": 61.3
+    },
+    {
+      "id": "s07",
+      "chapter": {
+        "th": "คำตอบที่ไม่ใช่"
+      },
+      "image": "images/04-wrong-answers.png",
+      "image_prompt": "the palace hall, a line of noblemen presenting things to the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible): a big painted map of the kingdom, a large painting of the palace, a magnifying lens, a gold model of a temple, the king shaking his head, Sri Thanonchai at the back yawning, wide shot, gently funny",
+      "image_prompt_th": "ท้องพระโรง ขุนนางเข้าแถวถวายของแก่พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ได้แก่ แผนที่อาณาจักรผืนใหญ่ ภาพวาดวังภาพใหญ่ เลนส์ขยาย หุ่นจำลองวัดทองคำ พระราชาส่ายพระเศียร ศรีธนญชัยท้ายห้องหาว ภาพมุมกว้าง ขำเบา ๆ",
+      "text": "วันต่อมา ขุนนางแห่กันมาถวายของ\nคนแรกนำแผนที่อาณาจักรมา\n\"อาณาจักรใหญ่กว่าวัง พ่ะย่ะค่ะ\"",
+      "audio": "06-s07.mp3",
+      "start": 62.3,
+      "end": 71.26
+    },
+    {
+      "id": "s08",
+      "image": "images/04-wrong-answers.png",
+      "text": "พระราชาส่ายพระเศียร\n\"แผนที่ก็แค่ผ้าผืนหนึ่ง\nมันไม่ได้ใหญ่จริง\"",
+      "audio": "07-s08.mp3",
+      "start": 72.26,
+      "end": 78.34
+    },
+    {
+      "id": "s09",
+      "image": "images/04-wrong-answers.png",
+      "text": "คนที่สองนำภาพวาดวังมา\nคนที่สามนำเลนส์ขยายมา\nคนที่สี่นำหุ่นวัดทองคำมา หนักจนต้องหามสองคน",
+      "audio": "08-s09.mp3",
+      "start": 79.34,
+      "end": 89.98
+    },
+    {
+      "id": "s10",
+      "image": "images/04-wrong-answers.png",
+      "text": "พระราชาส่ายพระเศียรทุกคน\nส่วนศรีธนญชัยยืนอยู่ท้ายห้อง\nหาวหนึ่งที… แล้วเดินออกไปเงียบ ๆ",
+      "audio": "09-s10.mp3",
+      "start": 90.98,
+      "end": 99.86
+    },
+    {
+      "id": "s11",
+      "chapter": {
+        "th": "ออกตามหา"
+      },
+      "image": "images/05-searching.png",
+      "image_prompt": "early morning, Sri Thanonchai walking through a misty field outside town looking at the ground carefully, Ling Noi on his shoulder pointing at things, Maa Dum sniffing, a huge old rain tree in the distance with a wide umbrella-shaped canopy, dew on the grass, wide shot, calm",
+      "image_prompt_th": "เช้าตรู่ ศรีธนญชัยเดินผ่านทุ่งที่มีหมอกนอกเมือง มองพื้นอย่างตั้งใจ ลิงน้อยบนบ่าชี้นั่นชี้นี่ หมาดำดมพื้น ต้นจามจุรีต้นใหญ่อายุมากอยู่ไกล ๆ เรือนยอดแผ่กว้างเหมือนร่ม น้ำค้างบนหญ้า ภาพมุมกว้าง สงบ",
+      "text": "เช้าวันต่อมา ศรีธนญชัยเดินออกนอกเมือง\nผ่านทุ่งหญ้าที่ยังมีหมอก\nน้ำค้างเกาะหญ้าจนเท้าเปียก",
+      "audio": "10-s11.mp3",
+      "start": 100.86,
+      "end": 109.34
+    },
+    {
+      "id": "s12",
+      "image": "images/05-searching.png",
+      "text": "ลิงน้อยชี้ก้อนหิน… ไม่ใช่\nหมาดำดมกระดูก… ไม่ใช่แน่นอน\nทั้งสามเดินไปเรื่อย ๆ ไม่รีบ",
+      "audio": "11-s12.mp3",
+      "start": 110.34,
+      "end": 119.54
+    },
+    {
+      "id": "s13",
+      "chapter": {
+        "th": "ต้นไม้ยักษ์"
+      },
+      "image": "images/06-giant-tree.png",
+      "image_prompt": "standing beneath a gigantic ancient rain tree whose branches spread wider than a palace, Sri Thanonchai looking tiny at its roots with his head tilted all the way back, Ling Noi and Maa Dum beside him also looking up, morning light through the leaves, small seed pods on the ground, wide shot, awe",
+      "image_prompt_th": "ใต้ต้นจามจุรียักษ์อายุหลายร้อยปีที่กิ่งแผ่กว้างกว่าวัง ศรีธนญชัยตัวเล็กนิดเดียวที่โคนต้น เงยหน้าสุดคอ ลิงน้อยกับหมาดำข้าง ๆ ก็เงยหน้ามองตาม แสงเช้าลอดใบ ฝักเมล็ดเล็ก ๆ บนพื้น ภาพมุมกว้าง น่าทึ่ง",
+      "text": "จนมาถึงต้นจามจุรีต้นหนึ่ง\nต้นใหญ่ที่สุดในแผ่นดิน\nกิ่งแผ่กว้าง… กว้างกว่าวังทั้งวัง",
+      "audio": "12-s13.mp3",
+      "start": 120.54,
+      "end": 129.1
+    },
+    {
+      "id": "s14",
+      "image": "images/06-giant-tree.png",
+      "text": "ศรีธนญชัยเงยหน้าจนสุดคอ\nลิงน้อยเงยตามจนหมวกหล่น\nหมาดำเงยตาม… แล้วก็ล้มตัวลงนอนเพราะเมื่อยคอ",
+      "audio": "13-s14.mp3",
+      "start": 130.1,
+      "end": 140.1
+    },
+    {
+      "id": "s15",
+      "image": "images/06-giant-tree.png",
+      "text": "ชาวบ้านแถวนั้นเล่าว่า\nต้นนี้อายุหลายร้อยปี\nแต่วันแรกของมัน… ก็เป็นแค่เมล็ดเม็ดเดียว",
+      "audio": "14-s15.mp3",
+      "start": 141.1,
+      "end": 149.1
+    },
+    {
+      "id": "s16",
+      "chapter": {
+        "th": "เมล็ดเม็ดเดียว"
+      },
+      "image": "images/07-seed-in-palm.png",
+      "image_prompt": "close-up of Sri Thanonchai's open palm holding one tiny dark rain-tree seed, Ling Noi's little face very close looking at it with big eyes, soft morning light, the giant tree's roots blurred in the background, tender, close shot",
+      "image_prompt_th": "ภาพใกล้ฝ่ามือของศรีธนญชัยที่แบถือเมล็ดจามจุรีสีเข้มเม็ดเดียว หน้าเล็ก ๆ ของลิงน้อยจ้องใกล้มากตาโต แสงเช้านุ่ม รากต้นยักษ์เบลออยู่ด้านหลัง อ่อนโยน ภาพระยะใกล้",
+      "text": "ศรีธนญชัยก้มลงที่โคนต้น\nเก็บเมล็ดเล็ก ๆ สีเข้มขึ้นมาหนึ่งเม็ด\nวางไว้บนฝ่ามือ",
+      "audio": "15-s16.mp3",
+      "start": 150.1,
+      "end": 157.22
+    },
+    {
+      "id": "s17",
+      "image": "images/07-seed-in-palm.png",
+      "text": "เล็กกว่าเล็บนิ้วก้อย\nเบาจนลมพัดก็ปลิว\nลิงน้อยจ้องใกล้จนตาเข",
+      "audio": "16-s17.mp3",
+      "start": 158.22,
+      "end": 164.86
+    },
+    {
+      "id": "s18",
+      "image": "images/07-seed-in-palm.png",
+      "text": "แต่ข้างใน… มีต้นไม้ที่ใหญ่กว่าวังซ่อนอยู่\nแค่ยังไม่ถึงเวลาโผล่ออกมา",
+      "audio": "17-s18.mp3",
+      "start": 165.86,
+      "end": 172.5
+    },
+    {
+      "id": "s19",
+      "chapter": {
+        "th": "คำตอบของศรีธนญชัย"
+      },
+      "image": "images/08-presenting-seed.png",
+      "image_prompt": "the palace hall, Sri Thanonchai kneeling and holding up one tiny seed between two fingers toward the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible), noblemen leaning in squinting to see it, one nobleman covering a laugh, Ling Noi beside Sri holding up a pebble copying him, lanterns, wide shot, comedic",
+      "image_prompt_th": "ท้องพระโรง ศรีธนญชัยหมอบชูเมล็ดเล็ก ๆ เม็ดเดียวระหว่างสองนิ้วไปทางพระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) ขุนนางชะโงกหรี่ตาดู คนหนึ่งเอามือปิดปากกลั้นหัวเราะ ลิงน้อยข้าง ๆ ชูก้อนกรวดเลียนแบบ ตะเกียง ภาพมุมกว้าง ขำ ๆ",
+      "text": "ศรีธนญชัยกลับเข้าวัง\nหมอบลง แล้วชูเมล็ดขึ้นระหว่างสองนิ้ว\n\"ขอเดชะ… ของที่ใหญ่กว่าวังพ่ะย่ะค่ะ\"",
+      "audio": "18-s19.mp3",
+      "start": 173.5,
+      "end": 182.94
+    },
+    {
+      "id": "s20",
+      "image": "images/08-presenting-seed.png",
+      "text": "ขุนนางชะโงกหรี่ตาดู\nบางคนมองไม่เห็นด้วยซ้ำ\nคนหนึ่งเอามือปิดปาก กลั้นหัวเราะไม่อยู่",
+      "audio": "19-s20.mp3",
+      "start": 183.94,
+      "end": 191.86
+    },
+    {
+      "id": "s21",
+      "image": "images/08-presenting-seed.png",
+      "text": "พระราชาตรัสเรียบ ๆ\n\"เมล็ดนี่… ไม่ได้ใหญ่กว่าวังเลยนะ ศรีธนญชัย\"",
+      "audio": "20-s21.mp3",
+      "start": 192.86,
+      "end": 199.58
+    },
+    {
+      "id": "s22",
+      "image": "images/08-presenting-seed.png",
+      "text": "\"ตอนนี้ยังไม่ใหญ่พ่ะย่ะค่ะ\nแต่พระองค์ไม่ได้รับสั่งว่าต้องใหญ่เมื่อไหร่\nขอเพียงเวลา… มันจะใหญ่กว่าวังแน่นอน\"",
+      "audio": "21-s22.mp3",
+      "start": 200.58,
+      "end": 209.3
+    },
+    {
+      "id": "s23",
+      "image": "images/08-presenting-seed.png",
+      "text": "ลิงน้อยชูก้อนกรวดขึ้นมาบ้าง\nทำหน้าจริงจังมาก\nแต่ไม่มีใครถามว่าก้อนกรวดจะโตเป็นอะไร",
+      "audio": "22-s23.mp3",
+      "start": 210.3,
+      "end": 217.82
+    },
+    {
+      "id": "s24",
+      "chapter": {
+        "th": "ปลูก"
+      },
+      "image": "images/09-planting.png",
+      "image_prompt": "a sunny open spot in the palace garden, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) kneeling on the soil with his sleeves rolled up pressing the seed into the ground with one finger, Sri Thanonchai beside him holding a clay water jar, Ling Noi patting the soil, Maa Dum digging a little, courtiers watching amazed, wide shot, warm",
+      "image_prompt_th": "ลานโล่งแดดอุ่นในสวนวัง พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) คุกเข่าบนดินพับแขนเสื้อ ใช้นิ้วกดเมล็ดลงดิน ศรีธนญชัยข้าง ๆ ถือคนโทน้ำดินเผา ลิงน้อยตบดินเบา ๆ หมาดำขุดนิดหน่อย ขุนนางยืนดูอย่างทึ่ง ภาพมุมกว้าง อบอุ่น",
+      "text": "พระราชาเงียบไปนาน\nแล้วก็ลุกจากแท่น\n\"งั้น… ไปปลูกด้วยกัน\"",
+      "audio": "23-s24.mp3",
+      "start": 218.82,
+      "end": 224.66
+    },
+    {
+      "id": "s25",
+      "image": "images/09-planting.png",
+      "text": "พระราชาพับแขนเสื้อ คุกเข่าลงบนดินในสวน\nใช้นิ้วกดเมล็ดลงไปเบา ๆ\nศรีธนญชัยรินน้ำตาม ลิงน้อยตบดินเบา ๆ ให้เรียบ",
+      "audio": "24-s25.mp3",
+      "start": 225.66,
+      "end": 237.34
+    },
+    {
+      "id": "s26",
+      "image": "images/09-planting.png",
+      "text": "ขุนนางยืนดูกันตาค้าง\nไม่เคยเห็นพระราชามือเปื้อนดินมาก่อน\nหมาดำช่วยขุด… จนต้องมีคนอุ้มออกไป",
+      "audio": "25-s26.mp3",
+      "start": 238.34,
+      "end": 247.22
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "ต้นกล้า"
+      },
+      "image": "images/11-sprout.png",
+      "image_prompt": "early morning in the palace garden, a tiny green sprout with two leaves just out of the soil, protected by a small bamboo fence, the king seen strictly from behind (back of his head and a simple tall golden crown, no face visible) squatting beside it looking at it closely, Sri Thanonchai and Ling Noi beside him, dew drops, soft light, medium shot, tender",
+      "image_prompt_th": "เช้าตรู่ในสวนวัง ต้นกล้าเขียวเล็ก ๆ สองใบเพิ่งโผล่พ้นดิน มีรั้วไม้ไผ่เล็ก ๆ ล้อม พระราชาเห็นจากด้านหลังเท่านั้น (เห็นท้ายทอยกับชฎาทองทรงสูงเรียบ ๆ ไม่เห็นพระพักตร์) นั่งยอง ๆ ข้าง ๆ ทอดพระเนตรใกล้ ๆ ศรีธนญชัยกับลิงน้อยอยู่ข้าง ๆ หยดน้ำค้าง แสงนุ่ม ภาพระยะกลาง อ่อนโยน",
+      "text": "ไม่กี่วันต่อมา มีต้นกล้าโผล่ขึ้นมา\nสองใบเล็ก ๆ สีเขียวอ่อน\nมีหยดน้ำค้างเกาะอยู่ใบละหยด",
+      "audio": "26-s27.mp3",
+      "start": 248.22,
+      "end": 256.46
+    },
+    {
+      "id": "s28",
+      "image": "images/11-sprout.png",
+      "text": "ทุกเช้า พระราชาจะเสด็จมาดูต้นกล้า\nก่อนทำอย่างอื่น\nเหมือนมาทักทายเพื่อนตัวเล็ก ๆ",
+      "audio": "27-s28.mp3",
+      "start": 257.46,
+      "end": 264.26
+    },
+    {
+      "id": "s29",
+      "image": "images/11-sprout.png",
+      "text": "\"มันจะใหญ่กว่าวังเมื่อไหร่\"\n\"อีกนานพ่ะย่ะค่ะ… นานกว่าชีวิตเราสองคน\"\nพระราชาพยักหน้า แล้วยิ้ม \"ไม่เป็นไร เรารอได้\"",
+      "audio": "28-s29.mp3",
+      "start": 265.26,
+      "end": 276.22
+    },
+    {
+      "id": "s30",
+      "chapter": {
+        "th": "ความฝัน"
+      },
+      "image": "images/12-dream-tree.png",
+      "image_prompt": "a dreamy night scene: a gigantic rain tree made of soft starlight and gold leaves growing over the sleeping palace and the whole riverside town, its canopy filled with stars, tiny glowing figures of Sri Thanonchai, a monkey and a dog sitting on one of its branches, a crescent moon, wide shot, magical and very peaceful",
+      "image_prompt_th": "ภาพฝันยามค่ำ ต้นจามจุรียักษ์ที่ทำจากแสงดาวนุ่ม ๆ และใบไม้สีทองเติบโตแผ่คลุมวังที่หลับอยู่และทั้งเมืองริมแม่น้ำ เรือนยอดเต็มไปด้วยดาว ร่างเล็ก ๆ เรืองแสงของศรีธนญชัย ลิง และหมานั่งอยู่บนกิ่งหนึ่ง พระจันทร์เสี้ยว ภาพมุมกว้าง มีมนตร์และสงบมาก",
+      "text": "คืนนั้น พระราชาฝัน\nฝันเห็นต้นจามจุรีต้นนั้นโตขึ้น\nแผ่กิ่งคลุมวัง คลุมเมือง คลุมแม่น้ำ",
+      "audio": "29-s30.mp3",
+      "start": 277.22,
+      "end": 286.58
+    },
+    {
+      "id": "s31",
+      "image": "images/12-dream-tree.png",
+      "text": "ใบไม้เป็นสีทอง\nเรือนยอดเต็มไปด้วยดาว\nบนกิ่งหนึ่ง มีคนหนึ่ง ลิงหนึ่ง หมาหนึ่ง นั่งห้อยขาอยู่",
+      "audio": "30-s31.mp3",
+      "start": 287.58,
+      "end": 297.74
+    },
+    {
+      "id": "s32",
+      "image": "images/12-dream-tree.png",
+      "text": "ตื่นมา พระองค์ก็เข้าใจ\nบางอย่างก็ใหญ่กว่าวังได้จริง ๆ\nแล้วยังเล็กพอจะอยู่ในหัวเราได้ตอนหลับ… อย่างความฝัน",
+      "audio": "31-s32.mp3",
+      "start": 298.74,
+      "end": 308.34
+    },
+    {
+      "id": "s33",
+      "chapter": {
+        "th": "กระถางข้างหมอน"
+      },
+      "image": "images/13-sleep-with-seed.png",
+      "image_prompt": "late night at Sri Thanonchai's wooden house, cool season, Sri Thanonchai asleep under a thick quilt with one hand resting by a small clay pot with a new sprout in it, Ling Noi asleep in her knitted cap on his pillow, Maa Dum curled on his feet, mist outside the window, a lamp turned low, wide shot, very cozy",
+      "image_prompt_th": "ดึกมากที่บ้านไม้ของศรีธนญชัยหน้าหนาว ศรีธนญชัยหลับใต้ผ้านวมหนา มือข้างหนึ่งวางข้างกระถางดินใบเล็กที่มีต้นกล้าเพิ่งงอก ลิงน้อยใส่หมวกไหมพรมหลับบนหมอน หมาดำนอนขดบนเท้า หมอกนอกหน้าต่าง ตะเกียงหรี่ ภาพมุมกว้าง อบอุ่นมาก",
+      "text": "คืนนั้นที่บ้านริมแม่น้ำ\nศรีธนญชัยมีกระถางดินใบเล็กวางข้างหมอน\nในนั้นมีต้นกล้าอีกต้น ที่เขาเก็บเมล็ดมาเผื่อตัวเอง",
+      "audio": "32-s33.mp3",
+      "start": 309.34,
+      "end": 319.9
+    },
+    {
+      "id": "s34",
+      "image": "images/13-sleep-with-seed.png",
+      "text": "ลิงน้อยหลับทั้งหมวกไหมพรม\nหมาดำนอนขดบนเท้า\nข้างนอกหมอกหนา… ข้างในผ้านวมอุ่น",
+      "audio": "33-s34.mp3",
+      "start": 320.9,
+      "end": 329.38
+    },
+    {
+      "id": "s35",
+      "chapter": {
+        "th": "ราตรีสวัสดิ์"
+      },
+      "image": "images/10-closing-river.png",
+      "image_prompt": "the riverside village again, very late, most lanterns out, only one small lamp glowing in a window, moon reflected in the still river, gold dot stars, soft and sleepy, wide shot",
+      "image_prompt_th": "หมู่บ้านริมน้ำตอนดึกมาก ตะเกียงดับเกือบหมด เหลือดวงเล็กดวงเดียวที่หน้าต่าง พระจันทร์สะท้อนบนแม่น้ำนิ่ง ดาวจุดสีทอง ชวนง่วง ภาพมุมกว้าง",
+      "text": "ถ้าคืนนี้เธอรู้สึกว่าสิ่งที่ทำอยู่มันเล็กเกินไป\nช้าเกินไป\nก็ไม่เป็นไรนะ",
+      "audio": "34-s35.mp3",
+      "start": 330.38,
+      "end": 336.94
+    },
+    {
+      "id": "s36",
+      "image": "images/10-closing-river.png",
+      "text": "ต้นไม้ที่ใหญ่ที่สุด ก็เริ่มจากเมล็ดเม็ดเดียว\nที่ไม่มีใครมองเห็น\nแล้วค่อย ๆ โต… ตอนที่ทุกคนหลับ",
+      "audio": "35-s36.mp3",
+      "start": 337.94,
+      "end": 347.22
+    },
+    {
+      "id": "s37",
+      "image": "images/10-closing-river.png",
+      "text": "คืนนี้ปล่อยให้มันโตไปเงียบ ๆ\nห่มผ้าให้อุ่น\nหลับฝันดีนะ",
+      "audio": "36-s37.mp3",
+      "start": 348.22,
+      "end": 353.74
+    }
+  ]
+}
