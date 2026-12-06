@@ -473,3 +473,18 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .worker-ok { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .worker-account { display: inline-flex; align-items: center; gap: 6px; font-weight: 400; }
 .worker-account select { width: auto; min-height: 32px; padding: 3px 8px; font-size: .8rem; }
+
+/* ---- services (การเชื่อมต่อ) ---- */
+.services-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
+.service-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.service-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.service-state { font-size: .72rem; font-weight: 600; border-radius: 999px; padding: 3px 9px; background: var(--surface); color: var(--muted); white-space: nowrap; }
+.service-ok { color: var(--green); background: color-mix(in srgb, var(--green) 14%, transparent); }
+.service-warn { color: var(--amber); background: color-mix(in srgb, var(--amber) 14%, transparent); }
+.service-off { color: var(--red); background: color-mix(in srgb, var(--red) 12%, transparent); }
+.service-facts { display: grid; gap: 3px; margin: 2px 0; font-size: .82rem; }
+.service-facts div { display: flex; gap: 8px; }
+.service-facts dt { color: var(--muted); min-width: 92px; }
+.service-facts dd { margin: 0; overflow-wrap: anywhere; }
+.service-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 6px; border-top: 1px solid var(--border); }
+.service-foot a { display: inline-flex; gap: 4px; align-items: center; color: var(--gold-text); }

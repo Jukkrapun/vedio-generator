@@ -1,7 +1,7 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CalendarDays, Clapperboard, FlaskConical, MessageCircle, Settings2, Workflow, UsersRound } from "lucide-react";
+import { CalendarDays, Clapperboard, FlaskConical, MessageCircle, PlugZap, Settings2, Workflow, UsersRound } from "lucide-react";
 import { Brand } from "./common";
 import { ThemeToggle } from "./theme";
 import { Button } from "./ui/button";
@@ -24,7 +24,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
     <aside className="sidebar"><Link href="/" aria-label="ตอนตีสอง"><Brand /></Link><Nav className="side-nav" /><div className="sidebar-bottom"><span className="online-dot" />เชื่อมต่อแล้ว</div></aside>
     <div className="workspace">
       <header className="topbar"><Link className="mobile-brand" href="/"><Brand /></Link><span className="desktop-context"><span className="online-dot" />จัดการช่อง</span>
-        <div className="top-actions"><ThemeToggle /><Button asChild variant="ghost" size="icon"><Link href="/settings" aria-label="ตั้งค่า" aria-current={pathname === "/settings" ? "page" : undefined} title="ตั้งค่า"><Settings2 size={20} /></Link></Button></div>
+        <div className="top-actions"><ThemeToggle /><Button asChild variant="ghost" size="icon"><Link href="/services" aria-label="การเชื่อมต่อ" aria-current={pathname === "/services" ? "page" : undefined} title="การเชื่อมต่อ"><PlugZap size={20} /></Link></Button><Button asChild variant="ghost" size="icon"><Link href="/settings" aria-label="ตั้งค่า" aria-current={pathname === "/settings" ? "page" : undefined} title="ตั้งค่า"><Settings2 size={20} /></Link></Button></div>
       </header>
       <main className="main">{children}</main>
     </div><Nav className="bottom-nav" />
