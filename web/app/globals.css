@@ -475,6 +475,8 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .worker-account select { width: auto; min-height: 32px; padding: 3px 8px; font-size: .8rem; }
 
 /* ---- services (การเชื่อมต่อ) ---- */
+.services-group { display: grid; gap: 10px; margin-bottom: 22px; }
+.services-group h2 { font-size: 1rem; margin: 0; }
 .services-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); }
 .service-card { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
 .service-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }

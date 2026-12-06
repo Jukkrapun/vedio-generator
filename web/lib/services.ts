@@ -6,7 +6,7 @@ import { ROOT } from "./repo";
 // External services the channel uses. Checks run on the server with the keys from .env;
 // keys never leave the server and are never shown. Results cached for 5 minutes.
 export type ServiceState = "ok" | "warn" | "off" | "manual";
-export type Service = { id: string; name: string; use: string; where: string; state: ServiceState; detail: string; facts: { label: string; value: string }[]; link?: string };
+export type Service = { id: string; group?: string; name: string; use: string; where: string; state: ServiceState; detail: string; facts: { label: string; value: string }[]; link?: string };
 
 const env = (k: string) => (process.env[k] ?? "").trim();
 async function getJson(url: string, headers: Record<string, string> = {}) {
@@ -83,11 +83,15 @@ const fixed: Service[] = [
   { id: "tiktok", name: "TikTok", use: "คลิปและโพสต์ภาพ", where: "ลงเอง (API ต้องผ่าน audit ก่อน)", state: "manual", detail: "ยังไม่ได้เชื่อม บันทึกลิงก์ด้วยปุ่ม \"ลงแล้ว\"", facts: [] },
 ];
 
+// category of each service; the page shows the groups top to bottom in GROUPS order
+const GROUP: Record<string, string> = {"claude": "ai", "codex": "ai", "elevenlabs": "voice", "edge": "voice", "depth": "motion", "fal": "motion", "vast": "motion", "facebook": "publish", "youtube": "publish", "tiktok": "publish"};
+
 let cache: { at: number; data: Service[] } | null = null;
 export async function listServices(force = false): Promise<{ checkedAt: string; services: Service[] }> {
   if (force || !cache || Date.now() - cache.at > 5 * 60_000) {
     const [eleven, fb, vastai, worker] = await Promise.all([elevenlabs(), facebook(), vast(), workerServices()]);
-    cache = { at: Date.now(), data: [...worker, eleven, fb, fal(), vastai, ...fixed] };
+    const all = [...worker, eleven, fb, fal(), vastai, ...fixed];
+    cache = { at: Date.now(), data: all.map(x => ({ ...x, group: GROUP[x.id] ?? "other" })) };
   }
   return { checkedAt: new Date(cache.at).toISOString(), services: cache.data };
 }
