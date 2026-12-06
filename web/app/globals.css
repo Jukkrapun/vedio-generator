@@ -490,3 +490,8 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .service-facts dd { margin: 0; overflow-wrap: anywhere; }
 .service-foot { margin-top: auto; display: flex; justify-content: space-between; align-items: center; gap: 8px; padding-top: 6px; border-top: 1px solid var(--border); }
 .service-foot a { display: inline-flex; gap: 4px; align-items: center; color: var(--gold-text); }
+
+/* waiting-for-review count on the งาน menu */
+.side-nav a, .bottom-nav a { position: relative; }
+.nav-count { position: absolute; top: 4px; right: calc(50% - 22px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: #1a1420; font-size: .68rem; font-weight: 700; line-height: 18px; text-align: center; }
+.side-nav .nav-count { position: static; margin-left: auto; }

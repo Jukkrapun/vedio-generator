@@ -3,6 +3,8 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { CalendarDays, Clapperboard, FlaskConical, MessageCircle, PlugZap, Settings2, Workflow, UsersRound } from "lucide-react";
 import { Brand } from "./common";
+import { useOps } from "./ops-provider";
+import { reviewQueue } from "./pipeline";
 import { ThemeToggle } from "./theme";
 import { Button } from "./ui/button";
 
@@ -10,11 +12,12 @@ const links = [{ href: "/", text: "วันนี้", icon: CalendarDays }, { 
 
 function Nav({ className }: { className: string }) {
   const pathname = usePathname();
+  const waiting = reviewQueue(useOps().episodes).length;  // episodes waiting for review -> badge on งาน
   return <nav className={className} aria-label="เมนูหลัก">{links.map(({ href, text, icon: Icon }) => {
     const poc = /^\/(episodes|review)\/poc[./]/.test(pathname);  // poc, poc.sound, poc.cat-2am …
     const active = href === "/poc" ? pathname === "/poc" || poc
       : !poc && (pathname === href || (href !== "/" && pathname.startsWith(href + "/")) || (href === "/jobs" && (pathname.startsWith("/orders/") || pathname.startsWith("/review/"))));
-    return <Link key={href} href={href} aria-current={active ? "page" : undefined}><Icon size={20} />{text}</Link>;
+    return <Link key={href} href={href} aria-current={active ? "page" : undefined}><Icon size={20} />{text}{href === "/jobs" && waiting > 0 && <span className="nav-count" aria-label={`รอตรวจ ${waiting}`}>{waiting}</span>}</Link>;
   })}</nav>;
 }
 

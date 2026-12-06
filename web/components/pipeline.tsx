@@ -1,7 +1,7 @@
 "use client";
 /* Production pipeline UI: order cards, order detail, per-stage review (docs/ops-dashboard/PIPELINE.md). */
 import Link from "next/link";
-import { useRouter } from "next/navigation";
+import { useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { ArrowLeft, ArrowRight, Ban, Check, CircleAlert, FastForward, ImageIcon, Loader2, Mic, Pencil, RefreshCw, RotateCcw, ScrollText, Send, Sparkles, Undo2, Video } from "lucide-react";
 import Markdown from "react-markdown";
@@ -13,6 +13,7 @@ import { api, fail, useJob, useOps } from "./ops-provider";
 import { AsyncForm, Button } from "./ui/button";
 import { Badge, Card } from "./ui/card";
 import { Confirm, Modal } from "./ui/dialog";
+import { Tabs, TabsList, TabsTrigger } from "./ui/tabs";
 
 // ---- stage state ------------------------------------------------------------------
 type StepKey = typeof stages[number];
@@ -105,14 +106,49 @@ function orderProgress(order: Order, episodes: Episode[], jobs: Job[]) {
   return { items, done: states.filter(s => s === "done").length, review: states.filter(s => s === "review" || s === "failed").length, busy: states.filter(s => s === "busy").length, dropped: states.filter(s => s === "dropped").length };
 }
 
+
+/** Episodes waiting for the owner at some stage (not poc, not quote posts — those have their own pages). */
+export function reviewQueue(episodes: Episode[]) {
+  return episodes.filter(e => e.review && e.review.stage !== "done" && e.review.stage !== "dropped" && !e.series.startsWith("poc") && e.mode !== "post");
+}
+
+const inboxStages: { stage: Stage; title: string }[] = [
+  { stage: "script", title: "ตรวจบท" }, { stage: "images", title: "ตรวจภาพ" }, { stage: "voice", title: "ตรวจเสียง" }, { stage: "render", title: "ตรวจคลิป" },
+];
+
+function ReviewInbox() {
+  const { episodes, jobs } = useOps();
+  const queue = reviewQueue(episodes);
+  if (!queue.length) return <Empty>ไม่มีงานรอตรวจ</Empty>;
+  return <div className="stack">{inboxStages.map(({ stage, title }) => {
+    const items = queue.filter(e => e.review!.stage === stage).sort((a, b) => a.slug.localeCompare(b.slug));
+    if (!items.length) return null;
+    return <Card key={stage} className="section-card">
+      <div className="section-heading"><h2>{title} ({items.length})</h2></div>
+      <div className="order-episodes">{items.map(episode => <Link key={episode.id} href={"/review/" + episode.id} className="order-episode">
+        <div><strong>{episode.slug.split("-")[0]} · {episode.title}</strong>
+          <div className="tag-row"><SeriesChip series={episode.series} /><StageBadge episode={episode} jobs={jobs} /><span className="small muted">{episode.slug.slice(4, 14)}</span></div></div>
+        <ArrowRight size={17} />
+      </Link>)}</div>
+    </Card>;
+  })}</div>;
+}
+
 export function OrdersScreen({ initial, templates }: { initial: Order[]; templates: Template[] }) {
   const { episodes, jobs } = useOps();
   const [orders, setOrders] = useOrders(initial);
   const [creating, setCreating] = useState(false);
+  const router = useRouter();
+  const tab = useSearchParams().get("tab") === "orders" ? "orders" : "review";
+  const waiting = reviewQueue(episodes).length;
   return <>
     <header className="page-heading"><div><h1>งาน</h1><p className="muted">สั่งทำคลิปจาก PROMPTS.md แล้วตรวจทีละขั้น</p></div>
       <div className="heading-actions"><Button onClick={() => setCreating(true)}><Sparkles size={16} /> สั่งงานใหม่</Button></div></header>
     <WorkerBanner need="claude" />
+    <Tabs value={tab} onValueChange={value => router.replace(value === "orders" ? "/jobs?tab=orders" : "/jobs", { scroll: false })}>
+      <TabsList><TabsTrigger value="review">ตรวจงาน{waiting ? ` (${waiting})` : ""}</TabsTrigger><TabsTrigger value="orders">คำสั่งงาน ({orders.length})</TabsTrigger></TabsList>
+    </Tabs>
+    {tab === "review" ? <ReviewInbox /> : <>
     {orders.length ? <div className="order-grid">{orders.map(order => {
       const job = jobs.find(j => j.id === order.job_id);
       const p = orderProgress(order, episodes, jobs);
@@ -128,6 +164,7 @@ export function OrdersScreen({ initial, templates }: { initial: Order[]; templat
     })}</div> : <Empty>ยังไม่มีงาน กด "สั่งงานใหม่" เพื่อเริ่ม</Empty>}
     <UnreviewedDrafts />
     <SystemJobs />
+    </>}
     {creating && <NewOrder templates={templates} close={() => setCreating(false)} created={order => setOrders(current => [order, ...current])} />}
   </>;
 }
