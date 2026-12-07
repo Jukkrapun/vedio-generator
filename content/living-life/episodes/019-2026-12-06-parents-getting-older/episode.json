@@ -1,0 +1,78 @@
+{
+  "mode": "image",
+  "title": "วันที่เห็นพ่อแม่แก่ลง",
+  "tags": [
+    "family",
+    "parents",
+    "time",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "nostalgic documentary film photography in an old Thai provincial family home at evening, warm tungsten bulb mixed with a pale greenish fluorescent tube, worn wooden and terrazzo textures, muted olive and honey palette, soft grain, slightly faded colours, 50mm lens feel, shallow depth of field, tender and bittersweet mood, no readable text, no logos",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: ground-level shot down the hallway of an old wooden house, a pair of worn rubber slippers by the doorway with one heel more worn down than the other, warm bulb light spilling from the kitchen at the end, slippers centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระดับพื้นมองไปตามโถงทางเดินบ้านไม้เก่า รองเท้าแตะยางเก่า ๆ คู่หนึ่งวางที่หน้าประตู ส้นข้างหนึ่งสึกกว่าอีกข้าง แสงหลอดไฟอุ่นจากครัวสุดทางสาดออกมา รองเท้าอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] กลับบ้านครั้งนี้… เพิ่งเห็นว่าแม่เดินช้าลง",
+      "cards": [
+        "กลับบ้านครั้งนี้",
+        "เพิ่งเห็นว่าแม่เดินช้าลง"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: close-up of a kitchen table under a fluorescent tube, thick reading glasses resting on a folded newspaper (no readable print), a plastic weekly pill box and a small tin of balm beside them, objects centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปโต๊ะในครัวใต้หลอดนีออน แว่นอ่านหนังสือเลนส์หนาวางบนหนังสือพิมพ์ที่พับไว้ (อ่านตัวหนังสือไม่ออก) กล่องใส่ยารายสัปดาห์พลาสติกกับตลับยาหม่องเล็ก ๆ วางข้าง ๆ วัตถุอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แว่นหนาขึ้น… ยาบนโต๊ะเยอะขึ้น",
+      "cards": [
+        "แว่นหนาขึ้น",
+        "ยาบนโต๊ะเยอะขึ้น"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: medium shot of an old pendulum wall clock above the kitchen doorway, the pendulum mid-swing, faded family photo frames out of focus on the wall (no faces visible), warm light, clock centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตนาฬิกาลูกตุ้มแขวนผนังเก่าเหนือประตูครัว ลูกตุ้มกำลังแกว่ง กรอบรูปครอบครัวซีด ๆ บนผนังเบลออยู่ (ไม่เห็นหน้าใคร) แสงอุ่น นาฬิกาอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] เราเคยคิดว่ามีเวลาอีกเยอะ… แต่เวลาที่มีจริง ๆ คือตอนนี้",
+      "cards": [
+        "เคยคิดว่ามีเวลาอีกเยอะ",
+        "แต่เวลาที่มีจริง ๆ\nคือตอนนี้"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: close-up of two rice bowls and one shared plate of simple home-cooked food on the wooden table, steam rising in the warm bulb light, two spoons waiting, bowls centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปชามข้าวสองใบกับกับข้าวบ้าน ๆ หนึ่งจานบนโต๊ะไม้ ไอร้อนลอยขึ้นในแสงหลอดไฟอุ่น ช้อนสองคันวางรออยู่ ชามอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] เดือนนี้… กลับไปกินข้าวกับเขาสักมื้อนะ",
+      "cards": [
+        "เดือนนี้",
+        "กลับไปกินข้าวกับเขาสักมื้อนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122035-yvg0",
+    "session": "a6845068-45a5-58db-8b76-9397ffd29b65"
+  }
+}

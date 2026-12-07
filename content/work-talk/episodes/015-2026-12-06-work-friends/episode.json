@@ -1,0 +1,110 @@
+{
+  "mode": "image",
+  "title": "เหตุผลที่ยังไม่ลาออก ไม่ใช่เงินเดือน",
+  "tags": [
+    "coworkers",
+    "friendship",
+    "office-life"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-08",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7716423646515842324",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261206-233309-image"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "warm 35mm color film still life, small office pantry and break corners in the early evening, low warm tungsten light with soft honey-orange tones and gentle olive-green shadows, objects always in pairs, cozy and lived-in, soft halation, visible film grain, no people",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-two-mugs.png",
+      "image_prompt": "Close-up of two different mismatched coffee mugs side by side on an office pantry counter, one slightly tilted toward the other, steam rising from both, warm tungsten light from a small lamp, olive-green tiled wall softly out of focus, mugs centered in the middle third, empty space top and bottom, vertical 9:16, no people, no text, no logos.",
+      "image_prompt_th": "ภาพระยะใกล้ของแก้วกาแฟสองใบที่ไม่เข้าชุดกันวางคู่กันบนเคาน์เตอร์ห้องแพนทรีในออฟฟิศ ใบหนึ่งเอียงเข้าหาอีกใบเล็กน้อย มีไอร้อนลอยขึ้นจากทั้งสองใบ แสงทังสเตนอุ่นจากโคมไฟเล็ก ผนังกระเบื้องสีเขียวมะกอกเบลอนุ่ม ๆ แก้วอยู่กลางภาพในช่วงหนึ่งในสามตรงกลาง เว้นที่ว่างด้านบนและด้านล่าง แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือ ไม่มีโลโก้",
+      "text": "[softly] เหตุผลที่ยังไม่ลาออก... ไม่ใช่เงินเดือน",
+      "cards": [
+        "เหตุผลที่ยังไม่ลาออก",
+        "ไม่ใช่เงินเดือน"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-empty-office-evening.png",
+      "image_prompt": "Wide establishing shot of a small office in the early evening, rows of desks with tired clutter, warm orange sunset fading through blinds into dim tungsten light, a stack of folders on one desk, calm and slightly weary mood, composition centered, vertical 9:16, no people, no readable text, no logos.",
+      "image_prompt_th": "ภาพมุมกว้างของออฟฟิศเล็ก ๆ ตอนหัวค่ำ โต๊ะเรียงเป็นแถวมีของวางเกะกะแบบคนเหนื่อย แสงอาทิตย์ตกสีส้มอุ่นค่อย ๆ จางผ่านมู่ลี่กลายเป็นแสงทังสเตนสลัว มีกองแฟ้มวางอยู่บนโต๊ะตัวหนึ่ง อารมณ์สงบแต่เหนื่อยนิด ๆ จัดองค์ประกอบกลางภาพ แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือที่อ่านออก ไม่มีโลโก้",
+      "text": "ไม่ใช่งานที่รัก... ไม่ใช่หัวหน้าใจดีด้วย",
+      "cards": [
+        "ไม่ใช่งานที่รัก",
+        "ไม่ใช่หัวหน้าใจดีด้วย"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-snack-shared.png",
+      "image_prompt": "Top-down detail shot of a desk corner where a small bag of snacks has been torn open and placed exactly between two keyboards, two pens crossed, a folded paper note with only a doodled smiley face (no words), warm honey light, objects centered, vertical 9:16, no people, no readable text, no logos.",
+      "image_prompt_th": "ภาพมุมบนลงล่างระยะใกล้ของมุมโต๊ะ มีถุงขนมเล็ก ๆ ที่ฉีกเปิดแล้ววางไว้ตรงกลางระหว่างคีย์บอร์ดสองตัวพอดี ปากกาสองด้ามวางไขว้กัน กระดาษโน้ตพับไว้มีแค่รูปหน้ายิ้มวาดเล่น (ไม่มีคำ) แสงสีน้ำผึ้งอุ่น วัตถุอยู่กลางภาพ แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือที่อ่านออก ไม่มีโลโก้",
+      "text": "แต่เป็นคนที่ทักมาทุกเช้า... ว่าเที่ยงนี้กินอะไรดี",
+      "cards": [
+        "แต่เป็นคนที่ทักมาทุกเช้า",
+        "ว่าเที่ยงนี้\nกินอะไรดี"
+      ]
+    },
+    {
+      "id": "body-3",
+      "image": "images/04-two-chairs.png",
+      "image_prompt": "Medium shot of two office chairs turned slightly toward each other at the end of a quiet day, one jacket draped over each chair back, warm tungsten pool of light, olive-green shadows around, chairs centered, vertical 9:16, no people, no text, no logos.",
+      "image_prompt_th": "ภาพระยะกลางของเก้าอี้ออฟฟิศสองตัวที่หันเข้าหากันเล็กน้อยตอนจบวันที่เงียบสงบ มีเสื้อแจ็กเก็ตพาดอยู่บนพนักเก้าอี้ตัวละตัว แสงทังสเตนอุ่นตกเป็นวง เงารอบ ๆ เป็นสีเขียวมะกอก เก้าอี้อยู่กลางภาพ แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือ ไม่มีโลโก้",
+      "text": "คนที่มองหน้ากันตอนประชุม... แล้วรู้เลยว่าคิดเหมือนกัน",
+      "cards": [
+        "คนที่มองหน้ากันตอนประชุม",
+        "แล้วรู้เลยว่า\nคิดเหมือนกัน"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/05-one-mug-left.png",
+      "image_prompt": "Close-up of a single coffee mug left on the pantry counter with a small empty space beside it where a second mug used to be, a faint ring mark on the counter, warm light now dimmer and cooler, quiet and tender mood, mug centered in the middle third, vertical 9:16, no people, no text, no logos.",
+      "image_prompt_th": "ภาพระยะใกล้ของแก้วกาแฟใบเดียวที่ถูกทิ้งไว้บนเคาน์เตอร์แพนทรี ข้าง ๆ มีที่ว่างเล็ก ๆ ตรงที่เคยมีแก้วอีกใบ มีรอยวงแก้วจาง ๆ บนเคาน์เตอร์ แสงอุ่นตอนนี้หรี่ลงและเย็นลง อารมณ์เงียบและอ่อนโยน แก้วอยู่กลางภาพในช่วงหนึ่งในสามตรงกลาง แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือ ไม่มีโลโก้",
+      "text": "[pause] บางทีเราไม่ได้ทนเพื่องาน... แค่ไม่อยากทิ้งเขาไว้คนเดียว",
+      "cards": [
+        "บางทีเราไม่ได้ทนเพื่องาน",
+        "แค่ไม่อยาก\nทิ้งเขาไว้คนเดียว"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/06-two-umbrellas.png",
+      "image_prompt": "Close-up of two umbrellas, one plain and one patterned, leaning together in a stand by the office door at night, warm light from inside, blue evening outside the glass door softly blurred, umbrellas centered, vertical 9:16, no people, no readable text, no logos.",
+      "image_prompt_th": "ภาพระยะใกล้ของร่มสองคัน คันหนึ่งสีเรียบ อีกคันมีลาย พิงกันอยู่ในที่เสียบร่มข้างประตูออฟฟิศตอนกลางคืน แสงอุ่นจากข้างใน ด้านนอกประตูกระจกเป็นสีฟ้ายามค่ำเบลอนุ่ม ๆ ร่มอยู่กลางภาพ แนวตั้ง 9:16 ไม่มีคน ไม่มีตัวหนังสือที่อ่านออก ไม่มีโลโก้",
+      "text": "[warmly] แท็กคนนั้นมาเลย... บอกเขาว่าขอบคุณนะ",
+      "cards": [
+        "แท็กคนนั้นมาเลย",
+        "บอกเขาว่าขอบคุณนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122036-0vzl",
+    "session": "abaca970-c6cf-57d8-bbdb-51d4cc8ed38f"
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "mode": "image",
+  "title": "ระยะทางไม่ได้ทำให้รักหาย ความเงียบต่างหาก",
+  "tags": [
+    "partnership",
+    "texting",
+    "missing"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "subtitles": "lower",
+  "image_style": "minimal moonlit still-life photography, deep indigo and cold blue palette with one small warm glow as the only warm colour, lots of negative space, fine film grain, quiet and empty, no people, no readable text, no logos",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "extreme close-up of a smartphone lying face-up on a dark pillow at night, screen glowing softly but blank, no text on screen, cold blue moonlight from a window, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัปมาก มือถือวางหงายบนหมอนสีเข้มตอนกลางคืน จอเรืองแสงอ่อน ๆ แต่ว่างเปล่า ไม่มีตัวหนังสือบนจอ แสงจันทร์สีฟ้าเย็นส่องมาจากหน้าต่าง ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] เราไม่ได้เลิกกัน... เพราะอยู่ไกล",
+      "cards": [
+        "เราไม่ได้เลิกกัน",
+        "เพราะอยู่ไกล"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "wide shot of an empty long highway at night seen through a bus window, streaks of distant cold lights, dark fields, one tiny warm light far away on the horizon, no people, horizon in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้าง ถนนไฮเวย์ยาวว่างเปล่าตอนกลางคืน มองผ่านกระจกรถทัวร์ แสงไฟเย็น ๆ ไกล ๆ เป็นเส้น ทุ่งมืด มีแสงอุ่นดวงเล็ก ๆ ดวงเดียวไกลสุดขอบฟ้า ไม่มีคน เส้นขอบฟ้าอยู่ช่วงกลางภาพ เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "ห่างกันหกร้อยกิโล... เรายังคุยกันได้ทุกคืน",
+      "cards": [
+        "ห่างกันหกร้อยกิโล",
+        "ยังคุยกันได้ทุกคืน"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "detail shot of a phone charging on a bedside table, screen dark and turned off, cable trailing, a glass of water, cold blue room light, the warm glow is gone, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพรายละเอียด มือถือเสียบชาร์จบนโต๊ะข้างเตียง จอดับมืด สายชาร์จห้อยลงมา มีแก้วน้ำหนึ่งใบ แสงในห้องสีฟ้าเย็น ไม่มีแสงอุ่นแล้ว ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "จนข้อความเริ่มสั้นลง... แล้วก็หายไปเฉย ๆ",
+      "cards": [
+        "ข้อความเริ่มสั้นลง",
+        "แล้วก็หายไปเฉย ๆ"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "close-up of two empty chairs facing a dark window at night, one small warm lamp switched off between them, deep silence, cold moonlight on the floor, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัป เก้าอี้ว่างสองตัวหันหน้าออกหน้าต่างมืดตอนกลางคืน มีโคมไฟดวงเล็กที่ปิดอยู่ตรงกลางระหว่างเก้าอี้ เงียบสนิท แสงจันทร์เย็น ๆ ตกบนพื้น ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] ระยะทางไม่เคยทำให้รักหาย... ความเงียบต่างหาก",
+      "cards": [
+        "ระยะทางไม่เคยทำให้รักหาย",
+        "ความเงียบต่างหาก"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "a single smartphone on a windowsill at night, screen just lighting up with a soft warm glow (no readable text), city lights far away in cold blue, hopeful quiet mood, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "มือถือเครื่องเดียววางบนขอบหน้าต่างตอนกลางคืน จอเพิ่งสว่างขึ้นเป็นแสงอุ่นนวล ๆ (ไม่มีตัวหนังสืออ่านได้) ไฟเมืองไกล ๆ เป็นสีฟ้าเย็น อารมณ์เงียบแต่มีความหวัง ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] คืนนี้... คุณกำลังเงียบใส่ใครอยู่หรือเปล่า",
+      "cards": [
+        "คืนนี้ คุณกำลัง",
+        "เงียบใส่ใครอยู่หรือเปล่า"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122037-nofy",
+    "session": "ee029d1c-35fd-5b48-9e0e-c5d3c7c4e1a5"
+  }
+}

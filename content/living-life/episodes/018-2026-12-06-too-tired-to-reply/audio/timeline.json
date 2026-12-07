@@ -1,0 +1,68 @@
+{
+  "total": 19.41,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: top-down close-up of Aom lying on her side on rumpled navy bedsheets, cheek squished on the pillow, holding her phone above her face with both mitten hands, the screen glowing with a long column of blurred notification bubbles, her eyes half-lidded and drained, cyan light on her face. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนลงล่างโคลสอัปออมนอนตะแคงบนผ้าปูสีกรมท่ายับ ๆ แก้มแนบหมอน ถือมือถือไว้เหนือหน้าด้วยมือทั้งสองข้าง จอเรืองแสงเป็นแถวยาวของกล่องแจ้งเตือนเบลอ ๆ ตาปรือหมดแรง แสงฟ้าตกบนหน้า ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] แชตค้างสิบกว่าห้อง… แต่ไม่มีแรงตอบใครเลย",
+      "cards": [
+        "แชตค้างสิบกว่าห้อง",
+        "แต่ไม่มีแรงตอบใครเลย"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.82,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: extreme close-up side angle of Aom's face lit by the phone, her thumb hovering over an empty blurred reply box, mouth a tiny flat line, a glass of water reflecting cyan light beside the pillow. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมากมุมข้างที่หน้าออมซึ่งถูกแสงจอส่อง นิ้วโป้งค้างอยู่เหนือช่องพิมพ์ตอบที่ว่างและเบลอ ปากเป็นเส้นตรงเล็ก ๆ แก้วน้ำข้างหมอนสะท้อนแสงฟ้า ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ไม่ได้ไม่รักเขานะ… แค่วันนี้ใช้คำพูดไปหมดแล้ว",
+      "cards": [
+        "ไม่ได้ไม่รักเขานะ",
+        "แค่วันนี้\nใช้คำพูดไปหมดแล้ว"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.27,
+      "end": 8.11,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: top-down medium shot of the bed, Aom has turned the phone face-down on the sheet and curled up hugging her pillow, eyes closed, the room almost black, only a small warm amber charging light glowing beside the phone. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนลงล่างมีเดียมช็อตเตียง ออมคว่ำมือถือลงบนผ้าปูแล้วขดตัวกอดหมอน หลับตา ห้องเกือบมืดสนิท มีแค่ไฟชาร์จสีอำพันดวงเล็กเรืองอยู่ข้างมือถือ ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] การเงียบไปพักนึง… ไม่ได้แปลว่าใจร้าย มันคือการชาร์จตัวเอง",
+      "cards": [
+        "เงียบไปพักนึง\nไม่ได้แปลว่าใจร้าย",
+        "มันคือการชาร์จตัวเอง"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 8.56,
+      "end": 13.44,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: low-angle close-up across the pillow toward a window where faint blue pre-dawn light begins to appear, Aom asleep peacefully in the midground with a tiny relaxed smile, the face-down phone soft and out of focus in the foreground. Window and Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมุมต่ำมองข้ามหมอนไปทางหน้าต่างที่แสงฟ้าจาง ๆ ก่อนรุ่งสางเริ่มปรากฏ ออมหลับสบายอยู่ฉากกลาง ยิ้มน้อย ๆ มือถือที่คว่ำอยู่เบลอในฉากหน้า หน้าต่างและออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] คว่ำจอลงก่อนนะ… พรุ่งนี้ค่อยตอบ ด้วยใจที่เต็มกว่านี้",
+      "cards": [
+        "คว่ำจอลงก่อนนะ",
+        "พรุ่งนี้ค่อยตอบ\nด้วยใจที่เต็มกว่านี้"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 13.89,
+      "end": 18.21,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

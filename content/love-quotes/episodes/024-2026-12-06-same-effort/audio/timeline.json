@@ -1,0 +1,83 @@
+{
+  "total": 23.54,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "close-up of a small wooden rowboat on a still dark lake at night, one oar dipped in the water, the other oar lying unused inside the boat, a small warm lantern on the bow, no people, boat centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัป เรือพายไม้ลำเล็กบนทะเลสาบนิ่งมืดตอนกลางคืน ไม้พายอันหนึ่งจุ่มอยู่ในน้ำ อีกอันวางนิ่งอยู่ในเรือไม่มีใครใช้ มีตะเกียงดวงเล็กแสงอุ่นที่หัวเรือ ไม่มีคน เรืออยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] เรือที่พายอยู่คนเดียว... ไม่เคยไปถึงฝั่ง",
+      "cards": [
+        "เรือที่พายอยู่คนเดียว",
+        "ไม่เคยไปถึงฝั่ง"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.38,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "detail of a doorway at night: one pair of shoes neatly placed, ready to go out, the spot beside it empty, a small warm lamp by the door, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพรายละเอียดหน้าประตูตอนกลางคืน รองเท้าหนึ่งคู่วางเรียบร้อยพร้อมออกไปข้างนอก ข้าง ๆ เป็นที่ว่าง มีโคมไฟดวงเล็กแสงอุ่นข้างประตู ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "เราเป็นคนทักก่อน... เป็นคนนัด เป็นคนง้อทุกครั้ง",
+      "cards": [
+        "เราเป็นคนทักก่อน",
+        "เป็นคนนัด เป็นคนง้อ"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.83,
+      "end": 9.15,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "top-down wide view of the same small rowboat on a dark lake, circular ripples spiralling around it showing it only turns in circles, far shore barely visible, small warm lantern, no people, boat centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมสูงมองลงมา เรือพายลำเล็กลำเดิมบนทะเลสาบมืด มีวงคลื่นวนเป็นก้นหอยรอบเรือ เหมือนเรือได้แต่หมุนวนอยู่ที่เดิม ฝั่งไกล ๆ แทบมองไม่เห็น มีตะเกียงดวงเล็กแสงอุ่น ไม่มีคน เรืออยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "แล้วก็บอกตัวเองว่า... เดี๋ยวเขาก็ช่วยพาย",
+      "cards": [
+        "แล้วก็บอกตัวเองว่า",
+        "เดี๋ยวเขาก็ช่วยพาย"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 9.6,
+      "end": 13.04,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "close-up of two oars dipping into the dark lake water at exactly the same moment, matching ripples side by side, warm lantern light reflected on the water, no people visible, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัป ไม้พายสองอันจุ่มลงน้ำทะเลสาบมืดในจังหวะเดียวกันพอดี วงคลื่นเท่ากันคู่กัน แสงตะเกียงอุ่นสะท้อนบนผิวน้ำ ไม่เห็นคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] รักที่ดี... ไม่ใช่ใครรักมากกว่า แต่คือพายไปพร้อมกัน",
+      "cards": [
+        "รักที่ดี ไม่ใช่ใครรักมากกว่า",
+        "แต่คือพายไปพร้อมกัน"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 13.49,
+      "end": 18.37,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "wide view of the small rowboat gliding straight across the lake toward a shore with a few warm lights, a clear straight wake behind it, early hint of dawn in the indigo sky, no people visible, boat centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้าง เรือพายลำเล็กแล่นตรงข้ามทะเลสาบไปยังฝั่งที่มีไฟอุ่น ๆ ไม่กี่ดวง มีรอยคลื่นตรงยาวอยู่ด้านหลัง ฟ้าสีครามเริ่มมีแววรุ่งสาง ไม่เห็นคน เรืออยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] เรือของคุณตอนนี้... มีคนพายอยู่กี่คน",
+      "cards": [
+        "เรือของคุณตอนนี้",
+        "มีคนพายอยู่กี่คน"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 18.82,
+      "end": 22.34,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

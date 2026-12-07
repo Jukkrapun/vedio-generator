@@ -1,0 +1,68 @@
+{
+  "total": 22.77,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: low eye-level wide shot of an empty suburban crossroads at blue hour, the road splitting into three directions that disappear into mist, a single sodium street lamp glowing above the junction, wet asphalt reflecting the peach horizon, junction centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพกว้างระดับสายตาต่ำ ทางแยกชานเมืองที่ว่างเปล่าตอนฟ้าใกล้สาง ถนนแยกเป็นสามทางหายไปในหมอก ไฟถนนโซเดียมดวงเดียวส่องเหนือทางแยก ถนนเปียกสะท้อนแสงสีพีชของขอบฟ้า ทางแยกอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] อายุยี่สิบห้าแล้ว… ยังไม่รู้เลยว่าอยากเป็นอะไร",
+      "cards": [
+        "อายุยี่สิบห้าแล้ว",
+        "ยังไม่รู้เลยว่าอยากเป็นอะไร"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.14,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: close-up of a worn pair of canvas sneakers standing still on a painted road junction marking, three faint road arrows in front of them pointing different ways (no letters), soft lamp light from above, shoes centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปรองเท้าผ้าใบเก่า ๆ คู่หนึ่งวางนิ่งอยู่บนเส้นทาสีกลางทางแยก ข้างหน้ามีลูกศรจาง ๆ บนถนนสามอันชี้ไปคนละทาง (ไม่มีตัวอักษร) แสงไฟส่องจากด้านบนนุ่ม ๆ รองเท้าอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ทุกคนดูมีทางของตัวเอง… มีแค่เราที่ยังยืนอยู่ตรงทางแยก",
+      "cards": [
+        "ทุกคนดูมีทางของตัวเอง",
+        "มีแค่เรา\nที่ยังยืนอยู่ตรงทางแยก"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.59,
+      "end": 9.55,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: high-angle medium shot looking down at the three misty roads from above the junction, the first warm peach sunlight touching all three roads equally, puddles glowing, composition centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตมุมสูงมองลงไปที่ถนนสามสายในหมอกจากเหนือทางแยก แสงแดดสีพีชแรกของวันแตะถนนทั้งสามสายเท่า ๆ กัน แอ่งน้ำเรืองแสง องค์ประกอบอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] แต่การไม่รู้… ไม่ได้แปลว่าหลงทาง มันแปลว่าเรายังเลือกได้อีกหลายทาง",
+      "cards": [
+        "การไม่รู้\nไม่ได้แปลว่าหลงทาง",
+        "แปลว่าเรายังเลือกได้\nอีกหลายทาง"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 10.0,
+      "end": 16.48,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: ground-level close-up of the nearest road, a few small footprints in the wet dust leading forward into soft dawn light, background melting into peach bokeh, footprints centered. Vertical 9:16. No people in frame. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัประดับพื้นของถนนสายที่ใกล้ที่สุด มีรอยเท้าเล็ก ๆ ไม่กี่รอยบนฝุ่นเปียกนำไปข้างหน้าสู่แสงรุ่งอรุณนุ่ม ๆ ฉากหลังละลายเป็นโบเก้สีพีช รอยเท้าอยู่กลางเฟรม แนวตั้ง 9:16 ไม่มีคนในเฟรม วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] ลองเดินทางที่ใกล้ที่สุดก่อน… ทางจะชัดขึ้นตอนเราเดินเอง",
+      "cards": [
+        "ลองเดินทางที่ใกล้ที่สุดก่อน",
+        "ทางจะชัดขึ้น\nตอนเราเดินเอง"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 16.93,
+      "end": 21.57,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

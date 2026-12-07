@@ -1,0 +1,88 @@
+{
+  "mode": "image",
+  "title": "ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ",
+  "tags": [
+    "letting-go",
+    "self-love",
+    "relationship-red-flags"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "subtitles": "lower",
+  "image_style": "soft natural-light film photography of empty rooms, palette moves from stormy grey-blue night to pale peach and cream dawn, airy, gentle grain, clean minimal interiors, no people, no readable text, no logos",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "extreme close-up of a phone vibrating on a rumpled bed sheet at night, screen lit (no readable text), slight motion blur, stormy grey-blue light, tense mood, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัปมาก มือถือกำลังสั่นบนผ้าปูที่นอนยับ ๆ ตอนกลางคืน จอสว่าง (ไม่มีตัวหนังสืออ่านได้) ภาพเบลอจากการสั่นเล็กน้อย แสงสีเทาฟ้าแบบคืนพายุ อารมณ์ตึงเครียด ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] ใจเต้นแรงทุกครั้ง... ที่เขาทักมา",
+      "cards": [
+        "ใจเต้นแรงทุกครั้ง",
+        "ที่เขาทักมา"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "wide shot of a dark bedroom at 2 a.m., heavy rain streaking down the window, tangled blanket, bedside clock glowing, stormy grey-blue light, restless mood, no people, window centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้าง ห้องนอนมืดตอนตีสอง ฝนหนักไหลเป็นทางบนกระจกหน้าต่าง ผ้าห่มพันกันยุ่ง นาฬิกาข้างเตียงเรืองแสง แสงสีเทาฟ้าแบบคืนพายุ อารมณ์กระสับกระส่าย ไม่มีคน หน้าต่างอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "รอข้อความ เดาใจเขา... นอนไม่หลับทั้งคืน",
+      "cards": [
+        "รอข้อความ เดาใจเขา",
+        "นอนไม่หลับทั้งคืน"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "detail of a full cup of tea gone cold on a nightstand, a crumpled tissue beside it, faint grey pre-dawn light, quiet tired mood, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพรายละเอียด ชาเต็มแก้วที่เย็นชืดแล้วบนโต๊ะข้างเตียง มีกระดาษทิชชูขยำอยู่ข้าง ๆ แสงเทาจาง ๆ ก่อนฟ้าสาง อารมณ์เงียบและเหนื่อย ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "แล้วเราก็เรียกมันว่า... ความรัก",
+      "cards": [
+        "แล้วเราก็เรียกมันว่า",
+        "ความรัก"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "close-up of a window as the storm clears at dawn, last raindrops on the glass, pale peach light breaking through the clouds outside, calm mood, no people, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัป หน้าต่างตอนพายุเพิ่งผ่านไปยามรุ่งสาง หยดฝนหยดสุดท้ายเกาะกระจก แสงสีพีชอ่อนส่องลอดเมฆด้านนอก อารมณ์สงบ ไม่มีคน วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] ที่แท้... นั่นไม่ใช่ใจเต้น มันคือใจไม่สงบ",
+      "cards": [
+        "ที่แท้ นั่นไม่ใช่ใจเต้น",
+        "มันคือใจไม่สงบ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "wide shot of a neatly made bed in a bright calm bedroom at early morning, sheer curtains glowing pale peach and cream, a small plant on the sill, peaceful airy mood, no people, bed centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้าง เตียงปูเรียบร้อยในห้องนอนสว่างสงบยามเช้าตรู่ ผ้าม่านโปร่งเรืองแสงสีพีชและครีม มีต้นไม้เล็ก ๆ บนขอบหน้าต่าง อารมณ์สงบโปร่งโล่ง ไม่มีคน เตียงอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] เลือกคนที่อยู่ด้วยแล้ว... เรานอนหลับนะ",
+      "cards": [
+        "เลือกคนที่อยู่ด้วยแล้ว",
+        "เรานอนหลับ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122037-nofy",
+    "session": "ee029d1c-35fd-5b48-9e0e-c5d3c7c4e1a5"
+  }
+}

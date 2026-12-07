@@ -1,0 +1,68 @@
+{
+  "total": 22.13,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: medium close-up of Aom at her desk almost hidden behind a tall leaning stack of folders covered in blank sticky notes, only her top bun and tired eyes peeking over it, harsh lamp light from the left. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมโคลสอัปออมที่โต๊ะ เกือบถูกกองแฟ้มสูงเอียงที่แปะโพสต์อิทเปล่าเต็มไปหมดบังไว้ เห็นแค่มวยผมกับตาเหนื่อย ๆ โผล่พ้นกอง แสงโคมไฟแรงจากซ้าย ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] รับปากทุกคน… จนไม่เหลือเวลาให้ตัวเอง",
+      "cards": [
+        "รับปากทุกคน",
+        "จนไม่เหลือเวลาให้ตัวเอง"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.74,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: close-up of Aom holding her phone with both mitten hands, a blurred chat bubble on the screen (unreadable), she nods with a forced polite smile while a single sweat drop slides down her cheek. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปออมถือมือถือสองมือ บนจอมีกล่องแชตเบลอ (อ่านไม่ออก) เธอพยักหน้ายิ้มฝืนอย่างสุภาพ เหงื่อหยดเดียวไหลลงแก้ม ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "กลัวเขาผิดหวัง… เลยยอมเหนื่อยแทนทุกครั้ง",
+      "cards": [
+        "กลัวเขาผิดหวัง",
+        "เลยยอมเหนื่อยแทนทุกครั้ง"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.19,
+      "end": 7.79,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: medium shot from behind Aom sitting small in her chair facing the towering paper stack, her shadow on the wall tiny compared with the shadow of the stack, harsh lamp light. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตจากด้านหลังออมที่นั่งตัวเล็กบนเก้าอี้หันหน้าเข้าหากองกระดาษสูงลิ่ว เงาของเธอบนผนังเล็กนิดเดียวเทียบกับเงาของกองกระดาษ แสงโคมไฟแรง ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] ทุกครั้งที่พูดว่า ได้ กับคนอื่น… เรากำลังพูดว่า ไม่ได้ กับตัวเอง",
+      "cards": [
+        "พูดว่า \"ได้\" กับคนอื่น",
+        "คือพูดว่า \"ไม่ได้\"\nกับตัวเอง"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 8.24,
+      "end": 15.28,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: the same desk with the lamp switched to a soft warm low setting, the paper stack pushed aside, Aom leaning back with a cup of warm tea and a small calm smile, headphones around her neck. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โต๊ะเดิม โคมไฟปรับเป็นแสงอุ่นนุ่มหรี่ลง กองกระดาษถูกดันไปด้านข้าง ออมเอนหลังถือชาอุ่นหนึ่งแก้ว ยิ้มสงบเล็ก ๆ หูฟังคล้องคอ ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] ครั้งหน้าลองพูดว่า ขอคิดดูก่อนนะ… แค่นี้ก็เริ่มแล้ว",
+      "cards": [
+        "ลองพูดว่า\n\"ขอคิดดูก่อนนะ\"",
+        "แค่นี้ก็เริ่มแล้ว"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 15.73,
+      "end": 20.93,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

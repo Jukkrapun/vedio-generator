@@ -1,0 +1,82 @@
+{
+  "mode": "image",
+  "title": "ไม่มีแรงตอบแชตใคร",
+  "tags": [
+    "social-battery",
+    "tired",
+    "friendship",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "soft-shaded 2D chibi cartoon at night, dark bedroom lit only by the cold cyan-blue glow of a phone screen, deep navy shadows with lifted blacks, one tiny warm amber accent, close framing, gentle tired but tender mood, slightly grainy paper texture",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: top-down close-up of Aom lying on her side on rumpled navy bedsheets, cheek squished on the pillow, holding her phone above her face with both mitten hands, the screen glowing with a long column of blurred notification bubbles, her eyes half-lidded and drained, cyan light on her face. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนลงล่างโคลสอัปออมนอนตะแคงบนผ้าปูสีกรมท่ายับ ๆ แก้มแนบหมอน ถือมือถือไว้เหนือหน้าด้วยมือทั้งสองข้าง จอเรืองแสงเป็นแถวยาวของกล่องแจ้งเตือนเบลอ ๆ ตาปรือหมดแรง แสงฟ้าตกบนหน้า ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] แชตค้างสิบกว่าห้อง… แต่ไม่มีแรงตอบใครเลย",
+      "cards": [
+        "แชตค้างสิบกว่าห้อง",
+        "แต่ไม่มีแรงตอบใครเลย"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: extreme close-up side angle of Aom's face lit by the phone, her thumb hovering over an empty blurred reply box, mouth a tiny flat line, a glass of water reflecting cyan light beside the pillow. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมากมุมข้างที่หน้าออมซึ่งถูกแสงจอส่อง นิ้วโป้งค้างอยู่เหนือช่องพิมพ์ตอบที่ว่างและเบลอ ปากเป็นเส้นตรงเล็ก ๆ แก้วน้ำข้างหมอนสะท้อนแสงฟ้า ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ไม่ได้ไม่รักเขานะ… แค่วันนี้ใช้คำพูดไปหมดแล้ว",
+      "cards": [
+        "ไม่ได้ไม่รักเขานะ",
+        "แค่วันนี้\nใช้คำพูดไปหมดแล้ว"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: top-down medium shot of the bed, Aom has turned the phone face-down on the sheet and curled up hugging her pillow, eyes closed, the room almost black, only a small warm amber charging light glowing beside the phone. Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนลงล่างมีเดียมช็อตเตียง ออมคว่ำมือถือลงบนผ้าปูแล้วขดตัวกอดหมอน หลับตา ห้องเกือบมืดสนิท มีแค่ไฟชาร์จสีอำพันดวงเล็กเรืองอยู่ข้างมือถือ ออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] การเงียบไปพักนึง… ไม่ได้แปลว่าใจร้าย มันคือการชาร์จตัวเอง",
+      "cards": [
+        "เงียบไปพักนึง\nไม่ได้แปลว่าใจร้าย",
+        "มันคือการชาร์จตัวเอง"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: low-angle close-up across the pillow toward a window where faint blue pre-dawn light begins to appear, Aom asleep peacefully in the midground with a tiny relaxed smile, the face-down phone soft and out of focus in the foreground. Window and Aom centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมุมต่ำมองข้ามหมอนไปทางหน้าต่างที่แสงฟ้าจาง ๆ ก่อนรุ่งสางเริ่มปรากฏ ออมหลับสบายอยู่ฉากกลาง ยิ้มน้อย ๆ มือถือที่คว่ำอยู่เบลอในฉากหน้า หน้าต่างและออมอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] คว่ำจอลงก่อนนะ… พรุ่งนี้ค่อยตอบ ด้วยใจที่เต็มกว่านี้",
+      "cards": [
+        "คว่ำจอลงก่อนนะ",
+        "พรุ่งนี้ค่อยตอบ\nด้วยใจที่เต็มกว่านี้"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122035-yvg0",
+    "session": "a6845068-45a5-58db-8b76-9397ffd29b65"
+  },
+  "characters": [
+    "aom"
+  ],
+  "image_rules": "original soft-shaded 2D chibi cartoon illustration (NOT photorealistic), vertical portrait 1024x1536, no text, no letters, no numbers, no logos, no watermarks, phone and computer screens show only blurred abstract shapes. Composition: the character and every important subject sit fully inside the CENTRAL 60% of the width with clear empty space on the left and right edges (the sides will be cropped for a 9:16 phone screen), nothing important touching any edge; keep the bottom 25% calm and simple for subtitles."
+}

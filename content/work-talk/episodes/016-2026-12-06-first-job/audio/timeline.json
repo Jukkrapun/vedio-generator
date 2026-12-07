@@ -1,0 +1,97 @@
+{
+  "total": 25.75,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-bus-window.png",
+      "image_prompt": "Shot: close-up of Tonkla on his first workday sitting by a fogged city bus window at sunrise, a plain blank ID card on a lanyard around his neck, nervous eyes looking out. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปต้นกล้าวันแรกของการทำงาน นั่งริมหน้าต่างรถเมล์ที่เป็นฝ้าตอนพระอาทิตย์ขึ้น บัตรพนักงานเปล่าห้อยคอ ตามองออกไปอย่างประหม่า ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] งานแรก... ไม่ต้องเป็นงานในฝันก็ได้นะ",
+      "cards": [
+        "งานแรก",
+        "ไม่ต้องเป็นงานในฝันก็ได้นะ"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.42,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-crossroads.png",
+      "image_prompt": "Shot: wide shot from slightly above of small Tonkla standing at an empty city crossroads at dawn, roads branching in many directions, him frozen and unsure. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตมุมสูงเล็กน้อย ต้นกล้าตัวเล็ก ๆ ยืนอยู่ที่สี่แยกว่างเปล่าตอนรุ่งเช้า ถนนแยกไปหลายทาง เขายืนนิ่งไม่แน่ใจ ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เราเคยกลัวว่า... ถ้าเลือกผิดตั้งแต่ก้าวแรก ชีวิตจะพังทั้งชีวิต",
+      "cards": [
+        "เราเคยกลัวว่า",
+        "ถ้าเลือกผิดตั้งแต่ก้าวแรก\nชีวิตจะพัง"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 3.87,
+      "end": 8.83,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-id-badge.png",
+      "image_prompt": "Shot: medium shot of Tonkla squeezed among blurred commuter silhouettes on a morning bus, holding the strap, sleepy and resigned, pastel light through the windows. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตต้นกล้าเบียดอยู่ท่ามกลางเงาเบลอของผู้โดยสารบนรถเมล์ตอนเช้า จับห่วงโหน ง่วงและยอมจำนน แสงพาสเทลลอดหน้าต่าง ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เลยทนนั่งรถไปทำงานที่ไม่ได้ชอบ... ทุกเช้า",
+      "cards": [
+        "เลยทนนั่งรถไปทำงาน\nที่ไม่ได้ชอบ",
+        "ทุกเช้า"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 9.28,
+      "end": 13.04,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/04-bus-stop.png",
+      "image_prompt": "Shot: medium shot of Tonkla sitting alone on a bus stop bench in early morning, holding a paper cup, looking down at his blank ID card with a thoughtful expression. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตต้นกล้านั่งคนเดียวบนม้านั่งป้ายรถเมล์ตอนเช้าตรู่ ถือแก้วกระดาษ ก้มมองบัตรพนักงานเปล่าด้วยสีหน้าครุ่นคิด ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] แต่ตอนนี้เพิ่งเข้าใจ...",
+      "cards": [
+        "แต่ตอนนี้เพิ่งเข้าใจ"
+      ],
+      "audio": "03-beat.mp3",
+      "start": 13.49,
+      "end": 15.57,
+      "align": "03-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/05-road-opens.png",
+      "image_prompt": "Shot: wide shot from behind Tonkla walking down a long straight road opening toward the horizon as the sun clears the buildings, his steps light. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตจากด้านหลังต้นกล้าเดินบนถนนตรงยาวที่เปิดไปสู่ขอบฟ้าขณะพระอาทิตย์พ้นตึก ก้าวเดินเบาสบาย ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "งานที่ไม่ใช่นี่แหละ... ที่สอนให้เรารู้ว่าอะไรคือสิ่งที่ใช่",
+      "cards": [
+        "งานที่ไม่ใช่นี่แหละ",
+        "ที่สอนให้เรารู้\nว่าอะไรคือสิ่งที่ใช่"
+      ],
+      "audio": "04-twist.mp3",
+      "start": 16.02,
+      "end": 20.9,
+      "align": "04-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/06-new-shoes.png",
+      "image_prompt": "Shot: close-up of Tonkla's slightly scuffed shoes and mismatched socks (one teal, one terracotta) stepping forward on a sunlit pavement edge, long morning shadow. Feet centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปรองเท้าถลอกนิด ๆ กับถุงเท้าคนละสี (เขียวน้ำทะเลหนึ่งข้าง ส้มอิฐหนึ่งข้าง) ของต้นกล้าก้าวไปข้างหน้าบนขอบทางเท้าที่แดดส่อง เงาเช้ายาว เท้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] เซฟไว้... ส่งให้น้องที่เพิ่งเริ่มงานแรก",
+      "cards": [
+        "เซฟไว้",
+        "ส่งให้น้อง\nที่เพิ่งเริ่มงานแรก"
+      ],
+      "audio": "05-closing.mp3",
+      "start": 21.35,
+      "end": 24.55,
+      "align": "05-closing.align.json"
+    }
+  ]
+}

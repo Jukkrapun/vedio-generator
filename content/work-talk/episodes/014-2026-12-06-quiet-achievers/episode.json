@@ -1,0 +1,124 @@
+{
+  "mode": "image",
+  "title": "คนทำงานเงียบ ๆ ไม่ได้แปลว่าไม่เก่ง",
+  "tags": [
+    "self-worth",
+    "office-life",
+    "quiet-achievers"
+  ],
+  "posts": [
+    {
+      "platform": "facebook",
+      "date": "2026-12-09",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/1914428583248106",
+      "video_id": "1914428583248106",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261206-232757-image"
+    },
+    {
+      "platform": "tiktok",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7716425161259470101",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261206-232757-image"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "clean-line webtoon, empty open-plan office just before dawn, cold steel-blue ambient light with one small warm desk-lamp glow, quiet and respectful mood, soft flat colour, gentle shadows",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: wide shot of a dark, empty open-plan office, one small desk lamp still on at a single desk where Tonkla works quietly, head down, his cowlick lit by the lamp. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตออฟฟิศโล่งที่มืดและว่างเปล่า มีโคมไฟดวงเล็กเปิดอยู่โต๊ะเดียวที่ต้นกล้านั่งทำงานเงียบ ๆ ก้มหน้า ผมจุกถูกแสงโคมส่อง ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] คนที่เงียบที่สุดในทีม... มักเป็นคนที่งานไม่เคยพัง",
+      "cards": [
+        "คนที่เงียบที่สุดในทีม",
+        "มักเป็นคนที่\nงานไม่เคยพัง"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-meeting-room.png",
+      "image_prompt": "Shot: medium shot through a glass wall into a meeting room, blurred silhouettes of colleagues gesturing and talking, Tonkla sitting quietly at the end of the table taking notes. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตมองผ่านผนังกระจกเข้าไปในห้องประชุม เงาเบลอของเพื่อนร่วมงานกำลังพูดและทำท่าทาง ต้นกล้านั่งเงียบที่ปลายโต๊ะจดโน้ต ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ในห้องประชุม... เขาไม่ใช่คนที่พูดเยอะ",
+      "cards": [
+        "ในห้องประชุม",
+        "เขาไม่ใช่คนที่พูดเยอะ"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-checklist.png",
+      "image_prompt": "Shot: over-the-shoulder close-up of Tonkla's hand ticking the last line on a paper checklist where every line is already ticked (no readable words), warm lamp light on the tidy desk. Desk centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปข้ามไหล่ มือต้นกล้ากำลังติ๊กบรรทัดสุดท้ายในเช็กลิสต์กระดาษที่ติ๊กครบทุกบรรทัดแล้ว (อ่านไม่ออก) แสงโคมอุ่นบนโต๊ะเรียบร้อย โต๊ะอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แต่ทุกอย่างที่รับปากไว้... เสร็จก่อนใครจะถามด้วยซ้ำ",
+      "cards": [
+        "แต่ทุกอย่างที่รับปากไว้",
+        "เสร็จก่อน\nใครจะถามด้วยซ้ำ"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/04-lamp-off.png",
+      "image_prompt": "Shot: medium shot of Tonkla switching off his lamp, the warm glow fading, his tired but content face in the blue dark, bag on his shoulder. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตต้นกล้ากำลังปิดโคมไฟ แสงอุ่นค่อย ๆ จางหาย หน้าเหนื่อยแต่พอใจในความมืดสีฟ้า สะพายกระเป๋า ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] แต่เพราะเขาไม่เคยทำให้ใครต้องตามงาน...",
+      "cards": [
+        "เพราะเขาไม่เคย\nทำให้ใครต้องตามงาน"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/05-first-light.png",
+      "image_prompt": "Shot: wide shot from behind Tonkla standing alone at a large office window at first light, slightly hunched shoulders and a long shadow hinting at the weight he carries, pale blue city skyline. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตจากด้านหลังต้นกล้ายืนคนเดียวที่หน้าต่างบานใหญ่ของออฟฟิศตอนแสงแรก ไหล่ห่อเล็กน้อยกับเงายาวบอกถึงสิ่งที่เขาแบกไว้ เส้นขอบฟ้าเมืองสีฟ้าซีด ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เลยไม่มีใครเห็น... ว่าเขาแบกอะไรไว้มากแค่ไหน",
+      "cards": [
+        "เลยไม่มีใครเห็น",
+        "ว่าเขาแบกอะไรไว้\nมากแค่ไหน"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/06-heart-note.png",
+      "image_prompt": "Shot: close-up of Tonkla finding a sticky note with only a small hand-drawn heart (no words) on his monitor bezel, a surprised shy smile, warm morning light. Tonkla centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปต้นกล้าเจอโพสต์อิทที่มีแค่รูปหัวใจวาดมือเล็ก ๆ (ไม่มีตัวหนังสือ) แปะอยู่ขอบจอ ยิ้มเขินแบบแปลกใจ แสงเช้าอุ่น ต้นกล้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] ส่งคลิปนี้ให้คนเงียบ ๆ คนนั้น... เขาควรได้ยินบ้าง",
+      "cards": [
+        "ส่งคลิปนี้ให้\nคนเงียบ ๆ คนนั้น",
+        "เขาควรได้ยินบ้าง"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261206-122036-0vzl",
+    "session": "abaca970-c6cf-57d8-bbdb-51d4cc8ed38f"
+  },
+  "characters": [
+    "tonkla"
+  ],
+  "image_rules": "original clean-line webtoon illustration with flat colour and soft cel shading (NOT photorealistic), vertical portrait 1024x1536, no text, no letters, no numbers, no logos, no watermarks, screens and papers show only blurred abstract shapes, other people only as blurred background silhouettes. Composition: the character and every important subject sit fully inside the CENTRAL 60% of the width with clear empty space on the left and right edges (the sides will be cropped for a 9:16 phone screen), nothing important touching any edge; keep the bottom 25% calm and simple for subtitles."
+}
