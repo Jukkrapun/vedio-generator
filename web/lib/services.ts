@@ -78,13 +78,14 @@ async function workerServices(): Promise<Service[]> {
 
 const fixed: Service[] = [
   { id: "edge", name: "Edge TTS (Microsoft)", use: "เสียงพากย์ฟรี และสำรองเมื่อเครดิต ElevenLabs หมด", where: "tts.py", state: "ok", detail: "ฟรี ไม่ต้องใช้ key", facts: [] },
+  { id: "whisper", name: "Whisper (faster-whisper)", use: "ถอดเสียงพูดจากคลิปเป็นข้อความ (speech-to-text) เช่นฟังว่าคลิปทดสอบพูดอะไร", where: "transcribe.py บนเครื่อง (CPU)", state: "ok", detail: "รันในเครื่อง ไม่มีค่าใช้จ่าย · โมเดล large-v3-turbo · สั่งจากเทอร์มินัล ยังไม่มีปุ่มในเว็บ", facts: [] },
   { id: "depth", name: "Depth Anything V2", use: "แผนที่ความลึกสำหรับ parallax", where: "parallax.py บนเครื่อง (CPU)", state: "ok", detail: "รันในเครื่อง ไม่มีค่าใช้จ่าย", facts: [] },
   { id: "youtube", name: "YouTube", use: "Shorts และคลิปยาว", where: "ลงเอง (API ต้องผ่าน audit ก่อน)", state: "manual", detail: "ยังไม่ได้เชื่อม บันทึกลิงก์ด้วยปุ่ม \"ลงแล้ว\"", facts: [] },
   { id: "tiktok", name: "TikTok", use: "คลิปและโพสต์ภาพ", where: "ลงเอง (API ต้องผ่าน audit ก่อน)", state: "manual", detail: "ยังไม่ได้เชื่อม บันทึกลิงก์ด้วยปุ่ม \"ลงแล้ว\"", facts: [] },
 ];
 
 // category of each service; the page shows the groups top to bottom in GROUPS order
-const GROUP: Record<string, string> = {"claude": "ai", "codex": "ai", "elevenlabs": "voice", "edge": "voice", "depth": "motion", "fal": "motion", "vast": "motion", "facebook": "publish", "youtube": "publish", "tiktok": "publish"};
+const GROUP: Record<string, string> = {"claude": "ai", "codex": "ai", "elevenlabs": "voice", "edge": "voice", "whisper": "voice", "depth": "motion", "fal": "motion", "vast": "motion", "facebook": "publish", "youtube": "publish", "tiktok": "publish"};
 
 let cache: { at: number; data: Service[] } | null = null;
 export async function listServices(force = false): Promise<{ checkedAt: string; services: Service[] }> {

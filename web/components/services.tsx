@@ -9,7 +9,7 @@ type Service = { id: string; group?: string; name: string; use: string; where: s
 type Data = { checkedAt: string; services: Service[] };
 const GROUPS = [
   { id: "ai", title: "AI เขียนบทและสร้างภาพ", note: "รันผ่าน worker บนเครื่อง" },
-  { id: "voice", title: "เสียงพากย์", note: "" },
+  { id: "voice", title: "เสียงพากย์และถอดเสียง", note: "" },
   { id: "motion", title: "ภาพเคลื่อนไหวและ lip-sync", note: "" },
   { id: "publish", title: "แพลตฟอร์มโพสต์", note: "" },
   { id: "other", title: "อื่นๆ", note: "" },
