@@ -103,11 +103,23 @@ def set_playlist(page: Page, name: str) -> None:
     human.click(page, page.locator("ytcp-playlist-dialog #save-button, ytcp-button.done-button").filter(has_text="Done"))
 
 
+def check_text(box, expected: str, name: str) -> None:
+    """Stop before anything is published if a field doesn't hold exactly what was meant to be typed."""
+    norm = lambda s: re.sub(r"\s+", " ", s).strip()
+    actual = box.first.inner_text()
+    if norm(actual) != norm(expected):
+        raise RuntimeError(f"{name} field mismatch - typed text went elsewhere?\n  want: {norm(expected)[:120]}\n  got:  {norm(actual)[:120]}")
+
+
 def set_details(page: Page, title: str, description: str, playlist: str | None) -> None:
     page.locator("#title-textarea #textbox").wait_for()
     human.read_page()
-    human.fill(page, page.locator("#title-textarea #textbox"), title)
-    human.fill(page, page.locator("#description-textarea #textbox"), description)
+    title_box = page.locator("#title-textarea #textbox")
+    desc_box = page.locator("#description-textarea #textbox")
+    human.fill(page, title_box, title)
+    human.fill(page, desc_box, description)
+    check_text(title_box, title, "title")
+    check_text(desc_box, description, "description")
     if playlist:
         try:
             set_playlist(page, playlist)

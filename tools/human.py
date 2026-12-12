@@ -109,9 +109,23 @@ def type_text(page: Page, text: str) -> None:
             pause(0.5, 1.5)
 
 
+def has_focus(target: Locator) -> bool:
+    return target.first.evaluate("el => el === document.activeElement || el.contains(document.activeElement)")
+
+
+def focus(page: Page, target: Locator, tries: int = 3) -> None:
+    """Click until the field really has focus (a popup over it can swallow the first click)."""
+    for _ in range(tries):
+        click(page, target)
+        if has_focus(target):
+            return
+        pause(0.4, 0.9)  # the click probably just closed a popup (e.g. suggested hashtags); click again
+    raise RuntimeError(f"could not focus {target}")
+
+
 def fill(page: Page, target: Locator, text: str, *, clear: bool = True) -> None:
-    """Click a field, optionally select-all + delete its content, then type."""
-    click(page, target)
+    """Focus a field (verified, so text never lands in the previous field), optionally clear it, then type."""
+    focus(page, target)
     if clear:
         page.keyboard.press("Control+A")
         time.sleep(random.uniform(0.15, 0.4))
