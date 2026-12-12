@@ -465,6 +465,30 @@ def after(job: dict, code: int) -> None:
     write(path, episode)
 
 
+PUBLISH_SHOTS = {"publish_yt": "publish_yt", "publish_tt": "publish_tt", "publish_fb": "fb_suite"}
+PUBLISH_NAMES = {"publish_yt": "YouTube", "publish_tt": "TikTok", "publish_fb": "Facebook"}
+
+
+def notify_failure(job: dict, code: int, started: float) -> None:
+    """Telegram the owner when a real publish job fails (user, 2026-12-12), with the newest error screenshot."""
+    if job["type"] not in PUBLISH_NAMES or code == 0 or job.get("args", {}).get("dry_run"):
+        return
+    a = job["args"]
+    lines = [l for l in (LOGS / f"{job['id']}.log").read_text(encoding="utf-8", errors="replace").splitlines()
+             if l.strip() and not l.startswith(" ")]
+    shot_dir = LOGS / PUBLISH_SHOTS[job["type"]]
+    shots = [f for f in shot_dir.glob("*.png") if f.stat().st_mtime >= started] if shot_dir.is_dir() else []
+    head = f"❌ ตั้งเวลา {PUBLISH_NAMES[job['type']]} ไม่สำเร็จ" + (" (draft test)" if a.get("draft") else "")
+    text = "\n".join([head, str(a.get("episode")), f"ช่อง {a.get('when')}", "", "\n".join(lines[-6:])[:700], "",
+                       "เปิดหน้า งาน ในเว็บเพื่อดู log · ช่องนี้ยังไม่ได้ตั้งเวลา (FB: ป้าย AI อาจยังไม่ติด)"])
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        from notify import notify
+        notify(text, max(shots, key=lambda f: f.stat().st_mtime) if shots else None)
+    except Exception as error:
+        print(f"notify error: {error!r}", flush=True)
+
+
 def run(path: Path) -> None:
     job = read(path) or {}
     if job.get("status") != "running":  # --once mode picks jobs without the lane lock
@@ -487,6 +511,7 @@ def run(path: Path) -> None:
             update(path, status="failed", exit_code=2, finished_at=now())
             return
         before = episode_dirs() if job["type"] == "claude" else set()
+        started = time.time()
         log.flush()
         proc =subprocess.Popen(cmd, cwd=ROOT, stdout=log, stderr=subprocess.STDOUT, env=env)
         while proc.poll() is None:
@@ -502,6 +527,7 @@ def run(path: Path) -> None:
         code = proc.wait()
         log.write(f"\n[exit {code}]\n")
     after(job, code)
+    notify_failure(job, code, started)
     if job["type"] == "revise" and code == 0:
         # a resumed session keeps its id; a fresh one (old episode, or session gone) becomes the episode's session
         record_session(job["args"]["episode"], episode_session(job["args"]["episode"]) or job_session(job))
