@@ -91,16 +91,64 @@ def login() -> None:
     print("Logged in - profile saved." if ok else f"Not on Studio yet ({page.url}); run --login again.")
 
 
+def find_playlist(page: Page, name: str):
+    """Search the playlist dialog and return the list item whose label is exactly `name` (or None)."""
+    dialog = page.locator("ytcp-playlist-dialog")
+    human.fill(page, dialog.locator("input#search-input"), name)
+    human.read_page(1.0, 2.0)
+    items = dialog.locator("#items [role=listitem]")
+    for i in range(items.count()):
+        if items.nth(i).inner_text().strip() == name:
+            return items.nth(i)
+    return None
+
+
+def tick(page: Page, item) -> None:
+    box = item.locator("[role=checkbox]").first
+    if box.get_attribute("aria-checked") != "true":
+        human.click(page, item.locator("label").first)
+    if box.get_attribute("aria-checked") != "true":
+        raise RuntimeError("playlist checkbox did not tick")
+
+
+def create_playlist(page: Page, name: str) -> None:
+    """New playlist -> title = name, visibility stays Public (YouTube's default) -> Create."""
+    dialog = page.locator("ytcp-playlist-dialog")
+    human.click(page, dialog.get_by_role("button", name=re.compile(r"^New playlist$")))
+    menu_item = page.get_by_role("menuitem", name=re.compile(r"^New playlist$"))
+    if menu_item.count():
+        human.click(page, menu_item)
+    create = page.locator("ytcp-playlist-creation-dialog")
+    create.locator("#title-textarea #textbox").wait_for()
+    human.read_page(1.0, 2.0)
+    human.fill(page, create.locator("#title-textarea #textbox"), name)
+    check_text(create.locator("#title-textarea #textbox"), name, "new playlist title")
+    if "Public" not in create.locator("#visibility-selector").inner_text():
+        raise RuntimeError("new playlist visibility is not Public")
+    human.click(page, create.get_by_role("button", name=re.compile(r"^Create$")))
+    create.locator("#dialog").wait_for(state="hidden", timeout=30_000)
+    human.read_page(1.5, 3.0)
+
+
 def set_playlist(page: Page, name: str) -> None:
+    """Tick exactly this playlist; create it (Public) when a new series has none yet. Raises if it can't."""
+    if re.search(r"[+()\"]", name):
+        raise RuntimeError(f"playlist line looks like several names / a note, fix publish.md: {name!r}")
     human.click(page, page.locator("ytcp-video-metadata-playlists ytcp-dropdown-trigger"))
     human.read_page(1.0, 2.0)
-    item = page.locator("ytcp-checkbox-group #items ytcp-ve, tp-yt-paper-checkbox, ytcp-checkbox-lit") \
-        .filter(has_text=name)
-    if item.count() == 0:
-        print(f"WARNING: playlist '{name}' not found - create it in Studio first; skipped")
-    else:
-        human.click(page, item.first)
-    human.click(page, page.locator("ytcp-playlist-dialog #save-button, ytcp-button.done-button").filter(has_text="Done"))
+    item = find_playlist(page, name)
+    if item is None:
+        create_playlist(page, name)
+        print(f"PLAYLIST_CREATED: {name}")
+        item = find_playlist(page, name)
+        if item is None:
+            raise RuntimeError(f"created playlist '{name}' but can't find it in the list")
+    tick(page, item)
+    human.click(page, page.locator("ytcp-playlist-dialog").get_by_role("button", name=re.compile(r"^Done$")))
+    human.read_page(1.0, 2.0)
+    shown = page.locator("ytcp-video-metadata-playlists").first.inner_text()
+    if name not in shown:
+        raise RuntimeError(f"playlist field shows {shown.strip()!r}, expected {name!r}")
 
 
 def check_text(box, expected: str, name: str) -> None:
@@ -121,12 +169,7 @@ def set_details(page: Page, title: str, description: str, playlist: str | None) 
     check_text(title_box, title, "title")
     check_text(desc_box, description, "description")
     if playlist:
-        try:
-            set_playlist(page, playlist)
-        except Exception as exc:  # playlist dialog not verified yet - don't lose the upload over it
-            print(f"WARNING: playlist not set ({exc.__class__.__name__}) - add it in Studio. {shot(page, 'playlist')}")
-            page.keyboard.press("Escape")
-            human.pause(0.8, 1.5)
+        set_playlist(page, playlist)  # raises -> job fails before anything is scheduled
     human.click(page, page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']"))
     human.click(page, page.locator("#toggle-button").filter(has_text=re.compile("Show more", re.I)))
     human.read_page(1.0, 2.5)
