@@ -80,6 +80,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/produce.py", episode_path(a["episode"])]
     if t == "verify_posts":
         return [PY, "tools/verify_posts.py"]
+    if t == "scout":
+        return [PY, "tools/scout.py", "--mode", "weekly" if a.get("mode") == "weekly" else "daily"]
     if t == "catalog":
         return [PY, "tools/catalog.py", series_path(a["series"])]
     if t in ("publish_fb", "publish_yt", "publish_tt"):
@@ -499,6 +501,28 @@ VERIFY_EVERY_SEC = 30 * 60
 LAST_VERIFY_QUEUE = [0.0]
 
 
+SCOUT_STATE = OPS / "scout" / "schedule.json"
+SCOUT_AT = "03:00"  # after the night's last post slot, before the 06:00 auto-post run
+
+
+def queue_job(job_type: str, args: dict) -> None:
+    stamp = dt.datetime.now(THAI).strftime("%Y%m%d-%H%M%S")
+    job_id = f"{stamp}-{uuid.uuid4().hex[:4]}"
+    write(JOBS / f"{job_id}.json", {"id": job_id, "type": job_type, "args": args, "status": "queued",
+                                    "created_at": now(), "started_at": None, "finished_at": None, "exit_code": None})
+
+
+def queue_scout() -> None:
+    """Content Scout once a day at 03:00 Thai time; Mondays run the weekly (deep) mode instead (user, 2026-12-12)."""
+    local = dt.datetime.now(THAI)
+    today = local.date().isoformat()
+    if local.strftime("%H:%M") < SCOUT_AT or (read(SCOUT_STATE) or {}).get("date") == today:
+        return
+    SCOUT_STATE.parent.mkdir(parents=True, exist_ok=True)
+    write(SCOUT_STATE, {"date": today})
+    queue_job("scout", {"mode": "weekly" if local.weekday() == 0 else "daily"})
+
+
 def queue_verify() -> None:
     """Every 30 min: queue tools/verify_posts.py, but only when some logged post is waiting to be checked."""
     if any((j := read(f)) and j.get("type") == "verify_posts" and j.get("status") in ("queued", "running")
@@ -508,10 +532,7 @@ def queue_verify() -> None:
     from verify_posts import THAI_TZ, pending_posts
     if not any(True for _ in pending_posts(dt.datetime.now(THAI_TZ))):
         return
-    stamp = dt.datetime.now(THAI).strftime("%Y%m%d-%H%M%S")
-    job_id = f"{stamp}-{uuid.uuid4().hex[:4]}"
-    write(JOBS / f"{job_id}.json", {"id": job_id, "type": "verify_posts", "args": {}, "status": "queued",
-                                    "created_at": now(), "started_at": None, "finished_at": None, "exit_code": None})
+    queue_job("verify_posts", {})
 
 
 def autopost_summary() -> None:
@@ -659,6 +680,8 @@ def lane_loop(lane: str) -> None:
             if lane == "misc" and time.time() - LAST_VERIFY_QUEUE[0] > VERIFY_EVERY_SEC:
                 LAST_VERIFY_QUEUE[0] = time.time()
                 queue_verify()
+            if lane == "misc":
+                queue_scout()
         except Exception as error:  # never let a lane die; the job is marked failed
             print(f"[{lane}] lane error: {error!r}", flush=True)
             if (p := Path(JOBS / f"{LANE_BUSY.get(lane, '')}.json")).is_file():

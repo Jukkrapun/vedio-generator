@@ -288,11 +288,13 @@ export async function getJob(id: string, tail = 400): Promise<Job | null> {
   return { ...job, log: log.slice(-tail) };
 }
 
-const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "publish_tt", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
+const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "publish_tt", "scout", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
 export async function createJob(type: JobType, args: Record<string, string | boolean>): Promise<Job> {
   if (!JOB_TYPES.includes(type)) throw new Error("unknown job type");
   let episodeId: string | undefined;
-  if (type === "new_episode") {
+  if (type === "scout") {
+    args = { mode: args.mode === "weekly" ? "weekly" : "daily" };
+  } else if (type === "new_episode") {
     if (!(await listSeries()).includes(String(args.series))) throw new Error("unknown series");
     if (!NAME_RE.test(String(args.slug))) throw new Error("slug must be kebab-case");
     if (!["image", "video"].includes(String(args.mode))) throw new Error("bad mode");
