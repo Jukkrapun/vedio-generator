@@ -51,9 +51,14 @@ export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: strin
       {ALL.map(p => <label key={p.id} className="checkbox"><input type="checkbox" disabled={!p.ready} checked={settings.platforms.includes(p.id)}
         onChange={e => void save({ platforms: e.target.checked ? [...settings.platforms, p.id] : settings.platforms.filter(x => x !== p.id) })} />
         {platformNames[p.id]}{!p.ready && " (เร็วๆ นี้)"}</label>)}
-      <Button variant="outline" pending={busy === "dry"} disabled={!!busy} onClick={() => void test("dry")}><FlaskConical size={15} /> ทดสอบ dry-run ({dayLabel})</Button>
-      <Button variant="outline" pending={busy === "draft"} disabled={!!busy} onClick={() => void test("draft")}><FileClock size={15} /> ทดสอบจริงแบบ draft ({dayLabel})</Button>
     </div>
+    <details className="autopost-tools">
+      <summary className="small muted">เครื่องมือทดสอบ</summary>
+      <div className="autopost-row">
+        <Button variant="outline" pending={busy === "dry"} disabled={!!busy} onClick={() => void test("dry")}><FlaskConical size={15} /> ทดสอบ dry-run ({dayLabel})</Button>
+        <Button variant="outline" pending={busy === "draft"} disabled={!!busy} onClick={() => void test("draft")}><FileClock size={15} /> ทดสอบจริงแบบ draft ({dayLabel})</Button>
+      </div>
+    </details>
     {last && <div className="small autopost-last">
       <p className="muted">ล่าสุด: {thaiDate(last.date)} · {last.auto ? "รอบอัตโนมัติ" : "สั่งจากเว็บ"}{last.dry_run ? " · dry-run" : last.draft ? " · draft (ไม่เผยแพร่)" : ""} · ตั้งเวลา {last.queued.length} · ข้าม {last.skipped.length} · ช่องว่าง {last.empty.length}</p>
       {last.queued.length > 0 && <ul className="fb-all-list">{last.queued.map(line)}</ul>}

@@ -523,3 +523,5 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .autopost-row select { margin-left: 6px; }
 .autopost-last { margin-top: 10px; }
 .low-stock-text { color: #c2410c; margin-top: 6px; }
+.autopost-tools { margin-top: 10px; }
+.autopost-tools summary { cursor: pointer; width: fit-content; }
