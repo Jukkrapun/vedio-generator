@@ -20,7 +20,7 @@ type Active = { kind: "post" | "pick" | "publish"; slot: Slot };
 // platforms the web can schedule by itself (TikTok: phase 3)
 const PUBLISH: Partial<Record<Platform, { job: JobType; short: string; lead: number; note: string }>> = {
   youtube: { job: "publish_yt", short: "YT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน YouTube Studio (ต้องรัน worker บน host) · ติ๊ก Altered content ให้อัตโนมัติ" },
-  facebook: { job: "publish_fb", short: "FB", lead: 25, note: "อย่าลืมติดป้าย AI info ใน Meta Business Suite" },
+  facebook: { job: "publish_fb", short: "FB", lead: 25, note: "ตั้งปก (เฟรมซับ hook) และเปิดป้าย AI ให้อัตโนมัติ (Chrome บนเครื่องนี้ ต้องรัน worker บน host) · งานขึ้น failed = ป้าย AI ยังไม่ติด ให้ติดเอง" },
 };
 
 export function TodayScreen({ initial, fields }: { initial: Today; fields: Record<string, Record<Platform, PublishField[]>> }) {
