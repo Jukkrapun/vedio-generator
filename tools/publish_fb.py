@@ -25,7 +25,7 @@ from pathlib import Path
 from dotenv import load_dotenv
 
 from catalog import build_catalog
-from media import ROOT, output_path
+from media import ROOT, output_path, run
 
 GRAPH = "https://graph.facebook.com/v21.0"
 THAI_TZ = dt.timezone(dt.timedelta(hours=7))
@@ -51,6 +51,30 @@ def request(url: str, data: bytes | None = None, headers: dict | None = None) ->
 
 def graph_post(path: str, **params: str) -> dict:
     return request(f"{GRAPH}/{path}", data=urllib.parse.urlencode(params).encode())
+
+
+def cover_frame(episode_dir: Path, video: Path) -> Path:
+    """Frame where the hook subtitle is fully shown: 0.25s before the first segment ends (audio/timeline.json)."""
+    timeline = json.loads((episode_dir / "audio" / "timeline.json").read_text(encoding="utf-8"))
+    at = max(0.5, float(timeline["segments"][0]["end"]) - 0.25)
+    out = episode_dir / ".build" / "fb-cover.jpg"
+    out.parent.mkdir(parents=True, exist_ok=True)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{at:.2f}", "-i", str(video), "-frames:v", "1", "-q:v", "2", str(out)])
+    return out
+
+
+def set_cover(video_id: str, token: str, image: Path) -> None:
+    """Upload a custom thumbnail for the Reel and make it the preferred one."""
+    boundary = "----tonteesong" + os.urandom(8).hex()
+    crlf = "\r\n"
+    head = lambda extra: f"--{boundary}{crlf}Content-Disposition: form-data; {extra}{crlf}"
+    body = b""
+    for key, value in (("is_preferred", "true"), ("access_token", token)):
+        body += (head(f'name="{key}"') + crlf + value + crlf).encode()
+    body += (head('name="source"; filename="cover.jpg"') + "Content-Type: image/jpeg" + crlf + crlf).encode()
+    body += image.read_bytes() + crlf.encode() + f"--{boundary}--{crlf}".encode()
+    request(f"{GRAPH}/{video_id}/thumbnails", data=body,
+            headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
 
 
 def read_caption(episode_dir: Path) -> str:
@@ -104,6 +128,7 @@ def main() -> None:
     group.add_argument("--at", help='Thai time "YYYY-MM-DD HH:MM"')
     group.add_argument("--now", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--no-cover", action="store_true", help="keep Facebook's automatic cover")
     parser.add_argument("--draft", action="store_true", help="upload for real but keep it an unpublished draft; not logged")
     parser.add_argument("--mode", choices=["image", "video"], help="which render to post (default: episode's mode)")
     parser.add_argument("--video", type=Path, help="exact mp4 to post, e.g. a render kept in output/<series>/history/ "
@@ -133,6 +158,10 @@ def main() -> None:
     if not page_id or not token:
         sys.exit("Missing FB_PAGE_ID / FB_PAGE_TOKEN in .env - run tools/fb_token.py first")
     video_id = upload_reel(page_id, token, video, caption, when, args.draft)
+    if not args.no_cover:
+        cover = cover_frame(episode_dir, video)
+        set_cover(video_id, token, cover)
+        print(f"Cover set: {cover}")
     if args.draft:
         print(f"DRAFT: Reel {video_id} uploaded as an unpublished draft (would be scheduled {label}). "
               "Not logged. Check it in Meta Business Suite -> Content -> Drafts, then delete it.")
