@@ -4,6 +4,7 @@ Usage:
     python tools/publish_fb.py <episode_dir> --at "2026-11-22 22:00"   # schedule (Thai time)
     python tools/publish_fb.py <episode_dir> --now
     python tools/publish_fb.py <episode_dir> --at "..." --dry-run      # show what would be sent
+    python tools/publish_fb.py <episode_dir> --at "..." --draft        # real upload as an unpublished DRAFT (test)
 
 Video: output/<series>/<episode>-<mode>.mp4 (--mode, default = episode's mode). Caption: the "## Facebook Reels" block of publish.md.
 The post is logged in episode.json -> "posts" (platform "facebook") and the catalog is refreshed.
@@ -68,14 +69,16 @@ def parse_time(value: str) -> dt.datetime:
     return when
 
 
-def upload_reel(page_id: str, token: str, video: Path, caption: str, when: dt.datetime | None) -> str:
+def upload_reel(page_id: str, token: str, video: Path, caption: str, when: dt.datetime | None, draft: bool = False) -> str:
     start = graph_post(f"{page_id}/video_reels", upload_phase="start", access_token=token)
     video_id = start["video_id"]
     data = video.read_bytes()
     request(start["upload_url"], data=data, headers={
         "Authorization": f"OAuth {token}", "offset": "0", "file_size": str(len(data))})
     finish = {"upload_phase": "finish", "video_id": video_id, "description": caption, "access_token": token}
-    if when:
+    if draft:
+        finish.update(video_state="DRAFT")
+    elif when:
         finish.update(video_state="SCHEDULED", scheduled_publish_time=str(int(when.timestamp())))
     else:
         finish.update(video_state="PUBLISHED")
@@ -101,6 +104,7 @@ def main() -> None:
     group.add_argument("--at", help='Thai time "YYYY-MM-DD HH:MM"')
     group.add_argument("--now", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
+    parser.add_argument("--draft", action="store_true", help="upload for real but keep it an unpublished draft; not logged")
     parser.add_argument("--mode", choices=["image", "video"], help="which render to post (default: episode's mode)")
     parser.add_argument("--video", type=Path, help="exact mp4 to post, e.g. a render kept in output/<series>/history/ "
                                                    "(overrides --mode; used by the ops dashboard)")
@@ -128,7 +132,11 @@ def main() -> None:
     page_id, token = os.environ.get("FB_PAGE_ID"), os.environ.get("FB_PAGE_TOKEN")
     if not page_id or not token:
         sys.exit("Missing FB_PAGE_ID / FB_PAGE_TOKEN in .env - run tools/fb_token.py first")
-    video_id = upload_reel(page_id, token, video, caption, when)
+    video_id = upload_reel(page_id, token, video, caption, when, args.draft)
+    if args.draft:
+        print(f"DRAFT: Reel {video_id} uploaded as an unpublished draft (would be scheduled {label}). "
+              "Not logged. Check it in Meta Business Suite -> Content -> Drafts, then delete it.")
+        return
     log_post(episode_dir, video_id, when or dt.datetime.now(THAI_TZ))
     build_catalog(series)
     print(f"Done: Reel {video_id} {'scheduled' if when else 'published'}. "

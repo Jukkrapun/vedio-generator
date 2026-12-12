@@ -84,7 +84,7 @@ def command(job: dict) -> list[str]:
         cmd = [PY, f"tools/{t}.py", episode_path(a["episode"]), "--at", a["when"]]
         if a.get("version"):
             cmd += ["--video", str(history_file(a["episode"], a["version"]))]
-        return cmd + (["--dry-run"] if a.get("dry_run") else [])
+        return cmd + (["--dry-run"] if a.get("dry_run") else ["--draft"] if a.get("draft") else [])
     if t == "poster":
         series, slug = a["episode"].split("/")
         if a.get("version"):
@@ -453,7 +453,7 @@ def after(job: dict, code: int) -> None:
     """Record which render a FB/YouTube post used (publish_fb.py / publish_yt.py log the post itself)."""
     a = job.get("args", {})
     platform = {"publish_fb": "facebook", "publish_yt": "youtube"}.get(job["type"])
-    if not platform or code != 0 or a.get("dry_run") or not a.get("version"):
+    if not platform or code != 0 or a.get("dry_run") or a.get("draft") or not a.get("version"):
         return
     path = ROOT / episode_path(a["episode"]) / "episode.json"
     episode = read(path) or {}

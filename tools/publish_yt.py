@@ -6,6 +6,7 @@ Stopgap until the YouTube Data API audit passes. Uses a persistent Chrome profil
     python tools/publish_yt.py --login                                   # one-time: log in by hand
     python tools/publish_yt.py <episode> --at "2026-12-13 20:00" --dry-run    # print only
     python tools/publish_yt.py <episode> --at "2026-12-13 20:00" --rehearse   # fill everything, don't publish
+    python tools/publish_yt.py <episode> --at "2026-12-13 20:00" --draft      # same, unattended: leaves a private DRAFT
     python tools/publish_yt.py <episode> --at "2026-12-13 20:00"              # real scheduled upload
     python tools/publish_yt.py <episode> --now | --private
 
@@ -166,7 +167,7 @@ def wait_upload(page: Page) -> None:
 
 
 def upload(video: Path, title: str, description: str, playlist: str | None,
-           when: dt.datetime | None, private: bool, rehearse: bool) -> str | None:
+           when: dt.datetime | None, private: bool, rehearse: bool, draft: bool = False) -> str | None:
     with sync_playwright() as pw:
         ctx, page = open_browser(pw)
         try:
@@ -186,6 +187,10 @@ def upload(video: Path, title: str, description: str, playlist: str | None,
             wait_upload(page)
             link = page.locator("a[href*='youtube.com/shorts/']").last.get_attribute("href")
             print(f"Screenshot: {shot(page, 'ready')}")
+            if draft:
+                print(f"DRAFT: {link} - everything filled (schedule {when:%Y-%m-%d %H:%M} set), final button NOT pressed. "
+                      "Studio keeps it as a private draft; check it, then delete it in Content.")
+                return None
             if rehearse:
                 print("Rehearsal - stopped before the final button. Studio keeps a DRAFT; delete it in Content.")
                 input("Look at the Chrome window, then press Enter to close... ")
@@ -220,6 +225,7 @@ def main() -> None:
     group.add_argument("--private", action="store_true", help="upload as private (testing)")
     parser.add_argument("--dry-run", action="store_true", help="print what would be posted, no browser")
     parser.add_argument("--rehearse", action="store_true", help="fill everything but don't press the final button")
+    parser.add_argument("--draft", action="store_true", help="like --rehearse but unattended (worker test): leaves a private draft")
     parser.add_argument("--mode", choices=["image", "video"])
     parser.add_argument("--video", type=Path, help="exact mp4 to post (overrides --mode)")
     args = parser.parse_args()
@@ -247,7 +253,9 @@ def main() -> None:
         print("Dry run - browser not opened.")
         return
 
-    url = upload(video, title, description, playlist, when, args.private, args.rehearse)
+    if args.draft and not when:
+        parser.error("--draft needs --at (it tests the schedule)")
+    url = upload(video, title, description, playlist, when, args.private, args.rehearse, args.draft)
     if url is None:
         return
     if args.private:

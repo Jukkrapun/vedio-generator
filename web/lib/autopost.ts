@@ -17,7 +17,7 @@ const JOB_OF: Partial<Record<AutoPlatform, JobType>> = { youtube: "publish_yt", 
 const LEAD_MIN: Record<AutoPlatform, number> = { youtube: 40, facebook: 25, tiktok: 40 };
 
 export type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?: string; reason?: string };
-export type AutoResult = { date: string; at: string; dry_run: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
+export type AutoResult = { date: string; at: string; dry_run: boolean; draft?: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
 export type AutoSettings = { enabled: boolean; time: string; platforms: AutoPlatform[]; last?: AutoResult; last_auto_date?: string };
 
 const FILE = path.join(repo.ROOT, ".ops", "autopost.json");
@@ -38,7 +38,7 @@ export async function saveAutopost(change: Partial<Pick<AutoSettings, "enabled" 
 
 /** Clips with a publish job still queued/running count as posted, so nothing is queued twice. */
 async function withPendingJobs(episodes: Episode[]): Promise<Episode[]> {
-  const pending = (await repo.listJobs(300)).filter(job => (job.status === "queued" || job.status === "running") && !job.args.dry_run);
+  const pending = (await repo.listJobs(300)).filter(job => (job.status === "queued" || job.status === "running") && !job.args.dry_run && !job.args.draft);
   return episodes.map(episode => {
     const extra = pending.filter(job => job.episodeId === episode.id).flatMap(job => {
       const platform = (Object.entries(JOB_OF).find(([, type]) => type === job.type)?.[0]) as Platform | undefined;
@@ -50,7 +50,7 @@ async function withPendingJobs(episodes: Episode[]): Promise<Episode[]> {
 }
 
 /** Queue publish jobs for every open slot of `date` (today .. +6 days) on the given platforms. */
-export async function runAutopost(date: string, opts: { dryRun: boolean; platforms?: AutoPlatform[]; auto?: boolean }): Promise<AutoResult> {
+export async function runAutopost(date: string, opts: { dryRun: boolean; draft?: boolean; platforms?: AutoPlatform[]; auto?: boolean }): Promise<AutoResult> {
   const settings = await getAutopost();
   const wanted = opts.platforms ?? settings.platforms;
   const { date: today, time: now } = bangkokNow();
@@ -61,7 +61,7 @@ export async function runAutopost(date: string, opts: { dryRun: boolean; platfor
   const picks = Object.fromEntries(await Promise.all(dates.slice(0, index + 1).map(async d => [d, await repo.getPicks(d)] as const)));
   const plan = planDays(episodes, schedule, picks, dates.slice(0, index + 1), now)[index];
 
-  const result: AutoResult = { date, at: new Date().toISOString(), dry_run: opts.dryRun, auto: !!opts.auto, queued: [], skipped: [], empty: [] };
+  const result: AutoResult = { date, at: new Date().toISOString(), dry_run: opts.dryRun, draft: !!opts.draft, auto: !!opts.auto, queued: [], skipped: [], empty: [] };
   for (const platform of wanted) {
     for (const slot of plan.slots.filter(s => s.platform === platform).sort((a, b) => a.time.localeCompare(b.time))) {
       const item: AutoItem = { platform, time: slot.time, episode: slot.episode?.id, title: slot.episode?.title };
@@ -71,7 +71,7 @@ export async function runAutopost(date: string, opts: { dryRun: boolean; platfor
       if (!type) { result.skipped.push({ ...item, reason: "ยังโพสต์อัตโนมัติไม่ได้" }); continue; }
       const lead = bangkokNow(new Date(Date.now() + LEAD_MIN[platform] * 60_000));
       if (date + " " + slot.time < lead.date + " " + lead.time) { result.skipped.push({ ...item, reason: "ใกล้เวลาเกินไป" }); continue; }
-      await repo.createJob(type, { episode: slot.episode.id, when: date + " " + slot.time, dry_run: opts.dryRun, source: opts.auto ? "autopost" : "web" });
+      await repo.createJob(type, { episode: slot.episode.id, when: date + " " + slot.time, dry_run: opts.dryRun, draft: !!opts.draft && !opts.dryRun, source: opts.auto ? "autopost" : "web" });
       result.queued.push(item);
     }
   }
