@@ -16,14 +16,18 @@ function Say($text) {
 cmd /c "docker compose stop worker >nul 2>&1"
 Say "Docker worker stopped. Host worker starting."
 $env:PYTHONIOENCODING = "utf-8"
-do {
+# exit 3 = code updated -> relaunch now; 0 = stopped on purpose; anything else = crash (e.g. it reloaded a
+# half-edited worker.py with a syntax error, 2026-12-12) -> wait 30s and relaunch, so 06:00 never finds no worker
+while ($true) {
     if ($Log) {
         cmd /c ".venv\Scripts\python.exe -u ops\worker.py >> `"$logFile`" 2>&1"
     } else {
         & .\.venv\Scripts\python.exe ops\worker.py
     }
     $code = $LASTEXITCODE
-    if ($code -eq 3) { Say "Reloading worker (code updated)..." }
-} while ($code -eq 3)
-Say "Worker exited with code $code."
+    if ($code -eq 3) { Say "Reloading worker (code updated)..."; continue }
+    if ($code -eq 0) { Say "Worker stopped (exit 0)."; break }
+    Say "Worker crashed (exit $code) - relaunching in 30s."
+    Start-Sleep -Seconds 30
+}
 exit $code

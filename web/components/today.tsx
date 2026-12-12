@@ -9,6 +9,7 @@ import type { PublishField } from "@/lib/publish";
 import { bangkokNow, thaiDate } from "@/lib/time";
 import { platforms, type JobType, type Platform, type Slot, type Today } from "@/lib/types";
 import { AutopostCard } from "./autopost-card";
+import { AutoprodCard } from "./autoprod-card";
 import { api, fail, useOps } from "./ops-provider";
 import { CopyButton, Empty, FileName, ModeBadge, VersionBadge, takeMode, PlatformBadge, Poster, SeriesChip, SlotBadge, episodeHref, platformNames } from "./common";
 import { PostForm } from "./post-form";
@@ -102,6 +103,7 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
     </section>
 
     <AutopostCard date={today.date} dayLabel={dayLabel(day)} />
+    <AutoprodCard />
 
     <section className="schedule-section"><div className="section-heading"><div><h2>คิวลงคลิป</h2><p className="muted">เวลาไทย · {times.length} ช่วงเวลา</p></div><span className="main-slot"><Star size={14} fill="currentColor" /> รอบหลัก {schedule.main_slot}</span></div>
       <div className="fb-all">{(Object.keys(PUBLISH) as Platform[]).filter(platform => (!tab || tab === platform) && openSlots(platform).length > 0).map(platform =>

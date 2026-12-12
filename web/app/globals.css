@@ -542,3 +542,6 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .qa-table td { padding: 6px 4px; vertical-align: top; border-top: 1px solid color-mix(in srgb, currentColor 10%, transparent); }
 .qa-table td:first-child { width: 28px; }
 .qa-fix { color: var(--accent); }
+.autoprod-weights { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 8px; }
+.autoprod-weight { display: grid; gap: 2px; }
+.autoprod-weight select { width: fit-content; }

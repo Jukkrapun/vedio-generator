@@ -571,8 +571,9 @@ def clip_counts() -> tuple[int, dict[str, int], int]:
 
 
 def pick_series(weights: dict, counts: dict) -> str:
-    total = sum(counts.get(s, 0) for s in weights) or 1
-    return max(weights, key=lambda s: weights[s] - counts.get(s, 0) / total)
+    active = {s: w for s, w in weights.items() if w > 0}  # 0% in the web card = never produce that series
+    total = sum(counts.get(s, 0) for s in active) or 1
+    return max(active, key=lambda s: active[s] - counts.get(s, 0) / total)
 
 
 def take_idea(series: str, order_id: str) -> dict | None:
@@ -1065,7 +1066,13 @@ def main() -> None:
     while True:
         # code updated (e.g. a new job feature): exit between jobs; start-worker.ps1 relaunches with the new code
         if Path(__file__).stat().st_mtime != code_mtime and not once:
-            RELOADING.set()
+            # only reload into code that compiles: a half-saved edit once crashed the worker (2026-12-12)
+            try:
+                compile(Path(__file__).read_text(encoding="utf-8"), str(__file__), "exec")
+                RELOADING.set()
+            except SyntaxError as error:
+                print(f"worker.py changed but does not compile ({error.msg}, line {error.lineno}) - keeping the old code", flush=True)
+                code_mtime = Path(__file__).stat().st_mtime  # retry when the file changes again
         if RELOADING.is_set() and not CHAT_BUSY.is_set() and not LANE_BUSY:
             print("worker.py changed - restarting with the new code", flush=True)
             WORKER_FILE.unlink(missing_ok=True)  # let the relaunched worker take over at once
