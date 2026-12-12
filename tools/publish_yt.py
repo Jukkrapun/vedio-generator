@@ -108,16 +108,16 @@ def set_details(page: Page, title: str, description: str, playlist: str | None) 
     human.fill(page, page.locator("#title-textarea #textbox"), title)
     human.fill(page, page.locator("#description-textarea #textbox"), description)
     if playlist:
-        set_playlist(page, playlist)
+        try:
+            set_playlist(page, playlist)
+        except Exception as exc:  # playlist dialog not verified yet - don't lose the upload over it
+            print(f"WARNING: playlist not set ({exc.__class__.__name__}) - add it in Studio. {shot(page, 'playlist')}")
+            page.keyboard.press("Escape")
+            human.pause(0.8, 1.5)
     human.click(page, page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']"))
     human.click(page, page.locator("#toggle-button").filter(has_text=re.compile("Show more", re.I)))
     human.read_page(1.0, 2.5)
-    altered = page.locator("ytcp-altered-content-select tp-yt-paper-radio-button, "
-                           "#altered-content-container tp-yt-paper-radio-button") \
-        .filter(has_text=re.compile(r"^\s*Yes\s*$"))
-    if altered.count() == 0:
-        altered = page.get_by_role("radio", name=re.compile(r"^Yes$"))
-    human.click(page, altered)
+    human.click(page, page.locator("tp-yt-paper-radio-button[name='VIDEO_HAS_ALTERED_CONTENT_YES']"))
 
 
 def next_step(page: Page, times: int) -> None:
@@ -135,14 +135,19 @@ def set_visibility(page: Page, when: dt.datetime | None, private: bool) -> None:
         return
     human.click(page, page.locator("#second-container-expand-button"))
     human.read_page(1.0, 2.0)
-    human.click(page, page.locator("#datepicker-trigger"))
-    date_input = page.locator("ytcp-date-picker tp-yt-paper-input input").first
-    human.fill(page, date_input, f"{when:%b} {when.day}, {when.year}")
+    trigger = page.locator("#datepicker-trigger")
+    gb = trigger.inner_text().strip()[:1].isdigit()  # en-GB "13 Dec 2026" vs en-US "Dec 13, 2026"
+    human.click(page, trigger)
+    human.fill(page, page.locator("ytcp-date-picker tp-yt-paper-input input").first,
+               f"{when.day} {when:%b %Y}" if gb else f"{when:%b} {when.day}, {when.year}")
     page.keyboard.press("Enter")
     human.pause(0.6, 1.2)
-    hour = when.hour % 12 or 12
-    human.fill(page, page.locator("#time-of-day-container tp-yt-paper-input input").first,
-               f"{hour}:{when:%M} {'AM' if when.hour < 12 else 'PM'}")
+    time_input = page.locator("#time-of-day-container input").first
+    if re.search(r"AM|PM", time_input.input_value(), re.I):
+        value = f"{when.hour % 12 or 12}:{when:%M} {'AM' if when.hour < 12 else 'PM'}"
+    else:
+        value = f"{when:%H:%M}"
+    human.fill(page, time_input, value)
     page.keyboard.press("Enter")
     human.pause(0.8, 1.5)
 
@@ -171,15 +176,15 @@ def upload(video: Path, title: str, description: str, playlist: str | None,
                 sys.exit("Not logged in - run: python tools/publish_yt.py --login")
             if not (page.evaluate("document.documentElement.lang") or "").startswith("en"):
                 sys.exit("YouTube Studio is not in English - switch Settings -> Language to English (US)")
-            human.click(page, page.locator("#create-icon"))
-            human.click(page, page.locator("tp-yt-paper-item#text-item-0, #text-item-0"))
+            human.click(page, page.get_by_role("button", name="Create", exact=True))
+            human.click(page, page.get_by_role("menuitem", name=re.compile("Upload videos")))
             human.read_page(1.5, 3.0)
             human.pick_file(page, page.locator("#select-files-button"), video)
             set_details(page, title, description, playlist)
             next_step(page, 3)  # Video elements -> Checks -> Visibility
             set_visibility(page, when, private)
             wait_upload(page)
-            link = page.locator("ytcp-video-info a, a.ytcp-video-info").first.get_attribute("href")
+            link = page.locator("a[href*='youtube.com/shorts/']").last.get_attribute("href")
             print(f"Screenshot: {shot(page, 'ready')}")
             if rehearse:
                 print("Rehearsal - stopped before the final button. Studio keeps a DRAFT; delete it in Content.")
