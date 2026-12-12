@@ -21,6 +21,12 @@ from pathlib import Path
 
 from dotenv import load_dotenv
 
+try:  # use the Windows certificate store: TLS inspection on this PC re-signs api.telegram.org (seen 2026-12-12)
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 ROOT = Path(__file__).resolve().parent.parent
 ENV = ROOT / ".env"
 TIMEOUT = 30

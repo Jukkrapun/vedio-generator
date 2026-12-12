@@ -12,3 +12,4 @@ opencv-python-headless
 transformers
 faster-whisper  # tools/transcribe.py (local speech-to-text)
 playwright
+truststore
