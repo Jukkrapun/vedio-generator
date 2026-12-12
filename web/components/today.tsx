@@ -170,7 +170,7 @@ function SlotCard({ slot, main, fields, onAction, future = false }: { slot: Slot
   const find = (...labels: string[]) => fields?.find(field => labels.includes(field.label.toLowerCase()))?.value;
   const caption = platform === "youtube" || platform === "youtube_long" ? find("description", "คำอธิบาย") : find("caption", "แคปชัน");
   return <Card className={"slot-card slot-" + state}>
-    <div className="slot-top"><PlatformBadge platform={platform} compact /><span className="slot-time">{slot.time}</span><SlotBadge state={state} /></div>
+    <div className="slot-top"><PlatformBadge platform={platform} compact /><span className="slot-time">{slot.time}</span><SlotBadge state={state} post={slot.post} /></div>
     {episode ? <>
       <div className="slot-episode"><Poster episode={episode} linked /><div className="slot-text"><Link href={episodeHref(episode)}>{episode.title}</Link><FileName episode={episode} /><div className="tag-row"><SeriesChip series={episode.series} /><ModeBadge mode={takeMode(episode)} /><VersionBadge episode={episode} />{main && <span className="main-slot"><Star size={12} fill="currentColor" /> รอบหลัก</span>}</div></div></div>
       <div className="slot-actions">

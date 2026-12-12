@@ -1,9 +1,10 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { AudioLines, Check, Clapperboard, Clock3, Copy, Image as ImageIcon, MoonStar, Play, UserRound, Youtube, Facebook, Instagram } from "lucide-react";
+import { AlertTriangle, AudioLines, CalendarClock, Check, CheckCheck, Clapperboard, Clock3, Copy, Image as ImageIcon, MoonStar, Play, UserRound, Youtube, Facebook, Instagram } from "lucide-react";
 import { toast } from "sonner";
-import type { Episode, EpisodeStatus, Job, Mode, PostedOn, Slot } from "@/lib/types";
+import type { Episode, EpisodeStatus, Job, Mode, Post, PostedOn, Slot } from "@/lib/types";
+import { bangkokNow } from "@/lib/time";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/card";
 
@@ -20,7 +21,7 @@ export const isTestSeries = (series: string) => TEST_SERIES.includes(series.spli
 export const listHref = (series: string) => isTestSeries(series) ? "/poc" : "/episodes";
 export const episodeHref = (episode: Pick<Episode, "id">) => "/episodes/" + episode.id;
 export const statusLabels: Record<EpisodeStatus, string> = { draft: "ฉบับร่าง", rendered: "พร้อมลง", posted: "ลงแล้ว" };
-export const jobLabels: Record<Job["type"], string> = { new_episode: "สร้างตอนใหม่", produce: "ผลิตที่เหลือทั้งหมด", catalog: "สร้างแค็ตตาล็อก", publish_fb: "ตั้งเวลา Facebook", publish_yt: "ตั้งเวลา YouTube", publish_tt: "ตั้งเวลา TikTok", poster: "สร้างภาพปก", claude: "Claude เขียนบท", revise: "Claude แก้บท", images: "สร้างภาพ", regen_image: "สร้างภาพใหม่", voice: "ทำเสียง", regen_voice: "อัดเสียงใหม่", render: "เรนเดอร์", voice_samples: "เสียงตัวอย่างตัวละคร" };
+export const jobLabels: Record<Job["type"], string> = { new_episode: "สร้างตอนใหม่", produce: "ผลิตที่เหลือทั้งหมด", catalog: "สร้างแค็ตตาล็อก", publish_fb: "ตั้งเวลา Facebook", publish_yt: "ตั้งเวลา YouTube", publish_tt: "ตั้งเวลา TikTok", verify_posts: "ตรวจว่าโพสต์ขึ้นจริง", poster: "สร้างภาพปก", claude: "Claude เขียนบท", revise: "Claude แก้บท", images: "สร้างภาพ", regen_image: "สร้างภาพใหม่", voice: "ทำเสียง", regen_voice: "อัดเสียงใหม่", render: "เรนเดอร์", voice_samples: "เสียงตัวอย่างตัวละคร" };
 const jobStatus: Record<Job["status"], string> = { queued: "รอคิว", running: "กำลังทำงาน", done: "เสร็จแล้ว", failed: "ไม่สำเร็จ" };
 const slotStatus: Record<Slot["state"], string> = { posted: "ลงแล้ว", due: "เลยเวลา", upcoming: "รอลง", empty: "คลิปหมด" };
 
@@ -29,7 +30,14 @@ export function PlatformBadge({ platform, compact }: { platform: PostedOn; compa
   const Icon = icons[platform];
   return <span className={"platform " + platform}><Icon size={15} aria-hidden />{compact ? platformShort[platform] : platformNames[platform]}</span>;
 }
-export function SlotBadge({ state }: { state: Slot["state"] }) {
+export function SlotBadge({ state, post }: { state: Slot["state"]; post?: Post }) {
+  // a logged post is "scheduled" until its time; afterwards the checker (tools/verify_posts.py) marks it live / missing
+  if (state === "posted" && post) {
+    const now = bangkokNow();
+    if (post.date + " " + post.time > now.date + " " + now.time) return <Badge className="scheduled"><CalendarClock size={13} />ตั้งเวลาแล้ว</Badge>;
+    if (post.verified === "missing") return <Badge className="missing"><AlertTriangle size={13} />ไม่พบโพสต์</Badge>;
+    if (post.verified === "live") return <Badge className="posted"><CheckCheck size={13} />ขึ้นแล้ว</Badge>;
+  }
   return <Badge className={state}>{state === "posted" ? <Check size={13} /> : state === "due" ? <Clock3 size={13} /> : null}{slotStatus[state]}</Badge>;
 }
 export function EpisodeStatusBadge({ status }: { status: EpisodeStatus }) { return <Badge className={status}>{statusLabels[status]}</Badge>; }

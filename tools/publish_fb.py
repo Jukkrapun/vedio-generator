@@ -116,7 +116,7 @@ def log_post(episode_dir: Path, video_id: str, when: dt.datetime) -> None:
     path = episode_dir / "episode.json"
     episode = json.loads(path.read_text(encoding="utf-8"))
     post = {"platform": "facebook", "date": when.strftime("%Y-%m-%d"), "time": when.strftime("%H:%M"),
-            "url": f"https://www.facebook.com/reel/{video_id}", "video_id": video_id,
+            "url": f"https://www.facebook.com/reel/{video_id}", "video_id": video_id, "source": "publish_fb",
             "views": 0, "likes": 0, "saves": 0}
     episode["posts"] = [*episode.get("posts", []), post]
     path.write_text(json.dumps(episode, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

@@ -78,6 +78,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/new_episode.py", series_path(a["series"]), a["slug"], "--mode", a.get("mode", "image")]
     if t == "produce":
         return [PY, "tools/produce.py", episode_path(a["episode"])]
+    if t == "verify_posts":
+        return [PY, "tools/verify_posts.py"]
     if t == "catalog":
         return [PY, "tools/catalog.py", series_path(a["series"])]
     if t in ("publish_fb", "publish_yt", "publish_tt"):
@@ -493,6 +495,23 @@ AUTOPOST_FILE = OPS / "autopost.json"
 SUMMARY_FILE = OPS / "autopost-summary.json"
 SUMMARY_LOCK = threading.Lock()
 LAST_SUMMARY_CHECK = [0.0]
+VERIFY_EVERY_SEC = 30 * 60
+LAST_VERIFY_QUEUE = [0.0]
+
+
+def queue_verify() -> None:
+    """Every 30 min: queue tools/verify_posts.py, but only when some logged post is waiting to be checked."""
+    if any((j := read(f)) and j.get("type") == "verify_posts" and j.get("status") in ("queued", "running")
+           for f in JOBS.glob("*.json")):
+        return
+    sys.path.insert(0, str(ROOT / "tools"))
+    from verify_posts import THAI_TZ, pending_posts
+    if not any(True for _ in pending_posts(dt.datetime.now(THAI_TZ))):
+        return
+    stamp = dt.datetime.now(THAI).strftime("%Y%m%d-%H%M%S")
+    job_id = f"{stamp}-{uuid.uuid4().hex[:4]}"
+    write(JOBS / f"{job_id}.json", {"id": job_id, "type": "verify_posts", "args": {}, "status": "queued",
+                                    "created_at": now(), "started_at": None, "finished_at": None, "exit_code": None})
 
 
 def autopost_summary() -> None:
@@ -637,6 +656,9 @@ def lane_loop(lane: str) -> None:
             if lane == "misc" and time.time() - LAST_SUMMARY_CHECK[0] > 60:  # runs that queued no job at all
                 LAST_SUMMARY_CHECK[0] = time.time()
                 autopost_summary()
+            if lane == "misc" and time.time() - LAST_VERIFY_QUEUE[0] > VERIFY_EVERY_SEC:
+                LAST_VERIFY_QUEUE[0] = time.time()
+                queue_verify()
         except Exception as error:  # never let a lane die; the job is marked failed
             print(f"[{lane}] lane error: {error!r}", flush=True)
             if (p := Path(JOBS / f"{LANE_BUSY.get(lane, '')}.json")).is_file():
