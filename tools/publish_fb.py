@@ -9,7 +9,8 @@ Usage:
 Video: output/<series>/<episode>-<mode>.mp4 (--mode, default = episode's mode). Caption: the "## Facebook Reels" block of publish.md.
 The post is logged in episode.json -> "posts" (platform "facebook") and the catalog is refreshed.
 Needs FB_PAGE_ID + FB_PAGE_TOKEN in .env (create with tools/fb_token.py).
-Meta's API cannot set the "AI info" label: add it in Meta Business Suite before the post goes live.
+Cover = frame where the hook subtitle is complete (Graph API). AI label: the API cannot set it, so after scheduling
+this runs tools/fb_suite.py (Playwright, host only) to switch on "เพิ่มป้าย AI"; --no-ai-label skips it.
 """
 import argparse
 import datetime as dt
@@ -129,6 +130,7 @@ def main() -> None:
     group.add_argument("--now", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--no-cover", action="store_true", help="keep Facebook's automatic cover")
+    parser.add_argument("--no-ai-label", action="store_true", help="skip the Playwright AI-label step (fb_suite.py)")
     parser.add_argument("--draft", action="store_true", help="upload for real but keep it an unpublished draft; not logged")
     parser.add_argument("--mode", choices=["image", "video"], help="which render to post (default: episode's mode)")
     parser.add_argument("--video", type=Path, help="exact mp4 to post, e.g. a render kept in output/<series>/history/ "
@@ -168,8 +170,19 @@ def main() -> None:
         return
     log_post(episode_dir, video_id, when or dt.datetime.now(THAI_TZ))
     build_catalog(series)
-    print(f"Done: Reel {video_id} {'scheduled' if when else 'published'}. "
-          "Add the AI label in Meta Business Suite before it goes live.")
+    print(f"Done: Reel {video_id} {'scheduled' if when else 'published'}.")
+    if not when or args.no_ai_label:
+        print("Add the AI label by hand (facebook.com/professional_dashboard/content_calendar -> แก้ไข -> เพิ่มป้าย AI).")
+        return
+    # the API can't set Meta's AI label: tools/fb_suite.py flips it in the page's content calendar (Playwright)
+    from fb_suite import ai_label
+    try:
+        ok = ai_label(when.replace(tzinfo=None), caption)
+    except Exception as exc:
+        print(f"AI_LABEL_FAILED: {exc}")
+        ok = False
+    if not ok:
+        sys.exit("The Reel IS scheduled and logged, but the AI label is NOT on - add it by hand before it goes live.")
 
 
 if __name__ == "__main__":
