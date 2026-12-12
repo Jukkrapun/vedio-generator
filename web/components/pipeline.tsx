@@ -7,7 +7,7 @@ import { ArrowLeft, ArrowRight, Ban, Check, CircleAlert, FastForward, ImageIcon,
 import Markdown from "react-markdown";
 import { toast } from "sonner";
 import { duration } from "@/lib/time";
-import { stages, type SubtitlePosition, type Episode, type EpisodeDetail, type Job, type Order, type Stage, type WorkerInfo } from "@/lib/types";
+import { stages, type QaResult, type SubtitlePosition, type Episode, type EpisodeDetail, type Job, type Order, type Stage, type WorkerInfo } from "@/lib/types";
 import { Empty, JobBadge, SeriesChip, episodeHref, jobLabels, seriesNames } from "./common";
 import { api, fail, useJob, useOps } from "./ops-provider";
 import { AsyncForm, Button } from "./ui/button";
@@ -300,6 +300,7 @@ export function ReviewScreen({ id, initial }: { id: string; initial: EpisodeDeta
     {step === "script" && <ScriptReview id={id} detail={detail} reload={reload} busy={state === "busy"} asset={asset} />}
     {step === "images" && <ImagesReview id={id} detail={detail} asset={asset} busy={state === "busy"} />}
     {step === "voice" && <VoiceReview id={id} detail={detail} asset={asset} busy={state === "busy"} />}
+    {step === "render" && <QaPanel id={id} qa={detail.qa ?? null} busy={state === "busy"} />}
     {step === "render" && <RenderReview episode={episode} busy={state === "busy"} />}
 
     {episode.review && stages.includes(step) && <div className="review-actions">
@@ -557,5 +558,25 @@ function RenderReview({ episode, busy }: { episode: Episode; busy: boolean }) {
       await enqueue("render", note.trim() ? { episode: episode.id, note: note.trim() } : { episode: episode.id });
       toast.success(note.trim() ? "ส่งให้ Claude ปรับแล้วเรนเดอร์ใหม่" : "เรนเดอร์ใหม่แล้ว"); setNote("");
     }}><RefreshCw size={15} /> {note.trim() ? "ปรับแล้วเรนเดอร์ใหม่" : "เรนเดอร์ใหม่"}</Button>
+  </Card>;
+}
+
+/** Phase B: automatic QA (tools/qa_clip.py) - measured checks + Claude review. Advice only, the owner decides. */
+function QaPanel({ id, qa, busy }: { id: string; qa: QaResult | null; busy: boolean }) {
+  const { enqueue } = useOps();
+  const [all, setAll] = useState(false);
+  const icon = { ok: "✅", warn: "⚠️", bad: "❌" } as const;
+  const rows = (qa?.rows ?? []).filter(r => all || r.status !== "ok");
+  return <Card className="qa-panel">
+    <div className="section-heading"><div><h2><Sparkles size={18} /> ตรวจด้วย AI {qa?.score != null && <span className="idea-score">{qa.score}/10</span>}</h2>
+      <p className="small muted">{qa ? `ตรวจเมื่อ ${qa.at.slice(0, 16).replace("T", " ")} · ❌ ${qa.bad} · ⚠️ ${qa.warn} · คำแนะนำเท่านั้น คุณเป็นคนตัดสิน` : "ยังไม่ได้ตรวจ"}</p></div>
+      <Button variant="outline" disabled={busy} onClick={async () => { await enqueue("qa", { episode: id }); toast.success("สั่งตรวจแล้ว (~5-10 นาที)"); }}><RefreshCw size={15} /> {qa ? "ตรวจใหม่" : "ตรวจด้วย AI"}</Button></div>
+    {qa?.error && <p className="low-stock-text">{qa.error}</p>}
+    {qa?.summary && <p>{qa.summary}</p>}
+    {rows.length > 0 && <table className="qa-table"><tbody>{rows.map((r, n) => <tr key={n} className={"qa-" + r.status}>
+      <td>{icon[r.status]}</td><td><strong>{r.rule}</strong>{r.segment ? <span className="small muted"> · {r.segment}</span> : null}<div className="small">{r.detail}</div>
+        {r.fix && <div className="small qa-fix">แก้: {r.fix}</div>}</td></tr>)}</tbody></table>}
+    {qa && qa.rows.some(r => r.status === "ok") && <button className="small link-button" onClick={() => setAll(!all)}>{all ? "ซ่อนข้อที่ผ่าน" : `ดูข้อที่ผ่านด้วย (${qa.rows.filter(r => r.status === "ok").length})`}</button>}
+    {qa && qa.regen.length > 0 && <p className="small muted">แนะนำ regen ภาพ: {qa.regen.map(g => `${g.segment} (${g.reason})`).join(" · ")} — กด regen ได้ในขั้นภาพ (ย้อนขั้น)</p>}
   </Card>;
 }

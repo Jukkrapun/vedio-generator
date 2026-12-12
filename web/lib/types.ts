@@ -12,7 +12,9 @@ export type Review = { stage: Stage; order?: string; /** Claude session that wro
 export type Episode = { review: Review | null; id: string; series: string; slug: string; title: string; tags: string[]; mode: Mode; status: EpisodeStatus; videoUrl: string | null; posterUrl: string | null; posts: Post[]; versions: Version[]; selectedVersion: string | null; pinnedVersion: string | null };
 export type Segment = { id: string; text: string; cards: string[]; image: string; image_prompt: string; image_prompt_th: string; audio: string | null; skip?: boolean };
 export type SubtitlePosition = "center" | "lower";
-export type EpisodeDetail = Episode & { segments: Segment[]; script: string; publish: string;
+export type QaRow = { area: string; rule: string; status: "ok" | "warn" | "bad"; detail: string; segment?: string; fix?: string; source?: string };
+export type QaResult = { at: string; video: string; score: number | null; summary: string; bad: number; warn: number; verdict: "ok" | "warn" | "bad"; rows: QaRow[]; regen: { segment: string; reason: string; prompt_hint: string }[]; error?: string };
+export type EpisodeDetail = Episode & { qa?: QaResult | null; segments: Segment[]; script: string; publish: string;
   /** "subtitles" in episode.json (null = renderer default: lower for host video, center otherwise) */
   subtitles: SubtitlePosition | null; subtitlesDefault: SubtitlePosition;
   /** story mode: languages written in episode.json, and the subset to voice + render (episode.json "render_languages") */
@@ -22,7 +24,7 @@ export type Schedule = { timezone: "Asia/Bangkok"; slots: Record<Platform, strin
 export type Slot = { platform: Platform; time: string; state: "posted" | "due" | "upcoming" | "empty"; episode: Episode | null; post?: Post };
 export type Summary = { platform: Platform; posted: number; total: number; left: number; days: number };
 export type Today = { date: string; time: string; slots: Slot[]; summary: Summary[] };
-export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "publish_yt" | "publish_tt" | "verify_posts" | "scout" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
+export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "publish_yt" | "publish_tt" | "verify_posts" | "scout" | "qa" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
 export type ClaudeAccount = { dir: string; email: string; plan: string };
 export type WorkerInfo = { kind: "host" | "docker"; claude: boolean; codex: boolean; online: boolean; accounts: ClaudeAccount[]; account: string | null } | null;
 /** mode "post": single quote image output/<series>/<slug>-post.png (tools/render_post.py) */

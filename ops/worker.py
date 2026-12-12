@@ -80,6 +80,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/produce.py", episode_path(a["episode"])]
     if t == "verify_posts":
         return [PY, "tools/verify_posts.py"]
+    if t == "qa":
+        return [PY, "tools/qa_clip.py", episode_path(a["episode"])]
     if t == "scout":
         return [PY, "tools/scout.py", "--mode", "weekly" if a.get("mode") == "weekly" else "daily"]
     if t == "catalog":
@@ -646,20 +648,29 @@ def autoprod_after_claude(order_id: str, new: list[str]) -> None:
 
 
 def autoprod_notify(job: dict, code: int) -> None:
-    if job["type"] != "produce":
+    """Auto episodes: produce done -> QA job (tools/qa_clip.py); QA done -> Telegram with the score (phase B)."""
+    if job["type"] not in ("produce", "qa"):
         return
     ep = job.get("args", {}).get("episode", "")
-    episode = read(ROOT / episode_path(ep) / "episode.json") or {} if ep else {}
+    episode = (read(ROOT / episode_path(ep) / "episode.json") or {}) if ep else {}
     if not (episode.get("review") or {}).get("auto"):
+        return
+    if job["type"] == "produce" and code == 0:
+        queue_job("qa", {"episode": ep})
         return
     try:
         sys.path.insert(0, str(ROOT / "tools"))
         from notify import notify
-        if code == 0:
-            notify(f"🎬 คลิปใหม่รอตรวจ (ผลิตอัตโนมัติ)\n{episode.get('title', ep)}\n{ep}\n"
-                   f"เปิดเว็บ → งาน → รอตรวจ หรือ /review/{ep} แล้วกดอนุมัติเพื่อเข้าคิวโพสต์")
-        else:
-            notify(f"❌ ผลิตคลิปอัตโนมัติไม่สำเร็จ\n{episode.get('title', ep)}\n{ep}\nดู log ในหน้า งาน")
+        if job["type"] == "produce":
+            notify("\n".join(["❌ ผลิตคลิปอัตโนมัติไม่สำเร็จ", str(episode.get("title", ep)), ep, "ดู log ในหน้า งาน"]))
+            return
+        qa = read(ROOT / episode_path(ep) / "qa.json") or {}
+        icon = {"ok": "✅", "warn": "⚠️", "bad": "❌"}
+        issues = [f"{icon.get(r['status'], '')} {r.get('segment') or r['area']}: {r['rule']}" for r in qa.get("rows", [])
+                  if r.get("status") in ("bad", "warn")][:6]
+        head = f"QA {qa.get('score', '?')}/10 · ❌ {qa.get('bad', 0)} · ⚠️ {qa.get('warn', 0)}" if qa else "QA ไม่สำเร็จ (ดู log)"
+        notify("\n".join(["🎬 คลิปใหม่รอตรวจ (ผลิตอัตโนมัติ)", str(episode.get("title", ep)), ep, head,
+                          str(qa.get("summary", "")), *issues, "", f"ตรวจ + อนุมัติ: /review/{ep}"]))
     except Exception as error:
         print(f"autoprod notify error: {error!r}", flush=True)
 
@@ -772,7 +783,7 @@ def queued() -> list[Path]:
 LANES = {
     "codex": {"images", "regen_image"},
     "claude": {"claude", "revise"},
-    "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples"},
+    "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples", "qa"},
 }  # anything else (publish_fb, catalog, new_episode, ...) -> "misc"
 PICK_LOCK = threading.Lock()
 LANE_BUSY: dict[str, str] = {}  # lane -> running job id
