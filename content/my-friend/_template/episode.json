@@ -1,0 +1,60 @@
+{
+  "mode": "image",
+  "title": "ชื่อคลิป",
+  "tags": [],
+  "posts": [],
+  "characters": ["bank", "kong"],
+  "style_anchor": true,
+  "tts": "elevenlabs",
+  "voice": "aTRclOLKHVr9IdEjKoBd",
+  "model": "eleven_v4",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-NiwatNeural"
+  },
+  "pause_sec": 0.3,
+  "music": null,
+  "subtitles": "lower",
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "painterly digital caricature illustration, soft brush rendering, clean readable silhouettes, big heads on small bodies, warm string lights and soft neon bokeh at night, cozy casual-trip mood, funny but likeable, no text",
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Kong close-up leaning into camera, pointing, big toothy grin, mid-theory; Bank blurred behind on his phone. Night market table.",
+      "image_prompt_th": "ก้องโน้มเข้าหากล้อง ชี้นิ้ว ยิ้มเห็นฟัน กำลังเล่าทฤษฎี แบงค์เบลออยู่ด้านหลังเล่นมือถือ โต๊ะตลาดกลางคืน",
+      "text": "เดี๋ยว ๆ ฟังก่อน ประโยคเปิดที่บ้า ๆ",
+      "cards": ["เดี๋ยว ๆ ฟังก่อน", "ประโยคเปิดที่บ้า ๆ"]
+    },
+    {
+      "id": "push-back",
+      "speaker": "bank",
+      "image": "images/02-bank.png",
+      "image_prompt": "Bank close-up, smug half-smile, eyes almost shut, phone in hand, not looking up.",
+      "image_prompt_th": "แบงค์ระยะใกล้ ยิ้มมุมปาก ตาแทบปิด ถือมือถือ ไม่เงยหน้า",
+      "text": "ประโยคค้านแบบหน้านิ่ง",
+      "cards": ["ประโยคค้านแบบหน้านิ่ง"]
+    },
+    {
+      "id": "twist",
+      "speaker": "kong",
+      "image": "images/03-twist.png",
+      "image_prompt": "Two-shot: Kong triumphant arms up, Bank caught off guard with eyes suddenly wide.",
+      "image_prompt_th": "สองคน: ก้องชูแขนชนะ แบงค์ตาโตตกใจเพราะโดนจับได้",
+      "text": "หักมุม",
+      "cards": ["หักมุม"]
+    },
+    {
+      "id": "button",
+      "speaker": "bank",
+      "style": "Hook",
+      "image": "images/04-button.png",
+      "image_prompt": "Bank looking down at his phone with a tiny honest smile, Kong laughing beside him, string lights.",
+      "image_prompt_th": "แบงค์ก้มมองมือถือยิ้มจริงใจนิด ๆ ก้องหัวเราะข้าง ๆ ไฟระย้า",
+      "text": "ประโยคปิดหน้านิ่ง",
+      "cards": ["ประโยคปิดหน้านิ่ง"]
+    }
+  ]
+}

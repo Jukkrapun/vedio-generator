@@ -9,7 +9,19 @@
     "late-night-food",
     "neighbour"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-11-28",
+      "time": "21:00",
+      "url": "https://youtu.be/wmGYTXpi1VY",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-132049-story-th"
+    }
+  ],
   "languages": {
     "th": {
       "title": "คืนนี้นอนเร็วแน่นอน #2: มาม่ากับศักดิ์ศรี",

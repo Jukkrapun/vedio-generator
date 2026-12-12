@@ -6,7 +6,8 @@ type Params = { params: Promise<{ series: string; slug: string }> };
 const num = (v: unknown) => Math.max(0, Math.floor(Number(v) || 0));
 
 function cleanPost(input: Partial<Post>): Post {
-  if (!platforms.includes(input.platform as Post["platform"])) throw new Error("bad platform");
+  // instagram: quote posts only (/posts)
+  if (!platforms.includes(input.platform as never) && input.platform !== "instagram") throw new Error("bad platform");
   if (!/^\d{4}-\d{2}-\d{2}$/.test(String(input.date))) throw new Error("bad date");
   if (!/^\d{2}:\d{2}$/.test(String(input.time))) throw new Error("bad time");
   const url = String(input.url ?? "").trim();

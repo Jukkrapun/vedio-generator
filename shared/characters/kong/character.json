@@ -1,0 +1,22 @@
+{
+  "name": "Kong",
+  "image_block": "Kong: an original digital painted caricature of a 26-year-old Thai man, big head with hair about 45% of his height on a very thin lanky body, long thin neck and long arms, long narrow face, big toothy grin, high round cheekbones, small bright eyes and raised thin eyebrows, a small dark mole on his right cheek, a big perfectly round black afro hairstyle, neat and full, like a soft sphere around his head, warm tan skin, neat casual weekend-trip outfit: sage-green short-sleeve resort shirt with a small subtle leaf pattern, buttoned, cream drawstring shorts, clean white sneakers, sunglasses hooked on the shirt collar, leaning in with animated hands, chunky white sports watch on his right wrist. Image 1 is the identity sheet for this character. Do not redesign the character.",
+  "refs": [
+    "reference/sheet.png",
+    "reference/expressions.png"
+  ],
+  "samples": {
+    "hyped": "เดี๋ยว ๆ ๆ ฟังก่อน",
+    "offended": "[gasps] นายพูดงี้ได้ไง",
+    "deep": "[softly] บางทีเราก็แค่กลัวโตอะ"
+  },
+  "voice": {
+    "tts": "elevenlabs",
+    "voice": "aTRclOLKHVr9IdEjKoBd",
+    "model": "eleven_v4",
+    "fallback": {
+      "tts": "edge",
+      "voice": "th-TH-NiwatNeural"
+    }
+  }
+}

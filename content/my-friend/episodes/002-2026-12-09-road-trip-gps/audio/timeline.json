@@ -1,0 +1,148 @@
+{
+  "total": 27.26,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-shrimp-pond.png",
+      "image_prompt": "Wide shot at dawn: a small pastel-yellow hatchback parked at the edge of flat shrimp ponds with paddle-wheel aerators splashing, no sea anywhere; Kong standing on the car door sill with arms spread wide, huge proud grin; Bank's flat face visible through the passenger window. Pale blue sky, butter-yellow low sun. Figures in the middle third.",
+      "image_prompt_th": "ภาพกว้างตอนรุ่งเช้า รถแฮทช์แบ็กเล็กสีเหลืองพาสเทลจอดริมบ่อกุ้งแบน ๆ มีกังหันตีน้ำกระเซ็น ไม่มีทะเลเลย ก้องยืนบนขอบประตูรถกางแขนกว้าง ยิ้มภูมิใจสุด ๆ เห็นหน้านิ่งของแบงค์ผ่านกระจกฝั่งผู้โดยสาร ฟ้าฟ้าอ่อน แดดเช้าต่ำสีเหลืองเนย ตัวละครอยู่ช่วงกลางภาพ",
+      "text": "ถึงแล้ว! GPS บอกนี่คือทะเล",
+      "cards": [
+        "ถึงแล้ว!",
+        "GPS บอกนี่คือทะเล"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.58,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-pond",
+      "speaker": "bank",
+      "image": "images/02-bank-window.png",
+      "image_prompt": "Close-up of Bank in the passenger seat, deadpan, eyes half shut, chin resting on his hand, soft yellow morning light on his round face, pale blue sky in the window behind. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ที่เบาะผู้โดยสาร หน้านิ่ง ตาครึ่งปิด เท้าคาง แสงเช้าเหลืองนุ่มบนหน้ากลม ๆ ท้องฟ้าฟ้าอ่อนในหน้าต่างด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "นี่บ่อกุ้ง",
+      "cards": [
+        "นี่บ่อกุ้ง"
+      ],
+      "audio": "01-bank-pond.mp3",
+      "start": 3.88,
+      "end": 5.08,
+      "align": "01-bank-pond.align.json"
+    },
+    {
+      "id": "kong-salty",
+      "speaker": "kong",
+      "image": "images/03-kong-defend.png",
+      "image_prompt": "Medium close-up of Kong crouching at the pond edge, dipping a finger in the water and tasting it, eyes squeezed shut, very serious expert face; aerator splash sparkling in the low sun. Face centered.",
+      "image_prompt_th": "ก้องระยะกลางค่อนใกล้นั่งยองริมบ่อ จุ่มนิ้วลงน้ำแล้วชิม หลับตาปี๋ ทำหน้าจริงจังเหมือนผู้เชี่ยวชาญ ละอองน้ำจากกังหันระยิบในแดดเช้าต่ำ หน้าอยู่กลางภาพ",
+      "text": "ก็ไม่ผิดนะ บ่อกุ้งก็น้ำเค็ม",
+      "cards": [
+        "ก็ไม่ผิดนะ",
+        "บ่อกุ้งก็น้ำเค็ม"
+      ],
+      "audio": "02-kong-salty.mp3",
+      "start": 5.38,
+      "end": 8.18,
+      "align": "02-kong-salty.align.json"
+    },
+    {
+      "id": "bank-hours",
+      "speaker": "bank",
+      "image": "images/04-two-shot-car.png",
+      "image_prompt": "Two-shot over the car roof: Bank leaning on the roof in the foreground, flat stare at Kong; Kong at the pond edge behind still licking his finger, nodding. Long soft morning shadows, sand-cream dirt road. Both faces in the middle third.",
+      "image_prompt_th": "สองคนข้ามหลังคารถ แบงค์พิงหลังคารถอยู่ด้านหน้า จ้องก้องแบบหน้านิ่ง ก้องอยู่ริมบ่อด้านหลังยังเลียนิ้วพยักหน้า เงายาวนุ่มยามเช้า ถนนดินสีครีมทราย หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "ขับมาสี่ชั่วโมง เพื่อชิมบ่อกุ้ง",
+      "cards": [
+        "ขับมาสี่ชั่วโมง",
+        "เพื่อชิมบ่อกุ้ง"
+      ],
+      "audio": "03-bank-hours.mp3",
+      "start": 8.48,
+      "end": 11.44,
+      "align": "03-bank-hours.align.json"
+    },
+    {
+      "id": "kong-theory",
+      "speaker": "kong",
+      "image": "images/05-kong-driving.png",
+      "image_prompt": "Inside the car from the dashboard: Kong at the wheel, phone mount turned away and dark, his head stuck slightly out the window sniffing the air with eyes closed, afro blowing in the breeze; Bank in the passenger seat holding the grab handle. Pastel yellow light through the windshield. Kong's face centered.",
+      "image_prompt_th": "ในรถมองจากคอนโซลหน้า ก้องจับพวงมาลัย ที่วางมือถือหันออกและจอดับ ก้องยื่นหัวออกนอกหน้าต่างนิด ๆ หลับตาดมอากาศ ทรงแอฟโฟรปลิวลม แบงค์ที่เบาะข้างจับมือจับเหนือประตู แสงเหลืองพาสเทลผ่านกระจกหน้า หน้าก้องอยู่กลางภาพ",
+      "text": "ไม่ต้องง้อ GPS ขับตามกลิ่นเค็มเลย",
+      "cards": [
+        "ไม่ต้องง้อ GPS",
+        "ขับตามกลิ่นเค็มเลย"
+      ],
+      "audio": "04-kong-theory.mp3",
+      "start": 11.74,
+      "end": 15.02,
+      "align": "04-kong-theory.align.json"
+    },
+    {
+      "id": "bank-snack",
+      "speaker": "bank",
+      "image": "images/06-bank-snack.png",
+      "image_prompt": "Extreme close-up of Bank's hand holding up an open bag of dried fish snacks right next to his deadpan face, eyes half shut, flat stare to camera; pale blue sky through the side window. Face centered.",
+      "image_prompt_th": "ระยะใกล้มากที่มือแบงค์ชูถุงขนมปลาเส้นที่เปิดอยู่ข้างหน้าหน้านิ่ง ๆ ตาครึ่งปิด จ้องกล้องแบบเรียบ ๆ ฟ้าฟ้าอ่อนผ่านหน้าต่างข้าง หน้าอยู่กลางภาพ",
+      "text": "นั่นกลิ่นขนมปลาเส้นในรถ",
+      "cards": [
+        "นั่นกลิ่นขนมปลาเส้นในรถ"
+      ],
+      "audio": "05-bank-snack.mp3",
+      "start": 15.32,
+      "end": 17.56,
+      "align": "05-bank-snack.align.json"
+    },
+    {
+      "id": "twist-sea",
+      "speaker": "kong",
+      "image": "images/07-twist-sea.png",
+      "image_prompt": "Wide shot from behind the car as it crests a small hill: the road suddenly opens onto a calm pastel sea, butter-yellow sun just above the horizon, pale blue sky, a coastal road curving along the beach; Kong's arm thrust out of the driver's window pointing at the sea. Horizon in the middle third, car in the lower middle.",
+      "image_prompt_th": "ภาพกว้างจากหลังรถขณะขึ้นเนินเล็ก ๆ ถนนเปิดออกเห็นทะเลสงบสีพาสเทลทันที ดวงอาทิตย์สีเหลืองเนยเพิ่งพ้นขอบฟ้า ฟ้าฟ้าอ่อน ถนนเลียบชายหาดโค้งไปตามหาด แขนก้องยื่นออกหน้าต่างคนขับชี้ไปที่ทะเล เส้นขอบฟ้าอยู่ช่วงกลางภาพ รถอยู่กลางค่อนล่าง",
+      "text": "เห็นไหม! ทะเลจริง ๆ!",
+      "cards": [
+        "เห็นไหม!",
+        "ทะเลจริง ๆ!"
+      ],
+      "audio": "06-twist-sea.mp3",
+      "start": 17.86,
+      "end": 20.1,
+      "align": "06-twist-sea.align.json"
+    },
+    {
+      "id": "bank-honest",
+      "speaker": "bank",
+      "image": "images/08-bank-soft.png",
+      "image_prompt": "Close-up of Bank in the passenger seat, deadpan face finally softening into a small honest smile, sunrise glow on his cheek, sea blurred in the window. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ที่เบาะผู้โดยสาร หน้านิ่งค่อย ๆ อ่อนลงเป็นรอยยิ้มจริงใจเล็ก ๆ แสงพระอาทิตย์ขึ้นบนแก้ม ทะเลเบลอในหน้าต่าง หน้าอยู่กลางภาพ",
+      "text": "…ก็สวยดีนะ หลงกับนายเนี่ย",
+      "cards": [
+        "…ก็สวยดีนะ",
+        "หลงกับนายเนี่ย"
+      ],
+      "audio": "07-bank-honest.mp3",
+      "start": 20.4,
+      "end": 22.88,
+      "align": "07-bank-honest.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "kong",
+      "image": "images/09-kong-button.png",
+      "image_prompt": "Two-shot at the beachside roadside: Kong grinning wide and holding up his phone showing a dark blank screen toward Bank; Bank's smile freezing into a flat stare. Soft pastel sea and yellow sunrise behind. Both faces in the middle third; screen shows no text.",
+      "image_prompt_th": "สองคนริมถนนเลียบหาด ก้องยิ้มกว้างชูมือถือจอดำว่างเปล่าให้แบงค์ดู รอยยิ้มของแบงค์ค้างกลายเป็นจ้องนิ่ง ทะเลพาสเทลนุ่ม ๆ และพระอาทิตย์ขึ้นสีเหลืองด้านหลัง หน้าทั้งสองอยู่ช่วงกลางภาพ จอไม่มีตัวหนังสือ",
+      "text": "ใช่ เพราะเราไม่ได้เปิด GPS ตั้งแต่แรก",
+      "cards": [
+        "เพราะเราไม่ได้เปิด GPS",
+        "ตั้งแต่แรก"
+      ],
+      "audio": "08-button.mp3",
+      "start": 23.18,
+      "end": 26.06,
+      "align": "08-button.align.json"
+    }
+  ]
+}

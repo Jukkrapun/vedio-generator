@@ -1,0 +1,46 @@
+{
+  "mode": "post",
+  "title": "เดือนที่เงินไม่พอ",
+  "tags": [
+    "money",
+    "adulting",
+    "self-kindness"
+  ],
+  "posts": [],
+  "quote": [
+    "เดือนที่เงินเหลือน้อย",
+    "ไม่ได้แปลว่าเราล้มเหลว",
+    "แค่เป็นเดือนที่ต้องดูแลตัวเอง",
+    "ให้มากขึ้นอีกนิด"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "background": "season",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "music": {
+    "mood": "อบอุ่น ให้กำลังใจเบา ๆ ไม่เศร้าเกิน",
+    "picks": [
+      {
+        "song": "ยังคงคอย... - Klear",
+        "part": "ท่อนฮุก",
+        "why": "เสียงอบอุ่น ให้ความรู้สึกว่ายังไหว ไม่ดราม่า"
+      },
+      {
+        "song": "ฝนตกไหม - Three Man Down",
+        "part": "ท่อนแรก",
+        "why": "จังหวะช้า ๆ ฟังแล้วเหมือนนั่งพักกลางคืน คนวัยทำงานคุ้นเพลงนี้"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"warm acoustic / hopeful soft\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [],
+  "review": {
+    "stage": "dropped",
+    "order": "20261128-003043-sd3p",
+    "session": "24e85af1-7ef5-543d-9af0-10dff05d1424"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "mode": "image",
+  "title": "เย็นวันอาทิตย์ที่ใจหวิว",
+  "tags": [
+    "sunday-scaries",
+    "anxiety",
+    "weekend",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "35mm analog film still, Kodak Portra-like colour, late-afternoon sunset light slicing through half-open horizontal window blinds into hard stripes of golden light across the subject, shadows in soft lavender and dusty purple (lifted, never black), warm gold #E8B460 and muted violet #7A6A9C palette, visible film grain, slight halation around highlights, 85mm lens feel, extreme close-ups of hands and objects, shallow depth of field, wistful restless mood, no faces shown",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: extreme close-up of a fingertip resting on the edge of a paper wall calendar page as if about to turn it, a stripe of golden sunset light from the blinds crossing the finger and the paper, the rest in soft lavender shade, the calendar grid blurred and unreadable. Finger centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ ปลายนิ้วแตะขอบหน้าปฏิทินกระดาษบนผนังเหมือนกำลังจะพลิก แถบแสงอาทิตย์ตกสีทองลอดมู่ลี่พาดผ่านนิ้วกับกระดาษ ส่วนที่เหลืออยู่ในเงาสีม่วงลาเวนเดอร์นุ่ม ๆ ตารางปฏิทินเบลออ่านไม่ออก นิ้วอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] ห้าโมงเย็นวันอาทิตย์… ใจหวิวทั้งที่ยังไม่มีอะไรเกิดขึ้น",
+      "cards": [
+        "ห้าโมงเย็นวันอาทิตย์",
+        "ใจหวิว ทั้งที่ยังไม่มีอะไรเกิดขึ้น"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: close-up of a ceramic cup of tea gone cold on a wooden windowsill, no steam, a thin film on the surface, golden blind-stripes of light across the cup, violet shade behind, a hand resting near it but not holding it. Cup centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปถ้วยชาเซรามิกที่เย็นชืดแล้วบนขอบหน้าต่างไม้ ไม่มีไอร้อน ผิวชาเป็นฝ้าบาง ๆ แถบแสงสีทองจากมู่ลี่พาดผ่านถ้วย ด้านหลังเป็นเงาสีม่วง มือวางอยู่ใกล้ ๆ แต่ไม่ได้จับ ถ้วยอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "วันจันทร์ยังไม่มา… แต่เราไปเหนื่อยรอไว้ก่อนแล้ว",
+      "cards": [
+        "วันจันทร์ยังไม่มา",
+        "แต่เราไปเหนื่อยรอไว้ก่อนแล้ว"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: extreme close-up of two hands nervously pulling a sweater sleeve over the knuckles, sitting on the edge of an unmade bed, stripes of gold light sliding across the fabric, lavender shadows in the folds. Hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ สองมือดึงแขนเสื้อสเวตเตอร์ลงมาคลุมข้อนิ้วอย่างกระวนกระวาย นั่งอยู่ริมเตียงที่ยังไม่ได้เก็บ แถบแสงสีทองเลื่อนผ่านเนื้อผ้า เงาสีม่วงลาเวนเดอร์อยู่ในรอยพับ มืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "ยิ่งเสียดายวันหยุดที่เหลือ… ก็ยิ่งใช้มันไม่ได้",
+      "cards": [
+        "ยิ่งเสียดายวันหยุดที่เหลือ",
+        "ก็ยิ่งใช้มันไม่ได้"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: close-up of an open palm turned up in the last thin stripe of golden light on the windowsill, the light just starting to fade into violet, dust specks glowing in the beam. Palm centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปฝ่ามือที่หงายรับแถบแสงสีทองเส้นสุดท้ายบนขอบหน้าต่าง แสงเริ่มจางกลายเป็นสีม่วง ฝุ่นเล็ก ๆ เรืองแสงอยู่ในลำแสง ฝ่ามืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] แต่ที่ใจหวิว… อาจเพราะวันหยุดนี้ มันดีพอจนเราไม่อยากให้หมด",
+      "cards": [
+        "ที่ใจหวิว อาจเพราะวันหยุดนี้",
+        "ดีพอจนไม่อยากให้หมด"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: close-up of two hands wrapped around a freshly poured cup of tea with a soft curl of steam, held up toward the window, the blinds now glowing violet with one last line of gold at the top, calm and settled. Cup and hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปสองมือประคองถ้วยชาที่เพิ่งชงใหม่ มีไอร้อนลอยขึ้นเบา ๆ ยกขึ้นหันไปทางหน้าต่าง มู่ลี่ตอนนี้เรืองเป็นสีม่วง เหลือเส้นแสงสีทองเส้นสุดท้ายด้านบน ให้ความรู้สึกสงบ วางใจ ถ้วยกับมืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] ชงชาแก้วใหม่… แล้วนั่งดูแสงสุดท้ายของวันหยุดให้จบนะ",
+      "cards": [
+        "ชงชาแก้วใหม่",
+        "แล้วดูแสงสุดท้าย\nของวันหยุดให้จบนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261209-213800-x48w",
+    "session": "0c9252d2-c7b0-5576-8a6b-694f7176b284"
+  }
+}

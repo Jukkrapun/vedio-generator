@@ -1,0 +1,64 @@
+{
+  "total": 11.17,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "text": "[tired] วันนี้เหนื่อยมากเลย...",
+      "cards": [
+        "วันนี้เหนื่อยมากเลย"
+      ],
+      "image": "images/01-hook.png",
+      "image_prompt": "close-up of a young woman's hand loosely holding a glowing phone on a rumpled duvet at 2 a.m., face out of frame, the screen shows an empty chat with no new messages",
+      "image_prompt_th": "ภาพใกล้มือหญิงสาวถือมือถือที่จอสว่างอยู่บนผ้านวมยับ ๆ ตอนตีสอง ไม่เห็นหน้า จอเป็นแชตว่างไม่มีข้อความใหม่",
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 1.98,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body",
+      "text": "แต่ไม่มีใครถาม... ก็เลยไม่ได้บอกใคร",
+      "cards": [
+        "แต่ไม่มีใครถาม",
+        "ก็เลยไม่ได้บอกใคร"
+      ],
+      "image": "images/02-body.png",
+      "image_prompt": "a young woman seen from behind sitting on the edge of her bed in a dark small room, shoulders slumped, a single warm bedside lamp, city lights through the window",
+      "image_prompt_th": "หญิงสาวมองจากด้านหลัง นั่งริมเตียงในห้องเล็กมืด ๆ ไหล่ตก มีโคมไฟข้างเตียงดวงเดียว แสงไฟเมืองลอดหน้าต่าง",
+      "audio": "01-body.mp3",
+      "start": 2.43,
+      "end": 5.47,
+      "align": "01-body.align.json"
+    },
+    {
+      "id": "turn",
+      "text": "[softly] งั้นฉันถามเธอแทนนะ",
+      "cards": [
+        "งั้นฉันถามเธอแทนนะ"
+      ],
+      "image": "images/03-turn.png",
+      "image_prompt": "the phone set face-down on the bedside table next to a warm lamp and a half-finished cup of tea, quiet still life",
+      "image_prompt_th": "มือถือคว่ำหน้าวางบนโต๊ะข้างเตียง ข้างโคมไฟอุ่น ๆ กับถ้วยชาที่ดื่มไปครึ่งหนึ่ง ภาพนิ่งเงียบ ๆ",
+      "audio": "02-turn.mp3",
+      "start": 5.92,
+      "end": 8.0,
+      "align": "02-turn.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "text": "[warmly] วันนี้เธอเหนื่อยไหม",
+      "cards": [
+        "วันนี้เธอเหนื่อยไหม"
+      ],
+      "image": "images/04-closing.png",
+      "image_prompt": "an empty cozy armchair with a folded blanket by a window at night, warm lamp light, a second mug of tea waiting on the side table as if for a friend",
+      "image_prompt_th": "เก้าอี้นวมว่างพร้อมผ้าห่มพับไว้ข้างหน้าต่างตอนกลางคืน แสงโคมอุ่น ๆ มีแก้วชาอีกใบวางรอบนโต๊ะข้าง ๆ เหมือนรอเพื่อน",
+      "audio": "03-closing.mp3",
+      "start": 8.45,
+      "end": 9.97,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

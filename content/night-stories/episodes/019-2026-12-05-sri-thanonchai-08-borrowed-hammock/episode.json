@@ -12,7 +12,19 @@
     "hammock",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-12",
+      "time": "21:00",
+      "url": "https://youtu.be/bJGvwfX7kfI",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261205-112908-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

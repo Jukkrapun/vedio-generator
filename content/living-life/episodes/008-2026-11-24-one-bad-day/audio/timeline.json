@@ -1,0 +1,68 @@
+{
+  "total": 21.65,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: close-up through the driver's side window of a young woman parked in an empty underground car park at night, forehead resting on her hands on the steering wheel, face hidden, engine off, dashboard glow on her hands, flickering fluorescent tube above. Composition: subject centered in the middle third, empty space top and bottom, faces and hands away from frame edges, clear depth between window frame, woman and dark concrete behind. Constraints: vertical 9:16, no readable text, no logos, no license plates.",
+      "image_prompt_th": "ช็อต: โคลสอัปผ่านกระจกฝั่งคนขับ ผู้หญิงสาวนั่งในรถที่จอดในลานจอดใต้ดินว่างเปล่าตอนกลางคืน หน้าผากซบลงบนมือที่วางบนพวงมาลัย ไม่เห็นหน้า ดับเครื่องแล้ว แสงจากหน้าปัดตกบนมือ หลอดนีออนด้านบนกะพริบ องค์ประกอบ: ตัวหลักอยู่กลางเฟรมในส่วนกลาง เว้นที่ว่างบนและล่าง หน้าและมือไม่ชิดขอบเฟรม มีระยะชัดลึกระหว่างกรอบกระจก ตัวผู้หญิง และผนังปูนมืดด้านหลัง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้ ไม่มีโลโก้ ไม่มีป้ายทะเบียน",
+      "text": "[sighs] วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว",
+      "cards": [
+        "วันนี้แย่จน",
+        "อยากบอกว่าชีวิตพัง"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.22,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Top-down overhead detail shot of the passenger seat: a work bag tipped over on its side, a crumpled employee ID lanyard, a smartphone lying face-down with a notification glow leaking around its edges, a half-finished iced coffee beaded with condensation in the cup holder, green fluorescent light spilling in and mixing with amber dashboard glow, objects clustered in the middle of the frame with empty dark fabric seat above and below, vertical 9:16, no readable text on the phone, badge or bag, no logos",
+      "image_prompt_th": "ช็อต: มุมมองจากบนลงล่าง รายละเอียดเบาะข้างคนขับ: กระเป๋าทำงานล้มตะแคง สายคล้องบัตรพนักงานยับ ๆ โทรศัพท์คว่ำหน้าอยู่มีแสงแจ้งเตือนเรืองตามขอบ กาแฟเย็นกินไม่หมดเกาะไอน้ำอยู่ในที่วางแก้ว แสงนีออนสีเขียวลอดเข้ามาผสมแสงอำพันจากหน้าปัด องค์ประกอบ: ของรวมกลุ่มอยู่กลางเฟรมในส่วนกลาง เบาะผ้าสีมืดว่างด้านบนและล่าง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้บนโทรศัพท์ บัตร หรือกระเป๋า ไม่มีโลโก้\n\nต้องเปลี่ยนสไตล์ภาพด้วย",
+      "text": "งานพลาด โดนว่า... นั่งอยู่ในรถ ยังไม่อยากขึ้นห้อง",
+      "cards": [
+        "งานพลาด โดนว่า",
+        "ยังไม่อยากขึ้นห้อง"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.67,
+      "end": 10.27,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Shot: extreme close-up of the woman's hand slowly lifting the car keys from the dashboard, the key ring holding one small worn fabric charm, warm amber dashboard light on her fingers against the cold green car park blurred behind, a quiet decision. Composition: hand and keys centered in the middle third, empty space top and bottom, strong foreground/background depth. Constraints: vertical 9:16, no readable text, no logos.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ มือของผู้หญิงค่อย ๆ หยิบกุญแจรถขึ้นจากคอนโซล พวงกุญแจมีตุ๊กตาผ้าเล็ก ๆ เก่า ๆ หนึ่งตัว แสงอำพันจากหน้าปัดตกบนนิ้ว ตัดกับลานจอดสีเขียวเย็นที่เบลออยู่ด้านหลัง เหมือนการตัดสินใจเงียบ ๆ องค์ประกอบ: มือและกุญแจอยู่กลางเฟรมในส่วนกลาง เว้นที่ว่างบนและล่าง ระยะหน้า-หลังชัดเจน ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้ ไม่มีโลโก้",
+      "text": "[pause] แต่ลองนับดูนะ... วันแย่ ๆ แบบนี้ เรารอดมาได้ทุกวัน",
+      "cards": [
+        "วันแย่ ๆ แบบนี้",
+        "เรารอดมาได้ทุกวัน"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 10.72,
+      "end": 15.44,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: medium shot from behind of the woman walking away from the parked car toward a lit elevator lobby, bag on her shoulder, the open elevator doors spilling soft warm golden light onto the grey concrete floor, the only warm area in the cold green car park. Composition: figure small but centered in the middle third, warm doorway ahead of her as the focal point, empty space top and bottom. Constraints: vertical 9:16, no readable text or signs, no logos, no license plates.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตจากด้านหลัง ผู้หญิงเดินออกจากรถที่จอดไว้ไปทางโถงลิฟต์ที่เปิดไฟ สะพายกระเป๋าบนไหล่ ประตูลิฟต์ที่เปิดอยู่ส่องแสงสีทองอุ่น ๆ ลงบนพื้นปูนสีเทา เป็นจุดอุ่นเพียงจุดเดียวในลานจอดสีเขียวเย็น องค์ประกอบ: ตัวคนเล็กแต่อยู่กลางเฟรมในส่วนกลาง ประตูลิฟต์อุ่น ๆ ด้านหน้าเธอเป็นจุดโฟกัส เว้นที่ว่างบนและล่าง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรหรือป้ายที่อ่านได้ ไม่มีโลโก้ ไม่มีป้ายทะเบียน",
+      "text": "[warmly] มันแค่วันเดียว ไม่ใช่ทั้งชีวิต... ขึ้นไปนอนก่อนนะ",
+      "cards": [
+        "แค่วันเดียว ไม่ใช่ทั้งชีวิต",
+        "ขึ้นไปนอนก่อนนะ"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 15.89,
+      "end": 20.45,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

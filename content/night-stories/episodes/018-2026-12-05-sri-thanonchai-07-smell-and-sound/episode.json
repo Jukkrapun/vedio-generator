@@ -11,7 +11,19 @@
     "free-things",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-11",
+      "time": "21:00",
+      "url": "https://youtu.be/xZSR28OfZFU",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261205-015821-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

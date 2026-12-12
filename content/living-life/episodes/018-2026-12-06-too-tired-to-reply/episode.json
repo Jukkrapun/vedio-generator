@@ -7,7 +7,30 @@
     "friendship",
     "reframe"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-09",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7717109933417729286",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261206-234015-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-13",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/1692470159195233",
+      "video_id": "1692470159195233",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261206-234015-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",

@@ -1,0 +1,112 @@
+{
+  "total": 34.92,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-grey-cubicle.png",
+      "image_prompt": "Shot: close-up, eye-level, of a small faceless grey paper office worker sitting slumped in a tight grey paper cubicle, head in hands; far behind them a tiny closed mustard-yellow paper door with a thin line of yellow light under it. Worker centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัประดับสายตา พนักงานออฟฟิศกระดาษสีเทาตัวเล็กไม่มีหน้า นั่งคอตกในคอกทำงานกระดาษสีเทาแคบ ๆ มือกุมหัว ไกลออกไปด้านหลังมีประตูกระดาษสีเหลืองมัสตาร์ดบานเล็กปิดอยู่ มีเส้นแสงเหลืองบาง ๆ ลอดใต้ประตู พนักงานอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[sighs] ลาออกดีไหม... ถามตัวเองมากี่รอบแล้ว",
+      "cards": [
+        "ลาออกดีไหม",
+        "ถามตัวเองมากี่รอบแล้ว"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.14,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "loop",
+      "image": "images/02-paper-maze.png",
+      "image_prompt": "Shot: wide top-down establishing view of a grey paper-cut office floor laid out like a maze of identical cubicles, one tiny worker in the middle, and at the far end of the maze a single mustard-yellow door, closed. Maze centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตมุมบนลงล่างเปิดฉาก พื้นออฟฟิศกระดาษตัดสีเทาจัดเรียงเหมือนเขาวงกตของคอกทำงานที่เหมือนกันหมด มีพนักงานตัวจิ๋วหนึ่งคนอยู่ตรงกลาง ปลายเขาวงกตมีประตูสีเหลืองมัสตาร์ดบานเดียวปิดอยู่ เขาวงกตอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "สามสัญญาณที่บอกว่าถึงเวลาแล้ว... ข้อสุดท้ายคนมองข้ามที่สุด",
+      "cards": [
+        "สามสัญญาณว่าถึงเวลาแล้ว",
+        "ข้อสุดท้าย\nคนมองข้ามที่สุด"
+      ],
+      "audio": "01-loop.mp3",
+      "start": 4.59,
+      "end": 10.03,
+      "align": "01-loop.align.json"
+    },
+    {
+      "id": "sign-1",
+      "image": "images/03-monday-bed.png",
+      "image_prompt": "Shot: medium shot, slightly high angle, of the grey paper worker curled on a grey paper bed holding their stomach, a paper alarm clock beside them; through the window a sliver of mustard-yellow light. Worker centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อต มุมสูงเล็กน้อย พนักงานกระดาษสีเทานอนขดบนเตียงกระดาษสีเทา มือกุมท้อง มีนาฬิกาปลุกกระดาษอยู่ข้าง ๆ ผ่านหน้าต่างเห็นแสงสีเหลืองมัสตาร์ดเป็นเส้นบาง ๆ พนักงานอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "หนึ่ง... ร่างกายป่วยทุกเช้าวันจันทร์ ก่อนใจจะยอมรับ",
+      "cards": [
+        "หนึ่ง ร่างกายป่วย\nทุกเช้าวันจันทร์",
+        "ก่อนใจจะยอมรับ"
+      ],
+      "audio": "02-sign-1.mp3",
+      "start": 10.48,
+      "end": 14.88,
+      "align": "02-sign-1.align.json"
+    },
+    {
+      "id": "sign-2",
+      "image": "images/04-same-stack.png",
+      "image_prompt": "Shot: detail close-up of a grey paper desk with an identical stack of blank grey paper sheets repeated like a loop, a paper calendar with all pages torn and blank, dust-like paper flecks; a faint yellow glow at the very back. Desk centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปรายละเอียด โต๊ะกระดาษสีเทามีปึกกระดาษเปล่าสีเทาซ้อนเหมือนกันซ้ำ ๆ เป็นวงวน ปฏิทินกระดาษที่ทุกหน้าถูกฉีกและว่างเปล่า มีเศษกระดาษเล็ก ๆ เหมือนฝุ่น แสงเหลืองจาง ๆ อยู่ลึกสุดด้านหลัง โต๊ะอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "สอง... ทั้งปีที่ผ่านมา ไม่ได้เรียนรู้อะไรใหม่เลย",
+      "cards": [
+        "สอง ทั้งปีที่ผ่านมา",
+        "ไม่ได้เรียนรู้\nอะไรใหม่เลย"
+      ],
+      "audio": "03-sign-2.mp3",
+      "start": 15.33,
+      "end": 19.49,
+      "align": "03-sign-2.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/05-door-ajar.png",
+      "image_prompt": "Shot: medium shot, eye-level, of the grey paper worker standing still in a grey paper corridor facing the mustard-yellow door, which is now slightly ajar with a soft wedge of yellow light falling on the grey floor; the worker does not move toward it. Door and worker centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตระดับสายตา พนักงานกระดาษสีเทายืนนิ่งในทางเดินกระดาษสีเทา หันหน้าเข้าหาประตูสีเหลืองมัสตาร์ดที่ตอนนี้แง้มอยู่นิดหนึ่ง แสงเหลืองนุ่ม ๆ เป็นรูปลิ่มตกบนพื้นสีเทา พนักงานไม่ขยับเข้าไปหา ประตูและพนักงานอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] และข้อสาม...",
+      "cards": [
+        "และข้อสาม"
+      ],
+      "audio": "04-beat.mp3",
+      "start": 19.94,
+      "end": 21.62,
+      "align": "04-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-turned-away.png",
+      "image_prompt": "Shot: close-up from behind the grey paper worker's shoulder as they sit back down at the grey cubicle with their back turned to the open mustard-yellow door; the yellow light spills across the floor behind them, unseen. Worker centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปจากด้านหลังไหล่ของพนักงานกระดาษสีเทา ขณะนั่งกลับลงที่คอกทำงานสีเทา หันหลังให้ประตูสีเหลืองมัสตาร์ดที่เปิดอยู่ แสงเหลืองสาดไปบนพื้นข้างหลังโดยที่เขาไม่เห็น พนักงานอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "คือวันที่เราเลิกถามว่าลาออกดีไหม... เพราะเชื่อไปแล้วว่าไม่มีที่ให้ไป",
+      "cards": [
+        "คือวันที่เราเลิกถาม\nว่าลาออกดีไหม",
+        "เพราะเชื่อไปแล้ว\nว่าไม่มีที่ให้ไป"
+      ],
+      "audio": "05-twist.mp3",
+      "start": 22.07,
+      "end": 27.83,
+      "align": "05-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/07-door-open.png",
+      "image_prompt": "Shot: wide shot, low angle, of the mustard-yellow paper door now wide open, warm yellow light flooding the grey paper office, the small grey worker standing in the doorway in silhouette, one foot forward. Door centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตมุมต่ำ ประตูกระดาษสีเหลืองมัสตาร์ดตอนนี้เปิดกว้าง แสงเหลืองอุ่นท่วมออฟฟิศกระดาษสีเทา พนักงานสีเทาตัวเล็กยืนเป็นเงาอยู่ตรงกรอบประตู เท้าข้างหนึ่งก้าวออกไป ประตูอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] ไม่ต้องออกพรุ่งนี้ก็ได้... แค่คืนนี้ลองเปิดเรซูเม่ขึ้นมาแก้สักบรรทัด",
+      "cards": [
+        "ไม่ต้องออกพรุ่งนี้ก็ได้",
+        "แค่คืนนี้\nลองแก้เรซูเม่สักบรรทัด"
+      ],
+      "audio": "06-closing.mp3",
+      "start": 28.28,
+      "end": 33.72,
+      "align": "06-closing.align.json"
+    }
+  ]
+}

@@ -10,7 +10,19 @@
     "boss",
     "overthinking"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-01",
+      "time": "21:00",
+      "url": "https://youtu.be/M_Z22LPQ4jw",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-180952-story-th"
+    }
+  ],
   "languages": {
     "th": {
       "title": "คืนนี้นอนเร็วแน่นอน #4: แชทงานตีหนึ่ง",
@@ -37,7 +49,7 @@
       }
     }
   },
-  "pause_sec": 1.0,
+  "pause_sec": 1,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
   "style_anchor": "content/night-stories/style-anchor-tonkla.png",

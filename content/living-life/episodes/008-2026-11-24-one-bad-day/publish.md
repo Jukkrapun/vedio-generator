@@ -12,7 +12,7 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 **Description:**
 ```
 วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว
-แต่มันคือหนึ่งวัน... ไม่ใช่ทั้งชีวิต
+แต่วันแย่ ๆ แบบนี้... เรารอดมาได้ทุกวัน
 
 🌙 ตอนตีสอง — คุยกันตอนนอนไม่หลับ
 ติดตามไว้ เผื่อคืนไหนนอนไม่หลับ
@@ -34,7 +34,7 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 #ตอนตีสอง #ชีวิต #วันแย่ๆ #ให้กำลังใจ
 ```
 
-- Cover text: แค่วันแย่วันเดียว
+- Cover text: วันนี้แย่จนอยากบอกว่าชีวิตพัง
 - Settings: turn ON "AI-generated content" label
 
 ## Facebook Reels
@@ -43,9 +43,10 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 ```
 วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว
 
-แต่มันคือหนึ่งวัน... ไม่ใช่ทั้งชีวิต
+แต่วันแย่ ๆ แบบนี้... เรารอดมาได้ทุกวัน
+มันแค่วันเดียว ไม่ใช่ทั้งชีวิต
 
-วันนี้ของคุณเป็นยังไงบ้าง 🤍
+คืนนี้ใครยังนั่งอยู่ในรถ ไม่อยากขึ้นห้องบ้าง 🤍
 
 #ตอนตีสอง #วันแย่ๆ
 ```

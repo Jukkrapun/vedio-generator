@@ -1,0 +1,68 @@
+{
+  "total": 17.81,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: extreme close-up of a tired young Thai woman in a faded oversized T-shirt sitting on a balcony floor, her cheek resting against the cool glass of a sliding door, eyes open and unfocused, warm amber room light on one side of her face and silver moonlight on the other, face in the middle third. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปใกล้มากของหญิงสาวไทยท่าทางเหนื่อย ใส่เสื้อยืดตัวใหญ่สีซีด นั่งบนพื้นระเบียง แก้มพิงกระจกเย็น ๆ ของประตูบานเลื่อน ตาลืมแต่เหม่อลอย แสงไฟสีอำพันอุ่นจากในห้องส่องหน้าซีกหนึ่ง แสงจันทร์สีเงินส่องอีกซีก ใบหน้าอยู่ช่วงกลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] ช่วงนี้ไม่ได้ทำอะไรสำเร็จเลย…",
+      "cards": [
+        "ช่วงนี้",
+        "ไม่ได้ทำอะไรสำเร็จเลย"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 2.86,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: top-down detail of a plastic laundry basket on balcony tiles holding several copies of the same plain work shirt folded on top of each other, a few clothes pegs scattered beside it, lit by the warm bulb from the doorway, basket centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมมองจากบนลงล่างแบบรายละเอียด ตะกร้าผ้าพลาสติกบนพื้นกระเบื้องระเบียง ข้างในมีเสื้อทำงานเรียบ ๆ แบบเดียวกันหลายตัวพับซ้อนกัน ไม้หนีบผ้าสองสามอันวางกระจายอยู่ข้าง ๆ แสงหลอดไฟอุ่นจากประตูส่องลงมา ตะกร้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แค่ตื่น ไปทำงาน กินข้าว กลับมานอน… วนอยู่แค่นั้น",
+      "cards": [
+        "ตื่น ทำงาน กินข้าว นอน",
+        "วนอยู่แค่นั้น"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 3.31,
+      "end": 8.35,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "Medium shot from behind of the same woman as earlier shots, standing on the balcony and reaching up to clip the last shirt onto a long clothesline already full of hanging shirts, soft blurred city lights far beyond the balcony railing, moonlight rimming her shoulders, figure centered in frame, match the exact look, palette, lighting and film texture of the other images in this series so it reads as the same scene, vertical 9:16, main subject within the central 60% of the frame, nothing important in the bottom 25%, clearly separated foreground, midground and background for parallax, no text, logos or watermarks",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตจากด้านหลังของผู้หญิงคนเดิมยืนอยู่บนระเบียง เอื้อมมือหนีบเสื้อตัวสุดท้ายบนราวตากผ้ายาวที่แขวนเสื้อไว้เต็มแล้ว ไฟเมืองเบลอนุ่ม ๆ อยู่ไกลเลยราวระเบียงออกไป แสงจันทร์เป็นขอบบนไหล่ ร่างอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ\n\nสไตล์ภาพไม่เข้ากับภาพอื่นๆ",
+      "text": "[pause] แต่เสื้อทุกตัวบนราวนี้… คือทุกวันที่เราผ่านมาได้",
+      "cards": [
+        "เสื้อทุกตัวบนราวนี้",
+        "คือทุกวันที่เราผ่านมาได้"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 8.8,
+      "end": 13.44,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "Shot: low-angle wide shot of the drying rail full of shirts gently swaying in the night breeze, backlit by silver moonlight, the warm glow of the open sliding door below them, no person in frame, rail centered with empty sky above. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพมุมกว้างมุมต่ำของราวตากผ้าที่เต็มไปด้วยเสื้อ พลิ้วเบา ๆ ตามลมกลางคืน ย้อนแสงจันทร์สีเงิน มีแสงอุ่นจากประตูบานเลื่อนที่เปิดอยู่ด้านล่าง ไม่มีคนในเฟรม ราวอยู่กลางเฟรม มีท้องฟ้าว่างด้านบน แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] ไหวแค่นี้… ก็เก่งมากแล้วนะ",
+      "cards": [
+        "ไหวแค่นี้",
+        "ก็เก่งมากแล้วนะ"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 13.89,
+      "end": 16.61,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

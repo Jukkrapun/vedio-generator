@@ -5,7 +5,30 @@
     "self-love",
     "signs-list"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-06",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7715506262280129793",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261125-153133-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "url": "https://www.facebook.com/reel/1472615354366720",
+      "video_id": "1472615354366720",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261125-153133-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "UjBxWv1V7fV0cO58n675",
   "model": "eleven_v4",

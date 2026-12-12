@@ -4,7 +4,41 @@
   "tags": [
     "self-love"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-11-29",
+      "time": "22:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7712897414335696148",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261120-145251-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-02",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/1112097898322078",
+      "video_id": "1112097898322078",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261120-145251-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-03",
+      "time": "20:00",
+      "url": "https://youtube.com/shorts/LjggjB8z8lY?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261120-145251-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",

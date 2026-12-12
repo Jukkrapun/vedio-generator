@@ -3,9 +3,44 @@
   "title": "ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร",
   "tags": [
     "comparison",
+    "friendship",
     "reframe"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-11-28",
+      "time": "22:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7712889825287867668",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-123022-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-11-30",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/1621663962461881",
+      "video_id": "1621663962461881",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261126-123022-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-01",
+      "time": "12:00",
+      "url": "https://youtube.com/shorts/Wt65uxWpiN0?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-123022-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",
@@ -17,55 +52,71 @@
   "pause_sec": 0.45,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
-  "image_style": "late-night cinematic film photography, dim warm lamp and soft window light, deep blue shadows with warm amber highlights, gentle grain, shallow depth of field, quiet and lonely but comforting mood, no readable text, no logos",
+  "image_style": "late-night cinematic film photography, cool moonlight blue and sodium-orange street light instead of a bedside lamp, deep blue shadows, gentle grain, shallow depth of field, quiet and lonely but comforting mood, no readable text, no logos",
   "segments": [
     {
       "id": "hook",
       "style": "Hook",
       "image": "images/01-hook.png",
-      "image_prompt": "close-up of a woman's face lit by a phone scrolling at night in bed, eyes heavy, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[softly] เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ",
+      "image_prompt": "extreme close-up of a hand holding a cream wedding invitation card with a dried flower, on a small cluttered rental-room desk at night, blank card with no readable text, cool moonlight from a window, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้มากของมือที่ถือการ์ดแต่งงานสีครีมมีดอกไม้แห้งติดอยู่ บนโต๊ะเล็ก ๆ รก ๆ ในห้องเช่าตอนกลางคืน การ์ดว่างไม่มีตัวหนังสือที่อ่านได้ แสงจันทร์เย็น ๆ ลอดจากหน้าต่าง วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[softly] เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย",
       "cards": [
-        "เพื่อนแต่งงาน",
-        "เพื่อนมีบ้าน",
-        "แล้วเราล่ะ"
+        "เพื่อนส่งการ์ดแต่งงานมา",
+        "ส่วนเรายังเช่าห้องอยู่"
       ]
     },
     {
-      "id": "body-1",
-      "image": "images/02-body-1.png",
-      "image_prompt": "detail of a phone on a nightstand glowing with blurred photo feed, a half-drunk glass of water, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "ไถดูชีวิตคนอื่น... แล้วรู้สึกว่าตัวเองช้า",
+      "id": "insight",
+      "image": "images/02-insight.png",
+      "image_prompt": "two young women seen from behind sitting side by side on an old city bus at dawn, heads leaning together, soft blue morning light through foggy windows, nostalgic memory feel, faces not visible, subjects centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "หญิงสาวสองคนมองจากด้านหลัง นั่งข้างกันบนรถเมล์เก่าในเมืองตอนรุ่งสาง ศีรษะเอนชิดกัน แสงเช้าสีฟ้านุ่ม ๆ ผ่านกระจกที่มีฝ้า ให้ความรู้สึกเป็นความทรงจำ ไม่เห็นหน้า ตัวละครอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "เคยนั่งรถเมล์คันเดียวกันทุกเช้า... ตอนนี้เขาไปไกลมาก",
       "cards": [
-        "ไถดูชีวิตคนอื่น",
-        "แล้วรู้สึกว่าช้า"
+        "เคยนั่งรถเมล์คันเดียวกัน",
+        "ตอนนี้เขาไปไกลมาก"
+      ]
+    },
+    {
+      "id": "setup-turn",
+      "image": "images/03-setup-turn.png",
+      "image_prompt": "top-down detail of a phone lighting up face-down-turned-up on a dark rumpled blanket, a single chat notification glow, screen blurred with no readable text, everything else in deep blue darkness, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมบนลงล่างระยะใกล้ของโทรศัพท์ที่สว่างขึ้นบนผ้าห่มสีเข้มยับ ๆ มีแสงแจ้งเตือนแชตหนึ่งข้อความ หน้าจอเบลอไม่มีตัวหนังสือที่อ่านได้ รอบ ๆ มืดเป็นสีน้ำเงินเข้ม วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "จนตีสองคืนนั้น... เขาทักมาประโยคเดียว",
+      "cards": [
+        "ตีสองคืนนั้น",
+        "เขาทักมาประโยคเดียว"
       ]
     },
     {
       "id": "twist",
       "style": "Hook",
-      "image": "images/03-twist.png",
-      "image_prompt": "a winding night road with scattered street lights and a few cars far apart, each going its own way, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[pause] แต่ชีวิตไม่ใช่การวิ่งแข่ง... ไม่มีใครเริ่มจากจุดเดียวกัน",
+      "image": "images/04-twist.png",
+      "image_prompt": "close-up of a young woman in a dark room, face softly lit from below by a phone, eyes slightly widened and glossy, surprised then softening, face slightly out of focus, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้ของหญิงสาวในห้องมืด ใบหน้าได้แสงนุ่ม ๆ จากโทรศัพท์จากด้านล่าง ตาเบิกเล็กน้อยและมีน้ำตาคลอ แปลกใจแล้วค่อย ๆ อ่อนลง ใบหน้าหลุดโฟกัสเล็กน้อย ตัวละครอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[pause] อิจฉาแกจัง... ยังได้เป็นตัวเองอยู่เลย",
       "cards": [
-        "ชีวิตไม่ใช่การวิ่งแข่ง",
-        "ไม่มีใครเริ่มจุดเดียวกัน"
+        "อิจฉาแกจัง",
+        "ยังได้เป็นตัวเองอยู่เลย"
       ]
     },
     {
       "id": "closing",
       "style": "Hook",
-      "image": "images/04-closing.png",
-      "image_prompt": "a person seen from behind walking slowly on a quiet lit street at night, calm, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[warmly] ไปถึงช้ากว่า... ก็ยังเป็นการไปถึงอยู่ดี",
+      "image": "images/05-closing.png",
+      "image_prompt": "wide shot of an empty night bus stop under a sodium-orange street lamp, a lone bus pulling away down a long road with distant city lights, calm and open, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้างของป้ายรถเมล์ว่าง ๆ ตอนกลางคืนใต้ไฟถนนสีส้ม รถเมล์คันเดียวกำลังแล่นออกไปตามถนนยาว มีแสงไฟเมืองอยู่ไกล ๆ ให้ความรู้สึกสงบและโล่ง วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[warmly] ไม่มีใครถึงก่อนหรอก... เราแค่ลงคนละป้าย",
       "cards": [
-        "ไปถึงช้ากว่า",
-        "ก็ยังไปถึงอยู่ดี"
+        "ไม่มีใครถึงก่อนหรอก",
+        "เราแค่ลงคนละป้าย"
       ]
     }
   ],
   "review": {
-    "stage": "script",
-    "order": "20261124-222717-life"
-  }
+    "stage": "done",
+    "order": "20261124-222717-life",
+    "session": "81518cc8-0250-5eb6-b185-3770580dfe91"
+  },
+  "subtitles": "lower"
 }

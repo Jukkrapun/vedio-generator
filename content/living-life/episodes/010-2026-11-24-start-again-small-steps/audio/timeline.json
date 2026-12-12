@@ -1,0 +1,68 @@
+{
+  "total": 19.01,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "extreme close-up of an open fridge at night in a tiny city apartment, cold light falling on a single reused plastic food container with a handwritten masking-tape label (illegible), subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพใกล้มากของตู้เย็นที่เปิดอยู่ตอนกลางคืนในห้องเช่าเล็ก ๆ กลางเมือง แสงเย็นส่องลงบนกล่องพลาสติกใส่อาหารใบเดียวที่ถูกใช้ซ้ำ มีเทปกระดาษเขียนมือแปะไว้ (อ่านไม่ออก) วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[softly] กับข้าวที่แม่ฝากมา... เหลือกล่องสุดท้ายแล้ว",
+      "cards": [
+        "กับข้าวที่แม่ฝากมา",
+        "เหลือกล่องสุดท้าย"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.98,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "medium shot from behind of a young woman sitting on a small kitchen floor at night, back against the cabinet, phone glowing in her hand showing only a blurred call screen, warm bulb above, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะกลางจากด้านหลังของหญิงสาวนั่งบนพื้นครัวเล็ก ๆ ตอนกลางคืน หลังพิงตู้ โทรศัพท์ในมือเรืองแสงเป็นหน้าจอโทรออกที่เบลอ หลอดไฟอุ่นอยู่ด้านบน ตัวแบบอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "จะโทรหาก็กลัวเขาได้ยินว่าเราไม่ไหว",
+      "cards": [
+        "จะโทรหาก็กลัว",
+        "เขาได้ยินว่าเราไม่ไหว"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.43,
+      "end": 7.31,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/03-twist.png",
+      "image_prompt": "close-up of two hands holding the warm plastic food container like something precious, steam rising softly, amber light on the fingers, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพใกล้ของสองมือประคองกล่องกับข้าวพลาสติกที่อุ่นแล้วเหมือนของล้ำค่า ไอร้อนลอยขึ้นเบา ๆ แสงอำพันตกบนนิ้ว วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[pause] แต่ที่คิดถึงบ้านขนาดนี้... แปลว่าเรายังมีที่ให้กลับไป",
+      "cards": [
+        "คิดถึงบ้านขนาดนี้",
+        "แปลว่ายังมีที่ให้กลับไป"
+      ],
+      "audio": "02-twist.mp3",
+      "start": 7.76,
+      "end": 13.12,
+      "align": "02-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/04-closing.png",
+      "image_prompt": "wide shot of a small apartment window at night, a phone lying face up on the sill with a soft glow, distant city lights blurred outside, empty room, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้างของหน้าต่างห้องเช่าเล็ก ๆ ตอนกลางคืน โทรศัพท์วางหงายบนขอบหน้าต่างเรืองแสงนุ่ม ๆ แสงไฟเมืองไกล ๆ ข้างนอกเบลอ ห้องว่างเปล่า วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[warmly] พรุ่งนี้โทรไปเถอะ... ไม่ต้องเล่าอะไร แค่ถามว่ากินข้าวยัง",
+      "cards": [
+        "พรุ่งนี้โทรไปเถอะ",
+        "แค่ถามว่ากินข้าวยัง"
+      ],
+      "audio": "03-closing.mp3",
+      "start": 13.57,
+      "end": 17.81,
+      "align": "03-closing.align.json"
+    }
+  ]
+}

@@ -9,7 +9,19 @@
     "online-shopping",
     "living-alone"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-11-29",
+      "time": "21:00",
+      "url": "https://youtu.be/jO_NQmxIcHY",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-170604-story-th"
+    }
+  ],
   "languages": {
     "th": {
       "title": "คืนนี้นอนเร็วแน่นอน #3: ช้อปตอนง่วง",
@@ -36,7 +48,7 @@
       }
     }
   },
-  "pause_sec": 1.0,
+  "pause_sec": 1,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
   "style_anchor": "content/night-stories/style-anchor-tonkla.png",

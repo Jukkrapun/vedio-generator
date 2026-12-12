@@ -5,8 +5,8 @@ import { useEffect, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { candidates } from "@/lib/planner";
 import { thaiShortDate } from "@/lib/time";
-import { platforms, type Episode, type EpisodeStatus, type Platform } from "@/lib/types";
-import { Empty, FileName, isTestSeries, rememberListUrl, EpisodeStatusBadge, ModeBadge, VersionBadge, takeMode, PlatformBadge, PostLink, Poster, SeriesChip, episodeHref, modeLabels, platformNames, seriesNames, statusLabels } from "./common";
+import { platforms, type Episode, type EpisodeStatus, type Mode, type Platform } from "@/lib/types";
+import { Empty, FileName, isTestSeries, rememberListUrl, EpisodeStatusBadge, ModeBadge, VersionBadge, takeMode, PlatformBadge, PostLink, Poster, SeriesChip, episodeHref, modeLabels, platformNames, seriesLabel, statusLabels } from "./common";
 import { useOps } from "./ops-provider";
 import { Card } from "./ui/card";
 
@@ -21,8 +21,11 @@ function PostCell({ episode, platform }: { episode: Episode; platform: Platform 
 
 export function EpisodesScreen({ series: allSeries, test = false }: { series: string[]; test?: boolean }) {
   const { episodes: everything } = useOps();
-  const episodes = everything.filter(episode => isTestSeries(episode.series) === test);
+  // quote posts (mode "post") live on their own page (/posts)
+  const episodes = everything.filter(episode => isTestSeries(episode.series) === test && episode.mode !== "post");
   const series = allSeries.filter(key => isTestSeries(key) === test);
+  // mode choices = modes that actually exist in this list (POC has story clips too)
+  const modes = (Object.keys(modeLabels) as Mode[]).filter(key => episodes.some(episode => episode.mode === key || episode.versions.some(v => v.mode === key)));
   // filters live in the URL (?series=&status=&platform=&mode=&q=) so Back from a clip restores them
   const router = useRouter();
   const pathname = usePathname();
@@ -51,11 +54,11 @@ export function EpisodesScreen({ series: allSeries, test = false }: { series: st
       {platforms.map(key => <Card key={key} className="stat-card"><PlatformBadge platform={key} /><div className="stat-count"><strong>{candidates(episodes, key).length}</strong><span>คลิปที่ยังไม่ลง</span></div></Card>)}
     </section>
     <section className="clip-list">
-      <div className="segmented" aria-label="กรองตามซีรีส์">{["", ...series].map(key => <button key={key} aria-pressed={selectedSeries === key} onClick={() => setSeries(key)}>{key ? seriesNames[key] ?? key : "ทั้งหมด"}</button>)}</div>
+      <div className="segmented" aria-label="กรองตามซีรีส์">{["", ...series].map(key => <button key={key} aria-pressed={selectedSeries === key} onClick={() => setSeries(key)}>{key ? seriesLabel(key) : "ทั้งหมด"}</button>)}</div>
       <div className="filters">
         <label className="search-field">ค้นหา<div className="input-icon"><Search size={17} /><input type="search" placeholder="ค้นหาชื่อคลิป" value={typed} onChange={event => setSearch(event.target.value)} /></div></label>
         <label>สถานะ<select value={status} onChange={event => setStatus(event.target.value)}><option value="">ทุกสถานะ</option>{statuses.map(key => <option key={key} value={key}>{statusLabels[key]}</option>)}</select></label>
-        <label>รูปแบบ<select value={mode} onChange={event => setMode(event.target.value)}><option value="">ทุกรูปแบบ</option>{(["image", "video"] as const).map(key => <option key={key} value={key}>{modeLabels[key]}</option>)}</select></label>
+        <label>รูปแบบ<select value={mode} onChange={event => setMode(event.target.value)}><option value="">ทุกรูปแบบ</option>{modes.map(key => <option key={key} value={key}>{modeLabels[key]}</option>)}</select></label>
         <label>ยังไม่ลงใน<select value={platform} onChange={event => setPlatform(event.target.value)}><option value="">ทุกแพลตฟอร์ม</option>{platforms.map(key => <option key={key} value={key}>{platformNames[key]}</option>)}</select></label>
       </div>
       <p className="small muted result-count">พบ {results.length} คลิป</p>

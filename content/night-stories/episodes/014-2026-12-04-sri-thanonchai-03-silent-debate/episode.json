@@ -11,7 +11,19 @@
     "misunderstanding",
     "two-tales"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-07",
+      "time": "21:00",
+      "url": "https://youtu.be/rmAIl8f7yBo",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261204-171747-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

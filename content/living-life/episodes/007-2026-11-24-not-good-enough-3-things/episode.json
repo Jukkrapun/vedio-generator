@@ -5,7 +5,41 @@
     "self-doubt",
     "signs-list"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-11-28",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7712885079114059029",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-161226-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-01",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/2212940282950526",
+      "video_id": "2212940282950526",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261126-161226-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-03",
+      "time": "12:00",
+      "url": "https://youtube.com/shorts/_XUsmHlwKFU?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-161226-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",
@@ -17,33 +51,36 @@
   "pause_sec": 0.45,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
-  "image_style": "late-night cinematic film photography, dim warm lamp and soft window light, deep blue shadows with warm amber highlights, gentle grain, shallow depth of field, quiet and lonely but comforting mood, no readable text, no logos",
+  "image_style": "late-night cinematic film photography at a small work desk, cold blue laptop glow and one small warm desk lamp as the only light sources, navy and teal shadows with lifted blacks, warm amber pools of light, gentle grain, shallow depth of field, tired but tender mood that slowly turns hopeful, no readable text, no logos, no screens showing readable content",
   "segments": [
     {
       "id": "hook",
       "style": "Hook",
       "image": "images/01-hook.png",
-      "image_prompt": "close-up of a woman sitting on the floor against a bed at night, knees up, face hidden in arms, lamp light, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[softly] วันที่รู้สึกไม่เก่งพอ... มีสามเรื่องที่อยากบอก",
+      "image_prompt": "extreme close-up of a young woman's tired eyes half-closed at a desk at 2 a.m., lit by cold blue laptop glow from below and a warm desk lamp edge light on one cheek, strands of hair falling, face in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้มากของดวงตาที่เหนื่อยล้าและหรี่ลงครึ่งหนึ่งของหญิงสาวที่โต๊ะทำงานตอนตีสอง มีแสงสีฟ้าเย็นจากจอแล็ปท็อปส่องจากด้านล่าง และแสงโคมไฟโต๊ะสีอุ่นกระทบขอบแก้มข้างหนึ่ง ปอยผมตกลงมา ใบหน้าอยู่ช่วงกลางเฟรม เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] ถ้าคืนนี้รู้สึกว่าไม่เก่งพอ... ฟังสามข้อนี้ก่อน",
       "cards": [
-        "วันที่ไม่เก่งพอ",
-        "มีสามเรื่องอยากบอก"
+        "คืนนี้รู้สึกไม่เก่งพอ?",
+        "ฟังสามข้อนี้ก่อน"
       ]
     },
     {
       "id": "one",
       "image": "images/02-one.png",
-      "image_prompt": "detail of an old school notebook and a faded photo on a desk under lamp light, no readable text, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "หนึ่ง... เราผ่านวันที่ยากกว่านี้มาแล้ว",
+      "image_prompt": "top-down detail shot of a desk under a warm lamp: a worn old planner with crossed-out pages, a dried-up highlighter and a small faded photo strip, no readable text, objects grouped in the center, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมสูงมองลงมาแบบเจาะรายละเอียดบนโต๊ะใต้แสงโคมไฟสีอุ่น: สมุดแพลนเนอร์เก่าที่มีรอยขีดฆ่า ปากกาไฮไลต์ที่หมึกแห้ง และแถบรูปถ่ายเล็ก ๆ ที่ซีดจาง ไม่มีตัวหนังสือที่อ่านออก วัตถุรวมกันอยู่กลางเฟรม เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "หนึ่ง... เราเคยผ่านวันที่ยากกว่านี้มาแล้ว",
       "cards": [
-        "1. เราผ่านวันที่ยาก",
-        "กว่านี้มาแล้ว"
+        "1. เราเคยผ่านวันที่",
+        "ยากกว่านี้มาแล้ว"
       ]
     },
     {
       "id": "two",
       "image": "images/03-two.png",
-      "image_prompt": "a woman seen from behind looking out a rainy window at night, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt": "medium shot from behind of a young woman at a desk, she has pushed the laptop lid half closed and leans back in her chair looking up at the ceiling, warm desk lamp beside her, dark navy apartment around, subject centered, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะกลางจากด้านหลังของหญิงสาวที่โต๊ะทำงาน เธอพับฝาแล็ปท็อปลงครึ่งหนึ่ง แล้วเอนหลังพิงเก้าอี้มองขึ้นไปที่เพดาน มีโคมไฟโต๊ะสีอุ่นอยู่ข้าง ๆ รอบตัวเป็นห้องพักสีน้ำเงินเข้ม ตัวแบบอยู่กลางเฟรม เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
       "text": "สอง... ไม่เก่ง ไม่ได้แปลว่าไม่มีค่า",
       "cards": [
         "2. ไม่เก่ง",
@@ -53,8 +90,9 @@
     {
       "id": "three",
       "image": "images/04-three.png",
-      "image_prompt": "close-up of a woman's hand resting on her own chest, soft warm lamp light, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "สาม... [pause] คนที่ใจร้ายกับเราที่สุดตอนนี้ คือตัวเราเอง",
+      "image_prompt": "close-up of a young woman's faint soft reflection in a dark switched-off laptop screen, she looks at herself with a tired, gentle expression, warm lamp glint on the screen edge, face in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้ของเงาสะท้อนจาง ๆ นุ่ม ๆ ของหญิงสาวบนจอแล็ปท็อปที่ปิดดับ เธอมองตัวเองด้วยสีหน้าเหนื่อยแต่อ่อนโยน มีประกายแสงโคมไฟสีอุ่นที่ขอบจอ ใบหน้าอยู่ช่วงกลางเฟรม เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "สาม... [pause] คนที่ใจร้ายกับเราที่สุดตอนนี้... คือตัวเราเอง",
       "cards": [
         "3. คนที่ใจร้ายที่สุด",
         "คือตัวเราเอง"
@@ -64,16 +102,18 @@
       "id": "closing",
       "style": "Hook",
       "image": "images/05-closing.png",
-      "image_prompt": "a small cozy room at night with a warm lamp and a cup of tea, a woman seen from behind wrapped in a blanket, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[warmly] คืนนี้ใจดีกับตัวเองหน่อยนะ",
+      "image_prompt": "wide shot of the same small desk just before dawn, laptop closed, lamp switched off, pale blue-to-peach first light coming through the window, an empty chair turned slightly away and a mug left on the desk, calm and hopeful, subject centered, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้างของโต๊ะตัวเดิมก่อนฟ้าสาง แล็ปท็อปปิดแล้ว โคมไฟปิดแล้ว แสงแรกของวันสีฟ้าซีดไล่ไปสีพีชส่องผ่านหน้าต่าง เก้าอี้ว่างหันออกเล็กน้อย และแก้วน้ำที่วางทิ้งไว้บนโต๊ะ ให้ความรู้สึกสงบและมีความหวัง ตัวแบบอยู่กลางเฟรม เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] พักก่อนนะ... พรุ่งนี้ค่อยเก่งใหม่ก็ได้",
       "cards": [
-        "ใจดีกับตัวเอง",
-        "หน่อยนะ"
+        "พักก่อนนะ",
+        "พรุ่งนี้ค่อยเก่งใหม่ก็ได้"
       ]
     }
   ],
   "review": {
-    "stage": "script",
-    "order": "20261124-222717-life"
+    "stage": "done",
+    "order": "20261124-222717-life",
+    "session": "8f800dcc-f813-570a-9033-bbd190c11d57"
   }
 }

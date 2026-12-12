@@ -6,22 +6,22 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 
 **Title** (max 100 chars, keep #shorts):
 ```
-ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร 🌙 #shorts
+เพื่อนที่เราอิจฉา... ตีสองเขาทักมาว่าอิจฉาเรา 🌙 #shorts
 ```
 
 **Description:**
 ```
-เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ
-แต่ชีวิตไม่ใช่การวิ่งแข่ง... ไม่มีใครเริ่มจากจุดเดียวกัน
+เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย
+ไม่มีใครถึงก่อนหรอก... เราแค่ลงคนละป้าย
 
 🌙 ตอนตีสอง — คุยกันตอนนอนไม่หลับ
 ติดตามไว้ เผื่อคืนไหนนอนไม่หลับ
 
-#ตอนตีสอง #ชีวิต #เปรียบเทียบ #ใช้ชีวิต #shorts
+#ตอนตีสอง #ชีวิต #เพื่อน #เปรียบเทียบ #shorts
 ```
 
 - Playlist: ตอนตีสอง · เรื่องชีวิต
-- Thumbnail: frame where the hook subtitle is fully shown
+- Thumbnail: frame 1 (การ์ดแต่งงาน) with the hook subtitle fully shown
 - Audience: not made for kids · no age restriction
 - Show more -> Altered content: **Yes** (realistic AI images + AI voice)
 
@@ -29,25 +29,26 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 
 **Caption** (hook first, 3-5 hashtags):
 ```
-เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ 🌙
+เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย 🌙
 
-#ตอนตีสอง #ชีวิต #เปรียบเทียบ #ใช้ชีวิต
+#ตอนตีสอง #ชีวิต #เพื่อน #เปรียบเทียบ
 ```
 
-- Cover text: ไม่ต้องไปถึงพร้อมใคร
+- Cover text: เพื่อนไปไกลแล้ว... แล้วเราล่ะ
 - Settings: turn ON "AI-generated content" label
 
 ## Facebook Reels
 
 **Caption** (conversational, end with a question, 2-3 hashtags):
 ```
-เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ
+เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย
 
-แต่ชีวิตไม่ใช่การวิ่งแข่ง... ไม่มีใครเริ่มจากจุดเดียวกัน
+แต่คืนนั้นเขาทักมาว่า "อิจฉาแกจัง ยังได้เป็นตัวเองอยู่เลย"
 
-ตอนนี้คุณกำลังเดินช่วงไหนอยู่ 🤍
+ไม่มีใครถึงก่อนหรอก... เราแค่ลงคนละป้าย
+คุณเคยอิจฉาใคร แล้วรู้ทีหลังว่าเขาก็อิจฉาเราไหม 🤍
 
-#ตอนตีสอง #เปรียบเทียบ
+#ตอนตีสอง #เพื่อน
 ```
 
 - Settings: turn ON "AI info" / "Add AI label" (Meta) for AI-generated content

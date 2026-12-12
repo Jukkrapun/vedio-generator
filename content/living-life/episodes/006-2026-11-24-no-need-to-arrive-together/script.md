@@ -5,41 +5,49 @@ duration_target: 20
 publish_date:
 ---
 
-Mood: อบอุ่น · โหมด image · 4 ภาพ (~4–5 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
+Mood: เงียบ → แปลกใจ → อบอุ่น · โหมด image · 5 ภาพ (~4 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
+
+บทใหม่ (2026-11-26): บทเดิมซ้ำกับ 003 slow-is-okay (ไถฟีด/ช้า/ไม่ใช่การแข่ง) — เปลี่ยนเป็นเรื่องเพื่อนสนิทที่ "ไปไกลแล้ว" แต่ตีสองทักมาอิจฉาเรา
+Look: เปลี่ยนจากโคมไฟอุ่นในห้องนอน (ซ้ำ 001–005) เป็นแสงจันทร์เย็น + ไฟถนนสีส้ม มี motif "รถเมล์/ป้ายรถเมล์" ผูกต้นกับจบ
 
 ## hook
-[softly] เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ
+[softly] เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย
 
-## body-1
-ไถดูชีวิตคนอื่น... แล้วรู้สึกว่าตัวเองช้า
+## insight
+เคยนั่งรถเมล์คันเดียวกันทุกเช้า... ตอนนี้เขาไปไกลมาก
+
+## setup-turn
+จนตีสองคืนนั้น... เขาทักมาประโยคเดียว
 
 ## twist
-[pause] แต่ชีวิตไม่ใช่การวิ่งแข่ง... ไม่มีใครเริ่มจากจุดเดียวกัน
+[pause] อิจฉาแกจัง... ยังได้เป็นตัวเองอยู่เลย
 
 ## closing
-[warmly] ไปถึงช้ากว่า... ก็ยังเป็นการไปถึงอยู่ดี
+[warmly] ไม่มีใครถึงก่อนหรอก... เราแค่ลงคนละป้าย
 
 ## Shot plan (vertical-edit-techniques)
 
 | Seg | Shot | Subject | Line | Sound |
 |---|---|---|---|---|
-| 1 | CU | close-up of a woman's face lit by a phone scrolling at night in bed | [softly] เพื่อนแต่งงาน เพื่อนมีบ้าน... แล้วเราล่ะ | hook hit |
-| 2 | detail | detail of a phone on a nightstand glowing with blurred photo feed | ไถดูชีวิตคนอื่น... แล้วรู้สึกว่าตัวเองช้า | — |
-| 3 | WS | a winding night road with scattered street lights and a few cars far apart | [pause] แต่ชีวิตไม่ใช่การวิ่งแข่ง... ไม่มีใครเริ่มจากจุดเดียวกัน | beat ก่อนบรรทัด |
-| 4 | MS | a person seen from behind walking slowly on a quiet lit street at night | [warmly] ไปถึงช้ากว่า... ก็ยังเป็นการไปถึงอยู่ดี | — |
+| 1 | ECU | มือถือการ์ดแต่งงาน บนโต๊ะห้องเช่า | hook | hook hit |
+| 2 | MS หลัง | สองเพื่อนบนรถเมล์ตอนเช้า (ความทรงจำ) | insight | — |
+| 3 | top-down detail | โทรศัพท์สว่างบนผ้าห่ม | open loop "ประโยคเดียว" | เงียบ |
+| 4 | CU reaction | หน้าเราแปลกใจ ตาคลอ | twist | beat [pause] ก่อนบรรทัด |
+| 5 | WS | ป้ายรถเมล์ว่าง รถเมล์แล่นออก | closing | — |
 
 ## Review (story-hook-framework + vertical-edit-techniques)
 
 | Rule | Status | Note |
 |---|---|---|
-| 1.5s hook | ✅ | seg 1 เปิดด้วยประโยคเจ็บ/ขำทันที ไม่มีทักทาย ≤10 คำ |
-| Open loop (3s) | ✅ | hook ตั้งคำถาม/สัญญา ปิดใน seg twist |
-| Pattern interrupt | ✅ | 4 ภาพ สลับ CU / detail / MS / WS ไม่มี wide ติดกัน |
-| Climax (Kishōtenketsu) | ✅ | Ten = seg `twist` (~70–80%) มี [pause] ก่อน |
-| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง, คนจากด้านหลัง/ไม่ชัดหน้า |
-| Subtitles | ✅ | cards ≤2–3 บรรทัดสั้น |
-| Sound | ⚠️ | music = null (เสียงพูดล้วน) — เพิ่มเพลงเบา ๆ ได้ตอนรีวิว |
-| Ending | ✅ | ปิดด้วยคำถาม/ชวนคอมเมนต์ |
+| 1.5s hook | ✅ | seg 1 ภาพการ์ด + ประโยคเปรียบเทียบเจ็บ ๆ ทันที |
+| Open loop (3s) | ✅ | "เพื่อนไปไกลแล้ว แล้วเรา?" + seg 3 "ทักมาประโยคเดียว" — ปิดใน twist |
+| Pattern interrupt | ✅ | 5 ภาพ ~4 วิ ECU / MS / top-down / CU / WS ไม่มี wide ติดกัน |
+| Climax (Kishōtenketsu) | ✅ | Ten = seg 4 (~65–80%) สลับมุมมอง: คนที่เราอิจฉาก็อิจฉาเรา |
+| Reaction shot | ✅ | seg 4 คือหน้าเราตอนอ่านข้อความ |
+| Framing / safe zone | ✅ | ทุก prompt กลางเฟรม เว้นบน-ล่าง, หน้าไม่ชัด/จากหลัง, ไม่มีตัวหนังสือ |
+| Subtitles | ✅ | cards 2 บรรทัดสั้น |
+| Sound | ⚠️ | music = null — ถ้าเพิ่ม ให้เบามาก ใต้เสียงพูด |
+| Ending | ✅ | ปิดอบอุ่น + caption ถามกลับ |
 | Phone check | ⏳ | ทำหลังเรนเดอร์ |
 
 ## Caption & hashtags

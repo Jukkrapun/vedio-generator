@@ -24,7 +24,7 @@ import edge_tts
 from dotenv import load_dotenv
 
 from media import MAX_DURATION_SEC, ROOT, probe_duration, run
-from characters import apply_voice
+from characters import apply_voice, load as load_character
 
 LEAD_IN_SEC = 0.3
 TAIL_SEC = 1.2
@@ -105,6 +105,15 @@ def cache_key(episode: dict, text: str) -> str:
     return hashlib.sha1(json.dumps([cfg, text], ensure_ascii=False).encode()).hexdigest()
 
 
+def segment_cfg(episode: dict, seg: dict) -> dict:
+    """Voice config for one segment: a segment "speaker" (character name) uses that
+    character's voice from character.json; otherwise the episode's voice keys."""
+    name = seg.get("speaker")
+    if not name:
+        return episode
+    return {**episode, **load_character(name).get("voice", {}), **seg.get("voice_override", {})}
+
+
 def synthesize_segments(episode: dict, audio_dir: Path) -> list[dict]:
     """Synthesize (or reuse cached) clips; return segments with start/end times."""
     apply_voice(episode)  # "narrator" -> voice keys from shared/characters (episode keys win)
@@ -113,11 +122,12 @@ def synthesize_segments(episode: dict, audio_dir: Path) -> list[dict]:
     new_manifest, timeline, cursor = {}, [], LEAD_IN_SEC
     for i, seg in enumerate(episode["segments"]):
         mp3 = audio_dir / f"{i:02d}-{seg['id']}.mp3"
-        key = cache_key(episode, seg["text"])
+        cfg = segment_cfg(episode, seg)
+        key = cache_key(cfg, seg["text"])
         # Always cache — even fallback audio — because a lip-sync video made from voice.mp3
         # breaks if the audio changes. To regenerate (e.g. after upgrading ElevenLabs), delete audio/.
         if not (manifest.get(mp3.name) == key and mp3.exists()):
-            if not synthesize(episode, seg["text"], mp3):
+            if not synthesize(cfg, seg["text"], mp3):
                 print(f"NOTE: {mp3.name} uses the fallback voice and is cached. "
                       f"Delete {audio_dir} to regenerate with the primary voice.", file=sys.stderr)
         new_manifest[mp3.name] = key

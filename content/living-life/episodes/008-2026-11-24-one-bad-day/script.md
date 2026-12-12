@@ -5,41 +5,54 @@ duration_target: 20
 publish_date:
 ---
 
-Mood: ปลอบ · โหมด image · 4 ภาพ (~4–5 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
+Mood: เหนื่อยหนัก → ปลอบ · โหมด image · 4 ภาพ (~4–5 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
 
 ## hook
 [sighs] วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว
 
 ## body-1
-งานพลาด โดนว่า... ทุกอย่างผิดไปหมด
+งานพลาด โดนว่า... นั่งอยู่ในรถ ยังไม่อยากขึ้นห้อง
 
 ## twist
-[pause] แต่มันคือหนึ่งวัน... ไม่ใช่ทั้งชีวิต
+[pause] แต่ลองนับดูนะ... วันแย่ ๆ แบบนี้ เรารอดมาได้ทุกวัน
 
 ## closing
-[warmly] นอนก่อนนะ... พรุ่งนี้ค่อยว่ากันใหม่
+[warmly] มันแค่วันเดียว ไม่ใช่ทั้งชีวิต... ขึ้นไปนอนก่อนนะ
+
+## Art direction (art-director, รอบ 2)
+
+ตอนล่าสุด (001–005, 009) ใช้โคมไฟอุ่น + หน้าต่าง + ห้องนอนซ้ำกันมาก ส่วน 006 = ถนน/แสงจันทร์ 007 = โต๊ะ + laptop 010 = ครัว/ตู้เย็น
+
+| Direction | Concept | Palette | Light | Camera | ผล |
+|---|---|---|---|---|---|
+| **A. ลานจอดใต้ดิน (เลือก)** | นั่งค้างในรถ ยังไม่อยากขึ้นห้อง → หยิบกุญแจ → เดินไปหาแสงลิฟต์ | เขียวนีออน · เทาปูน · อำพัน | นีออนเย็นด้านบน + หน้าปัดรถอุ่น → แสงลิฟต์ทอง | CU ผ่านกระจก → top-down → ECU มือ → MS หลัง | ตรงกับ "ช่วงก่อนกลับบ้าน" ของวันแย่ ไม่ซ้ำ setting/แสงใดในซีรีส์ |
+| B. รถเมล์คืนฝนตก | หน้าผากพิงกระจก ไฟเมืองเบลอ | น้ำเงิน · แดงไฟท้าย · ส้ม | นีออนเมืองสะท้อนฝน | CU/ด้านข้าง | ใกล้ 006 (ถนน/ไฟส้ม) เกินไป |
+| C. ห้องนอน → รุ่งเช้า (ของเดิม) | โคมไฟ + ฟ้าเช้า | น้ำเงิน · อำพัน | โคมไฟ/หน้าต่าง | WS ฟ้า | ซ้ำ default 3+ ข้อ (palette, เวลา, ห้องนอน, ปิดไฟนอน) |
+
+Arc ของแสง: เย็น/แข็ง (นีออน) → มีจุดอุ่นเล็ก ๆ (หน้าปัด, มือ) → ทางออกสีทอง (ลิฟต์) = ตามอารมณ์ "พัง → รอดมาได้ → ไปพักก่อน" ไม่ต้องใช้ภาพรุ่งเช้าแบบ cliché
 
 ## Shot plan (vertical-edit-techniques)
 
-| Seg | Shot | Subject | Line | Sound |
-|---|---|---|---|---|
-| 1 | CU | close-up of a woman sitting in a parked car at night | [sighs] วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว | hook hit |
-| 2 | detail | detail of a spilled coffee on a desk next to wet papers | งานพลาด โดนว่า... ทุกอย่างผิดไปหมด | — |
-| 3 | WS | a city skyline at the edge of dawn seen from a window | [pause] แต่มันคือหนึ่งวัน... ไม่ใช่ทั้งชีวิต | beat ก่อนบรรทัด |
-| 4 | MS | a woman seen from behind lying in bed turning off the lamp | [warmly] นอนก่อนนะ... พรุ่งนี้ค่อยว่ากันใหม่ | — |
+| Seg | Time | Shot | Subject / emotion | Line | Sound |
+|---|---|---|---|---|---|
+| 1 | 0–4s | CU ผ่านกระจก | ซบพวงมาลัย ไม่เห็นหน้า (จุดพีค) | hook | hook hit เบา ๆ / เสียงนีออนหึ่ง |
+| 2 | 4–9s | top-down detail | เบาะข้าง: กระเป๋าล้ม บัตรพนักงาน มือถือคว่ำ | งานพลาด โดนว่า | room tone ลานจอด |
+| 3 | 9–14s | ECU มือ | หยิบกุญแจ = การตัดสินใจเงียบ ๆ (Ten) | twist (มี [pause] ก่อน) | เงียบ 1 จังหวะ → เสียงกุญแจ |
+| 4 | 14–20s | MS ด้านหลัง | เดินไปหาแสงลิฟต์อุ่น | ปิดอุ่น | — |
 
-## Review (story-hook-framework + vertical-edit-techniques)
+## Review (story-hook-framework + vertical-edit-techniques + art-director)
 
 | Rule | Status | Note |
 |---|---|---|
-| 1.5s hook | ✅ | seg 1 เปิดด้วยประโยคเจ็บ/ขำทันที ไม่มีทักทาย ≤10 คำ |
-| Open loop (3s) | ✅ | hook ตั้งคำถาม/สัญญา ปิดใน seg twist |
-| Pattern interrupt | ✅ | 4 ภาพ สลับ CU / detail / MS / WS ไม่มี wide ติดกัน |
-| Climax (Kishōtenketsu) | ✅ | Ten = seg `twist` (~70–80%) มี [pause] ก่อน |
-| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง, คนจากด้านหลัง/ไม่ชัดหน้า |
-| Subtitles | ✅ | cards ≤2–3 บรรทัดสั้น |
-| Sound | ⚠️ | music = null (เสียงพูดล้วน) — เพิ่มเพลงเบา ๆ ได้ตอนรีวิว |
-| Ending | ✅ | ปิดด้วยคำถาม/ชวนคอมเมนต์ |
+| 1.5s hook | ✅ | seg 1 เปิดด้วยประโยคเจ็บทันที ภาพอ่านได้ในแวบเดียว (คนซบพวงมาลัย) |
+| Open loop (3s) | ✅ | "อยากบอกว่าชีวิตพัง" → คนดูรอว่ามันพังจริงไหม ปิดใน twist |
+| Pattern interrupt | ✅ | 4 ภาพ ~5 วิ สลับ CU / top-down / ECU / MS ไม่มี wide ติดกัน |
+| Climax (Kishōtenketsu) | ✅ | Ten เปลี่ยนจาก "แค่วันเดียว" (คาดเดาได้) เป็น "เรารอดมาได้ทุกวัน" = มองวันแย่ใหม่ว่าเป็นหลักฐานว่าเราไหว; Ketsu ปิดด้วยวลีเดิม + takeaway เดียว "ขึ้นไปนอน" |
+| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง ไม่เห็นหน้า |
+| Anti-repetition | ✅ | setting/แสง/palette ใหม่ทั้งหมด ไม่ใช่ห้องนอน-โคมไฟ |
+| Subtitles | ✅ | cards 2 บรรทัดสั้น |
+| Sound | ⚠️ | music = null — ถ้าเพิ่ม ใช้ room tone ลานจอดเบา ๆ ดีกว่าเพลง |
+| Ending | ✅ | caption ปิดด้วยคำถาม |
 | Phone check | ⏳ | ทำหลังเรนเดอร์ |
 
 ## Caption & hashtags

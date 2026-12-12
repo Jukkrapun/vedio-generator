@@ -12,7 +12,19 @@
     "doorway",
     "two-tales"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-06",
+      "time": "21:00",
+      "url": "https://youtu.be/oLfl52r5FpY",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261204-132610-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

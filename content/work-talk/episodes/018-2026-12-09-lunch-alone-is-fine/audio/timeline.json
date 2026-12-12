@@ -1,0 +1,112 @@
+{
+  "total": 32.04,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-one-tray.png",
+      "image_prompt": "Shot: top-down close-up of a white food-court table with ONE tray: a plate of rice with basil stir-fry and a fried egg, a glass of iced water, and a single pair of hands holding a spoon; the three other seats at the table are empty mint-green stools. Tray centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมุมบนลงล่าง โต๊ะสีขาวในฟู้ดคอร์ตมีถาดอาหารถาดเดียว: ข้าวกะเพราไข่ดาว น้ำเปล่าใส่น้ำแข็งหนึ่งแก้ว และมือคู่เดียวถือช้อน เก้าอี้อีกสามตัวรอบโต๊ะเป็นสตูลสีเขียวมินต์ว่างเปล่า ถาดอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เที่ยงนี้... กินคนเดียวอีกแล้ว",
+      "cards": [
+        "เที่ยงนี้",
+        "กินคนเดียวอีกแล้ว"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 2.7,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "loop",
+      "image": "images/02-food-court-grid.png",
+      "image_prompt": "Shot: wide top-down establishing view of a busy bright food court at noon, a neat grid of white tables crowded with groups of office workers seen from above, and one small table in the middle with a single person and one tray. Single diner centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตมุมบนลงล่างเปิดฉาก ฟู้ดคอร์ตตอนเที่ยงที่สว่างและคนแน่น โต๊ะสีขาวเรียงเป็นตาราง มีกลุ่มพนักงานออฟฟิศนั่งเต็มเมื่อมองจากด้านบน และมีโต๊ะเล็กตรงกลางหนึ่งตัวที่มีคนนั่งคนเดียวกับถาดอาหารถาดเดียว คนที่กินคนเดียวอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เมื่อก่อนเราว่ามันน่าเศร้า... ตอนนี้กลับรอให้ถึงเที่ยงทุกวัน",
+      "cards": [
+        "เมื่อก่อนเราว่ามันน่าเศร้า",
+        "ตอนนี้กลับรอ\nให้ถึงเที่ยงทุกวัน"
+      ],
+      "audio": "01-loop.mp3",
+      "start": 3.15,
+      "end": 8.03,
+      "align": "01-loop.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/03-eating-fast.png",
+      "image_prompt": "Shot: top-down medium shot of the same single diner hunched over the tray, eating fast, one hand holding a phone with a blank screen close to the plate, shoulders tense. Diner centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตมุมบนลงล่าง คนกินคนเดียวคนเดิมก้มตัวเหนือถาด กินอย่างรีบ ๆ มือหนึ่งถือมือถือจอว่างไว้ใกล้จาน ไหล่เกร็ง คนกินอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เคยรีบกิน... ก้มหน้าดูมือถือ กลัวใครมองว่าเราไม่มีเพื่อน",
+      "cards": [
+        "เคยรีบกิน ก้มหน้าดูมือถือ",
+        "กลัวใครมองว่า\nเราไม่มีเพื่อน"
+      ],
+      "audio": "02-body-1.mp3",
+      "start": 8.48,
+      "end": 13.52,
+      "align": "02-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/04-everyone-phones.png",
+      "image_prompt": "Shot: top-down medium-wide shot of the neighbouring tables around the single diner: every other person, even in groups, is looking down at their own blank phone, nobody is looking at the single diner. Single diner centered among them. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียม-ไวด์ช็อตมุมบนลงล่าง โต๊ะข้าง ๆ รอบคนที่กินคนเดียว ทุกคนแม้แต่ที่นั่งเป็นกลุ่ม ต่างก้มดูมือถือจอว่างของตัวเอง ไม่มีใครมองคนที่กินคนเดียวเลย คนกินคนเดียวอยู่กลางเฟรมท่ามกลางพวกเขา แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แต่ความจริงคือ... ไม่มีใครมองเราเลยสักคน",
+      "cards": [
+        "แต่ความจริงคือ",
+        "ไม่มีใครมองเราเลยสักคน"
+      ],
+      "audio": "03-body-2.mp3",
+      "start": 13.97,
+      "end": 17.81,
+      "align": "03-body-2.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/05-phone-face-down.png",
+      "image_prompt": "Shot: top-down detail close-up of the phone placed face down on the white table next to the tray, the diner's hand resting relaxed beside it, a short noon shadow; quiet still moment. Phone and hand centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปรายละเอียดมุมบนลงล่าง มือถือถูกคว่ำหน้าวางบนโต๊ะขาวข้างถาดอาหาร มือของคนกินวางผ่อนคลายอยู่ข้าง ๆ เงาเที่ยงวันสั้น ๆ เป็นช่วงเวลานิ่งสงบ มือถือและมืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] แล้วเราก็เพิ่งรู้ว่า...",
+      "cards": [
+        "แล้วเราก็เพิ่งรู้ว่า"
+      ],
+      "audio": "04-beat.mp3",
+      "start": 18.26,
+      "end": 19.86,
+      "align": "04-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-slow-lunch.png",
+      "image_prompt": "Shot: top-down medium shot of the single diner now sitting upright and relaxed, eating slowly, one hand lifting a spoonful to their mouth, the head tilted slightly back as if smiling, a mango sticky rice dessert added to the tray; bright mint and tomato-red accents around. Diner centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตมุมบนลงล่าง คนกินคนเดียวตอนนี้นั่งหลังตรงสบาย ๆ กินช้า ๆ มือหนึ่งยกช้อนขึ้นเข้าปาก ศีรษะเอียงไปด้านหลังเล็กน้อยเหมือนกำลังยิ้ม มีข้าวเหนียวมะม่วงเพิ่มบนถาด รอบ ๆ มีสีเขียวมินต์และแดงมะเขือเทศสดใส คนกินอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "หนึ่งชั่วโมงที่ไม่ต้องตอบใคร ไม่ต้องยิ้มให้ใคร... คือชั่วโมงเดียวของวันที่เป็นของเรา",
+      "cards": [
+        "หนึ่งชั่วโมงที่ไม่ต้องตอบใคร\nไม่ต้องยิ้มให้ใคร",
+        "คือชั่วโมงเดียวของวัน\nที่เป็นของเรา"
+      ],
+      "audio": "05-twist.mp3",
+      "start": 20.31,
+      "end": 26.87,
+      "align": "05-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/07-empty-plate.png",
+      "image_prompt": "Shot: top-down close-up of the finished tray: a clean empty plate, the spoon and fork placed neatly together, an empty dessert dish, the phone still face down; a small mustard-yellow napkin folded beside it. Tray centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมุมบนลงล่าง ถาดที่กินเสร็จแล้ว: จานว่างสะอาด ช้อนส้อมวางเรียงคู่กันเรียบร้อย ถ้วยขนมว่าง มือถือยังคว่ำอยู่ มีผ้าเช็ดปากสีเหลืองมัสตาร์ดพับไว้ข้าง ๆ ถาดอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] พรุ่งนี้ลองคว่ำมือถือ... แล้วกินให้อร่อยนะ",
+      "cards": [
+        "พรุ่งนี้ลองคว่ำมือถือ",
+        "แล้วกินให้อร่อยนะ"
+      ],
+      "audio": "06-closing.mp3",
+      "start": 27.32,
+      "end": 30.84,
+      "align": "06-closing.align.json"
+    }
+  ]
+}

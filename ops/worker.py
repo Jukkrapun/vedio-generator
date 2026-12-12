@@ -104,6 +104,11 @@ def command(job: dict) -> list[str]:
     if t == "render":
         # long-form story mode builds its voice per language inside render_story.py
         episode = read(ROOT / episode_path(a["episode"]) / "episode.json") or {}
+        if episode.get("mode") == "post":
+            # season background = no Codex image; an own background goes through produce.py (images.py first)
+            if episode.get("background", "season") == "season":
+                return [PY, "tools/render_post.py", episode_path(a["episode"])]
+            return [PY, "tools/produce.py", episode_path(a["episode"])]
         if episode.get("mode") != "story":
             return [PY, "tools/render_reel.py", episode_path(a["episode"])]
         langs = [l for l in episode.get("render_languages") or [] if l in episode.get("languages", {})]
@@ -113,7 +118,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/voice_samples.py", a["character"]]
     if t in ("claude", "revise"):
         if t == "claude":
-            return claude_command(a["prompt"], session=job_session(job))
+            # "web": the order needs research (song-inspired quote posts look up trending songs)
+            return claude_command(a["prompt"], session=job_session(job), web=bool(a.get("web")))
         return claude_command(revise_prompt(a["episode"], a["note"]), guard=False,
                               session=job_session(job), resume=episode_session(a["episode"]))
     raise ValueError(f"unknown job type {t!r}")
@@ -253,12 +259,13 @@ def revise_prompt(episode_id: str, note: str) -> str:
             "Reply in Thai with a short summary of what changed.")
 
 
-def claude_command(prompt: str, guard: bool = True, session: str | None = None, resume: str | None = None) -> list[str]:
+def claude_command(prompt: str, guard: bool = True, session: str | None = None, resume: str | None = None,
+                   web: bool = False) -> list[str]:
     """resume = continue that session (keeps its context + recorded system prompt); else start `session` (or a new one)."""
     exe = shutil.which("claude")
     if not exe:
         raise ValueError("claude CLI not found - run the worker on the host (ops/start-worker.ps1)")
-    tools = ["Read", "Write", "Edit", "Glob", "Grep"]
+    tools = ["Read", "Write", "Edit", "Glob", "Grep"] + (["WebSearch", "WebFetch"] if web else [])
     for py in (".venv/Scripts/python.exe", ".venv\\Scripts\\python.exe", "python"):
         for script in ("tools/new_episode.py", "tools/catalog.py"):
             tools += [f"Bash({py} {script}:*)", f"PowerShell({py} {script}:*)"]
@@ -266,7 +273,7 @@ def claude_command(prompt: str, guard: bool = True, session: str | None = None, 
     return [exe, "-p", prompt + (SCRIPT_GUARD if guard else ""), *where,
             "--append-system-prompt-file", str(skills_prompt()),
             "--permission-mode", "acceptEdits", "--allowedTools", *tools,
-            "--disallowedTools", "WebFetch", "WebSearch"]
+            *([] if web else ["--disallowedTools", "WebFetch", "WebSearch"])]
 
 
 def translate_prompt(thai: str, style: str) -> str:

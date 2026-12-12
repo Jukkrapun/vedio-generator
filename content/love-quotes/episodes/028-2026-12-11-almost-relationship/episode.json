@@ -1,0 +1,99 @@
+{
+  "mode": "image",
+  "title": "ไม่เคยเป็นแฟนกัน แต่ทำไมเจ็บเหมือนเลิก",
+  "tags": [
+    "situationship",
+    "moving-on",
+    "unrequited-love"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "subtitles": "lower",
+  "image_style": "hand-drawn graphite pencil sketch with wax crayon colouring on bright white drawing paper, loose wobbly lines, visible paper tooth and crayon strokes, palette of soft graphite grey, coral pink crayon and sky blue crayon only, many shapes left uncoloured or half-coloured as if the drawing was abandoned, bright flat daylight feel, lots of white paper, no shading to black, no realistic faces, no readable text, no logos",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "close-up pencil drawing of a smartphone lying on a white table, the chat screen drawn as empty speech bubbles with no letters, a coral pink crayon heart drawn next to it but only half coloured in, crayon stops abruptly mid-stroke, bittersweet mood, phone centered in the middle third, empty white paper top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพวาดดินสอระยะใกล้ สมาร์ตโฟนวางบนโต๊ะสีขาว หน้าจอแชตวาดเป็นกรอบคำพูดว่าง ๆ ไม่มีตัวอักษร มีรูปหัวใจสีเทียนชมพูคอรัลวาดไว้ข้าง ๆ แต่ระบายสีได้แค่ครึ่งเดียว เส้นสีเทียนหยุดกลางคัน อารมณ์หวานปนเศร้า โทรศัพท์อยู่กลางภาพช่วงกลาง เว้นกระดาษขาวว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] เราไม่เคยเป็นแฟนกัน... แต่ทำไมเจ็บเหมือนเลิก",
+      "cards": [
+        "เราไม่เคยเป็นแฟนกัน",
+        "แต่ทำไมเจ็บเหมือนเลิก"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "wide pencil sketch of a small cafe counter in daylight seen from the side, two coffee cups drawn side by side, one coloured sky blue with crayon, the other left as a bare pencil outline, sunlight shown as open white paper, everyday warm mood, cups centered in the middle third, empty white paper top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพสเก็ตช์ดินสอมุมกว้าง เคาน์เตอร์ร้านกาแฟเล็ก ๆ ตอนกลางวันมองจากด้านข้าง แก้วกาแฟสองใบวาดวางคู่กัน ใบหนึ่งระบายสีเทียนฟ้า อีกใบเหลือแค่เส้นดินสอเปล่า ๆ แสงแดดแสดงด้วยพื้นที่กระดาษขาวโล่ง ๆ อารมณ์อบอุ่นแบบวันธรรมดา แก้วอยู่กลางภาพช่วงกลาง เว้นกระดาษขาวว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "คุยกันทุกคืน... รู้ด้วยว่าเขาชอบกาแฟแบบไหน",
+      "cards": [
+        "คุยกันทุกคืน",
+        "รู้ด้วยว่าเขาชอบกาแฟแบบไหน"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "detail pencil drawing of two cinema tickets on white paper, one coloured coral pink with crayon, the second only lightly outlined and unfinished, a few eraser smudges around it, hopeful-then-hesitant mood, tickets centered in the middle third, empty white paper top and bottom, no letters on the tickets, vertical 9:16",
+      "image_prompt_th": "ภาพวาดดินสอแบบรายละเอียด ตั๋วหนังสองใบบนกระดาษขาว ใบหนึ่งระบายสีเทียนชมพูคอรัล อีกใบมีแค่เส้นร่างบาง ๆ ยังวาดไม่เสร็จ มีรอยยางลบเลอะรอบ ๆ อารมณ์มีหวังแล้วลังเล ตั๋วอยู่กลางภาพช่วงกลาง เว้นกระดาษขาวว่างด้านบนและล่าง ไม่มีตัวอักษรบนตั๋ว ภาพแนวตั้ง 9:16",
+      "text": "เกือบได้ไปดูหนังด้วยกัน... เกือบได้จับมือ",
+      "cards": [
+        "เกือบได้ไปดูหนังด้วยกัน",
+        "เกือบได้จับมือ"
+      ]
+    },
+    {
+      "id": "body-3",
+      "image": "images/04-body-3.png",
+      "image_prompt": "medium pencil sketch from behind of two simple stick-like figures walking away down a sunny sidewalk, fully coloured in sky blue and coral crayon, and in the foreground a third figure drawn only as a faint pencil outline standing still, no faces visible, quiet sinking mood, figures centered in the middle third, empty white paper top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพสเก็ตช์ดินสอระยะกลาง มองจากด้านหลัง ตัวคนแบบเรียบง่ายสองคนเดินจากไปบนทางเท้าที่มีแดด ระบายสีเทียนฟ้ากับคอรัลเต็ม ส่วนด้านหน้ามีอีกคนวาดเป็นเพียงเส้นดินสอจาง ๆ ยืนนิ่งอยู่ ไม่เห็นหน้าใคร อารมณ์ใจหล่นเงียบ ๆ ตัวคนอยู่กลางภาพช่วงกลาง เว้นกระดาษขาวว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "แล้ววันนึง... เขาก็มีคนนั้น",
+      "cards": [
+        "แล้ววันนึง",
+        "เขาก็มีคนนั้น"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/05-twist.png",
+      "image_prompt": "extreme close-up of a wax crayon in coral pink lying on white paper, worn down to a stub, next to a heart outline that was never coloured in, soft daylight, quiet realisation mood, crayon centered in the middle third, empty white paper top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้มาก แท่งสีเทียนชมพูคอรัลวางบนกระดาษขาว ใช้จนสั้นกุด ข้าง ๆ มีเส้นโครงรูปหัวใจที่ไม่เคยถูกระบายสี แสงกลางวันนุ่ม ๆ อารมณ์เพิ่งเข้าใจเงียบ ๆ สีเทียนอยู่กลางภาพช่วงกลาง เว้นกระดาษขาวว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] ที่เจ็บ ไม่ใช่เพราะเสียเขาไป... แต่เพราะเสียทุกอย่างที่เกือบจะเป็น",
+      "cards": [
+        "ที่เจ็บ ไม่ใช่เพราะเสียเขาไป",
+        "แต่เพราะเสียทุกอย่าง\nที่เกือบจะเป็น"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/06-closing.png",
+      "image_prompt": "pencil sketch of an open sketchbook on a sunny desk, the left page an unfinished crayon drawing, the right page completely blank and clean white, a pencil resting across it ready to start, gentle hopeful mood, sketchbook centered in the middle third, empty white space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพสเก็ตช์ดินสอ สมุดวาดเขียนเปิดอยู่บนโต๊ะที่มีแดด หน้าซ้ายเป็นภาพสีเทียนที่วาดไม่เสร็จ หน้าขวาว่างเปล่าขาวสะอาด มีดินสอวางพาดพร้อมเริ่มวาด อารมณ์อ่อนโยนมีความหวัง สมุดอยู่กลางภาพช่วงกลาง เว้นพื้นที่ขาวว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] ไม่ได้เริ่ม... ก็เสียใจได้นะ เคยเกือบกับใครไหม",
+      "cards": [
+        "ไม่ได้เริ่ม ก็เสียใจได้นะ",
+        "เคยเกือบกับใครไหม"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110902-1cop",
+    "session": "e39d7198-1d7d-56fa-8afa-8f4f74c51209"
+  }
+}

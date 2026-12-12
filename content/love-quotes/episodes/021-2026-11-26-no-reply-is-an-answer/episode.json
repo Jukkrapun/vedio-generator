@@ -44,5 +44,8 @@
       "image_prompt": "a smartphone lying face up on rumpled white bed sheets in a dark bedroom at 2 a.m., the screen glowing softly and blurred so nothing on it is readable, cold blue screen light against warm dim lamp glow in the far background, large dark empty area in the upper and middle part of the frame",
       "image_prompt_th": "มือถือวางหงายบนผ้าปูเตียงสีขาวที่ยับ ๆ ในห้องนอนมืดตอนตีสอง จอเรืองแสงเบา ๆ และเบลอจนอ่านอะไรไม่ได้ แสงฟ้าเย็นจากจอตัดกับแสงโคมไฟอุ่น ๆ สลัว ๆ ด้านหลัง มีพื้นที่ว่างมืด ๆ กว้าง ๆ ช่วงบนและกลางภาพ"
     }
-  ]
+  ],
+  "review": {
+    "stage": "done"
+  }
 }

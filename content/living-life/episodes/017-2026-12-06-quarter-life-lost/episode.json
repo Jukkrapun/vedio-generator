@@ -18,6 +18,17 @@
       "saves": 0,
       "source": "web",
       "version": "20261206-233808-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-12",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/2222081891677097",
+      "video_id": "2222081891677097",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261206-233808-image"
     }
   ],
   "tts": "elevenlabs",

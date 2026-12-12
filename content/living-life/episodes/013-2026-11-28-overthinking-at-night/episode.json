@@ -1,0 +1,46 @@
+{
+  "mode": "post",
+  "title": "เรื่องที่คิดตอนตีสอง",
+  "tags": [
+    "overthinking",
+    "night",
+    "reframe"
+  ],
+  "posts": [],
+  "quote": [
+    "เรื่องที่คิดตอนตีสอง",
+    "มักจะดูใหญ่กว่าความจริง",
+    "วางไว้ก่อนนะ",
+    "เช้าค่อยหยิบขึ้นมาใหม่"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "background": "season",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "music": {
+    "mood": "เงียบ ๆ ปลอบใจ ช่วยให้วางความคิดลง",
+    "picks": [
+      {
+        "song": "ทางของฝุ่น - อะตอม ชนกันต์",
+        "part": "ท่อนฮุก",
+        "why": "นุ่ม ช้า ให้ความรู้สึกปล่อยวาง เข้ากับการวางเรื่องที่คิดไว้ก่อน"
+      },
+      {
+        "song": "ดาว - Palmy",
+        "part": "ท่อนแรก",
+        "why": "เสียงเบา ๆ ตอนกลางคืน เหมือนมีคนกล่อมให้นอน"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"lofi night / calm piano sleep\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [],
+  "review": {
+    "stage": "dropped",
+    "order": "20261128-003043-sd3p",
+    "session": "24e85af1-7ef5-543d-9af0-10dff05d1424"
+  }
+}

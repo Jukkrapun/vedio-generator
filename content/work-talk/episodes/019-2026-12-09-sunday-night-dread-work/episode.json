@@ -1,0 +1,123 @@
+{
+  "mode": "image",
+  "title": "คืนก่อนวันจันทร์ ที่เราเผลอเปิดไลน์งาน",
+  "tags": [
+    "sunday-night",
+    "work-boundaries",
+    "boss-line",
+    "anxiety",
+    "reframe"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-12",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7717882893783305479",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261210-014613-image"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "two-colour risograph print, only brick red and warm grey ink on off-white paper, visible halftone dots, grainy ink texture and slight misregistration between the two layers, bold simple shapes, flat graphic light with no glow, quiet and tense mood",
+  "image_rules": "original two-colour risograph print illustration (NOT photorealistic, NOT 3D, no gradients or glowing light), vertical portrait 1024x1536, ONLY two inks: brick red and warm grey, plus the off-white paper, no other colours, phone screens are flat brick-red rectangles with blank bars (no readable text), people drawn as simple graphic figures, no text, no letters, no numbers, no logos, no watermarks. Composition: every important subject sits fully inside the CENTRAL 60% of the width with empty space on the left and right edges, nothing important touching any edge; keep the bottom 25% calm and simple for subtitles; separate foreground / midground / background shapes for depth parallax.",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-thumb-on-chat.png",
+      "image_prompt": "Shot: extreme close-up of a thumb hovering over a phone whose screen is a flat brick-red rectangle filled with stacked blank message bubbles in grey, a small red notification dot at the top. Phone centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ นิ้วโป้งลอยอยู่เหนือมือถือที่จอเป็นสี่เหลี่ยมสีแดงอิฐเรียบ ๆ เต็มไปด้วยกล่องข้อความเปล่าสีเทาซ้อนกัน มีจุดแจ้งเตือนสีแดงเล็ก ๆ ด้านบน มือถืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "สามทุ่มคืนวันอาทิตย์... มือเผลอเปิดไลน์งานอีกแล้ว",
+      "cards": [
+        "สามทุ่มคืนวันอาทิตย์",
+        "มือเผลอเปิดไลน์งาน\nอีกแล้ว"
+      ]
+    },
+    {
+      "id": "loop",
+      "image": "images/02-sofa-weekend.png",
+      "image_prompt": "Shot: wide shot of a person lying on a sofa in a small living room, a bowl of snacks and a TV showing a flat grey rectangle, but their face lit only by the brick-red phone held above them; weekend things (laundry basket, sneakers) around. Person centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ไวด์ช็อตคนนอนบนโซฟาในห้องนั่งเล่นเล็ก ๆ มีชามขนมและทีวีที่เป็นแค่สี่เหลี่ยมสีเทา แต่ใบหน้าถูกแต้มสีด้วยมือถือสีแดงอิฐที่ถือเหนือหน้า มีของวันหยุดรอบ ๆ (ตะกร้าผ้า รองเท้าผ้าใบ) คนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "บอกตัวเองว่าแค่เช็กแป๊บเดียว... แต่ทำไมใจถึงหนักกว่างานจริงอีก",
+      "cards": [
+        "แค่เช็กแป๊บเดียว",
+        "แต่ทำไมใจหนัก\nกว่างานจริงอีก"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/03-task-list-head.png",
+      "image_prompt": "Shot: medium close-up profile of the person's head on a pillow, eyes open, and above the head a big brick-red thought shape filled with stacked grey blank cards and boxes like a to-do pile, growing taller. Head centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมโคลสอัปด้านข้างศีรษะของคนบนหมอน ตาเปิดอยู่ เหนือหัวมีรูปความคิดสีแดงอิฐขนาดใหญ่ เต็มไปด้วยการ์ดและกล่องเปล่าสีเทาซ้อนกันเหมือนกองงานที่ต้องทำ สูงขึ้นเรื่อย ๆ ศีรษะอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ประชุมเช้าวันจันทร์ งานที่ค้าง... ไล่ทวนในหัวทีละข้อ",
+      "cards": [
+        "ประชุมเช้าวันจันทร์\nงานที่ค้าง",
+        "ไล่ทวนในหัวทีละข้อ"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/04-friday-bag.png",
+      "image_prompt": "Shot: detail shot of a work bag by the apartment door, still unopened since Friday, a laptop edge sticking out, and a long brick-red shadow of it stretching across the grey floor all the way to the sofa. Bag centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ช็อตรายละเอียด กระเป๋าทำงานวางข้างประตูห้อง ยังไม่ได้เปิดตั้งแต่วันศุกร์ ขอบโน้ตบุ๊กโผล่ออกมา เงาของมันสีแดงอิฐทอดยาวข้ามพื้นสีเทาไปถึงโซฟา กระเป๋าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ทั้งที่กระเป๋าทำงาน... ยังวางอยู่ตรงประตูตั้งแต่วันศุกร์",
+      "cards": [
+        "ทั้งที่กระเป๋าทำงาน",
+        "ยังวางอยู่ตรงประตู\nตั้งแต่วันศุกร์"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/05-two-rooms.png",
+      "image_prompt": "Shot: medium shot split composition: the person sitting on the sofa at home, and the outline of an office desk and chair printed in brick red overlapping the living room like a double exposure, the person sitting exactly where the office chair is. Person centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตองค์ประกอบซ้อนสองชั้น คนนั่งบนโซฟาที่บ้าน และมีเส้นโครงโต๊ะกับเก้าอี้ออฟฟิศพิมพ์สีแดงอิฐซ้อนทับห้องนั่งเล่นเหมือนภาพถ่ายซ้อน คนนั่งอยู่ตรงตำแหน่งเก้าอี้ออฟฟิศพอดี คนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[pause] แล้วเราก็เข้าใจ...",
+      "cards": [
+        "แล้วเราก็เข้าใจ"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-never-left.png",
+      "image_prompt": "Shot: close-up of the person's face in grey ink, tired eyes looking straight ahead, a thin brick-red lanyard and blank office ID card still hanging around their neck over a home t-shirt. Face centered in the middle third. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปใบหน้าคนด้วยหมึกสีเทา ตาเหนื่อยมองตรงไปข้างหน้า สายคล้องคอสีแดงอิฐเส้นบางกับบัตรพนักงานเปล่ายังห้อยอยู่ที่คอทับเสื้อยืดใส่อยู่บ้าน ใบหน้าอยู่กลางเฟรมในส่วนกลางหนึ่งในสาม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ที่กลัววันจันทร์... ไม่ใช่เพราะงานหนัก แต่เพราะสองวันนี้ เราไม่เคยเลิกงานเลย",
+      "cards": [
+        "ที่กลัววันจันทร์\nไม่ใช่เพราะงานหนัก",
+        "แต่เพราะสองวันนี้\nเราไม่เคยเลิกงานเลย"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/07-phone-in-drawer.png",
+      "image_prompt": "Shot: top-down close-up of a hand sliding the brick-red phone into a grey bedside drawer, the drawer half closed; beside it on the nightstand a mug and a closed book, calm. Hand and drawer centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปมุมบนลงล่าง มือกำลังเลื่อนมือถือสีแดงอิฐเข้าลิ้นชักข้างเตียงสีเทา ลิ้นชักปิดไปครึ่งหนึ่ง ข้าง ๆ บนโต๊ะหัวเตียงมีแก้วมัคกับหนังสือที่ปิดอยู่ ดูสงบ มือและลิ้นชักอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] คืนนี้ปิดเสียงกลุ่มงานไว้ถึงแปดโมงเช้า... วันจันทร์ค่อยเริ่มตอนวันจันทร์",
+      "cards": [
+        "คืนนี้ปิดเสียงกลุ่มงาน\nไว้ถึงแปดโมงเช้า",
+        "วันจันทร์\nค่อยเริ่มตอนวันจันทร์"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261209-213801-5iw1",
+    "session": "629f19cb-cf80-52d4-93d9-154aad8241bd"
+  }
+}

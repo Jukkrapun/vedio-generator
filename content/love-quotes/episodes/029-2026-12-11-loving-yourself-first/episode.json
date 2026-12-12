@@ -1,0 +1,89 @@
+{
+  "mode": "image",
+  "title": "ดอกไม้ในแจกันนี้ ไม่มีใครซื้อให้ฉัน",
+  "tags": [
+    "self-love",
+    "self-worth",
+    "healing"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "subtitles": "lower",
+  "image_style": "quiet still-life photography, soft early morning sunlight through a window from the left, palette of pale butter yellow, sage and leaf green and creamy white, airy lifted shadows, gentle 35mm film grain, shallow depth of field, calm and clean, no people, no hands, no readable text, no logos",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "close-up of a small bunch of pale yellow flowers in a clear glass vase on a white windowsill, morning sun from the left lighting the petals, green leaves and blurred garden outside, tender proud mood, vase centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัป ดอกไม้สีเหลืองนวลช่อเล็กในแจกันแก้วใส วางบนขอบหน้าต่างสีขาว แสงเช้าส่องจากด้านซ้ายกระทบกลีบ ใบเขียวและสวนเบลอ ๆ ด้านนอก อารมณ์อ่อนโยนและภูมิใจเงียบ ๆ แจกันอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] ดอกไม้ในแจกันนี้... ไม่มีใครซื้อให้ฉัน",
+      "cards": [
+        "ดอกไม้ในแจกันนี้",
+        "ไม่มีใครซื้อให้ฉัน"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "wide shot of a quiet bright room in early morning, a window with sheer curtains, a small table below it with a vase of yellow flowers, butter yellow light and sage green walls, calm ordinary mood, table centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้าง ห้องสว่างเงียบ ๆ ยามเช้าตรู่ หน้าต่างมีม่านโปร่ง โต๊ะเล็ก ๆ ใต้หน้าต่างมีแจกันดอกไม้สีเหลือง แสงสีเหลืองนวลกับผนังสีเขียวเสจ อารมณ์สงบแบบวันธรรมดา โต๊ะอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "เคยรอให้ใครสักคน... มาทำให้วันธรรมดามีความหมาย",
+      "cards": [
+        "เคยรอให้ใครสักคน",
+        "มาทำให้วันธรรมดามีความหมาย"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "detail shot of a glass vase on a windowsill with cloudy old water and a few drooping yellow petals fallen beside it, softer paler morning light, faded green stems, waiting and neglected mood, vase centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพรายละเอียด แจกันแก้วบนขอบหน้าต่าง น้ำในแจกันขุ่นเก่า กลีบดอกสีเหลืองเหี่ยวร่วงอยู่ข้าง ๆ แสงเช้าซีดและอ่อนลง ก้านสีเขียวหม่น อารมณ์รอคอยและถูกละเลย แจกันอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "รอจนลืมไปว่า... ตัวเองก็เหี่ยวลงทุกวัน",
+      "cards": [
+        "รอจนลืมไปว่า",
+        "ตัวเองก็เหี่ยวลงทุกวัน"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "extreme close-up of clear fresh water being poured into a glass vase, bright morning sun catching the water and making sparkles, a freshly trimmed green stem in focus, renewal mood, vase centered in the middle third, empty space top and bottom, no hands visible, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้มาก น้ำใสสะอาดกำลังเทลงในแจกันแก้ว แสงเช้าสว่างกระทบน้ำจนเป็นประกาย ก้านสีเขียวที่เพิ่งตัดใหม่อยู่ในโฟกัส อารมณ์เริ่มต้นใหม่ แจกันอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ไม่เห็นมือ ภาพแนวตั้ง 9:16",
+      "text": "[pause] จนวันที่ฉันเปลี่ยนน้ำในแจกันเอง... ถึงรู้ว่า ฉันให้ตัวเองได้",
+      "cards": [
+        "จนวันที่ฉันเปลี่ยนน้ำเอง",
+        "ถึงรู้ว่า ฉันให้ตัวเองได้"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "medium shot from a low angle of a vase of fully open fresh yellow flowers on a sunlit windowsill, glowing butter yellow petals against sage green leaves and a bright sky, a second empty glass standing beside the vase waiting, hopeful peaceful mood, vase centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะกลางมุมต่ำ แจกันดอกไม้สีเหลืองสดที่บานเต็มที่บนขอบหน้าต่างที่มีแดด กลีบสีเหลืองนวลเรืองแสงตัดกับใบเขียวเสจและท้องฟ้าสว่าง มีแก้วเปล่าอีกใบตั้งรออยู่ข้างแจกัน อารมณ์มีความหวังและสงบ แจกันอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] รักตัวเองก่อนนะ... ใครจะมา ก็แค่มาเติม วันนี้ให้อะไรตัวเองบ้าง",
+      "cards": [
+        "รักตัวเองก่อนนะ",
+        "ใครจะมา ก็แค่มาเติม",
+        "วันนี้ให้อะไรตัวเองบ้าง"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110902-1cop",
+    "session": "e39d7198-1d7d-56fa-8afa-8f4f74c51209"
+  }
+}

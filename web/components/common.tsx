@@ -1,16 +1,19 @@
 "use client";
 import Link from "next/link";
 import { useEffect, useState } from "react";
-import { AudioLines, Check, Clapperboard, Clock3, Copy, Image as ImageIcon, MoonStar, Play, UserRound, Youtube, Facebook } from "lucide-react";
+import { AudioLines, Check, Clapperboard, Clock3, Copy, Image as ImageIcon, MoonStar, Play, UserRound, Youtube, Facebook, Instagram } from "lucide-react";
 import { toast } from "sonner";
-import type { Episode, EpisodeStatus, Job, Mode, Platform, Slot } from "@/lib/types";
+import type { Episode, EpisodeStatus, Job, Mode, PostedOn, Slot } from "@/lib/types";
 import { Button } from "./ui/button";
 import { Badge } from "./ui/card";
 
-export const platformNames: Record<Platform, string> = { tiktok: "TikTok", youtube: "YouTube Shorts", facebook: "Facebook Reels", youtube_long: "YouTube คลิปยาว" };
-export const platformShort: Record<Platform, string> = { tiktok: "TT", youtube: "YT", facebook: "FB", youtube_long: "YT ยาว" };
-const icons = { tiktok: AudioLines, youtube: Youtube, facebook: Facebook, youtube_long: Youtube };
-export const seriesNames: Record<string, string> = { "love-quotes": "เรื่องความรัก", "work-talk": "เรื่องงาน", "living-life": "เรื่องชีวิต", "night-stories": "เรื่องเล่ายามดึก", poc: "ทดสอบ (POC)", "poc.sound": "ทดสอบเสียง", "poc.night-stories": "ทดสอบเรื่องเล่ายามดึก" };
+// instagram = quote posts only (not a clip platform, no clip slots)
+export const platformNames: Record<PostedOn, string> = { tiktok: "TikTok", youtube: "YouTube Shorts", facebook: "Facebook Reels", youtube_long: "YouTube คลิปยาว", instagram: "Instagram" };
+export const platformShort: Record<PostedOn, string> = { tiktok: "TT", youtube: "YT", facebook: "FB", youtube_long: "YT ยาว", instagram: "IG" };
+const icons = { tiktok: AudioLines, youtube: Youtube, facebook: Facebook, youtube_long: Youtube, instagram: Instagram };
+export const seriesNames: Record<string, string> = { "love-quotes": "เรื่องความรัก", "work-talk": "เรื่องงาน", "living-life": "เรื่องชีวิต", "night-stories": "เรื่องเล่ายามดึก", poc: "ทดสอบ (POC)", "poc.sound": "ทดสอบเสียง", "poc.night-stories": "ทดสอบเรื่องเล่ายามดึก", "poc.cat-2am": "ทดสอบแมวตีสอง" };
+/** Display name of a series; unknown POCs (poc.<name>) fall back to "ทดสอบ <name>" so new experiments need no code change. */
+export const seriesLabel = (series: string) => seriesNames[series] ?? (series.startsWith("poc.") ? "ทดสอบ " + series.slice(4) : series);
 /** Series used for experiments: shown under the "ทดสอบ" menu, kept out of the clips list and posting queue. */
 export const TEST_SERIES = ["poc"];
 export const isTestSeries = (series: string) => TEST_SERIES.includes(series.split(".")[0]);
@@ -22,7 +25,7 @@ const jobStatus: Record<Job["status"], string> = { queued: "รอคิว", ru
 const slotStatus: Record<Slot["state"], string> = { posted: "ลงแล้ว", due: "เลยเวลา", upcoming: "รอลง", empty: "คลิปหมด" };
 
 export function Brand() { return <span className="brand"><span className="brand-mark"><MoonStar size={20} /></span><strong>ตอนตีสอง</strong></span>; }
-export function PlatformBadge({ platform, compact }: { platform: Platform; compact?: boolean }) {
+export function PlatformBadge({ platform, compact }: { platform: PostedOn; compact?: boolean }) {
   const Icon = icons[platform];
   return <span className={"platform " + platform}><Icon size={15} aria-hidden />{compact ? platformShort[platform] : platformNames[platform]}</span>;
 }
@@ -31,7 +34,7 @@ export function SlotBadge({ state }: { state: Slot["state"] }) {
 }
 export function EpisodeStatusBadge({ status }: { status: EpisodeStatus }) { return <Badge className={status}>{statusLabels[status]}</Badge>; }
 export function JobBadge({ status }: { status: Job["status"] }) { return <Badge className={status}>{jobStatus[status]}</Badge>; }
-export function SeriesChip({ series }: { series: string }) { return <Badge>{seriesNames[series] ?? series}</Badge>; }
+export function SeriesChip({ series }: { series: string }) { return <Badge>{seriesLabel(series)}</Badge>; }
 export function Empty({ children }: { children: React.ReactNode }) { return <div className="empty-state"><Clapperboard size={23} /><p>{children}</p></div>; }
 
 export async function copyText(value: string) {
@@ -56,7 +59,7 @@ export function VideoPlayer({ episode }: { episode: Episode }) {
 export function PostLink({ url, children }: { url: string; children: React.ReactNode }) {
   return /^https?:\/\//i.test(url) ? <a href={url} target="_blank" rel="noreferrer">{children}</a> : <span>{children}</span>;
 }
-export const modeLabels: Record<Mode, string> = { image: "ภาพนิ่ง", video: "วิดีโอพิธีกร", story: "เรื่องยาว 16:9" };
+export const modeLabels: Record<Mode, string> = { image: "ภาพนิ่ง", video: "วิดีโอพิธีกร", story: "เรื่องยาว 16:9", post: "โพสต์ภาพ" };
 export function ModeBadge({ mode }: { mode: Mode }) {
   const Icon = mode === "video" ? UserRound : mode === "story" ? Clapperboard : ImageIcon;
   return <Badge className={"mode-" + mode}><Icon size={13} aria-hidden />{modeLabels[mode]}</Badge>;

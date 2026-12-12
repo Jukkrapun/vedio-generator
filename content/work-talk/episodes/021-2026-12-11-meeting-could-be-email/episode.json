@@ -1,0 +1,123 @@
+{
+  "mode": "image",
+  "title": "ประชุมที่ส่งอีเมลก็ได้",
+  "tags": [
+    "meeting",
+    "office-life",
+    "decision",
+    "humor",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "clean-line Korean webtoon panel, flat cel colour with one soft shade step, two-colour palette of brick orange and warm cream with small charcoal accents, flat daytime office fluorescent light, strict overhead camera looking straight down from the ceiling, graphic and dry-funny",
+  "image_rules": "original clean-line webtoon illustration (NOT photorealistic, NOT 3D, NOT chibi), vertical portrait 1024x1536, palette limited to brick orange, warm cream and charcoal only, flat even daytime light (no night, no lamp glow, no blue tones), EVERY shot is a bird's-eye view from the ceiling looking straight down, people are adult office workers seen from above (tops of heads, shoulders, hands), faces simple and partly visible, laptop and phone screens are blank cream rectangles, papers are blank, no text, no letters, no numbers, no logos, no watermarks. Composition: every important subject sits fully inside the CENTRAL 60% of the width, nothing important touching any edge or in the top 15%; keep the bottom 25% calm and simple (plain table or floor) for subtitles; separate foreground / midground / background layers for depth parallax.",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-table-from-ceiling.png",
+      "image_prompt": "Shot: bird's-eye view straight down onto a long brick-orange meeting table, eight office workers seen from above around it, one person in the middle with their forehead resting on the table beside a laptop. Table centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมมองนกบินจากเพดานมองตรงลงมาที่โต๊ะประชุมยาวสีส้มอิฐ มีพนักงานแปดคนนั่งรอบโต๊ะมองจากด้านบน คนหนึ่งตรงกลางเอาหน้าผากฟุบโต๊ะอยู่ข้างแล็ปท็อป โต๊ะอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[sighs] ประชุมนี้... ส่งอีเมลมาก็ได้นะ",
+      "cards": [
+        "ประชุมนี้...",
+        "ส่งอีเมลมาก็ได้นะ"
+      ]
+    },
+    {
+      "id": "loop",
+      "image": "images/02-empty-chairs-clock.png",
+      "image_prompt": "Shot: overhead view straight down on a single cream chair being pulled out from the orange table by a hand, a round wall-style clock lying flat on the table beside it with plain hands and no numbers. Chair centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, numbers, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนมองตรงลงมา มือกำลังดึงเก้าอี้สีครีมตัวเดียวออกจากโต๊ะสีส้ม ข้าง ๆ มีนาฬิกากลมแบบนาฬิกาแขวนวางราบบนโต๊ะ เข็มเรียบ ไม่มีตัวเลข เก้าอี้อยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร ตัวเลข โลโก้ หรือลายน้ำ",
+      "text": "แต่ทำไมทุกคนยังนัดกันเข้าห้องอยู่ดี",
+      "cards": [
+        "แต่ทำไมทุกคน",
+        "ยังนัดกันเข้าห้องอยู่ดี"
+      ]
+    },
+    {
+      "id": "slides",
+      "image": "images/03-screen-share.png",
+      "image_prompt": "Shot: overhead close view down on three laptops side by side, all showing the same blank cream slide, three pairs of hands resting still beside them, one hand holding a half-eaten snack. Laptops centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนระยะใกล้มองลงไปที่แล็ปท็อปสามเครื่องเรียงกัน ทุกเครื่องแสดงสไลด์สีครีมว่างเปล่าแผ่นเดียวกัน มือสามคู่วางนิ่งอยู่ข้าง ๆ มือหนึ่งถือขนมที่กินไปครึ่งหนึ่ง แล็ปท็อปอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "สไลด์เดียวกับที่ส่งมาเมื่อวาน... อ่านให้ฟังอีกรอบ",
+      "cards": [
+        "สไลด์เดียวกับเมื่อวาน",
+        "อ่านให้ฟังอีกรอบ"
+      ]
+    },
+    {
+      "id": "who-decides",
+      "image": "images/04-heads-turning.png",
+      "image_prompt": "Shot: overhead view straight down on the meeting table, everyone's heads turned toward each other in a circle as if passing a question around, one empty seat at the head of the table, a single blank cream paper in the middle nobody touches. Table centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนมองตรงลงมาที่โต๊ะประชุม ทุกคนหันหัวไปทางกันและกันเป็นวงเหมือนส่งคำถามต่อกันไปเรื่อย ๆ ที่หัวโต๊ะมีเก้าอี้ว่างหนึ่งตัว ตรงกลางโต๊ะมีกระดาษเปล่าสีครีมแผ่นเดียวที่ไม่มีใครแตะ โต๊ะอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "พอถามว่าสรุปเอายังไง... ทุกคนหันไปมองคนข้าง ๆ",
+      "cards": [
+        "พอถามว่าสรุปเอายังไง",
+        "ทุกคนหันไปมองคนข้าง ๆ"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/05-pen-down.png",
+      "image_prompt": "Shot: extreme close-up from directly above on one person's hands, putting a pen down on a blank cream notebook, stillness. Hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ จากด้านบนตรง ๆ ที่มือของคนหนึ่ง กำลังวางปากกาลงบนสมุดเปล่าสีครีม นิ่งเงียบ มืออยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แล้วเราก็เข้าใจ...",
+      "cards": [
+        "แล้วเราก็เข้าใจ..."
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-shared-weight.png",
+      "image_prompt": "Shot: overhead view straight down, many hands from around the table all holding the edges of one big brick-orange folder together, nobody pulling it toward themselves. Folder centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนมองตรงลงมา มือหลายมือจากรอบโต๊ะต่างจับขอบแฟ้มสีส้มอิฐใหญ่แฟ้มเดียวไว้ด้วยกัน ไม่มีใครดึงเข้าหาตัวเอง แฟ้มอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ที่ต้องเข้าห้อง ไม่ใช่เพราะเรื่องมันยาก... แต่เพราะไม่มีใครอยากตัดสินใจคนเดียว",
+      "cards": [
+        "ไม่ใช่เพราะเรื่องมันยาก",
+        "แต่เพราะไม่มีใคร",
+        "อยากตัดสินใจคนเดียว"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "image": "images/07-one-question.png",
+      "image_prompt": "Shot: overhead close view down on a single phone lying on the cream table, its screen a blank cream rectangle with one small orange speech-bubble shape (no writing), a hand's finger just about to tap it, a coffee cup beside it. Phone centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนระยะใกล้มองลงไปที่โทรศัพท์เครื่องเดียววางบนโต๊ะสีครีม จอเป็นสี่เหลี่ยมสีครีมว่าง มีรูปกรอบคำพูดสีส้มเล็ก ๆ หนึ่งอัน (ไม่มีตัวเขียน) นิ้วกำลังจะแตะ ข้าง ๆ มีแก้วกาแฟ โทรศัพท์อยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ครั้งหน้าก่อนกดรับนัด... ลองถามสั้น ๆ ว่า วันนี้ต้องตัดสินใจเรื่องอะไรคะ",
+      "cards": [
+        "ครั้งหน้าก่อนกดรับนัด",
+        "ลองถามว่า",
+        "วันนี้ต้องตัดสินใจเรื่องอะไรคะ"
+      ]
+    },
+    {
+      "id": "closing",
+      "image": "images/08-empty-room-email.png",
+      "image_prompt": "Shot: overhead wide view straight down on the same meeting table now empty, chairs pushed in neatly, one cream envelope shape lying in the center of the table. Table centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: มุมบนภาพกว้างมองตรงลงมาที่โต๊ะประชุมตัวเดิมที่ตอนนี้ว่างเปล่า เก้าอี้ดันเข้าเรียบร้อย มีรูปซองจดหมายสีครีมหนึ่งซองวางอยู่กลางโต๊ะ โต๊ะอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[softly] ถ้าไม่มีใครตอบได้... อีเมลฉบับเดียวก็พอ",
+      "cards": [
+        "ถ้าไม่มีใครตอบได้",
+        "อีเมลฉบับเดียวก็พอ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110901-j8xl",
+    "session": "7d04c5d9-4922-5355-bc03-e90d9911ba98"
+  }
+}

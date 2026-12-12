@@ -12,40 +12,54 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 | 004-2026-11-19-be-yourself | สิ่งที่เหนื่อยที่สุดในความรัก | self-love, self-worth | video | posted | 18.3s | 0 views / 0 likes / 0 saves |
 | 005-2026-11-20-dont-beg-for-attention | ถ้าต้องขอให้เขาสนใจ | self-worth, relationship-red-flags | image | posted | 16.2s | 0 views / 0 likes / 0 saves |
 | 006-2026-11-20-small-things | ความรักอยู่ในเรื่องเล็ก ๆ | true-love, small-gestures | image | posted | 19.5s | 0 views / 0 likes / 0 saves |
-| 007-2026-11-20-right-person-wrong-time | คนที่ใช่ในเวลาที่ไม่ใช่ | timing, letting-go | image | rendered | 14.6s | - |
-| 008-2026-11-20-love-yourself-first | รักตัวเองให้เป็นก่อน | self-love | image | rendered | 19.3s | - |
+| 007-2026-11-20-right-person-wrong-time | คนที่ใช่ในเวลาที่ไม่ใช่ | timing, letting-go | image | posted | 14.6s | 0 views / 0 likes / 0 saves |
+| 008-2026-11-20-love-yourself-first | รักตัวเองให้เป็นก่อน | self-love | image | posted | 19.3s | 0 views / 0 likes / 0 saves |
 | 009-2026-11-20-stop-waiting | เลิกรอคนที่ไม่กลับมา | letting-go, self-worth | image | posted | 15.7s | 0 views / 0 likes / 0 saves |
-| 010-2026-11-20-ordinary-days | อยากมีคนอยู่ด้วยในวันธรรมดา | true-love, partnership | image | rendered | 15.3s | - |
-| 011-2026-11-22-move-on-quietly | มูฟออนแบบเงียบ ๆ | moving-on, self-love | image | rendered | 14.7s | - |
-| 012-2026-11-22-kind-to-myself | ใจดีกับตัวเองตอนตีสอง | self-love | image | rendered | 16.7s | - |
+| 010-2026-11-20-ordinary-days | อยากมีคนอยู่ด้วยในวันธรรมดา | true-love, partnership | image | posted | 15.3s | 0 views / 0 likes / 0 saves |
+| 011-2026-11-22-move-on-quietly | มูฟออนแบบเงียบ ๆ | moving-on, self-love | image | posted | 14.7s | 0 views / 0 likes / 0 saves |
+| 012-2026-11-22-kind-to-myself | ใจดีกับตัวเองตอนตีสอง | self-love | image | posted | 16.7s | 0 views / 0 likes / 0 saves |
 | 013-2026-11-22-loved-alone | รักอยู่คนเดียว | unrequited | image | posted | 16.8s | 0 views / 0 likes / 0 saves |
-| 014-2026-11-22-if-we-met-later | ถ้าเราเจอกันตอนนี้ | timing, missing | image | rendered | 17.4s | - |
-| 015-2026-11-22-thank-you-ex | ขอบคุณคนที่เคยรัก | letting-go, gratitude | image | rendered | 15.5s | - |
-| 016-2026-11-24-love-yourself-too-little | 3 สัญญาณว่าคุณกำลังรักตัวเองน้อยเกินไป | self-love, signs-list | image | rendered | 27.5s | - |
-| 017-2026-11-24-dont-force-being-the-one | อย่าฝืนเป็นคนที่ใช่ ให้กับคนที่ไม่เลือกเรา | letting-go, self-worth | image | rendered | 20.5s | - |
-| 018-2026-11-24-talking-every-day-no-label | คุยกันทุกวัน แต่ยังไม่รู้ว่าเรียกว่าอะไร | situationship, humor | image | rendered | 26.3s | - |
-| 019-2026-11-24-eat-light-full-table | วันนี้กินเบา ๆ 3 ขวด... ตีสามหมดไป 3 ลัง | friendship, humor | image | draft | - | - |
-| 020-2026-11-24-good-night-20-more-minutes | คนคลั่งรักกับคำว่า ฝันดี ที่ต้องมีต่ออีก 20 นาที | couple-life, humor | image | draft | - | - |
+| 014-2026-11-22-if-we-met-later | ถ้าเราเจอกันตอนนี้ | timing, missing | image | posted | 17.4s | 0 views / 0 likes / 0 saves |
+| 015-2026-11-22-thank-you-ex | ขอบคุณคนที่เคยรัก | letting-go, gratitude | image | posted | 15.5s | 0 views / 0 likes / 0 saves |
+| 016-2026-11-24-love-yourself-too-little | 3 สัญญาณว่าคุณกำลังรักตัวเองน้อยเกินไป | self-love, signs-list | image | posted | 27.5s | 0 views / 0 likes / 0 saves |
+| 017-2026-11-24-dont-force-being-the-one | อย่าฝืนเป็นคนที่ใช่ ให้กับคนที่ไม่เลือกเรา | letting-go, self-worth | image | posted | 20.5s | 0 views / 0 likes / 0 saves |
+| 018-2026-11-24-talking-every-day-no-label | คุยกันทุกวัน แต่ยังไม่รู้ว่าเรียกว่าอะไร | situationship, humor | image | posted | 26.3s | 0 views / 0 likes / 0 saves |
+| 019-2026-11-24-eat-light-full-table | วันนี้กินเบา ๆ 3 ขวด... ตีสามหมดไป 3 ลัง | friendship, humor | image | posted | 20.2s | 0 views / 0 likes / 0 saves |
+| 020-2026-11-24-good-night-20-more-minutes | คนคลั่งรักกับคำว่า ฝันดี ที่ต้องมีต่ออีก 20 นาที | couple-life, humor | image | posted | 23.5s | 0 views / 0 likes / 0 saves |
+| 021-2026-11-26-no-reply-is-an-answer | การไม่ตอบ ก็คือคำตอบ | waiting, letting-go, texting | post | rendered | - | - |
+| 022-2026-11-26-habit-takes-time | ลบเบอร์ได้ แต่ลบความเคยชินต้องใช้เวลา | moving-on, missing, habit | post | rendered | - | - |
+| 023-2026-12-06-distance-is-not-silence | ระยะทางไม่ได้ทำให้รักหาย ความเงียบต่างหาก | partnership, texting, missing | image | posted | 21.4s | 0 views / 0 likes / 0 saves |
+| 024-2026-12-06-same-effort | เรือที่พายอยู่คนเดียว ไม่เคยไปถึงฝั่ง | partnership, true-love, self-worth | image | rendered | 23.5s | - |
+| 025-2026-12-06-choose-peace | ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ | letting-go, self-love, relationship-red-flags | image | rendered | 22.1s | - |
+| 026-2026-12-09-kept-the-screenshot | เลิกกันนานแล้ว แต่แคปแชตนั้นยังไม่กล้าลบ | moving-on, memories, self-love | image | rendered | 23.0s | - |
+| 027-2026-12-09-love-in-small-chores | เขาไม่เคยพูดว่ารัก แต่จานในซิงก์ไม่เคยค้างถึงเช้า | small-things, healthy-love, love-language | image | rendered | 20.9s | - |
 
 ## Tags
 
 - **couple-life** (1): 020
 - **friendship** (1): 019
 - **gratitude** (1): 015
+- **habit** (1): 022
+- **healthy-love** (1): 027
 - **humor** (3): 018, 019, 020
-- **letting-go** (4): 007, 009, 015, 017
-- **missing** (2): 001, 014
-- **moving-on** (3): 001, 003, 011
-- **partnership** (1): 010
-- **relationship-red-flags** (1): 005
-- **self-love** (6): 003, 004, 008, 011, 012, 016
-- **self-worth** (4): 004, 005, 009, 017
+- **letting-go** (6): 007, 009, 015, 017, 021, 025
+- **love-language** (1): 027
+- **memories** (1): 026
+- **missing** (4): 001, 014, 022, 023
+- **moving-on** (5): 001, 003, 011, 022, 026
+- **partnership** (3): 010, 023, 024
+- **relationship-red-flags** (2): 005, 025
+- **self-love** (8): 003, 004, 008, 011, 012, 016, 025, 026
+- **self-worth** (5): 004, 005, 009, 017, 024
 - **signs-list** (1): 016
 - **situationship** (1): 018
 - **small-gestures** (1): 006
+- **small-things** (1): 027
+- **texting** (2): 021, 023
 - **timing** (2): 007, 014
-- **true-love** (2): 006, 010
+- **true-love** (3): 006, 010, 024
 - **unrequited** (1): 013
+- **waiting** (1): 021
 
 ## Best performing (by views)
 
@@ -54,8 +68,11 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 3. 004-2026-11-19-be-yourself - 0 views / 0 likes / 0 saves
 4. 005-2026-11-20-dont-beg-for-attention - 0 views / 0 likes / 0 saves
 5. 006-2026-11-20-small-things - 0 views / 0 likes / 0 saves
-6. 009-2026-11-20-stop-waiting - 0 views / 0 likes / 0 saves
-7. 013-2026-11-22-loved-alone - 0 views / 0 likes / 0 saves
+6. 007-2026-11-20-right-person-wrong-time - 0 views / 0 likes / 0 saves
+7. 008-2026-11-20-love-yourself-first - 0 views / 0 likes / 0 saves
+8. 009-2026-11-20-stop-waiting - 0 views / 0 likes / 0 saves
+9. 010-2026-11-20-ordinary-days - 0 views / 0 likes / 0 saves
+10. 011-2026-11-22-move-on-quietly - 0 views / 0 likes / 0 saves
 
 ## Lines already used
 
@@ -167,3 +184,44 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - ฝันดีจริง ๆ แล้วนะ... วางก่อนสิ ไม่ เธอวางก่อน
 - รู้ตัวอีกที... เที่ยงคืนแล้ว
 - คืนนี้ใครวางก่อน... คอมเมนต์มาเลย
+
+### 021-2026-11-26-no-reply-is-an-answer - การไม่ตอบ ก็คือคำตอบ
+- ไม่ต้องรอแล้วนะ / การไม่ตอบ / ก็คือคำตอบแล้ว
+
+### 022-2026-11-26-habit-takes-time - ลบเบอร์ได้ แต่ลบความเคยชินต้องใช้เวลา
+- ลบเบอร์ได้ในวินาทีเดียว / แต่ลบความเคยชิน / ต้องใช้เวลา
+
+### 023-2026-12-06-distance-is-not-silence - ระยะทางไม่ได้ทำให้รักหาย ความเงียบต่างหาก
+- เราไม่ได้เลิกกัน... เพราะอยู่ไกล
+- ห่างกันหกร้อยกิโล... เรายังคุยกันได้ทุกคืน
+- จนข้อความเริ่มสั้นลง... แล้วก็หายไปเฉย ๆ
+- ระยะทางไม่เคยทำให้รักหาย... ความเงียบต่างหาก
+- คืนนี้... คุณกำลังเงียบใส่ใครอยู่หรือเปล่า
+
+### 024-2026-12-06-same-effort - เรือที่พายอยู่คนเดียว ไม่เคยไปถึงฝั่ง
+- เรือที่พายอยู่คนเดียว... ไม่เคยไปถึงฝั่ง
+- เราเป็นคนทักก่อน... เป็นคนนัด เป็นคนง้อทุกครั้ง
+- แล้วก็บอกตัวเองว่า... เดี๋ยวเขาก็ช่วยพาย
+- รักที่ดี... ไม่ใช่ใครรักมากกว่า แต่คือพายไปพร้อมกัน
+- เรือของคุณตอนนี้... มีคนพายอยู่กี่คน
+
+### 025-2026-12-06-choose-peace - ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ
+- ใจเต้นแรงทุกครั้ง... ที่เขาทักมา
+- รอข้อความ เดาใจเขา... นอนไม่หลับทั้งคืน
+- แล้วเราก็เรียกมันว่า... ความรัก
+- ที่แท้... นั่นไม่ใช่ใจเต้น มันคือใจไม่สงบ
+- เลือกคนที่อยู่ด้วยแล้ว... เรานอนหลับนะ
+
+### 026-2026-12-09-kept-the-screenshot - เลิกกันนานแล้ว แต่แคปแชตนั้นยังไม่กล้าลบ
+- เลิกกันมาปีนึงแล้ว... แคปแชตนั้นยังอยู่
+- ทุกครั้งที่ล้างเครื่อง... นิ้วก็ค้างอยู่ตรงปุ่มลบ
+- ไม่ได้อยากกลับไปหรอก... แค่ยังไม่กล้า
+- ที่เก็บไว้... ไม่ใช่เขา แต่เป็นวันที่เรายังกล้ารักใครสักคน
+- วันไหนพร้อม... ค่อยลบก็ได้นะ ไม่ต้องรีบ
+
+### 027-2026-12-09-love-in-small-chores - เขาไม่เคยพูดว่ารัก แต่จานในซิงก์ไม่เคยค้างถึงเช้า
+- อยู่ด้วยกันมาสิบปี... เขาไม่เคยพูดว่ารักเลย
+- แต่จานในซิงก์... ไม่เคยค้างถึงเช้า
+- ข้าวต้มตอนเราป่วย... ร่มที่วางไว้หน้าประตู
+- บางคนไม่พูดว่ารัก... เพราะเขาทำมันอยู่ทุกวัน
+- คนข้าง ๆ คุณ... บอกรักด้วยอะไร

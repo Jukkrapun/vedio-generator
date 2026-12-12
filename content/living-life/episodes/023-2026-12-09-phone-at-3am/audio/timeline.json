@@ -1,0 +1,83 @@
+{
+  "total": 27.78,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: medium close-up paper-cut scene of a faceless paper figure curled on its side in bed under layered wavy cream paper blankets, holding a small rectangle of glowing off-white paper (a phone) close to its head, rows of dusty blue paper hills of pillows and a round paper wall clock shape behind with no numbers. Figure centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background paper layers for depth parallax; clean cut edges. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: มีเดียมโคลสอัปฉากกระดาษตัดเป็นชั้น ตัวคนกระดาษไม่มีหน้านอนตะแคงขดตัวบนเตียงใต้ผ้าห่มกระดาษสีครีมที่เป็นลอนซ้อนกันหลายชั้น ถือแผ่นกระดาษสี่เหลี่ยมเล็ก ๆ สีขาวนวลที่เรืองแสง (มือถือ) ไว้ใกล้หัว ด้านหลังเป็นหมอนกระดาษสีฟ้าหม่นซ้อนเป็นเนิน และนาฬิกาแขวนกระดาษทรงกลมไม่มีตัวเลข ตัวคนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นกระดาษหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบตัดคม ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] ตีสามแล้ว… ไถมาสามชั่วโมง ใจกลับว่างกว่าเดิม",
+      "cards": [
+        "ตีสามแล้ว",
+        "ใจกลับว่างกว่าเดิม"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.78,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: wide paper-cut scene looking up from the glowing paper phone: dozens of small blank paper cards spiral upward out of it like a tall tower into a dusty blue paper sky, the tiny paper figure small at the bottom looking up. Spiral centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background paper layers for depth parallax; clean cut edges. No text, letters, images on the cards, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพกว้างฉากกระดาษตัด มองขึ้นจากมือถือกระดาษที่เรืองแสง การ์ดกระดาษเปล่าใบเล็ก ๆ หลายสิบใบหมุนเป็นเกลียวพุ่งขึ้นจากมือถือเหมือนหอคอยสูงขึ้นไปในท้องฟ้ากระดาษสีฟ้าหม่น ตัวคนกระดาษตัวเล็ก ๆ อยู่ด้านล่างเงยหน้ามอง เกลียวอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นกระดาษหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบตัดคม ไม่มีตัวอักษร ไม่มีภาพบนการ์ด ไม่มีโลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "ดูชีวิตคนอื่นเป็นร้อย… แต่ไม่มีอันไหนตอบคำถามในใจเราเลย",
+      "cards": [
+        "ดูชีวิตคนอื่นเป็นร้อย",
+        "แต่ไม่มีอันไหน\nตอบคำถามในใจเรา"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 5.23,
+      "end": 10.11,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: extreme close-up paper-cut detail of a paper hand's thumb mid-swipe on the glowing off-white paper phone, a hollow cut-out circle shape in the centre of the figure's paper chest just visible at the edge, layered blue-grey blanket folds around. Thumb and phone centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background paper layers for depth parallax; clean cut edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ รายละเอียดกระดาษตัด นิ้วโป้งของมือกระดาษกำลังเลื่อนจอบนมือถือกระดาษสีขาวนวลเรืองแสง ที่ขอบภาพเห็นรูกลมกลวงที่ถูกตัดออกตรงกลางอกกระดาษของตัวคน รอบ ๆ เป็นรอยพับผ้าห่มสีฟ้าเทาซ้อนชั้น นิ้วกับมือถืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นกระดาษหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบตัดคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "นิ้วยังเลื่อนต่อ… เหมือนรออะไรสักอย่าง ที่ไม่รู้ชื่อ",
+      "cards": [
+        "นิ้วยังเลื่อนต่อ",
+        "เหมือนรออะไรสักอย่าง\nที่ไม่รู้ชื่อ"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 10.56,
+      "end": 14.88,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: medium paper-cut scene of the faceless paper figure sitting up in bed, the paper phone now dark and lowered onto the blanket, a layered cream paper window behind with a small round pale paper moon and cut-out dusty blue clouds, the hollow circle in its chest softly backlit. Figure centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background paper layers for depth parallax; clean cut edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางฉากกระดาษตัด ตัวคนกระดาษไม่มีหน้านั่งขึ้นบนเตียง มือถือกระดาษตอนนี้จอดับและวางลงบนผ้าห่ม ด้านหลังเป็นหน้าต่างกระดาษสีครีมซ้อนชั้น มีพระจันทร์กระดาษกลมเล็กสีซีดกับเมฆที่ตัดจากกระดาษสีฟ้าหม่น รูกลมตรงอกมีแสงลอดจากด้านหลังเบา ๆ ตัวคนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นกระดาษหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบตัดคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] สิ่งที่รอ… อาจไม่ได้อยู่ในจอ แต่คือใครสักคน ที่บอกว่าพอแล้วนะ",
+      "cards": [
+        "สิ่งที่รอ อาจไม่ได้อยู่ในจอ",
+        "แต่คือใครสักคน\nที่บอกว่าพอแล้วนะ"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 15.33,
+      "end": 21.73,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: close-up paper-cut still life of the paper phone lying face down on a small cream paper nightstand, beside it the paper figure's hand resting open and relaxed on the blanket edge, soft dusty blue paper shadows, the pale paper moon visible in the window layer behind. Phone and hand centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background paper layers for depth parallax; clean cut edges. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปภาพนิ่งกระดาษตัด มือถือกระดาษคว่ำหน้าอยู่บนโต๊ะข้างเตียงกระดาษสีครีมใบเล็ก ข้าง ๆ มีมือของตัวคนกระดาษวางแบอย่างผ่อนคลายบนขอบผ้าห่ม เงากระดาษสีฟ้าหม่นนุ่ม ๆ เห็นพระจันทร์กระดาษสีซีดในชั้นหน้าต่างด้านหลัง มือถือกับมืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นกระดาษหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบตัดคม ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] งั้นฉันบอกเองนะ… พอแล้ว คว่ำจอลง แล้วนอนเถอะ",
+      "cards": [
+        "งั้นฉันบอกเองนะ",
+        "พอแล้ว คว่ำจอลง\nแล้วนอนเถอะ"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 22.18,
+      "end": 26.58,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "total": 22.26,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "extreme close-up of a hand holding a cream wedding invitation card with a dried flower, on a small cluttered rental-room desk at night, blank card with no readable text, cool moonlight from a window, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้มากของมือที่ถือการ์ดแต่งงานสีครีมมีดอกไม้แห้งติดอยู่ บนโต๊ะเล็ก ๆ รก ๆ ในห้องเช่าตอนกลางคืน การ์ดว่างไม่มีตัวหนังสือที่อ่านได้ แสงจันทร์เย็น ๆ ลอดจากหน้าต่าง วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[softly] เพื่อนส่งการ์ดแต่งงานมา... ส่วนเรายังเช่าห้องอยู่เลย",
+      "cards": [
+        "เพื่อนส่งการ์ดแต่งงานมา",
+        "ส่วนเรายังเช่าห้องอยู่"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.22,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "insight",
+      "image": "images/02-insight.png",
+      "image_prompt": "two young women seen from behind sitting side by side on an old city bus at dawn, heads leaning together, soft blue morning light through foggy windows, nostalgic memory feel, faces not visible, subjects centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "หญิงสาวสองคนมองจากด้านหลัง นั่งข้างกันบนรถเมล์เก่าในเมืองตอนรุ่งสาง ศีรษะเอนชิดกัน แสงเช้าสีฟ้านุ่ม ๆ ผ่านกระจกที่มีฝ้า ให้ความรู้สึกเป็นความทรงจำ ไม่เห็นหน้า ตัวละครอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "เคยนั่งรถเมล์คันเดียวกันทุกเช้า... ตอนนี้เขาไปไกลมาก",
+      "cards": [
+        "เคยนั่งรถเมล์คันเดียวกัน",
+        "ตอนนี้เขาไปไกลมาก"
+      ],
+      "audio": "01-insight.mp3",
+      "start": 4.67,
+      "end": 9.15,
+      "align": "01-insight.align.json"
+    },
+    {
+      "id": "setup-turn",
+      "image": "images/03-setup-turn.png",
+      "image_prompt": "top-down detail of a phone lighting up face-down-turned-up on a dark rumpled blanket, a single chat notification glow, screen blurred with no readable text, everything else in deep blue darkness, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมบนลงล่างระยะใกล้ของโทรศัพท์ที่สว่างขึ้นบนผ้าห่มสีเข้มยับ ๆ มีแสงแจ้งเตือนแชตหนึ่งข้อความ หน้าจอเบลอไม่มีตัวหนังสือที่อ่านได้ รอบ ๆ มืดเป็นสีน้ำเงินเข้ม วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "จนตีสองคืนนั้น... เขาทักมาประโยคเดียว",
+      "cards": [
+        "ตีสองคืนนั้น",
+        "เขาทักมาประโยคเดียว"
+      ],
+      "audio": "02-setup-turn.mp3",
+      "start": 9.6,
+      "end": 12.88,
+      "align": "02-setup-turn.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "close-up of a young woman in a dark room, face softly lit from below by a phone, eyes slightly widened and glossy, surprised then softening, face slightly out of focus, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพระยะใกล้ของหญิงสาวในห้องมืด ใบหน้าได้แสงนุ่ม ๆ จากโทรศัพท์จากด้านล่าง ตาเบิกเล็กน้อยและมีน้ำตาคลอ แปลกใจแล้วค่อย ๆ อ่อนลง ใบหน้าหลุดโฟกัสเล็กน้อย ตัวละครอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[pause] อิจฉาแกจัง... ยังได้เป็นตัวเองอยู่เลย",
+      "cards": [
+        "อิจฉาแกจัง",
+        "ยังได้เป็นตัวเองอยู่เลย"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 13.33,
+      "end": 16.77,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "wide shot of an empty night bus stop under a sodium-orange street lamp, a lone bus pulling away down a long road with distant city lights, calm and open, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้างของป้ายรถเมล์ว่าง ๆ ตอนกลางคืนใต้ไฟถนนสีส้ม รถเมล์คันเดียวกำลังแล่นออกไปตามถนนยาว มีแสงไฟเมืองอยู่ไกล ๆ ให้ความรู้สึกสงบและโล่ง วัตถุอยู่กลางเฟรมช่วงกลาง เว้นที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "[warmly] ไม่มีใครถึงก่อนหรอก... เราแค่ลงคนละป้าย",
+      "cards": [
+        "ไม่มีใครถึงก่อนหรอก",
+        "เราแค่ลงคนละป้าย"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 17.22,
+      "end": 21.06,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

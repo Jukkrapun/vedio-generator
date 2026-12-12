@@ -1,0 +1,50 @@
+{
+  "mode": "post",
+  "title": "ปฏิเสธงานได้ ไม่ได้แปลว่าไม่ทุ่มเท",
+  "tags": [
+    "boundaries",
+    "saying-no",
+    "self-worth"
+  ],
+  "posts": [],
+  "quote": [
+    "การปฏิเสธงานบ้าง",
+    "ไม่ได้แปลว่าไม่ทุ่มเท",
+    "แค่เริ่มทุ่มเทให้ตัวเองบ้างแล้ว"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "background": "season",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "music": {
+    "mood": "โล่งใจ อบอุ่น ช้า ให้กำลังใจเบา ๆ",
+    "picks": [
+      {
+        "song": "ไม่เป็นไร - Polycat",
+        "part": "ท่อนฮุก",
+        "why": "ความหมายตรงกับการยอมให้ตัวเองพักโดยไม่ต้องรู้สึกผิด"
+      },
+      {
+        "song": "เก่งแล้ว - Three Man Down",
+        "part": "ท่อนฮุก",
+        "why": "ชมคนที่ทำงานหนักมานาน เข้ากับคำว่าทุ่มเทให้ตัวเอง"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"calm lofi piano / gentle night\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [
+    {
+      "id": "post",
+      "image": "images/01-post.png",
+      "image_prompt": "soft pastel illustration of a quiet bedroom desk at night, a laptop gently closed, a phone turned face down beside a warm mug of tea, a small desk lamp with warm light, a window with soft night sky and a few city lights, calm and relieved mood, large calm empty area in the upper and middle part of the frame for a quote, vertical 9:16",
+      "image_prompt_th": "ภาพวาดโทนพาสเทลนุ่ม ๆ ของโต๊ะทำงานในห้องนอนตอนกลางคืน แล็ปท็อปถูกปิดลงเบา ๆ โทรศัพท์คว่ำหน้าวางข้างแก้วชาอุ่น ๆ โคมไฟโต๊ะเล็กแสงอุ่น หน้าต่างเห็นท้องฟ้ากลางคืนนุ่ม ๆ และไฟเมืองไม่กี่ดวง อารมณ์สงบและโล่งใจ มีพื้นที่ว่างกว้าง ๆ ช่วงบนและกลางภาพไว้วางคำคม แนวตั้ง 9:16"
+    }
+  ],
+  "review": {
+    "stage": "done"
+  }
+}

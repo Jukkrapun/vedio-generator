@@ -1,0 +1,47 @@
+{
+  "mode": "post",
+  "title": "น้ำตาที่ไหลไม่ได้สูญเปล่า",
+  "tags": [
+    "crying",
+    "letting-go",
+    "self-kindness",
+    "song-inspired"
+  ],
+  "posts": [],
+  "quote": [
+    "คืนที่ร้องไห้จนหลับ",
+    "ไม่ใช่คืนที่เราอ่อนแอ",
+    "แต่เป็นคืนที่ใจ",
+    "ยอมวางของหนักลงสักที"
+  ],
+  "signature": "ตอนตีสอง",
+  "quote_position": "center",
+  "background": "season",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "music": {
+    "mood": "เศร้าเบา ๆ แต่ปล่อยวาง ไม่ฟูมฟาย",
+    "picks": [
+      {
+        "song": "น้ำตาที่เสียไป - NOS",
+        "part": "ท่อนฮุก",
+        "why": "เพลงที่เป็นแรงบันดาลใจของโพสต์ (ติดชาร์ต TikTok Thailand) เรื่องน้ำตาเหมือนกัน แต่โพสต์มองกลับว่าน้ำตาไม่ได้เสียเปล่า"
+      },
+      {
+        "song": "ฝนตกไหม - Three Man Down",
+        "part": "ท่อนแรก",
+        "why": "ช้า เงียบ เหมือนนั่งอยู่คนเดียวตอนดึก คนคุ้นเพลง"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"sad piano / soft night\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [],
+  "review": {
+    "stage": "done",
+    "order": "20261128-012539-6fb3",
+    "session": "c020c965-9a3b-57e9-8c29-ed0d63805965"
+  }
+}

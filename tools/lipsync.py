@@ -23,7 +23,10 @@ host.mp4 already matches, so re-running never pays twice.
 import hashlib
 import json
 import sys
+import ssl
 import urllib.request
+
+import certifi
 from pathlib import Path
 
 import fal_client
@@ -115,7 +118,11 @@ def run_fal(job: dict) -> Path:
         )
     finally:
         prepared.unlink(missing_ok=True)
-    urllib.request.urlretrieve(result["video"]["url"], job["out"])
+    url = result["video"]["url"]
+    print(f"Result: {url}")  # printed first so a failed download can be fetched by hand (run is already paid)
+    ctx = ssl.create_default_context(cafile=certifi.where())  # Windows Python lacks the CA chain fal's CDN needs
+    with urllib.request.urlopen(url, context=ctx) as resp:
+        job["out"].write_bytes(resp.read())
     return finish(job)
 
 

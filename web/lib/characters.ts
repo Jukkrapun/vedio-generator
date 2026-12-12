@@ -44,11 +44,15 @@ async function readJson(file: string): Promise<Record<string, unknown> | null> {
 /** Episodes that use each character (characters / narrator / host.character keys). */
 async function usage(): Promise<Map<string, CharacterUse[]>> {
   const out = new Map<string, CharacterUse[]>();
-  for (const series of await listSeries()) {
+  // read all episode.json files in parallel, then walk them in order
+  const all = (await Promise.all((await listSeries()).map(async series => {
     const eps = path.join(ROOT, "content", seriesPath(series), "episodes");
-    if (!existsSync(eps)) continue;
-    for (const slug of await fs.readdir(eps)) {
-      const ep = await readJson(path.join(eps, slug, "episode.json"));
+    if (!existsSync(eps)) return [];
+    const slugs = await fs.readdir(eps);
+    return Promise.all(slugs.map(async slug => ({ series, slug, ep: await readJson(path.join(eps, slug, "episode.json")) })));
+  }))).flat();
+  for (const { series, slug, ep } of all) {
+    {
       if (!ep) continue;
       const roles = new Map<string, string[]>();
       const add = (who: unknown, role: string) => { if (typeof who === "string") roles.set(who, [...(roles.get(who) ?? []), role]); };

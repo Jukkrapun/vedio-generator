@@ -1,0 +1,17 @@
+{
+  "note": "POC 2026-12-07: Wan 2.2 TI2V-5B image-to-video, my-friend look. Run: tools/wan_vast.py content/poc/wan/shots.json",
+  "shots": [
+    {
+      "name": "01-duo-laugh",
+      "image": "shared/characters/bank/reference/duo-anchor.png",
+      "prompt": "Caricature digital painting, night street food market. The thin man with the big afro laughs hard and points at his friend, shoulders shaking. The round-faced man looks at his phone, then slowly turns his eyes to his friend with a deadpan smirk. Bokeh string lights flicker, steam rises from food stalls in the background, people walk by blurred. Static camera, subtle handheld feel. Faces and outfits stay consistent.",
+      "frames": 121
+    },
+    {
+      "name": "02-duo-sip",
+      "image": "shared/characters/bank/reference/duo-anchor.png",
+      "prompt": "Caricature digital painting, night street food market. The round-faced man puts his phone down and sips iced tea through the straw, unimpressed. The afro man leans back on the red stool and throws his hands up dramatically. Slow camera push-in. Warm string lights, steam in background. Faces and outfits stay consistent.",
+      "frames": 121
+    }
+  ]
+}

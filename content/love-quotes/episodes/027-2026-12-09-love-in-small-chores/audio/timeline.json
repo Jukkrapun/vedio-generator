@@ -1,0 +1,83 @@
+{
+  "total": 20.9,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "side-angle close-up of a dish rack beside a kitchen sink in early morning, clean plates standing in a row still dripping, orange sunlight shapes across them, cobalt blue shadows, tender surprising mood, rack centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัปมุมด้านข้าง ที่คว่ำจานข้างซิงก์ในครัวยามเช้าตรู่ จานสะอาดตั้งเรียงแถวยังมีน้ำหยด แสงแดดสีส้มพาดเป็นรูปทรงบนจาน เงาสีน้ำเงินโคบอลต์ อารมณ์อ่อนโยนและชวนแปลกใจ ที่คว่ำจานอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] อยู่ด้วยกันมาสิบปี... เขาไม่เคยพูดว่ารักเลย",
+      "cards": [
+        "อยู่ด้วยกันมาสิบปี",
+        "เขาไม่เคยพูดว่ารักเลย"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.22,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "wide side-view of a small morning kitchen in profile, an empty clean sink under a window, two mugs drying upside down, long orange sun beams falling across the counter, cobalt blue walls, quiet ordinary mood, sink centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมกว้างด้านข้าง ครัวเล็ก ๆ ยามเช้าในมุมโปรไฟล์ ซิงก์ว่างสะอาดใต้หน้าต่าง แก้วมัคสองใบคว่ำตากไว้ ลำแสงแดดสีส้มยาว ๆ พาดผ่านเคาน์เตอร์ ผนังสีน้ำเงินโคบอลต์ อารมณ์เงียบ ๆ ธรรมดา ซิงก์อยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "แต่จานในซิงก์... ไม่เคยค้างถึงเช้า",
+      "cards": [
+        "แต่จานในซิงก์",
+        "ไม่เคยค้างถึงเช้า"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.67,
+      "end": 7.63,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "side-angle detail of a pot of rice porridge with a ladle on a stove, steam drawn as orange halftone curls, a folded umbrella leaning by the door in the cobalt blue background, caring mood, pot centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพรายละเอียดมุมด้านข้าง หม้อข้าวต้มมีทัพพีวางบนเตา ไอร้อนวาดเป็นเกลียวฮาล์ฟโทนสีส้ม ร่มพับพิงอยู่ข้างประตูในพื้นหลังสีน้ำเงินโคบอลต์ อารมณ์ใส่ใจดูแล หม้ออยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "ข้าวต้มตอนเราป่วย... ร่มที่วางไว้หน้าประตู",
+      "cards": [
+        "ข้าวต้มตอนเราป่วย",
+        "ร่มที่วางไว้หน้าประตู"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 8.08,
+      "end": 11.84,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "side-angle close-up of two toothbrushes leaning together in one cup on a sunny windowsill, big orange sun disc behind them, cobalt blue tiles, warm realisation mood, cup centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพโคลสอัปมุมด้านข้าง แปรงสีฟันสองอันพิงกันอยู่ในแก้วใบเดียวบนขอบหน้าต่างที่มีแดด วงกลมดวงอาทิตย์สีส้มใหญ่อยู่ด้านหลัง กระเบื้องสีน้ำเงินโคบอลต์ อารมณ์อบอุ่นแบบเพิ่งเข้าใจ แก้วอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] บางคนไม่พูดว่ารัก... เพราะเขาทำมันอยู่ทุกวัน",
+      "cards": [
+        "บางคนไม่พูดว่ารัก",
+        "เพราะเขาทำมันอยู่ทุกวัน"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 12.29,
+      "end": 16.21,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "side view of a small kitchen table by a window in full morning light, two breakfast plates and two cups set facing each other, orange light and cobalt blue shadows, gentle content mood, table centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมุมด้านข้าง โต๊ะกินข้าวเล็ก ๆ ริมหน้าต่างในแสงเช้าเต็มที่ จานอาหารเช้าสองจานและแก้วสองใบวางหันหน้าเข้าหากัน แสงสีส้มกับเงาสีน้ำเงินโคบอลต์ อารมณ์อิ่มใจอ่อนโยน โต๊ะอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] คนข้าง ๆ คุณ... บอกรักด้วยอะไร",
+      "cards": [
+        "คนข้าง ๆ คุณ",
+        "บอกรักด้วยอะไร"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 16.66,
+      "end": 19.7,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

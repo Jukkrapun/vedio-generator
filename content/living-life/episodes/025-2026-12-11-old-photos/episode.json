@@ -1,0 +1,90 @@
+{
+  "mode": "image",
+  "title": "เจอรูปเก่า แล้วคิดถึงตัวเองตอนนั้น",
+  "tags": [
+    "nostalgia",
+    "old-photos",
+    "past-self",
+    "self-kindness",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "faded instant-film (Polaroid-like) photograph, soft bright early-afternoon daylight, low contrast with milky lifted blacks, washed-out pastel palette of mint #BFE3D0, peach #F4C7A8 and powder cream #F6EFE1 with slightly cyan-shifted shadows, gentle warm light leak on one edge, soft focus and mild chemical grain, no white border, airy and tender nostalgic mood, people seen from behind or too far away to show faces",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: over-the-shoulder close-up of a young adult lying on a bed with pale mint sheets in bright afternoon light, holding a phone whose screen shows only a soft blurry pastel photo of a sunny place (no interface, no text), thumb resting still on the screen. Phone and hand centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. Natural hand with five fingers. No text, letters, app icons, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปข้ามไหล่ คนวัยทำงานนอนบนเตียงผ้าปูสีมิ้นต์อ่อนในแสงบ่ายที่สว่าง ถือมือถือที่จอแสดงแค่รูปสีพาสเทลเบลอ ๆ ของที่ที่มีแดด (ไม่มีหน้าแอป ไม่มีตัวอักษร) นิ้วโป้งวางนิ่งอยู่บนจอ มือถือกับมืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ มือเป็นธรรมชาติห้านิ้ว ไม่มีตัวอักษร ไอคอนแอป โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] เจอรูปเก่าในเครื่อง… แล้วอยากกอดคนในรูปจัง",
+      "cards": [
+        "เจอรูปเก่าในเครื่อง",
+        "แล้วอยากกอด\nคนในรูปจัง"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: wide faded instant-film photo of a teenager in a loose white school-style shirt seen from behind, sitting on a low seawall facing a hazy pastel sea in the afternoon, a bicycle leaning nearby, soft light leak on the left edge. Teen centered and small in the frame. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพกว้างโทนฟิล์มโพลารอยด์ซีด วัยรุ่นใส่เสื้อเชิ้ตขาวหลวม ๆ แบบชุดนักเรียน เห็นจากด้านหลัง นั่งบนกำแพงกันคลื่นเตี้ย ๆ หันหน้าไปทางทะเลสีพาสเทลที่มีหมอกบาง ๆ ตอนบ่าย มีจักรยานจอดพิงอยู่ใกล้ ๆ มีแสงรั่วนุ่ม ๆ ที่ขอบซ้าย วัยรุ่นอยู่กลางเฟรมและตัวเล็กในภาพ แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "ตอนนั้นยังไม่รู้เลย… ว่าข้างหน้าจะต้องเจออะไรอีกเยอะ",
+      "cards": [
+        "ตอนนั้นยังไม่รู้เลย",
+        "ว่าข้างหน้า\nจะต้องเจออะไรอีกเยอะ"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: medium faded instant-film photo of the same teenager from behind, mid-jump with arms thrown up on a sunny pastel beach, motion slightly blurred, sand kicked up, peach-tinted sky. Teen centered, no face visible. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางโทนฟิล์มโพลารอยด์ซีด วัยรุ่นคนเดิมเห็นจากด้านหลัง กำลังกระโดดชูแขนขึ้นฟ้าบนชายหาดสีพาสเทลที่มีแดด ภาพเบลอจากการเคลื่อนไหวนิด ๆ ทรายกระเด็นขึ้น ท้องฟ้าอมสีพีช วัยรุ่นอยู่กลางเฟรม ไม่เห็นหน้า แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "ยิ้มกว้างกว่านี้… กล้ากว่านี้ตั้งเยอะ",
+      "cards": [
+        "ยิ้มกว้างกว่านี้",
+        "กล้ากว่านี้ตั้งเยอะ"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: medium faded instant-film photo of the young adult now, seen from behind, sitting on the edge of the bed by an open window with sheer curtains lifting in the afternoon breeze, shoulders soft, the phone resting face down on the mint sheets beside them, pastel light pouring in. Person centered, no face. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางโทนฟิล์มโพลารอยด์ซีด คนวัยทำงานในปัจจุบันเห็นจากด้านหลัง นั่งที่ขอบเตียงข้างหน้าต่างที่เปิดอยู่ ผ้าม่านโปร่งปลิวเพราะลมบ่าย ไหล่ผ่อนลง มือถือคว่ำอยู่บนผ้าปูสีมิ้นต์ข้างตัว แสงพาสเทลส่องเข้ามา คนอยู่กลางเฟรม ไม่เห็นหน้า แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] แต่เด็กคนนั้นไม่ได้หายไปไหน… เขาคือคนที่พาเรารอดมาถึงวันนี้",
+      "cards": [
+        "เด็กคนนั้น\nไม่ได้หายไปไหน",
+        "เขาคือคนที่พาเรา\nรอดมาถึงวันนี้"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: close-up faded instant-film still life of an old printed instant photo (showing only a tiny blurry figure on a pastel beach) tucked into the edge of a window frame, the afternoon breeze lifting the sheer curtain beside it, sunlight and a soft light leak. Photo centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No handwriting, text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปภาพนิ่งโทนฟิล์มโพลารอยด์ซีด รูปโพลารอยด์เก่าที่ปริ้นต์ออกมา (เห็นแค่คนตัวเล็กเบลอ ๆ บนชายหาดสีพาสเทล) เสียบอยู่ที่ขอบกรอบหน้าต่าง ข้าง ๆ มีผ้าม่านโปร่งปลิวตามลมบ่าย มีแดดและแสงรั่วนุ่ม ๆ รูปอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีลายมือ ตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] ลองบอกเขาสักคำสิ… ว่าตอนนี้เราโอเคนะ",
+      "cards": [
+        "ลองบอกเขาสักคำสิ",
+        "ว่าตอนนี้\nเราโอเคนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110900-s8wt",
+    "session": "c8f1af6e-ea30-5fcc-96f6-f9519c8f49be"
+  }
+}

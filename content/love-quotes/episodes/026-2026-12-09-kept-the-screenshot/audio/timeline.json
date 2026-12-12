@@ -1,0 +1,83 @@
+{
+  "total": 22.98,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "extreme macro of a clear glass of water on a pale table, a glowing phone screen behind it refracted and upside-down inside the water as soft dusty-pink and mint blocks of light (chat bubbles shapes, no readable text), tiny bubbles on the glass, wistful mood, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมาโครระยะใกล้มาก แก้วน้ำใสบนโต๊ะสีอ่อน จอมือถือที่สว่างอยู่ด้านหลังหักเหกลับหัวอยู่ในน้ำ เป็นก้อนแสงสีชมพูหม่นและเขียวมิ้นต์นุ่ม ๆ (รูปทรงกล่องแชต ไม่มีตัวหนังสืออ่านได้) มีฟองอากาศเล็ก ๆ เกาะแก้ว อารมณ์คิดถึง วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[softly] เลิกกันมาปีนึงแล้ว... แคปแชตนั้นยังอยู่",
+      "cards": [
+        "เลิกกันมาปีนึงแล้ว",
+        "แคปแชตนั้นยังอยู่"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.66,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "macro side view of the edge of a phone lying on a mint-green linen cloth, screen glowing dusty pink, a soft blurred red-pink rounded button shape near the screen corner (no icon, no text), droplets of spilled water catching the light in the foreground, hesitant mood, no hands, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมาโครมุมข้าง ขอบมือถือวางบนผ้าลินินสีเขียวมิ้นต์ จอเรืองแสงสีชมพูหม่น มีรูปทรงปุ่มกลมสีชมพูแดงเบลอ ๆ ใกล้มุมจอ (ไม่มีไอคอน ไม่มีตัวหนังสือ) หยดน้ำที่หกอยู่ด้านหน้ารับแสงระยิบ อารมณ์ลังเล ไม่มีมือ วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "ทุกครั้งที่ล้างเครื่อง... นิ้วก็ค้างอยู่ตรงปุ่มลบ",
+      "cards": [
+        "ทุกครั้งที่ล้างเครื่อง",
+        "นิ้วก็ค้างอยู่ตรงปุ่มลบ"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.11,
+      "end": 7.79,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "macro top-down view of a single water droplet on the glass of a dark phone screen, inside the droplet a tiny refracted glow of pink and mint light like an old memory, rest of the frame soft creamy blur, tender quiet mood, droplet centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมาโครมุมบน หยดน้ำหยดเดียวบนกระจกจอมือถือที่ดับอยู่ ข้างในหยดน้ำมีแสงชมพูและมิ้นต์หักเหเล็ก ๆ เหมือนความทรงจำเก่า ส่วนที่เหลือของภาพเบลอนุ่มสีครีม อารมณ์อ่อนโยนเงียบ ๆ หยดน้ำอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "ไม่ได้อยากกลับไปหรอก... แค่ยังไม่กล้า",
+      "cards": [
+        "ไม่ได้อยากกลับไปหรอก",
+        "แค่ยังไม่กล้า"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 8.24,
+      "end": 11.76,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "macro of a glass of water now catching clear soft daylight, the refraction inside shows only a pale pink sky shape instead of the screen, light caustics in mint and rose spilling across a cream table, realisation mood, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมาโครแก้วน้ำที่ตอนนี้รับแสงกลางวันนุ่มใส ภาพหักเหในแก้วเหลือแค่รูปทรงท้องฟ้าสีชมพูอ่อนแทนจอมือถือ ประกายแสงหักเหสีมิ้นต์และชมพูกุหลาบกระจายบนโต๊ะสีครีม อารมณ์ตระหนักรู้ วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[pause] ที่เก็บไว้... ไม่ใช่เขา แต่เป็นวันที่เรายังกล้ารักใครสักคน",
+      "cards": [
+        "ที่เก็บไว้ ไม่ใช่เขา",
+        "แต่เป็นวันที่เรา\nยังกล้ารักใครสักคน"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 12.21,
+      "end": 17.81,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "macro of a phone lying face-down on mint linen beside a half-empty glass of water, soft morning daylight, rose and cream highlights, calm unhurried mood, subjects centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt_th": "ภาพมาโคร มือถือคว่ำหน้าจออยู่บนผ้าลินินสีมิ้นต์ ข้าง ๆ แก้วน้ำที่เหลือครึ่งแก้ว แสงเช้านุ่ม ๆ ไฮไลต์สีชมพูกุหลาบและครีม อารมณ์สงบไม่เร่งรีบ วัตถุอยู่กลางภาพช่วงกลาง เว้นที่ว่างด้านบนและล่าง ภาพแนวตั้ง 9:16",
+      "text": "[warmly] วันไหนพร้อม... ค่อยลบก็ได้นะ ไม่ต้องรีบ",
+      "cards": [
+        "วันไหนพร้อม ค่อยลบก็ได้",
+        "ไม่ต้องรีบ"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 18.26,
+      "end": 21.78,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

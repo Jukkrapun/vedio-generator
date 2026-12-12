@@ -1,0 +1,162 @@
+{
+  "total": 29.96,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-rule.png",
+      "image_prompt": "Low-angle close-up from outside the glass door of a convenience store at 2 a.m.: Kong steps through the doorway pointing straight at the camera, big toothy grin, holding an empty shopping basket up like a trophy; cold white-green fluorescent glow behind him, dark night sky above the bright doorway. Bank small and blurred behind him. Kong's face centered in the middle third, empty space top and bottom.",
+      "image_prompt_th": "มุมต่ำระยะใกล้จากนอกประตูกระจกร้านสะดวกซื้อตอนตีสอง ก้องก้าวผ่านประตูชี้ตรงมาที่กล้อง ยิ้มกว้างเห็นฟัน ชูตะกร้าเปล่าเหมือนถ้วยรางวัล แสงฟลูออเรสเซนต์ขาวอมเขียวอยู่ด้านหลัง ท้องฟ้ามืดเหนือประตูที่สว่าง แบงค์ตัวเล็กเบลออยู่ด้านหลัง หน้าก้องอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "ตีสองแล้ว ใครหยิบของเยอะสุด คนนั้นจ่าย!",
+      "cards": [
+        "ใครหยิบเยอะสุด",
+        "คนนั้นจ่าย!"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.74,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-ok",
+      "speaker": "bank",
+      "image": "images/02-bank-one-bottle.png",
+      "image_prompt": "Medium close-up of Bank in a bright aisle, deadpan smug half-smile, eyes half shut, holding up a single small water bottle between two fingers; harsh overhead white-green fluorescent light, shelves blurred behind. Face centered.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ในทางเดินที่สว่าง หน้านิ่งยิ้มมุมปาก ตาครึ่งปิด ชูน้ำเปล่าขวดเล็กขวดเดียวด้วยสองนิ้ว แสงฟลูออเรสเซนต์ขาวอมเขียวจากเพดาน ชั้นวางเบลอด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "ตกลง",
+      "cards": [
+        "ตกลง"
+      ],
+      "audio": "01-bank-ok.mp3",
+      "start": 4.04,
+      "end": 4.92,
+      "align": "01-bank-ok.align.json"
+    },
+    {
+      "id": "kong-notice",
+      "speaker": "kong",
+      "image": "images/03-kong-basket-full.png",
+      "image_prompt": "Top-down shot looking into Kong's overflowing basket full of chip bags, instant noodles and sausages (no readable labels), Kong's shocked face peeking over the rim at the top of the basket, eyes wide, mouth open; cold white floor tiles. Face inside the middle area, not at the top edge.",
+      "image_prompt_th": "มุมมองจากบนลงล่างในตะกร้าก้องที่ล้นไปด้วยถุงขนม บะหมี่กึ่งสำเร็จรูป ไส้กรอก (ไม่มีฉลากอ่านออก) หน้าก้องโผล่ตกใจที่ขอบตะกร้า ตาโต อ้าปาก พื้นกระเบื้องขาวเย็น หน้าอยู่ในพื้นที่กลาง ไม่ชิดขอบบน",
+      "text": "เดี๋ยว นายถือน้ำขวดเดียวเหรอ",
+      "cards": [
+        "เดี๋ยว",
+        "นายถือน้ำขวดเดียวเหรอ"
+      ],
+      "audio": "02-kong-notice.mp3",
+      "start": 5.22,
+      "end": 7.7,
+      "align": "02-kong-notice.align.json"
+    },
+    {
+      "id": "bank-rule",
+      "speaker": "bank",
+      "image": "images/04-bank-shrug.png",
+      "image_prompt": "Close-up of Bank shrugging with the water bottle, tiny smug smile, eyes closed, a soft green glow from the fridge doors on one side of his face. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ยักไหล่ถือขวดน้ำ ยิ้มมุมปากนิด ๆ หลับตา แสงเขียวอ่อนจากประตูตู้แช่ส่องข้างหนึ่งของหน้า หน้าอยู่กลางภาพ",
+      "text": "กฎของนายเองนะ",
+      "cards": [
+        "กฎของนายเองนะ"
+      ],
+      "audio": "03-bank-rule.mp3",
+      "start": 8.0,
+      "end": 9.44,
+      "align": "03-bank-rule.align.json"
+    },
+    {
+      "id": "kong-new-rule",
+      "speaker": "kong",
+      "image": "images/05-kong-pose.png",
+      "image_prompt": "Kong striking a dramatic model pose in front of the glowing drinks fridge, one hand in his afro, chin up, eyes closed with confidence; fridge light as a bright white-green rim light. Full upper body centered, empty space top and bottom.",
+      "image_prompt_th": "ก้องโพสท่านายแบบเวอร์ ๆ หน้าตู้แช่เครื่องดื่มที่เรืองแสง มือหนึ่งจับทรงแอฟโฟร เชิดคาง หลับตาอย่างมั่นใจ แสงตู้แช่เป็นไฟขอบสีขาวอมเขียว ครึ่งตัวบนอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "งั้นเปลี่ยนกฎ คนหล่อสุดจ่าย",
+      "cards": [
+        "เปลี่ยนกฎ",
+        "คนหล่อสุดจ่าย"
+      ],
+      "audio": "04-kong-new-rule.mp3",
+      "start": 9.74,
+      "end": 12.22,
+      "align": "04-kong-new-rule.align.json"
+    },
+    {
+      "id": "bank-burn",
+      "speaker": "bank",
+      "image": "images/06-two-shot-burn.png",
+      "image_prompt": "Two-shot in the aisle: Bank in the foreground, flat deadpan face, not even looking at Kong; Kong behind him frozen mid-pose, smile cracking. Cold fluorescent light, shelves receding. Both faces in the middle third.",
+      "image_prompt_th": "สองคนในทางเดิน แบงค์อยู่ด้านหน้าหน้านิ่งสนิท ไม่หันไปมองก้องเลย ก้องอยู่ข้างหลังค้างท่าโพส รอยยิ้มเริ่มแตก แสงฟลูออเรสเซนต์เย็น ชั้นวางลึกเข้าไป หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "ได้ งั้นนายรอดแน่นอน",
+      "cards": [
+        "งั้นนายรอดแน่นอน"
+      ],
+      "audio": "05-bank-burn.mp3",
+      "start": 12.52,
+      "end": 14.76,
+      "align": "05-bank-burn.align.json"
+    },
+    {
+      "id": "twist-counter",
+      "speaker": "kong",
+      "image": "images/07-counter-twist.png",
+      "image_prompt": "At the checkout counter: Kong staring down at his basket which now holds extra snacks, gummies and a big pack of crispy pork skin that are clearly not his, eyes huge with dawning realization; behind the counter glass, the dark sky outside. Kong's face centered.",
+      "image_prompt_th": "ที่เคาน์เตอร์จ่ายเงิน ก้องจ้องตะกร้าตัวเองที่ตอนนี้มีขนม เยลลี่ และแคบหมูห่อใหญ่เพิ่มขึ้นมาซึ่งไม่ใช่ของเขาแน่ ๆ ตาโตเพราะเพิ่งรู้ตัว ด้านหลังกระจกเป็นท้องฟ้ามืดข้างนอก หน้าก้องอยู่กลางภาพ",
+      "text": "เดี๋ยวนะ… ขนมพวกนี้ ไม่ใช่ของเรานี่",
+      "cards": [
+        "เดี๋ยวนะ…",
+        "ขนมพวกนี้ไม่ใช่ของเรา"
+      ],
+      "audio": "06-twist-counter.mp3",
+      "start": 15.06,
+      "end": 18.58,
+      "align": "06-twist-counter.align.json"
+    },
+    {
+      "id": "bank-punch",
+      "speaker": "bank",
+      "image": "images/08-bank-reveal.png",
+      "image_prompt": "Close-up of Bank leaning on the counter, finally smiling a wide sly grin, slowly sliding one last snack bag into Kong's basket with one finger; white-green light from below the counter. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้พิงเคาน์เตอร์ ในที่สุดก็ยิ้มกว้างแบบเจ้าเล่ห์ ค่อย ๆ ใช้นิ้วเดียวดันขนมถุงสุดท้ายเข้าตะกร้าก้อง แสงขาวอมเขียวจากใต้เคาน์เตอร์ หน้าอยู่กลางภาพ",
+      "text": "ก็ตะกร้านายเยอะสุดไง จ่ายเลย คนหล่อ",
+      "cards": [
+        "ตะกร้านายเยอะสุด",
+        "จ่ายเลย คนหล่อ"
+      ],
+      "audio": "07-bank-punch.mp3",
+      "start": 18.88,
+      "end": 22.72,
+      "align": "07-bank-punch.align.json"
+    },
+    {
+      "id": "kong-honest",
+      "speaker": "kong",
+      "image": "images/09-outside-sit.png",
+      "image_prompt": "Wide shot outside the store: both sitting on the curb, the bright white-green shopfront behind them cutting a hard rectangle into the dark night sky, reflections on wet asphalt; Kong holding a fat plastic bag, smiling softly at nothing; Bank eating chips. Both figures in the middle third, sky above.",
+      "image_prompt_th": "ภาพกว้างหน้าร้าน ทั้งคู่นั่งบนขอบฟุตบาท หน้าร้านสว่างขาวอมเขียวด้านหลังตัดเป็นสี่เหลี่ยมคมกับท้องฟ้ากลางคืนที่มืด เงาสะท้อนบนพื้นถนนเปียก ก้องถือถุงพลาสติกอ้วน ๆ ยิ้มเบา ๆ ลอย ๆ แบงค์กินขนม ทั้งสองอยู่ช่วงกลางภาพ ท้องฟ้าด้านบน",
+      "text": "ตีสองแล้วยังมีคนให้โดนแกง… ก็ดีเหมือนกันนะ",
+      "cards": [
+        "ตีสองแล้วยังมีคนให้โดนแกง",
+        "ก็ดีเหมือนกันนะ"
+      ],
+      "audio": "08-kong-honest.mp3",
+      "start": 23.02,
+      "end": 27.18,
+      "align": "08-kong-honest.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "bank",
+      "image": "images/10-bank-button.png",
+      "image_prompt": "Close-up of Bank on the curb, mouth full of chips, deadpan, holding out his open palm toward Kong without looking; Kong's surprised face soft-focused at the edge. Store light from behind as a white-green rim. Bank's face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้บนขอบฟุตบาท ปากเต็มไปด้วยขนม หน้านิ่ง ยื่นฝ่ามือไปหาก้องโดยไม่หันมอง หน้าก้องตกใจเบลออยู่ริมภาพ แสงร้านจากด้านหลังเป็นไฟขอบขาวอมเขียว หน้าแบงค์อยู่กลางภาพ",
+      "text": "ค่าถุงด้วยนะ",
+      "cards": [
+        "ค่าถุงด้วยนะ"
+      ],
+      "audio": "09-button.mp3",
+      "start": 27.48,
+      "end": 28.76,
+      "align": "09-button.align.json"
+    }
+  ]
+}

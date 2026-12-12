@@ -8,39 +8,52 @@ publish_date:
 Mood: อ่อนโยน · โหมด image · 4 ภาพ (~4–5 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
 
 ## hook
-[softly] ช่วงนี้ไม่ได้ทำอะไรสำเร็จเลย...
+[softly] ช่วงนี้ไม่ได้ทำอะไรสำเร็จเลย…
 
 ## body-1
-แค่ตื่น ไปทำงาน กินข้าว กลับมานอน
+แค่ตื่น ไปทำงาน กินข้าว กลับมานอน… วนอยู่แค่นั้น
 
 ## twist
-[pause] แต่การผ่านแต่ละวันมาได้... ก็คือความสำเร็จแล้ว
+[pause] แต่เสื้อทุกตัวบนราวนี้… คือทุกวันที่เราผ่านมาได้
 
 ## closing
-[warmly] ไหวแค่นี้... ก็เก่งมากแล้วนะ
+[warmly] ไหวแค่นี้… ก็เก่งมากแล้วนะ
+
+## Art direction (art-director, รอบ 2)
+
+ร่างแรกใช้ look ค่าเริ่มต้นของซีรีส์ (โคมโต๊ะ + ครัว + หน้าต่างฝน) ซ้ำกับ 001–005 และฉากโต๊ะ/ครัวชนกับ 007, 010 → เปลี่ยน
+
+| ทิศทาง | Concept | Palette | Light / Camera | ผล |
+|---|---|---|---|---|
+| **A. ระเบียงตากผ้าตีหนึ่ง** ✅ | ราวตากผ้า = "วันที่ผ่านมาได้" เห็นเป็นภาพ | slate-blue · dusty lavender · amber | แสงจันทร์เงิน + หลอดไฟอุ่นจากประตูบานเลื่อน; ECU → top-down → MS หลัง → low-angle wide | เลือก: metaphor ตรงกับ twist, ฉาก/สีใหม่ในซีรีส์ |
+| B. ลิฟต์/บันไดหนีไฟตอนกลับห้อง | ทุกวันคือการขึ้นมาถึงชั้นของตัวเอง | เขียวฟลูออเรสเซนต์ · เทา | แสงนีออนแข็ง | ไม่เลือก: แสงฟลูออเรสเซนต์ซ้ำ 008 |
+| C. ห้องน้ำหลังอาบน้ำ กระจกฝ้า | ล้างวันนี้ออก | ขาวไอน้ำ · ฟ้าเย็น | soft box | ไม่เลือก: เสี่ยงขาวโพลน (Layer 2) และ metaphor อ่อนกว่า |
+
+ปรับบท twist ให้ผูกกับภาพ: "เสื้อทุกตัวบนราวนี้ คือทุกวันที่เราผ่านมาได้" (เดิมเป็นประโยคนามธรรม) — ภาพ seg 2 (ตะกร้าเสื้อตัวเดิมซ้ำ ๆ = วันวนซ้ำ) จ่ายให้ seg 3 (ราวเต็ม = ผ่านมาได้) และ seg 4 (ราวพลิ้วไม่มีคน = ปล่อยให้ตัวเองพัก)
 
 ## Shot plan (vertical-edit-techniques)
 
 | Seg | Shot | Subject | Line | Sound |
 |---|---|---|---|---|
-| 1 | CU | close-up of a woman resting her head on a desk beside a lamp at night | [softly] ช่วงนี้ไม่ได้ทำอะไรสำเร็จเลย... | hook hit |
-| 2 | detail | detail of a simple bowl of instant noodles and a glass of water on a small table at night | แค่ตื่น ไปทำงาน กินข้าว กลับมานอน | — |
-| 3 | MS | a woman seen from behind standing in a dark kitchen holding a warm mug with both hands | [pause] แต่การผ่านแต่ละวันมาได้... ก็คือความสำเร็จแล้ว | beat ก่อนบรรทัด |
-| 4 | WS | a window at night with rain drops and a single warm lamp glowing inside a small apartment | [warmly] ไหวแค่นี้... ก็เก่งมากแล้วนะ | — |
+| 1 | ECU | แก้มพิงกระจกบานเลื่อน ตาเหม่อ แสงอุ่น/เงินแบ่งหน้า | ช่วงนี้ไม่ได้ทำอะไรสำเร็จเลย… | hook hit เบา ๆ |
+| 2 | top-down detail | ตะกร้าเสื้อทำงานตัวเดิมซ้อนกัน | แค่ตื่น ไปทำงาน… วนอยู่แค่นั้น | room tone |
+| 3 | MS from behind | หนีบเสื้อตัวสุดท้ายบนราวที่เต็ม | [pause] แต่เสื้อทุกตัวบนราวนี้… | beat ก่อนบรรทัด |
+| 4 | low-angle WS | ราวเสื้อพลิ้ว ไม่มีคน | ไหวแค่นี้… ก็เก่งมากแล้วนะ | — |
 
-## Review (story-hook-framework + vertical-edit-techniques)
+## Review (story-hook-framework + vertical-edit-techniques + art-director)
 
 | Rule | Status | Note |
 |---|---|---|
-| 1.5s hook | ✅ | seg 1 เปิดด้วยประโยคเจ็บ/ขำทันที ไม่มีทักทาย ≤10 คำ |
-| Open loop (3s) | ✅ | hook ตั้งคำถาม/สัญญา ปิดใน seg twist |
-| Pattern interrupt | ✅ | 4 ภาพ สลับ CU / detail / MS / WS ไม่มี wide ติดกัน |
-| Climax (Kishōtenketsu) | ✅ | Ten = seg `twist` (~70–80%) มี [pause] ก่อน |
-| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง, คนจากด้านหลัง/ไม่ชัดหน้า |
-| Subtitles | ✅ | cards ≤2–3 บรรทัดสั้น |
-| Sound | ⚠️ | music = null (เสียงพูดล้วน) — เพิ่มเพลงเบา ๆ ได้ตอนรีวิว |
-| Ending | ✅ | ปิดด้วยคำถาม/ชวนคอมเมนต์ |
-| Phone check | ⏳ | ทำหลังเรนเดอร์ |
+| 1.5s hook | ✅ | seg 1 ECU หน้า + ประโยคเจ็บทันที ไม่มีทักทาย |
+| Open loop (3s) | ✅ | "ไม่ได้ทำอะไรสำเร็จ" → ปิดที่ twist ด้วยภาพราวเสื้อ |
+| Pattern interrupt | ✅ | ECU / top-down / MS / low-angle WS ไม่มี wide ติดกัน |
+| Climax (Kishōtenketsu) | ✅ | Ten = seg 3 (~65–80%) มี [pause] ก่อน และเป็น reframe ที่เห็นได้ด้วยตา |
+| Framing / safe zone | ✅ | ทุก prompt ใช้ constraints block ของ style-bible |
+| Anti-repetition | ✅ | ฉากระเบียง + โทน slate/lavender ไม่ซ้ำ 001–008, 010 |
+| Subtitles | ✅ | cards 2 บรรทัดสั้น |
+| Sound | ⚠️ | music = null — เพิ่ม room tone/ลมเบา ๆ ได้ตอนรีวิว |
+| Ending | ✅ | ปิดอบอุ่น + caption ถามกลับ |
+| Phone check | ⏳ | ทำหลังเรนเดอร์ (ดูมือที่หนีบผ้าใน seg 3) |
 
 ## Caption & hashtags
 See `publish.md`.

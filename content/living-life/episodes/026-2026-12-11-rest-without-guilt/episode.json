@@ -1,0 +1,90 @@
+{
+  "mode": "image",
+  "title": "พักได้ โดยไม่ต้องรู้สึกผิด",
+  "tags": [
+    "rest",
+    "guilt",
+    "productivity",
+    "self-kindness",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "opaque gouache painting on matte paper, flat layered shapes with visible dry-brush strokes and chalky texture, very early dawn just before and at sunrise, low soft sunlight from the horizon with long gentle shadows and dew sparkle as small painted dots, palette of sage green #9DB89A, dawn peach #F2C6A0 and pale sky lilac-blue #C9D3E6 with warm ochre accents, misty layered distance, wide-angle landscape composition with a big sky, a tiny simple faceless figure, calm open breathing mood",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: wide high-angle gouache view of a vast dewy sage-green meadow at dawn, one tiny faceless figure lying on their back in the grass with arms spread, a small canvas work bag dropped beside them, long soft morning shadows, mist bands in the distance. Figure centered and small. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground grass / midground figure / background mist and sky layers for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพกว้างมุมสูงสไตล์สีกวอช ทุ่งหญ้าสีเขียวเสจกว้างใหญ่มีน้ำค้างตอนรุ่งสาง คนตัวเล็กไม่มีหน้าคนหนึ่งนอนหงายกางแขนบนหญ้า กระเป๋าผ้าใส่ของทำงานใบเล็กหล่นอยู่ข้างตัว เงายามเช้ายาวนุ่ม ๆ มีแถบหมอกอยู่ไกล ๆ ตัวคนอยู่กลางเฟรมและตัวเล็ก แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นหญ้าด้านหน้า/ตัวคนตรงกลาง/หมอกกับท้องฟ้าด้านหลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] แค่พักแป๊บเดียว… ทำไมต้องรู้สึกผิดด้วยนะ",
+      "cards": [
+        "แค่พักแป๊บเดียว",
+        "ทำไมต้องรู้สึกผิดด้วย"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: wide eye-level gouache view of the tiny faceless figure walking up a long winding dirt path over rolling sage hills at first light, hunched under a huge oversized backpack much bigger than them, the path stretching on toward a far horizon. Figure centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background hill layers for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพกว้างระดับสายตาสไตล์สีกวอช คนตัวเล็กไม่มีหน้าเดินขึ้นทางดินคดเคี้ยวยาวบนเนินเขาสีเขียวเสจตอนแสงแรก ตัวงอใต้เป้ใบใหญ่เกินตัวมาก ทางทอดยาวไปยังขอบฟ้าที่ไกลออกไป ตัวคนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นเนินเขาหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "เหมือนถ้าหยุดเมื่อไหร่… ก็แปลว่าขี้เกียจ แปลว่าแพ้",
+      "cards": [
+        "เหมือนถ้าหยุดเมื่อไหร่",
+        "ก็แปลว่าขี้เกียจ\nแปลว่าแพ้"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: wide gouache landscape of a quiet resting farm field at sunrise, soft bare earth rows left fallow between greener fields, low mist lying in the furrows, a lone tree on the far edge, peach sun just above the horizon, no people. Field centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground rows / midground field / background tree and sky for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวิวกว้างสไตล์สีกวอช ทุ่งนาที่กำลังพักดินตอนพระอาทิตย์ขึ้น ร่องดินโล่ง ๆ ที่ถูกเว้นไว้ไม่ปลูกอะไรอยู่ระหว่างแปลงที่เขียวกว่า มีหมอกต่ำ ๆ ลอยอยู่ในร่องดิน ต้นไม้ต้นเดียวอยู่ที่ขอบไกล ดวงอาทิตย์สีพีชเพิ่งพ้นขอบฟ้า ไม่มีคน ทุ่งอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกร่องดินหน้า/ทุ่งตรงกลาง/ต้นไม้กับท้องฟ้าด้านหลังเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "แต่ดินดี ๆ ยังต้องมีฤดูที่ได้พัก… ไม่งั้นก็ปลูกอะไรไม่ขึ้น",
+      "cards": [
+        "ดินดี ๆ\nยังต้องมีฤดูที่ได้พัก",
+        "ไม่งั้นก็ปลูกอะไรไม่ขึ้น"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: wide gouache view of the tiny faceless figure sitting under the lone tree at the meadow's edge, the big backpack set down and leaning on the trunk, the sun rising fully and washing the whole meadow in peach and ochre light, long shadows, dew glinting. Figure and tree centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background layers for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพกว้างสไตล์สีกวอช คนตัวเล็กไม่มีหน้านั่งใต้ต้นไม้ต้นเดียวที่ขอบทุ่ง เป้ใบใหญ่ถูกวางลงพิงลำต้น ดวงอาทิตย์ขึ้นเต็มดวงอาบทั้งทุ่งด้วยแสงสีพีชและสีเหลืองโอ๊คเกอร์ เงายาว น้ำค้างระยิบระยับ ตัวคนกับต้นไม้อยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] การพัก ไม่ใช่การหยุดเดิน… มันคือส่วนหนึ่งของการเดินต่อ",
+      "cards": [
+        "การพัก ไม่ใช่การหยุดเดิน",
+        "มันคือส่วนหนึ่ง\nของการเดินต่อ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: medium gouache view at ground level through dewy grass blades in the foreground: the figure's bare feet resting in the grass, a pair of simple canvas shoes set neatly beside them, soft sunrise glow and lilac-blue sky beyond, a small bird on a stalk. Feet and shoes centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground grass / midground feet / background sky for depth parallax. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางสไตล์สีกวอชระดับพื้น มองผ่านใบหญ้ามีน้ำค้างด้านหน้า เท้าเปล่าของตัวคนวางพักอยู่บนหญ้า มีรองเท้าผ้าใบเรียบ ๆ คู่หนึ่งวางเรียบร้อยข้าง ๆ แสงพระอาทิตย์ขึ้นนุ่ม ๆ และท้องฟ้าสีฟ้าอมม่วงอ่อนด้านหลัง มีนกตัวเล็กเกาะต้นหญ้า เท้ากับรองเท้าอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกหญ้าด้านหน้า/เท้าตรงกลาง/ท้องฟ้าด้านหลังเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] วันนี้พักได้นะ… ไม่ต้องขอโทษใครเลย",
+      "cards": [
+        "วันนี้พักได้นะ",
+        "ไม่ต้องขอโทษใครเลย"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110900-s8wt",
+    "session": "c8f1af6e-ea30-5fcc-96f6-f9519c8f49be"
+  }
+}

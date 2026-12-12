@@ -8,7 +8,19 @@
     "night-owl",
     "phone"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-11-27",
+      "time": "21:00",
+      "url": "https://youtu.be/qFlxJZWiViE",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-032157-story-th"
+    }
+  ],
   "languages": {
     "th": {
       "title": "คืนนี้นอนเร็วแน่นอน #1: เพนกวินนอนวันละหลายพันครั้ง",

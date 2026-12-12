@@ -1,0 +1,101 @@
+{
+  "mode": "image",
+  "title": "คิดถึงบ้าน หรือคิดถึงการเป็นลูก",
+  "tags": [
+    "family",
+    "distance",
+    "homesick",
+    "reframe"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-12",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7717883413016956161",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261210-015346-image"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "hand-painted watercolour illustration on textured cold-press paper, bright midday daylight from a window on the right, soft wet-edge washes and visible paper grain, palette of warm cream, banana-leaf green and brick orange with soft grey-brown shadows (never black), loose pencil underdrawing, high-angle bird's-eye camera looking down into a small Thai rented room, tender nostalgic mood, people seen from above or from behind with no detailed faces",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: top-down close view of an opened brown cardboard parcel box on a cream tiled floor, inside: two small glass jars of chili paste, a bundle wrapped in banana leaf tied with string, a folded faded orange knitted sweater and three small inhaler tubes, flaps open toward the camera, midday sun from the right casting soft shadows. Box centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, labels, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: มุมบนลงล่างระยะใกล้ กล่องพัสดุกระดาษสีน้ำตาลที่เปิดแล้ววางบนพื้นกระเบื้องสีครีม ข้างในมีน้ำพริกขวดแก้วเล็กสองกระปุก ห่อใบตองมัดเชือก เสื้อไหมพรมสีส้มซีดพับไว้ และยาดมหลอดเล็กสามหลอด ฝากล่องเปิดหันเข้ากล้อง แดดเที่ยงส่องจากขวาทำเงานุ่ม ๆ กล่องอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ฉลาก ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] กล่องจากแม่มาถึง… มีแต่ของที่เราไม่ได้ขอ",
+      "cards": [
+        "กล่องจากแม่มาถึง",
+        "มีแต่ของที่เราไม่ได้ขอ"
+      ]
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: high-angle wide view from near the ceiling into a small rented studio room at noon: a young woman seen from above and slightly behind, sitting cross-legged on the floor beside the open parcel box, a single mattress, a small fridge and a clothes rack around her, bright window light falling across the floor. Person centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, labels, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: มุมสูงภาพกว้างจากใกล้เพดานมองลงห้องเช่าสตูดิโอเล็ก ๆ ตอนเที่ยง หญิงสาวเห็นจากด้านบนค่อนไปทางหลัง นั่งขัดสมาธิบนพื้นข้างกล่องพัสดุที่เปิดอยู่ รอบตัวมีฟูกเดี่ยว ตู้เย็นเล็ก และราวตากผ้า แสงจากหน้าต่างสว่างพาดผ่านพื้น คนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ฉลาก ลายน้ำ หรือลายเซ็น",
+      "text": "น้ำพริกสองกระปุก เสื้อไหมพรมตัวเก่า กับยาดมอีกสามหลอด",
+      "cards": [
+        "น้ำพริกสองกระปุก",
+        "เสื้อตัวเก่า กับยาดมสามหลอด"
+      ]
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: overhead close-up of two hands unfolding the faded orange knitted sweater on the lap, a small folded blank paper note slipping out of the fold, banana-leaf bundle at the edge of the frame, warm daylight on the hands. Hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, labels, watermarks or signatures anywhere; the note is blank.",
+      "image_prompt_th": "ช็อต: มุมบนโคลสอัปสองมือกำลังคลี่เสื้อไหมพรมสีส้มซีดบนตัก กระดาษโน้ตเปล่าพับเล็ก ๆ หล่นออกมาจากรอยพับ ห่อใบตองอยู่ที่ขอบเฟรม แสงกลางวันอุ่น ๆ ตกบนมือ มืออยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ฉลาก ลายน้ำ หรือลายเซ็น กระดาษโน้ตเป็นกระดาษเปล่า",
+      "text": "ทั้งที่ห้องเช่านี้… ก็มีทุกอย่างที่ต้องใช้แล้ว",
+      "cards": [
+        "ทั้งที่ห้องเช่านี้",
+        "ก็มีทุกอย่างที่ต้องใช้แล้ว"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: high-angle medium close-up from above of the young woman hugging the folded orange sweater to her chest with her head bowed, face hidden by her hair, sunlight on her shoulders, green banana leaf and cream floor around her. Person centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, labels, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: มุมสูงมีเดียมโคลสอัปจากด้านบน หญิงสาวกอดเสื้อไหมพรมสีส้มที่พับไว้แนบอก ก้มหน้า ผมบังหน้าไว้ แดดตกบนไหล่ รอบตัวมีใบตองสีเขียวและพื้นสีครีม คนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ฉลาก ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] ที่คิดถึง… อาจไม่ใช่บ้านหรอก แต่คือการได้เป็นลูกของใครสักคน",
+      "cards": [
+        "ที่คิดถึง อาจไม่ใช่บ้าน",
+        "แต่คือการได้เป็นลูก\nของใครสักคน"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: high-angle view of a small wooden shelf under a bright window with the two chili paste jars and the banana-leaf bundle neatly placed on it, a hand still touching one jar, a plate of rice on a low table below, plants outside the window in soft green washes. Shelf centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax; clean subject edges. No text, letters, logos, labels, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: มุมสูงมองชั้นไม้เล็ก ๆ ใต้หน้าต่างที่สว่าง บนชั้นวางน้ำพริกสองกระปุกกับห่อใบตองไว้อย่างเรียบร้อย มือยังแตะกระปุกหนึ่งอยู่ ด้านล่างมีจานข้าวบนโต๊ะเตี้ย นอกหน้าต่างเป็นต้นไม้สีเขียวลงสีน้ำนุ่ม ๆ ชั้นวางอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ขอบวัตถุคม ไม่มีตัวอักษร โลโก้ ฉลาก ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] มื้อนี้กินข้าวกับน้ำพริกแม่… แล้วถ่ายรูปส่งไปให้เขาดูนะ",
+      "cards": [
+        "มื้อนี้กินข้าวกับน้ำพริกแม่",
+        "แล้วถ่ายรูปส่งไปให้เขาดูนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261209-213800-x48w",
+    "session": "0c9252d2-c7b0-5576-8a6b-694f7176b284"
+  }
+}

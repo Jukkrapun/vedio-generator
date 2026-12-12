@@ -249,7 +249,8 @@ export async function getSchedule(): Promise<Schedule> {
 }
 export async function saveSchedule(schedule: Schedule) {
   const file = path.join(OPS, "schedule.json");
-  await withLock(file, () => writeJson(file, schedule));
+  // keep keys the clip schedule doesn't know (e.g. "post_slots" of the quote posts, web/lib/posts.ts)
+  await withLock(file, async () => writeJson(file, { ...(await readJson<Record<string, unknown>>(file, {})), ...schedule }));
 }
 type Picks = Record<string, Record<string, string>>;
 export async function getPicks(date: string): Promise<Record<string, string>> {
@@ -358,8 +359,9 @@ export async function getOrder(id: string) {
   if (!/^[0-9a-z-]+$/.test(id)) return null;
   return readJson<Order | null>(path.join(ORDERS, id + ".json"), null);
 }
-export async function createOrder(input: { template: string; title: string; series: string; prompt: string }): Promise<Order> {
-  const job = await createJob("claude", { prompt: input.prompt, order: "" });
+export async function createOrder(input: { template: string; title: string; series: string; prompt: string; web?: boolean }): Promise<Order> {
+  // web: let this Claude job use WebSearch/WebFetch (e.g. song-inspired quote posts look up trending songs)
+  const job = await createJob("claude", { prompt: input.prompt, order: "", ...(input.web ? { web: true } : {}) });
   const order: Order = { id: job.id, template: input.template, title: input.title.slice(0, 120), series: input.series, prompt: input.prompt, created_at: job.created_at, job_id: job.id, episodes: [] };
   await writeJson(path.join(ORDERS, order.id + ".json"), order);
   // the job was queued before the order existed: point it at the order (same id)

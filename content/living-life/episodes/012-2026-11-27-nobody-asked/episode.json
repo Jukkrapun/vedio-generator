@@ -1,0 +1,103 @@
+{
+  "mode": "image",
+  "title": "วันนี้เธอเหนื่อยไหม",
+  "tags": [
+    "เหนื่อย",
+    "ไม่มีใครถาม",
+    "เช็กอินคนดู",
+    "ใบเตยพูดกับกล้อง"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-05",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7715510078065052949",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261127-225014-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-08",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/1677516430572271",
+      "video_id": "1677516430572271",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261127-225014-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-10",
+      "time": "20:00",
+      "url": "https://youtube.com/shorts/CjP-RUyTMSU?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261127-225014-image"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "text": "[tired] วันนี้เหนื่อยมากเลย...",
+      "cards": [
+        "วันนี้เหนื่อยมากเลย"
+      ],
+      "image": "images/01-hook.png",
+      "image_prompt": "close-up of a young woman's hand loosely holding a glowing phone on a rumpled duvet at 2 a.m., face out of frame, the screen shows an empty chat with no new messages",
+      "image_prompt_th": "ภาพใกล้มือหญิงสาวถือมือถือที่จอสว่างอยู่บนผ้านวมยับ ๆ ตอนตีสอง ไม่เห็นหน้า จอเป็นแชตว่างไม่มีข้อความใหม่"
+    },
+    {
+      "id": "body",
+      "text": "แต่ไม่มีใครถาม... ก็เลยไม่ได้บอกใคร",
+      "cards": [
+        "แต่ไม่มีใครถาม",
+        "ก็เลยไม่ได้บอกใคร"
+      ],
+      "image": "images/02-body.png",
+      "image_prompt": "a young woman seen from behind sitting on the edge of her bed in a dark small room, shoulders slumped, a single warm bedside lamp, city lights through the window",
+      "image_prompt_th": "หญิงสาวมองจากด้านหลัง นั่งริมเตียงในห้องเล็กมืด ๆ ไหล่ตก มีโคมไฟข้างเตียงดวงเดียว แสงไฟเมืองลอดหน้าต่าง"
+    },
+    {
+      "id": "turn",
+      "text": "[softly] งั้นฉันถามเธอแทนนะ",
+      "cards": [
+        "งั้นฉันถามเธอแทนนะ"
+      ],
+      "image": "images/03-turn.png",
+      "image_prompt": "the phone set face-down on the bedside table next to a warm lamp and a half-finished cup of tea, quiet still life",
+      "image_prompt_th": "มือถือคว่ำหน้าวางบนโต๊ะข้างเตียง ข้างโคมไฟอุ่น ๆ กับถ้วยชาที่ดื่มไปครึ่งหนึ่ง ภาพนิ่งเงียบ ๆ"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "text": "[warmly] วันนี้เธอเหนื่อยไหม",
+      "cards": [
+        "วันนี้เธอเหนื่อยไหม"
+      ],
+      "image": "images/04-closing.png",
+      "image_prompt": "an empty cozy armchair with a folded blanket by a window at night, warm lamp light, a second mug of tea waiting on the side table as if for a friend",
+      "image_prompt_th": "เก้าอี้นวมว่างพร้อมผ้าห่มพับไว้ข้างหน้าต่างตอนกลางคืน แสงโคมอุ่น ๆ มีแก้วชาอีกใบวางรอบนโต๊ะข้าง ๆ เหมือนรอเพื่อน"
+    }
+  ],
+  "style_anchor": true,
+  "image_style": "late-night cinematic film photography, dim warm lamp and soft window light, deep blue shadows with warm amber highlights, gentle grain, shallow depth of field, quiet and lonely but comforting mood"
+}

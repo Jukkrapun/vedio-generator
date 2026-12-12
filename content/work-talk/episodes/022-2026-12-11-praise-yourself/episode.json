@@ -1,0 +1,113 @@
+{
+  "mode": "image",
+  "title": "ไม่มีใครชม ก็ชมตัวเองได้",
+  "tags": [
+    "self-worth",
+    "recognition",
+    "after-work",
+    "self-kindness",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "35mm analog film photograph, Kodak Portra 400 look, low golden-hour sunset light raking in through windows across stairwells and elevator lobbies, warm orange and peach light against soft teal-grey concrete shadows, natural fine film grain, slight halation on highlights, quiet and tender early-evening mood",
+  "image_rules": "photorealistic 35mm film photograph (NOT illustration, NOT 3D, NOT glossy digital), vertical portrait 1024x1536, time is early evening around 6 p.m. with low orange sun coming through windows (no night, no dark room, no single desk lamp, no blue night tones), the person is the same young Thai office worker in every shot: shoulder-length dark hair, cream blouse, grey slacks, a tote bag on one shoulder, staff lanyard with a blank card; mostly seen from behind, in profile or with face softly out of focus, natural non-model look, no stock smile, elevator buttons and signs are blank or blurred (no readable text or numbers), no logos, no watermarks. Composition: every important subject sits fully inside the CENTRAL 60% of the width, nothing important touching any edge or in the top 15%; keep the bottom 25% calm and simple for subtitles; clear foreground / midground / background depth for parallax.",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-elevator-alone.png",
+      "image_prompt": "Shot: medium shot from behind of the woman standing alone in an empty office elevator lobby, her reflection faint in the closed steel doors, low orange sunset light striping across the floor and her shoulders. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางจากด้านหลัง ผู้หญิงยืนอยู่คนเดียวในโถงลิฟต์ออฟฟิศที่ว่างเปล่า เงาสะท้อนจาง ๆ บนประตูลิฟต์สเตนเลสที่ปิดอยู่ แสงพระอาทิตย์ตกสีส้มต่ำพาดเป็นแถบบนพื้นและไหล่ของเธอ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ปิดงานใหญ่ได้ทั้งโปรเจกต์... ไม่มีใครพูดว่าเก่งเลยสักคำ",
+      "cards": [
+        "ปิดงานใหญ่ได้ทั้งโปรเจกต์",
+        "ไม่มีใครพูดว่าเก่งเลยสักคำ"
+      ]
+    },
+    {
+      "id": "loop",
+      "image": "images/02-phone-ok-reply.png",
+      "image_prompt": "Shot: close-up over the shoulder of her hand holding a phone at waist height, the screen softly out of focus showing a single short blank chat bubble, warm orange sunlight on her fingers and lanyard. Phone centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะใกล้ข้ามไหล่ มือเธอถือโทรศัพท์ระดับเอว จอเบลอนุ่ม ๆ เห็นกรอบแชตสั้น ๆ ว่าง ๆ อันเดียว แสงแดดส้มอุ่นตกบนนิ้วและสายคล้องบัตร โทรศัพท์อยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "หัวหน้าตอบมาคำเดียว... รับทราบ",
+      "cards": [
+        "หัวหน้าตอบมาคำเดียว",
+        "รับทราบ"
+      ]
+    },
+    {
+      "id": "waiting",
+      "image": "images/03-fire-stairs-sit.png",
+      "image_prompt": "Shot: wide shot of a concrete fire-escape stairwell, she sits alone on a middle step hugging her tote bag, a tall window above throwing a long orange rectangle of sunset light down the stairs beside her. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพกว้างบันไดหนีไฟคอนกรีต เธอนั่งคนเดียวบนขั้นกลาง ๆ กอดกระเป๋าผ้าไว้ หน้าต่างสูงด้านบนส่องแสงพระอาทิตย์ตกเป็นสี่เหลี่ยมสีส้มยาวทอดลงบันไดข้างตัวเธอ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เราเลยนั่งรอ... ให้ใครสักคนเห็นว่าเราเหนื่อยแค่ไหน",
+      "cards": [
+        "เราเลยนั่งรอ",
+        "ให้ใครสักคนเห็น",
+        "ว่าเราเหนื่อยแค่ไหน"
+      ]
+    },
+    {
+      "id": "detail",
+      "image": "images/04-tired-hands.png",
+      "image_prompt": "Shot: extreme close-up of her hands resting on her knees on the stair, a pen mark on one finger and a crumpled sticky note in her palm, staff card hanging between them, golden light catching the dust in the air. Hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ มือเธอวางบนเข่าขณะนั่งบนบันได มีรอยปากกาที่นิ้วหนึ่ง และโพสต์อิทยับ ๆ ในฝ่ามือ บัตรพนักงานห้อยอยู่ระหว่างมือ แสงทองจับฝุ่นที่ลอยในอากาศ มืออยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "คืนที่อยู่ถึงสามทุ่ม... ไฟล์ที่แก้ไปสิบรอบ",
+      "cards": [
+        "คืนที่อยู่ถึงสามทุ่ม",
+        "ไฟล์ที่แก้ไปสิบรอบ"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/05-window-light-face.png",
+      "image_prompt": "Shot: close-up profile of her face turned toward the stairwell window, eyes half closed, warm orange sunset on her cheek, soft focus, calm breath. Face centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะใกล้ด้านข้างใบหน้าเธอหันไปทางหน้าต่างบันได ตาหรี่ครึ่งหนึ่ง แสงพระอาทิตย์ตกสีส้มอุ่นบนแก้ม โฟกัสนุ่ม หายใจสงบ ใบหน้าอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แล้วเราก็นึกได้...",
+      "cards": [
+        "แล้วเราก็นึกได้..."
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-reflection-door.png",
+      "image_prompt": "Shot: medium close-up of her looking at her own reflection in the steel elevator door, the reflection sharp and the real her softly out of focus in the foreground, orange sunset glow between them. Reflection centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางค่อนใกล้ เธอมองเงาสะท้อนของตัวเองบนประตูลิฟต์สเตนเลส เงาสะท้อนคมชัด ส่วนตัวจริงเบลอนุ่ม ๆ อยู่ด้านหน้า มีแสงพระอาทิตย์ตกสีส้มเรืองอยู่ระหว่างกัน เงาสะท้อนอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "คนเดียวที่เห็นทุกนาทีที่เราเหนื่อย... คือตัวเราเอง",
+      "cards": [
+        "คนเดียวที่เห็นทุกนาที",
+        "ที่เราเหนื่อย",
+        "คือตัวเราเอง"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "image": "images/07-elevator-doors-open.png",
+      "image_prompt": "Shot: medium shot from behind as the elevator doors slide open in front of her, bright warm orange light spilling out over her, she stands a little straighter, tote bag on her shoulder. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางจากด้านหลัง ขณะประตูลิฟต์ตรงหน้าเธอเลื่อนเปิด แสงส้มอุ่นสว่างทะลักออกมาอาบตัวเธอ เธอยืนตัวตรงขึ้นนิดหนึ่ง สะพายกระเป๋าผ้าที่ไหล่ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] เย็นนี้ก่อนลงลิฟต์... ลองพูดกับตัวเองเบา ๆ ว่า วันนี้เก่งมากนะ",
+      "cards": [
+        "เย็นนี้ก่อนลงลิฟต์",
+        "ลองพูดกับตัวเองว่า",
+        "วันนี้เก่งมากนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "images",
+    "order": "20261211-110901-j8xl",
+    "session": "7d04c5d9-4922-5355-bc03-e90d9911ba98"
+  }
+}

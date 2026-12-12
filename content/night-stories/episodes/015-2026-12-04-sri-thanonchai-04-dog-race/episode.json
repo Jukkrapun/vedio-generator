@@ -11,7 +11,19 @@
     "race",
     "own-pace"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-08",
+      "time": "21:00",
+      "url": "https://youtu.be/vFYKHJYuoVE",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261204-205842-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

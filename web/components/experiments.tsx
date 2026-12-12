@@ -23,6 +23,8 @@ export function Experiments({ items }: { items: Experiment[] }) {
 function ExperimentCard({ item }: { item: Experiment }) {
   const [readme, setReadme] = useState(false);
   const [zoom, setZoom] = useState<ExperimentFile | null>(null);
+  // files load only when opened (many videos/images at once made the page slow)
+  const [open, setOpen] = useState(false);
   const videos = item.files.filter(f => f.kind === "video");
   const images = item.files.filter(f => f.kind === "image");
   return <Card className="section-card stack">
@@ -30,13 +32,14 @@ function ExperimentCard({ item }: { item: Experiment }) {
     {item.readme && <><button className="link-button" onClick={() => setReadme(!readme)}>{readme ? "ซ่อน" : "อ่าน"} README</button>
       {readme && <div className="markdown">{<Markdown>{item.readme}</Markdown>}</div>}</>}
     {!item.files.length && <Empty>ยังไม่มีไฟล์ผลลัพธ์ใน output/poc/{item.name}</Empty>}
-    {!!videos.length && <div className="experiment-grid">{videos.map(f => <figure key={f.name} className="experiment-file">
+    {!!item.files.length && <button className="link-button" onClick={() => setOpen(!open)}>{open ? "ซ่อนไฟล์" : "ดูไฟล์ผลลัพธ์"}</button>}
+    {open && !!videos.length && <div className="experiment-grid">{videos.map(f => <figure key={f.name} className="experiment-file">
       <video controls playsInline preload="metadata" src={f.url} />
-      <figcaption className="small"><Video size={13} /> {f.name}<span className="muted"> · {mb(f.size)} · {when(f.mtime)}</span></figcaption>
+      <figcaption className="small"><Video size={13} /> {f.name}<span className="muted"> · {mb(f.size)} · {when(f.mtime)}</span> · <a href={f.url + "&dl=1"} download={f.name}>ดาวน์โหลด</a></figcaption>
     </figure>)}</div>}
-    {!!images.length && <div className="experiment-grid images">{images.map(f => <figure key={f.name} className="experiment-file">
+    {open && !!images.length && <div className="experiment-grid images">{images.map(f => <figure key={f.name} className="experiment-file">
       <button type="button" className="experiment-thumb" onClick={() => setZoom(f)} aria-label={"ดู " + f.name + " เต็มจอ"}><img src={f.url} alt={f.name} loading="lazy" /></button>
-      <figcaption className="small"><ImageIcon size={13} /> {f.name}<span className="muted"> · {mb(f.size)}</span></figcaption>
+      <figcaption className="small"><ImageIcon size={13} /> {f.name}<span className="muted"> · {mb(f.size)}</span> · <a href={f.url + "&dl=1"} download={f.name}>ดาวน์โหลด</a></figcaption>
     </figure>)}</div>}
     {zoom && <div className="lightbox" role="dialog" aria-modal="true" aria-label={zoom.name} onClick={() => setZoom(null)}>
       <img src={zoom.url} alt={zoom.name} /><div className="lightbox-bar"><span className="small">{zoom.name} · แตะเพื่อปิด</span></div>

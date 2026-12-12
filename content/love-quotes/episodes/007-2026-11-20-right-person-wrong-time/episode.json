@@ -5,7 +5,41 @@
     "timing",
     "letting-go"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-11-27",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7712452331291364614",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261120-145050-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-11-30",
+      "time": "20:00",
+      "url": "https://www.facebook.com/reel/1466188714909506",
+      "video_id": "1466188714909506",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261120-145050-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-11-29",
+      "time": "20:00",
+      "url": "https://youtube.com/shorts/wFx8RGwL21I?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261120-145050-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",

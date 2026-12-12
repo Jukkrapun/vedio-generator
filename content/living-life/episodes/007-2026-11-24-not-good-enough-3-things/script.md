@@ -5,46 +5,58 @@ duration_target: 20
 publish_date:
 ---
 
-Mood: อ่อนโยน · โหมด image · 5 ภาพ (~4–5 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
+Mood: อ่อนโยน → มีความหวัง · โหมด image · 5 ภาพ (~4 วิ/ภาพ) · hard cut ทั้งหมด ไม่มี fade
+
+## Art direction (art-director, รอบ 2)
+
+ตอนก่อน ๆ ของ living-life ซ้ำกันมาก: ห้องนอน + โคมไฟอุ่น + หน้าต่างฝน + ผู้หญิงห่มผ้าจากด้านหลัง (ร่างแรกของตอนนี้ก็ใช้ครบทุกอย่าง) จึงเปลี่ยนลุค
+
+- **เลือก A — "โต๊ะทำงานตีสอง → ฟ้าสาง":** ฉากเดียวคือโต๊ะทำงานเล็ก ๆ แสงจอแล็ปท็อปสีฟ้าเย็น + โคมไฟโต๊ะสีอุ่น (palette navy `#1E2A44` / teal `#2F5D6B` / amber `#F2A65A`) แล้วภาพสุดท้ายเปลี่ยนเป็นแสงแรกของวันสีฟ้าซีด→พีช ภาพเดินตามอารมณ์: เหนื่อย → ผ่อนลง → เจอตัวเองในจอดับ → ได้พัก เข้ากับ "ไม่เก่งพอ" (งาน/การเรียน) ตรงกว่าห้องนอน
+- ไม่เลือก B — ห้องน้ำ ส่องกระจกใต้ไฟนีออน: ตรงประเด็น "ใจร้ายกับตัวเอง" แต่เย็นและแข็งเกินโทนช่อง
+- ไม่เลือก C — ระเบียงตึกกับแสงไฟเมือง: สวย แต่กว้างและห่างเกินสำหรับคลิป 20 วิที่ต้องใกล้ตัว
+- ไม่ใช้ตัวละครจาก `shared/characters/` (series นี้ใช้คนไม่เห็นหน้าชัด/จากด้านหลัง) → ไม่ใส่ `characters` / `style_anchor`
+- motif ซ้ำ: แล็ปท็อปตัวเดียวกัน — เปิด (seg 1) → พับครึ่ง (seg 2) → จอดับสะท้อนหน้า (seg 3) → ปิดสนิท (seg 5)
 
 ## hook
-[softly] วันที่รู้สึกไม่เก่งพอ... มีสามเรื่องที่อยากบอก
+[softly] ถ้าคืนนี้รู้สึกว่าไม่เก่งพอ... ฟังสามข้อนี้ก่อน
 
 ## one
-หนึ่ง... เราผ่านวันที่ยากกว่านี้มาแล้ว
+หนึ่ง... เราเคยผ่านวันที่ยากกว่านี้มาแล้ว
 
 ## two
 สอง... ไม่เก่ง ไม่ได้แปลว่าไม่มีค่า
 
 ## three
-สาม... [pause] คนที่ใจร้ายกับเราที่สุดตอนนี้ คือตัวเราเอง
+สาม... [pause] คนที่ใจร้ายกับเราที่สุดตอนนี้... คือตัวเราเอง
 
 ## closing
-[warmly] คืนนี้ใจดีกับตัวเองหน่อยนะ
+[warmly] พักก่อนนะ... พรุ่งนี้ค่อยเก่งใหม่ก็ได้
 
 ## Shot plan (vertical-edit-techniques)
 
-| Seg | Shot | Subject | Line | Sound |
-|---|---|---|---|---|
-| 1 | CU | close-up of a woman sitting on the floor against a bed at night | [softly] วันที่รู้สึกไม่เก่งพอ... มีสามเรื่องที่อยากบอก | hook hit |
-| 2 | detail | detail of an old school notebook and a faded photo on a desk under lamp light | หนึ่ง... เราผ่านวันที่ยากกว่านี้มาแล้ว | — |
-| 3 | MS | a woman seen from behind looking out a rainy window at night | สอง... ไม่เก่ง ไม่ได้แปลว่าไม่มีค่า | — |
-| 4 | CU | close-up of a woman's hand resting on her own chest | สาม... [pause] คนที่ใจร้ายกับเราที่สุดตอนนี้ คือตัวเราเอง | — |
-| 5 | WS | a small cozy room at night with a warm lamp and a cup of tea | [warmly] คืนนี้ใจดีกับตัวเองหน่อยนะ | — |
+| Seg | Time | Shot | Subject / emotion | Line | Sound |
+|---|---|---|---|---|---|
+| 1 | 0–4s | ECU | ตาเหนื่อยใต้แสงจอ (frame 1 = ปก) | hook | — |
+| 2 | 4–8s | top-down detail | แพลนเนอร์เก่า รอยขีดฆ่า รูปซีด | ข้อ 1 | — |
+| 3 | 8–11s | MS จากหลัง | พับจอ เอนพิงเก้าอี้ มองเพดาน | ข้อ 2 | — |
+| 4 | 11–16s | CU | เงาสะท้อนตัวเองในจอดับ (Ten) | ข้อ 3 (มี [pause] ก่อน) | เงียบ |
+| 5 | 16–20s | WS | โต๊ะเดิมตอนฟ้าสาง เก้าอี้ว่าง | ปิดท้าย | — |
 
-## Review (story-hook-framework + vertical-edit-techniques)
+## Review (story-hook-framework + vertical-edit-techniques + art-director)
 
 | Rule | Status | Note |
 |---|---|---|
-| 1.5s hook | ✅ | seg 1 เปิดด้วยประโยคเจ็บ/ขำทันที ไม่มีทักทาย ≤10 คำ |
-| Open loop (3s) | ✅ | hook ตั้งคำถาม/สัญญา ปิดใน seg twist |
-| Pattern interrupt | ✅ | 5 ภาพ สลับ CU / detail / MS / WS ไม่มี wide ติดกัน |
-| Climax (Kishōtenketsu) | ✅ | Ten = seg `three` (~70–80%) มี [pause] ก่อน |
-| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง, คนจากด้านหลัง/ไม่ชัดหน้า |
-| Subtitles | ✅ | cards ≤2–3 บรรทัดสั้น |
-| Sound | ⚠️ | music = null (เสียงพูดล้วน) — เพิ่มเพลงเบา ๆ ได้ตอนรีวิว |
-| Ending | ✅ | ปิดด้วยคำถาม/ชวนคอมเมนต์ |
-| Phone check | ⏳ | ทำหลังเรนเดอร์ |
+| 1.5s hook | ✅ | ภาพแรกคือตาเหนื่อยระยะใกล้ + ประโยคเรียกตรงคนที่รู้สึกแบบนี้คืนนี้ |
+| Open loop (3s) | ✅ | "ฟังสามข้อนี้ก่อน" = สัญญาจำนวน ปิดครบใน seg 4 |
+| Pattern interrupt | ✅ | 5 ภาพ ~4 วิ/ภาพ สลับ ECU / top-down / MS / CU / WS ไม่มี wide ติดกัน |
+| Climax (Kishōtenketsu) | ✅ | Ten = seg `three` (~55–80%) พลิกจาก "โลกใจร้าย" เป็น "เราเอง" ภาพเงาสะท้อนช่วยให้ลงเอง |
+| Framing / safe zone | ✅ | ทุก prompt: subject กลางเฟรม เว้นบน-ล่าง |
+| Anti-repetition | ✅ | ไม่ใช่ห้องนอน/ฝน/ผ้าห่ม; จบด้วยแสงเช้าแทนโคมไฟ |
+| Light source | ✅ | จอแล็ปท็อป + โคมไฟ, ภาพสุดท้าย = หน้าต่างตอนเช้า; ระวัง seg 1 ไม่ให้ดำสนิทรอบหน้า |
+| Subtitles | ✅ | cards 2 บรรทัดสั้น |
+| Sound | ⚠️ | music = null — ใส่ room tone เบา ๆ ได้ตอนรีวิว |
+| Ending | ✅ | ปิดอบอุ่น + คำถามใน caption |
+| Phone check | ⏳ | ทำหลังเรนเดอร์ (เช็กเงาสะท้อน seg 4 อ่านออกบนจอเล็ก) |
 
 ## Caption & hashtags
 See `publish.md`.

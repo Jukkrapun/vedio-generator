@@ -44,5 +44,8 @@
       "image_prompt": "two coffee mugs on a small kitchen counter at night, one mug used and half full, the other clean and turned upside down beside it, single warm pendant light, dark quiet apartment behind, large calm dark empty area in the upper and middle part of the frame",
       "image_prompt_th": "แก้วกาแฟสองใบบนเคาน์เตอร์ครัวเล็ก ๆ ตอนกลางคืน ใบหนึ่งใช้แล้วเหลือครึ่งแก้ว อีกใบสะอาดคว่ำไว้ข้าง ๆ โคมไฟห้อยดวงเดียวแสงอุ่น ห้องเงียบมืดอยู่ด้านหลัง มีพื้นที่ว่างมืด ๆ กว้าง ๆ ช่วงบนและกลางภาพ"
     }
-  ]
+  ],
+  "review": {
+    "stage": "done"
+  }
 }

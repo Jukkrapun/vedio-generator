@@ -11,7 +11,19 @@
     "king",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-10",
+      "time": "21:00",
+      "url": "https://youtu.be/HyR620n3FlQ",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261205-003854-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

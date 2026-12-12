@@ -44,5 +44,8 @@
       "image_prompt": "a bedside table in a dim bedroom at night, a small warm lamp, a box of tissues, a glass of water and a closed notebook, rain streaks on the dark window behind, soft bokeh city lights, large calm dark empty area in the upper and middle part of the frame",
       "image_prompt_th": "โต๊ะข้างเตียงในห้องนอนสลัวตอนกลางคืน โคมไฟเล็กแสงอุ่น กล่องทิชชู แก้วน้ำ และสมุดที่ปิดอยู่ หยดฝนไหลบนหน้าต่างมืดด้านหลัง ไฟเมืองเบลอนุ่ม ๆ มีพื้นที่ว่างมืด ๆ กว้าง ๆ ช่วงบนและกลางภาพ"
     }
-  ]
+  ],
+  "review": {
+    "stage": "done"
+  }
 }

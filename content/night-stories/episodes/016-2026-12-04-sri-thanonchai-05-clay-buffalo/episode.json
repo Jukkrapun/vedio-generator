@@ -12,7 +12,19 @@
     "clay",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-09",
+      "time": "21:00",
+      "url": "https://youtu.be/SYykJylDo7U",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261204-233309-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

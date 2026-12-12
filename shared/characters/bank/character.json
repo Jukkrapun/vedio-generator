@@ -1,0 +1,22 @@
+{
+  "name": "Bank",
+  "image_block": "Bank: an original digital painted caricature of a 26-year-old Thai man, big head about 40% of his height on a small slim body, soft rounded oval face with a smooth round jaw and full cheeks (no square or angular jaw), very narrow sleepy eyes, a one-sided smug half-smile with the left corner up, slightly oversized ears, neat short straight black hair with a flat top and tidy side fringe, light warm skin with a slight cheek flush, neat casual weekend-trip outfit: light sky-blue short-sleeve linen button shirt worn open over a plain white crew-neck tee, beige chino shorts, clean white sneakers, small black crossbody bag, slouched forward holding a smartphone in his right hand, thin red string bracelet and a black watch on his left wrist. Image 1 is the identity sheet for this character. Do not redesign the character.",
+  "refs": [
+    "reference/sheet.png",
+    "reference/expressions.png"
+  ],
+  "samples": {
+    "smug": "ก็ถูกไง",
+    "annoyed": "[sighs] อีกแล้วเหรอ",
+    "honest": "[softly] ก็…ดีใจที่มีนายอะ"
+  },
+  "voice": {
+    "tts": "elevenlabs",
+    "voice": "RwilAvCC3o05RLuACpAn",
+    "model": "eleven_v4",
+    "fallback": {
+      "tts": "edge",
+      "voice": "th-TH-NiwatNeural"
+    }
+  }
+}

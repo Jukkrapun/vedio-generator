@@ -1,8 +1,10 @@
 export const platforms = ["tiktok", "youtube", "facebook", "youtube_long"] as const;
 export type Platform = typeof platforms[number];
-export type Mode = "image" | "video" | "story";
+export type Mode = "image" | "video" | "story" | "post";
 export type EpisodeStatus = "draft" | "rendered" | "posted";
-export type Post = { platform: Platform; date: string; time: string; url: string; views: number; likes: number; saves: number; video_id?: string; source?: "web" | "publish_fb"; version?: string };
+/** where a post can be logged: the clip platforms + instagram (quote posts only) */
+export type PostedOn = Platform | "instagram";
+export type Post = { platform: PostedOn; date: string; time: string; url: string; views: number; likes: number; saves: number; video_id?: string; source?: "web" | "publish_fb"; version?: string };
 export type Version = { id: string; number: number; mode: Mode; variant: string; source: string; rendered_at: string; duration: number | null; lines: string[]; videoUrl: string; posterUrl: string };
 export const stages = ["script", "images", "voice", "render"] as const;
 export type Stage = typeof stages[number] | "done" | "dropped";
@@ -23,4 +25,17 @@ export type Today = { date: string; time: string; slots: Slot[]; summary: Summar
 export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
 export type ClaudeAccount = { dir: string; email: string; plan: string };
 export type WorkerInfo = { kind: "host" | "docker"; claude: boolean; codex: boolean; online: boolean; accounts: ClaudeAccount[]; account: string | null } | null;
+/** mode "post": single quote image output/<series>/<slug>-post.png (tools/render_post.py) */
+export type MusicPick = { song: string; part: string; why: string };
+export type QuotePost = { id: string; series: string; slug: string; title: string; tags: string[]; review: Review | null; posts: Post[];
+  quote: string[]; signature: string; background: string; musicMood: string; music: MusicPick[]; imageUrl: string | null; publish: string;
+  /** ready-to-paste captions = the first code block under the TikTok / Facebook headings of publish.md */
+  captions: Partial<Record<"tiktok" | "facebook" | "instagram", string>> };
+/** Quote-post slots (schedule.json "post_slots") and today's plan for them */
+export type PostPlatform = "tiktok" | "facebook" | "instagram";
+export const postPlatforms: PostPlatform[] = ["tiktok", "facebook", "instagram"];
+export type PostSlotPlan = { platform: PostPlatform; time: string; state: "posted" | "due" | "upcoming" | "empty"; post: QuotePost | null; file: string | null };
+export type PostPlan = { date: string; time: string; slots: Record<PostPlatform, string[]>; plan: PostSlotPlan[]; ready: number;
+  /** ids of approved posts not yet on each platform (for "เปลี่ยนโพสต์") */
+  choices: Record<PostPlatform, string[]> };
 export type Job = { id: string; type: JobType; args: Record<string, string | boolean>; status: "queued" | "running" | "done" | "failed"; created_at: string; started_at: string | null; finished_at: string | null; exit_code: number | null; episodeId?: string; log: string[] };

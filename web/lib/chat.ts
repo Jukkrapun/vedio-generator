@@ -27,28 +27,28 @@ export async function getChat(id: string) {
   const meta = await readJson<{ title: string; created: string }>(path.join(dir, "chat.json"));
   if (!meta) throw new Error("chat not found");
   const files = (await fs.readdir(dir)).filter(f => /^\d{3}-user\.json$/.test(f)).sort();
-  const turns: ChatTurn[] = [];
-  for (const f of files) {
+  const turns: ChatTurn[] = await Promise.all(files.map(async f => {
     const n = Number(f.slice(0, 3));
-    const user = await readJson<{ text: string; at: string }>(path.join(dir, f));
-    const reply = await readJson<ChatTurn["reply"]>(path.join(dir, `${pad(n)}-reply.json`));
-    turns.push({ n, text: user?.text ?? "", at: user?.at ?? "", reply: reply ?? { status: "queued", parts: [] } });
-  }
+    const [user, reply] = await Promise.all([
+      readJson<{ text: string; at: string }>(path.join(dir, f)),
+      readJson<ChatTurn["reply"]>(path.join(dir, `${pad(n)}-reply.json`)),
+    ]);
+    return { n, text: user?.text ?? "", at: user?.at ?? "", reply: reply ?? { status: "queued", parts: [] } };
+  }));
   return { id, ...meta, turns };
 }
 
 export async function listChats(): Promise<ChatSummary[]> {
   let ids: string[] = [];
   try { ids = await fs.readdir(CHATS); } catch { return []; }
-  const out: ChatSummary[] = [];
-  for (const id of ids) {
+  const all = await Promise.all(ids.map(async (id): Promise<ChatSummary | null> => {
     try {
-      const chat = await getChat(id);
+      const [chat, stat] = await Promise.all([getChat(id), fs.stat(path.join(CHATS, id))]);
       const last = chat.turns.at(-1);
-      const stat = await fs.stat(path.join(CHATS, id));
-      out.push({ id, title: chat.title, created: chat.created, updated: stat.mtime.toISOString(), busy: !!last && (last.reply.status === "queued" || last.reply.status === "running") });
-    } catch { /* skip broken */ }
-  }
+      return { id, title: chat.title, created: chat.created, updated: stat.mtime.toISOString(), busy: !!last && (last.reply.status === "queued" || last.reply.status === "running") };
+    } catch { return null; /* skip broken */ }
+  }));
+  const out = all.filter((c): c is ChatSummary => !!c);
   return out.sort((a, b) => b.updated.localeCompare(a.updated));
 }
 

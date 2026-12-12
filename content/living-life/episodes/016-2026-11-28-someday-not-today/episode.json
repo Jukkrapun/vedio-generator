@@ -1,0 +1,45 @@
+{
+  "mode": "post",
+  "title": "สักวันที่ยังไม่ใช่วันนี้",
+  "tags": [
+    "hope",
+    "waiting",
+    "someday",
+    "song-inspired"
+  ],
+  "posts": [],
+  "quote": [
+    "ถ้าวันนี้ยังไม่ดีขึ้น... ก็ไม่เป็นไรนะ",
+    "สักวันมันจะมาถึง โดยที่เราไม่ต้องรีบไปหา"
+  ],
+  "signature": "{\\fs56}ตอนตีสอง",
+  "quote_position": "center",
+  "background": "season",
+  "font": "shared/fonts/Mali-Medium.ttf",
+  "music": {
+    "mood": "อบอุ่น มีความหวังเบา ๆ ฟังตอนดึกได้",
+    "picks": [
+      {
+        "song": "ส่งซิก (ONE DAY) - บุ๊ค ศุภกาญจน์",
+        "part": "ท่อนฮุก (ท่อน ONE DAY)",
+        "why": "เพลงที่เป็นแรงบันดาลใจของโพสต์ (ติดชาร์ต TikTok Thailand) ใช้แค่ไอเดียว่า 'สักวัน' แล้วเขียนเป็นเรื่องรอให้ชีวิตดีขึ้นเอง"
+      },
+      {
+        "song": "ยังคงคอย... - Klear",
+        "part": "ท่อนฮุก",
+        "why": "เรื่องการรอแบบอบอุ่น ไม่ดราม่า"
+      },
+      {
+        "song": "instrumental: ค้นในคลังว่า \"hopeful soft piano / warm acoustic\"",
+        "part": "",
+        "why": "สำรองถ้าเพลงด้านบนไม่มีในคลัง"
+      }
+    ]
+  },
+  "segments": [],
+  "review": {
+    "stage": "done",
+    "order": "20261128-012539-6fb3",
+    "session": "c020c965-9a3b-57e9-8c29-ed0d63805965"
+  }
+}

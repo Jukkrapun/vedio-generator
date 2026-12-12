@@ -11,7 +11,19 @@
     "king",
     "two-tales"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-05",
+      "time": "21:00",
+      "url": "https://youtu.be/L8BNzwznb70",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261204-161355-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

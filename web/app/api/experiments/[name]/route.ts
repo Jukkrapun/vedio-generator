@@ -12,6 +12,7 @@ export async function GET(request: Request, { params }: { params: Promise<{ name
   if (!file) return new Response("not found", { status: 404 });
   const size = statSync(file).size;
   const headers: Record<string, string> = { "Content-Type": TYPES[f.split(".").pop()!.toLowerCase()], "Accept-Ranges": "bytes", "Cache-Control": "private, no-cache" };
+  if (new URL(request.url).searchParams.get("dl")) headers["Content-Disposition"] = `attachment; filename="${f}"`;
   const match = request.headers.get("range")?.match(/bytes=(\d*)-(\d*)/);
   if (!match) return new Response(Readable.toWeb(createReadStream(file)) as ReadableStream, { headers: { ...headers, "Content-Length": String(size) } });
   let start = match[1] ? Number(match[1]) : size - Number(match[2]);

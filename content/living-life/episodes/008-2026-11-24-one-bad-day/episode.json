@@ -5,7 +5,41 @@
     "bad-day",
     "reframe"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-11-29",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7712895812052798740",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-160959-image"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-02",
+      "time": "20:00",
+      "url": "https://www.facebook.com/reel/1697761835237246",
+      "video_id": "1697761835237246",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261126-160959-image"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-05",
+      "time": "12:00",
+      "url": "https://youtube.com/shorts/Gu6bILafc5A?feature=share",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "source": "web",
+      "version": "20261126-160959-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",
@@ -17,13 +51,14 @@
   "pause_sec": 0.45,
   "music": null,
   "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
-  "image_style": "late-night cinematic film photography, dim warm lamp and soft window light, deep blue shadows with warm amber highlights, gentle grain, shallow depth of field, quiet and lonely but comforting mood, no readable text, no logos",
+  "image_style": "late-night cinematic film photography inside an underground condo car park, harsh cool green-white fluorescent tubes and the soft amber glow of a car dashboard as the only light sources, sea-green and grey concrete shadows with lifted blacks, small warm amber accents, gentle grain, shallow depth of field, tired and heavy mood that ends with a small warm opening, no readable text, no logos, no license plates",
   "segments": [
     {
       "id": "hook",
       "style": "Hook",
       "image": "images/01-hook.png",
-      "image_prompt": "close-up of a woman sitting in a parked car at night, hands on the wheel, head down, street light, subject centered in the middle third, empty space top and bottom, vertical 9:16",
+      "image_prompt": "Shot: close-up through the driver's side window of a young woman parked in an empty underground car park at night, forehead resting on her hands on the steering wheel, face hidden, engine off, dashboard glow on her hands, flickering fluorescent tube above. Composition: subject centered in the middle third, empty space top and bottom, faces and hands away from frame edges, clear depth between window frame, woman and dark concrete behind. Constraints: vertical 9:16, no readable text, no logos, no license plates.",
+      "image_prompt_th": "ช็อต: โคลสอัปผ่านกระจกฝั่งคนขับ ผู้หญิงสาวนั่งในรถที่จอดในลานจอดใต้ดินว่างเปล่าตอนกลางคืน หน้าผากซบลงบนมือที่วางบนพวงมาลัย ไม่เห็นหน้า ดับเครื่องแล้ว แสงจากหน้าปัดตกบนมือ หลอดนีออนด้านบนกะพริบ องค์ประกอบ: ตัวหลักอยู่กลางเฟรมในส่วนกลาง เว้นที่ว่างบนและล่าง หน้าและมือไม่ชิดขอบเฟรม มีระยะชัดลึกระหว่างกรอบกระจก ตัวผู้หญิง และผนังปูนมืดด้านหลัง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้ ไม่มีโลโก้ ไม่มีป้ายทะเบียน",
       "text": "[sighs] วันนี้แย่จนอยากบอกว่า ชีวิตพังแล้ว",
       "cards": [
         "วันนี้แย่จน",
@@ -33,38 +68,42 @@
     {
       "id": "body-1",
       "image": "images/02-body-1.png",
-      "image_prompt": "detail of a spilled coffee on a desk next to wet papers, dim office light, no readable text, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "งานพลาด โดนว่า... ทุกอย่างผิดไปหมด",
+      "image_prompt": "Top-down overhead detail shot of the passenger seat: a work bag tipped over on its side, a crumpled employee ID lanyard, a smartphone lying face-down with a notification glow leaking around its edges, a half-finished iced coffee beaded with condensation in the cup holder, green fluorescent light spilling in and mixing with amber dashboard glow, objects clustered in the middle of the frame with empty dark fabric seat above and below, vertical 9:16, no readable text on the phone, badge or bag, no logos",
+      "image_prompt_th": "ช็อต: มุมมองจากบนลงล่าง รายละเอียดเบาะข้างคนขับ: กระเป๋าทำงานล้มตะแคง สายคล้องบัตรพนักงานยับ ๆ โทรศัพท์คว่ำหน้าอยู่มีแสงแจ้งเตือนเรืองตามขอบ กาแฟเย็นกินไม่หมดเกาะไอน้ำอยู่ในที่วางแก้ว แสงนีออนสีเขียวลอดเข้ามาผสมแสงอำพันจากหน้าปัด องค์ประกอบ: ของรวมกลุ่มอยู่กลางเฟรมในส่วนกลาง เบาะผ้าสีมืดว่างด้านบนและล่าง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้บนโทรศัพท์ บัตร หรือกระเป๋า ไม่มีโลโก้\n\nต้องเปลี่ยนสไตล์ภาพด้วย",
+      "text": "งานพลาด โดนว่า... นั่งอยู่ในรถ ยังไม่อยากขึ้นห้อง",
       "cards": [
         "งานพลาด โดนว่า",
-        "ผิดไปหมด"
+        "ยังไม่อยากขึ้นห้อง"
       ]
     },
     {
       "id": "twist",
       "style": "Hook",
       "image": "images/03-twist.png",
-      "image_prompt": "a city skyline at the edge of dawn seen from a window, the first light appearing, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[pause] แต่มันคือหนึ่งวัน... ไม่ใช่ทั้งชีวิต",
+      "image_prompt": "Shot: extreme close-up of the woman's hand slowly lifting the car keys from the dashboard, the key ring holding one small worn fabric charm, warm amber dashboard light on her fingers against the cold green car park blurred behind, a quiet decision. Composition: hand and keys centered in the middle third, empty space top and bottom, strong foreground/background depth. Constraints: vertical 9:16, no readable text, no logos.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ มือของผู้หญิงค่อย ๆ หยิบกุญแจรถขึ้นจากคอนโซล พวงกุญแจมีตุ๊กตาผ้าเล็ก ๆ เก่า ๆ หนึ่งตัว แสงอำพันจากหน้าปัดตกบนนิ้ว ตัดกับลานจอดสีเขียวเย็นที่เบลออยู่ด้านหลัง เหมือนการตัดสินใจเงียบ ๆ องค์ประกอบ: มือและกุญแจอยู่กลางเฟรมในส่วนกลาง เว้นที่ว่างบนและล่าง ระยะหน้า-หลังชัดเจน ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรที่อ่านได้ ไม่มีโลโก้",
+      "text": "[pause] แต่ลองนับดูนะ... วันแย่ ๆ แบบนี้ เรารอดมาได้ทุกวัน",
       "cards": [
-        "มันคือหนึ่งวัน",
-        "ไม่ใช่ทั้งชีวิต"
+        "วันแย่ ๆ แบบนี้",
+        "เรารอดมาได้ทุกวัน"
       ]
     },
     {
       "id": "closing",
       "style": "Hook",
       "image": "images/04-closing.png",
-      "image_prompt": "a woman seen from behind lying in bed turning off the lamp, calm, subject centered in the middle third, empty space top and bottom, vertical 9:16",
-      "text": "[warmly] นอนก่อนนะ... พรุ่งนี้ค่อยว่ากันใหม่",
+      "image_prompt": "Shot: medium shot from behind of the woman walking away from the parked car toward a lit elevator lobby, bag on her shoulder, the open elevator doors spilling soft warm golden light onto the grey concrete floor, the only warm area in the cold green car park. Composition: figure small but centered in the middle third, warm doorway ahead of her as the focal point, empty space top and bottom. Constraints: vertical 9:16, no readable text or signs, no logos, no license plates.",
+      "image_prompt_th": "ช็อต: มีเดียมช็อตจากด้านหลัง ผู้หญิงเดินออกจากรถที่จอดไว้ไปทางโถงลิฟต์ที่เปิดไฟ สะพายกระเป๋าบนไหล่ ประตูลิฟต์ที่เปิดอยู่ส่องแสงสีทองอุ่น ๆ ลงบนพื้นปูนสีเทา เป็นจุดอุ่นเพียงจุดเดียวในลานจอดสีเขียวเย็น องค์ประกอบ: ตัวคนเล็กแต่อยู่กลางเฟรมในส่วนกลาง ประตูลิฟต์อุ่น ๆ ด้านหน้าเธอเป็นจุดโฟกัส เว้นที่ว่างบนและล่าง ข้อจำกัด: แนวตั้ง 9:16 ไม่มีตัวอักษรหรือป้ายที่อ่านได้ ไม่มีโลโก้ ไม่มีป้ายทะเบียน",
+      "text": "[warmly] มันแค่วันเดียว ไม่ใช่ทั้งชีวิต... ขึ้นไปนอนก่อนนะ",
       "cards": [
-        "นอนก่อนนะ",
-        "พรุ่งนี้ค่อยว่ากันใหม่"
+        "แค่วันเดียว ไม่ใช่ทั้งชีวิต",
+        "ขึ้นไปนอนก่อนนะ"
       ]
     }
   ],
   "review": {
-    "stage": "script",
-    "order": "20261124-222717-life"
+    "stage": "done",
+    "order": "20261124-222717-life",
+    "session": "c9033773-8148-5868-be07-b3f3afa5711a"
   }
 }
