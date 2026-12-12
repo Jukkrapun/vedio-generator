@@ -489,6 +489,50 @@ def notify_failure(job: dict, code: int, started: float) -> None:
         print(f"notify error: {error!r}", flush=True)
 
 
+AUTOPOST_FILE = OPS / "autopost.json"
+SUMMARY_FILE = OPS / "autopost-summary.json"
+SUMMARY_LOCK = threading.Lock()
+LAST_SUMMARY_CHECK = [0.0]
+
+
+def autopost_summary() -> None:
+    """Once the publish jobs queued by today's automatic run (web/lib/autopost.ts, args.source == "autopost") have
+    all finished, Telegram one summary: result per slot, slots skipped and empty slots (user, 2026-12-12)."""
+    with SUMMARY_LOCK:
+        settings = read(AUTOPOST_FILE) or {}
+        last = settings.get("last") or {}
+        date = settings.get("last_auto_date")
+        if not date or last.get("date") != date or not last.get("auto"):
+            return
+        if (read(SUMMARY_FILE) or {}).get("date") == date:
+            return
+        jobs = [j for f in JOBS.glob("*.json") if (j := read(f)) and j.get("type") in PUBLISH_NAMES
+                and j.get("args", {}).get("source") == "autopost" and str(j["args"].get("when", "")).startswith(date)]
+        if any(j.get("status") in ("queued", "running") for j in jobs):
+            return
+        order = {"publish_tt": 0, "publish_yt": 1, "publish_fb": 2}
+        lines = [f"🌙 สรุปโพสต์อัตโนมัติ {date}"]
+        ok = sum(j.get("status") == "done" for j in jobs)
+        lines.append(f"ตั้งเวลาสำเร็จ {ok}/{len(jobs)} ช่อง")
+        for j in sorted(jobs, key=lambda j: (str(j["args"].get("when")), order.get(j["type"], 9))):
+            mark = "✅" if j.get("status") == "done" else "❌"
+            lines.append(f"{mark} {PUBLISH_NAMES[j['type']]} {str(j['args']['when'])[11:]} · {j['args'].get('episode', '').split('/')[-1][:40]}")
+        names = {"tiktok": "TikTok", "youtube": "YouTube", "facebook": "Facebook"}
+        for item in last.get("skipped", []):
+            lines.append(f"⏭ {names.get(item['platform'], item['platform'])} {item['time']} · ข้าม: {item.get('reason', '')}")
+        if last.get("empty"):
+            lines.append("⚠️ คลิปในคิวไม่พอ: " + ", ".join(f"{names.get(i['platform'], i['platform'])} {i['time']}" for i in last["empty"]))
+        if ok < len(jobs):
+            lines.append("ช่องที่ ❌ ยังไม่ได้ตั้งเวลา ดูรายละเอียดในหน้า งาน")
+        try:
+            sys.path.insert(0, str(ROOT / "tools"))
+            from notify import notify
+            if notify("\n".join(lines)):
+                write(SUMMARY_FILE, {"date": date, "sent_at": now()})
+        except Exception as error:
+            print(f"summary notify error: {error!r}", flush=True)
+
+
 def run(path: Path) -> None:
     job = read(path) or {}
     if job.get("status") != "running":  # --once mode picks jobs without the lane lock
@@ -588,7 +632,11 @@ def lane_loop(lane: str) -> None:
                     run(p)
                 finally:
                     LANE_BUSY.pop(lane, None)
+                autopost_summary()
                 continue
+            if lane == "misc" and time.time() - LAST_SUMMARY_CHECK[0] > 60:  # runs that queued no job at all
+                LAST_SUMMARY_CHECK[0] = time.time()
+                autopost_summary()
         except Exception as error:  # never let a lane die; the job is marked failed
             print(f"[{lane}] lane error: {error!r}", flush=True)
             if (p := Path(JOBS / f"{LANE_BUSY.get(lane, '')}.json")).is_file():
