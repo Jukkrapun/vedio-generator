@@ -214,12 +214,14 @@ def render_lang(episode_dir: Path, episode: dict, lang: str) -> Path:
     (work / "clips.txt").write_text("".join(f"file '{c.name}'\n" for c in clips), encoding="utf-8")
 
     voice = episode_dir / "audio" / lang / "voice.mp3"
-    inputs, amap = ["-i", str(voice)], ["-map", "1:a"]
+    # loudness to -14 LUFS like the shorts (render_reel.LOUDNESS_LUFS, user 2026-12-12)
+    norm = "loudnorm=I=-14:TP=-1.5:LRA=11,aresample=48000"
+    inputs, amap = ["-i", str(voice)], ["-map", "1:a", "-af", norm]
     filters = ["ass=subs.ass:fontsdir=fonts"]
     if episode.get("music"):
         inputs += ["-stream_loop", "-1", "-i", str(ROOT / episode["music"])]
         afilter = (f"[2:a]volume={MUSIC_VOLUME},afade=t=out:st={total - 3:.2f}:d=3[bg];"
-                   f"[1:a][bg]amix=inputs=2:duration=first:normalize=0[a]")
+                   f"[1:a][bg]amix=inputs=2:duration=first:normalize=0,{norm}[a]")
         amap = ["-filter_complex", afilter, "-map", "[a]"]
 
     out = ROOT / "output" / series_path(episode_dir) / f"{episode_dir.name}-story-{lang}.mp4"

@@ -73,9 +73,10 @@ def measured(ep_dir: Path, episode: dict, video: Path) -> list:
     lufs = re.findall(r"I:\s+(-?[\d.]+) LUFS", log)
     if lufs:
         val = float(lufs[-1])
-        # channel renders sit around -21..-23 LUFS today (2026-12-12); flag only clearly quieter/louder ones
-        check(rows, "render", "ความดังเสียง", OK if -23.5 <= val <= -11 else WARN, f"{val:.1f} LUFS (ช่องปกติ -21 ถึง -23)",
-              fix="" if -23.5 <= val <= -11 else "เสียงเบากว่าคลิปอื่นของช่อง ลองเพิ่มเสียงพากย์/ลดเพลง")
+        # render_reel.py normalises to -14 LUFS since 2026-12-12; older renders sit at -21..-24
+        good = -16 <= val <= -12
+        check(rows, "render", "ความดังเสียง", OK if good else WARN, f"{val:.1f} LUFS (เป้า -14)",
+              fix="" if good else "เรนเดอร์ใหม่ (render_reel.py ปรับเป็น -14 LUFS ให้เอง)" if val < -16 else "เสียงดังเกิน เช็กเพลง/เสียงพากย์")
     # spoken words vs script
     try:
         sys.path.insert(0, str(ROOT / "tools"))

@@ -33,6 +33,7 @@ from subtitles import build_subtitles
 from tts import build_voice
 
 MUSIC_VOLUME = 0.12
+LOUDNESS_LUFS = -14  # target integrated loudness of every render (TikTok / Reels / Shorts play ~-14)
 DEFAULT_FONT = "shared/fonts/IBMPlexSansThai-SemiBold.ttf"  # override per episode: "font": "shared/fonts/<file>.ttf"
 HOST_VIDEO = Path("video/host.mp4")
 # Punch-in: host segments alternate wide / zoomed, like a multi-camera podcast edit.
@@ -171,7 +172,9 @@ def mux_audio(voice: Path, kept: list[dict], total: float, music: Path | None, o
         filters.append(f"[1:a]volume={MUSIC_VOLUME},afade=t=out:st={total - 2:.2f}:d=2[bg]")
         filters.append("[voice][bg]amix=inputs=2:duration=first:normalize=0[mixed]")
         final = "[mixed]"
-    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filters), "-map", final,
+    # loudness to the platforms' -14 LUFS (user, 2026-12-12: renders sat at -21..-24 LUFS, quiet in the feed)
+    filters.append(f"{final}loudnorm=I={LOUDNESS_LUFS}:TP=-1.5:LRA=11,aresample=48000[norm]")
+    run(["ffmpeg", "-y", *inputs, "-filter_complex", ";".join(filters), "-map", "[norm]",
          "-t", f"{total:.3f}", "-c:a", "aac", "-b:a", "192k", str(out)])
 
 
