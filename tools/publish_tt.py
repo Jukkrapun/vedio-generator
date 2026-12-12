@@ -39,14 +39,8 @@ MIN_LEAD = dt.timedelta(minutes=20)   # TikTok needs >= 15 min
 MAX_LEAD = dt.timedelta(days=10)      # and at most 10 days ahead
 
 
-def open_browser(pw):
-    PROFILE.mkdir(parents=True, exist_ok=True)
-    ctx = pw.chromium.launch_persistent_context(
-        str(PROFILE), channel="chrome", headless=False, locale="en-US", timezone_id="Asia/Bangkok",
-        viewport={"width": 1366, "height": 860}, args=["--disable-blink-features=AutomationControlled"])
-    page = ctx.pages[0] if ctx.pages else ctx.new_page()
-    page.set_default_timeout(30_000)
-    return ctx, page
+def open_browser(pw, visible: bool = False):
+    return human.launch(pw, PROFILE, visible)
 
 
 def shot(page: Page, name: str) -> Path:
@@ -58,7 +52,7 @@ def shot(page: Page, name: str) -> Path:
 
 def login() -> None:
     with sync_playwright() as pw:
-        ctx, page = open_browser(pw)
+        ctx, page = open_browser(pw, visible=True)
         page.goto("https://www.tiktok.com/login?lang=en")
         input("Log in to the channel's TikTok account in the Chrome window, open TikTok Studio "
               "(tiktok.com/tiktokstudio), then press Enter here... ")
@@ -204,7 +198,7 @@ def wait_ready(page: Page, timeout_s: int = 900) -> None:
 
 def upload(video: Path, caption: str, cover: Path | None, when: dt.datetime, mode: str) -> str | None:
     with sync_playwright() as pw:
-        ctx, page = open_browser(pw)
+        ctx, page = open_browser(pw, visible=mode == "rehearse")
         try:
             page.goto(UPLOAD)
             human.read_page(4.0, 7.0)

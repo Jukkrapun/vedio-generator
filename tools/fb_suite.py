@@ -25,14 +25,8 @@ SHOTS = ROOT / ".ops" / "logs" / "fb_suite"
 SUITE = "https://business.facebook.com/latest/content_calendar"
 
 
-def open_browser(pw):
-    PROFILE.mkdir(parents=True, exist_ok=True)
-    ctx = pw.chromium.launch_persistent_context(
-        str(PROFILE), channel="chrome", headless=False, locale="en-US", timezone_id="Asia/Bangkok",
-        viewport={"width": 1366, "height": 860}, args=["--disable-blink-features=AutomationControlled"])
-    page = ctx.pages[0] if ctx.pages else ctx.new_page()
-    page.set_default_timeout(30_000)
-    return ctx, page
+def open_browser(pw, visible: bool = False):
+    return human.launch(pw, PROFILE, visible)
 
 
 def shot(page: Page, name: str) -> Path:
@@ -44,7 +38,7 @@ def shot(page: Page, name: str) -> Path:
 
 def login() -> None:
     with sync_playwright() as pw:
-        ctx, page = open_browser(pw)
+        ctx, page = open_browser(pw, visible=True)
         page.goto("https://business.facebook.com/latest/")
         input("Log in to Facebook (the account that manages the page) in the Chrome window, open Meta Business Suite "
               "for the page, then press Enter here... ")

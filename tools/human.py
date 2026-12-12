@@ -141,3 +141,21 @@ def pick_file(page: Page, button: Locator, path: Path) -> None:
         click(page, button, before=(0.5, 1.2))
     pause(1.5, 4.0)  # "finding the file" in the dialog
     chooser.value.set_files(str(path))
+
+
+def launch(pw, profile: Path, visible: bool = False):
+    """Persistent real Chrome for a platform profile. Unless `visible` (logins) or HUMAN_VISIBLE=1, the window is
+    placed off-screen: still a normal headed Chrome (headless is easier to detect), but it doesn't pop up over
+    the owner's work. Mouse/keyboard go through CDP, so the real pointer is never moved."""
+    profile.mkdir(parents=True, exist_ok=True)
+    args = ["--disable-blink-features=AutomationControlled"]
+    if not visible and os.environ.get("HUMAN_VISIBLE") != "1":
+        # keep rendering/timers at full speed although the window can't be seen
+        args += ["--window-position=-32000,-32000", "--disable-backgrounding-occluded-windows",
+                 "--disable-renderer-backgrounding", "--disable-background-timer-throttling"]
+    ctx = pw.chromium.launch_persistent_context(
+        str(profile), channel="chrome", headless=False, locale="en-US", timezone_id="Asia/Bangkok",
+        viewport={"width": 1366, "height": 860}, args=args)
+    page = ctx.pages[0] if ctx.pages else ctx.new_page()
+    page.set_default_timeout(30_000)
+    return ctx, page

@@ -63,14 +63,8 @@ def parse_time(value: str) -> dt.datetime:
     return when
 
 
-def open_browser(pw):
-    PROFILE.mkdir(parents=True, exist_ok=True)
-    ctx = pw.chromium.launch_persistent_context(
-        str(PROFILE), channel="chrome", headless=False, locale="en-US", timezone_id="Asia/Bangkok",
-        viewport={"width": 1366, "height": 860}, args=["--disable-blink-features=AutomationControlled"])
-    page = ctx.pages[0] if ctx.pages else ctx.new_page()
-    page.set_default_timeout(30_000)
-    return ctx, page
+def open_browser(pw, visible: bool = False):
+    return human.launch(pw, PROFILE, visible)
 
 
 def shot(page: Page, name: str) -> Path:
@@ -82,7 +76,7 @@ def shot(page: Page, name: str) -> Path:
 
 def login() -> None:
     with sync_playwright() as pw:
-        ctx, page = open_browser(pw)
+        ctx, page = open_browser(pw, visible=True)
         page.goto(STUDIO)
         input("Log in to the channel's Google account in the Chrome window, open YouTube Studio, "
               "then press Enter here... ")
@@ -224,7 +218,7 @@ def wait_upload(page: Page) -> None:
 def upload(video: Path, title: str, description: str, playlist: str | None,
            when: dt.datetime | None, private: bool, rehearse: bool, draft: bool = False) -> str | None:
     with sync_playwright() as pw:
-        ctx, page = open_browser(pw)
+        ctx, page = open_browser(pw, visible=rehearse)
         try:
             page.goto(STUDIO)
             human.read_page()
