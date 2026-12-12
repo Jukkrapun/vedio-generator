@@ -385,6 +385,8 @@ def after_claude(job: dict, before: set[str]) -> None:
         order = read(order_file) or {}
         order["episodes"] = sorted(set(order.get("episodes", [])) | set(new))
         write(order_file, order)
+    if new:
+        autoprod_after_claude(order_id, new)
 
 
 # ---- render history ---------------------------------------------------------
@@ -523,6 +525,141 @@ def queue_scout() -> None:
     queue_job("scout", {"mode": "weekly" if local.weekday() == 0 else "daily"})
 
 
+# ---- auto production (phase A, user 2026-12-12) ----------------------------------------------------------------
+# Keep >= target_days of TikTok slots (the fastest platform) in clips that are rendered + approved and not on TikTok
+# yet. Once a day from `at`, order the missing clips (max per_day): one Claude script job per clip, topic from the
+# Content Scout backlog, series by weight. When the script is written, produce.py makes images/voice/render and the
+# episode waits at review stage "render" for the owner (Telegram ping); approving it puts it in the posting queue.
+AUTOPROD_FILE = OPS / "autoprod.json"
+AUTOPROD_DEFAULT = {"enabled": True, "at": "01:00", "target_days": 3, "per_day": 3,
+                    "weights": {"my-friend": 0.4, "living-life": 0.2, "work-talk": 0.2, "love-quotes": 0.2}}
+IDEAS_FILE = OPS / "scout" / "ideas.json"
+
+
+def short_clips() -> list[tuple[str, dict]]:
+    """(episode id, episode.json) of every short-form clip outside poc."""
+    out = []
+    for path in sorted((ROOT / "content").glob("*/episodes/*/episode.json")):
+        series = path.parts[-4]
+        if series.startswith("poc") or series == "night-stories":
+            continue
+        data = read(path) or {}
+        if data.get("mode", "image") in ("story", "post"):
+            continue
+        out.append((f"{series}/{path.parent.name}", data))
+    return out
+
+
+def clip_counts() -> tuple[int, dict[str, int], int]:
+    """ready (approved, rendered, not on TikTok), per-series ready+in-progress, in progress."""
+    ready, in_progress, per_series = 0, 0, {}
+    for ep, data in short_clips():
+        series, slug = ep.split("/")
+        stage = (data.get("review") or {}).get("stage", "done")
+        on_tiktok = any(p.get("platform") == "tiktok" for p in data.get("posts", []))
+        rendered = (ROOT / "output" / series / f"{slug}-{data.get('mode', 'image')}.mp4").exists()
+        if stage in ("script", "images", "voice", "render"):
+            in_progress += 1
+        elif stage == "done" and rendered and not on_tiktok:
+            ready += 1
+        else:
+            continue
+        per_series[series] = per_series.get(series, 0) + 1
+    return ready, per_series, in_progress
+
+
+def pick_series(weights: dict, counts: dict) -> str:
+    total = sum(counts.get(s, 0) for s in weights) or 1
+    return max(weights, key=lambda s: weights[s] - counts.get(s, 0) / total)
+
+
+def take_idea(series: str, order_id: str) -> dict | None:
+    """Best approved Scout idea of the series, else the best unreviewed one scoring >= 7.5; marks it used."""
+    store = read(IDEAS_FILE) or {}
+    ideas = [i for i in store.get("ideas", []) if i.get("series") == series]
+    pick = max((i for i in ideas if i.get("status") == "approved"), key=lambda i: i.get("score", 0), default=None) \
+        or max((i for i in ideas if i.get("status") == "new" and i.get("score", 0) >= 7.5), key=lambda i: i.get("score", 0), default=None)
+    if pick:
+        pick.update(status="used", order=order_id, used_at=now())
+        write(IDEAS_FILE, store)
+    return pick
+
+
+def autoprod_prompt(series: str, idea: dict | None) -> str:
+    topic = (f"หัวข้อ (จาก Content Scout): {idea['title']} — {idea.get('angle', '')}\n"
+             f"hook ที่เสนอ: {' / '.join(idea.get('hooks', []))}\nเหตุผล: {idea.get('why', '')}\n"
+             "ปรับมุมได้ถ้าทำให้ดีขึ้น แต่คงแก่นของไอเดีย") if idea else \
+        "หัวข้อ: เลือกเองจาก ideas.md ของซีรีส์ (หรือคิดใหม่) ที่ยังไม่ซ้ำกับ catalog.md"
+    return (f"ทำ 1 ตอนใหม่ให้ช่อง {series} (สั่งอัตโนมัติ เพื่อให้คิวคลิปพอ 3 วัน) อ่าน series.md + catalog.md + ideas.md ก่อน "
+            f"ทำตามรูปแบบ ความยาว เสียง ตัวละคร และกฎของซีรีส์ทุกข้อ\n{topic}\n\n"
+            "เขียนเฉพาะสคริปต์: episode.json + script.md + publish.md (ใช้ tools/new_episode.py สร้างโฟลเดอร์) "
+            "ใส่ image_prompt_th ทุก segment ห้ามสร้างภาพ/เสียง/เรนเดอร์ ใช้ skill art-director + story-hook-framework + "
+            "vertical-edit-techniques + packaging; เขียนส่วน Look ใน script.md และลุคต้องไม่ซ้ำกับ 4 ตอนล่าสุดของซีรีส์; "
+            "publish.md ต้องครบทุกแพลตฟอร์ม (YouTube title/description/playlist ชื่อเดียวกับ series.md, TikTok caption, Facebook caption)")
+
+
+def autoprod_tick() -> None:
+    cfg = {**AUTOPROD_DEFAULT, **(read(AUTOPROD_FILE) or {})}
+    local = dt.datetime.now(THAI)
+    today = local.date().isoformat()
+    if not cfg.get("enabled") or local.strftime("%H:%M") < cfg["at"] or cfg.get("last_date") == today:
+        return
+    slots = len((read(OPS / "schedule.json") or {}).get("slots", {}).get("tiktok", [])) or 3
+    ready, per_series, in_progress = clip_counts()
+    need = max(0, min(cfg["per_day"], cfg["target_days"] * slots - ready - in_progress))
+    ordered = []
+    for _ in range(need):
+        series = pick_series(cfg["weights"], per_series)
+        stamp = dt.datetime.now(THAI).strftime("%Y%m%d-%H%M%S")
+        order_id = f"{stamp}-{uuid.uuid4().hex[:4]}"
+        idea = take_idea(series, order_id)
+        prompt = autoprod_prompt(series, idea)
+        title = f"อัตโนมัติ · {series} · {idea['title'] if idea else 'เลือกหัวข้อเอง'}"[:120]
+        write(OPS / "orders" / f"{order_id}.json", {"id": order_id, "template": "auto", "title": title, "series": series,
+                                                     "prompt": prompt, "created_at": now(), "job_id": order_id,
+                                                     "episodes": [], "auto": True})
+        write(JOBS / f"{order_id}.json", {"id": order_id, "type": "claude", "args": {"prompt": prompt, "order": order_id},
+                                          "episodeId": None, "status": "queued", "created_at": now(),
+                                          "started_at": None, "finished_at": None, "exit_code": None})
+        per_series[series] = per_series.get(series, 0) + 1
+        ordered.append(title)
+        time.sleep(1.1)  # distinct ids
+    write(AUTOPROD_FILE, {**cfg, "last_date": today, "last": {"at": now(), "ready": ready, "in_progress": in_progress,
+                                                              "ordered": ordered}})
+    print(f"autoprod: ready {ready}, in progress {in_progress}, ordered {len(ordered)}", flush=True)
+
+
+def autoprod_after_claude(order_id: str, new: list[str]) -> None:
+    """Auto orders skip the script/images/voice approvals: run produce.py, then wait at stage render."""
+    if not (read(OPS / "orders" / f"{order_id}.json") or {}).get("auto"):
+        return
+    for ep in new:
+        path = ROOT / episode_path(ep) / "episode.json"
+        episode = read(path) or {}
+        episode["review"] = {**episode.get("review", {}), "stage": "render", "auto": True}
+        write(path, episode)
+        queue_job("produce", {"episode": ep})
+
+
+def autoprod_notify(job: dict, code: int) -> None:
+    if job["type"] != "produce":
+        return
+    ep = job.get("args", {}).get("episode", "")
+    episode = read(ROOT / episode_path(ep) / "episode.json") or {} if ep else {}
+    if not (episode.get("review") or {}).get("auto"):
+        return
+    try:
+        sys.path.insert(0, str(ROOT / "tools"))
+        from notify import notify
+        if code == 0:
+            notify(f"🎬 คลิปใหม่รอตรวจ (ผลิตอัตโนมัติ)\n{episode.get('title', ep)}\n{ep}\n"
+                   f"เปิดเว็บ → งาน → รอตรวจ หรือ /review/{ep} แล้วกดอนุมัติเพื่อเข้าคิวโพสต์")
+        else:
+            notify(f"❌ ผลิตคลิปอัตโนมัติไม่สำเร็จ\n{episode.get('title', ep)}\n{ep}\nดู log ในหน้า งาน")
+    except Exception as error:
+        print(f"autoprod notify error: {error!r}", flush=True)
+
+
 def queue_verify() -> None:
     """Every 30 min: queue tools/verify_posts.py, but only when some logged post is waiting to be checked."""
     if any((j := read(f)) and j.get("type") == "verify_posts" and j.get("status") in ("queued", "running")
@@ -612,6 +749,7 @@ def run(path: Path) -> None:
         log.write(f"\n[exit {code}]\n")
     after(job, code)
     notify_failure(job, code, started)
+    autoprod_notify(job, code)
     if job["type"] == "revise" and code == 0:
         # a resumed session keeps its id; a fresh one (old episode, or session gone) becomes the episode's session
         record_session(job["args"]["episode"], episode_session(job["args"]["episode"]) or job_session(job))
@@ -682,6 +820,7 @@ def lane_loop(lane: str) -> None:
                 queue_verify()
             if lane == "misc":
                 queue_scout()
+                autoprod_tick()
         except Exception as error:  # never let a lane die; the job is marked failed
             print(f"[{lane}] lane error: {error!r}", flush=True)
             if (p := Path(JOBS / f"{LANE_BUSY.get(lane, '')}.json")).is_file():
