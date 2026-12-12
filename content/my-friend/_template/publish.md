@@ -23,7 +23,7 @@ Log each post in episode.json -> "posts" (platform, date, url, views, likes, sav
 <#ตอนตีสอง + series tags + 2-3 topic tags> #shorts
 ```
 
-- Playlist: ตอนตีสอง · เพื่อนกวน
+- Playlist: ตอนตีสอง · ไอ้เพื่อนรัก
 - Thumbnail: frame where the hook subtitle is fully shown
 - Audience: not made for kids · no age restriction
 - Show more -> Altered content: **Yes** (AI images + AI voices)

@@ -27,7 +27,7 @@ GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อ
 #ตอนตีสอง #เพื่อนกวน #เที่ยวทะเล #roadtrip #shorts
 ```
 
-- Playlist: ตอนตีสอง · เพื่อนกวน
+- Playlist: ตอนตีสอง · ไอ้เพื่อนรัก
 - Thumbnail: frame where the hook subtitle is fully shown
 - Audience: not made for kids · no age restriction
 - Show more -> Altered content: **Yes** (AI images + AI voices)

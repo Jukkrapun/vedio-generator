@@ -27,7 +27,7 @@ Packaging variants (honest — the clip really is about who pays at 2 a.m.):
 #ตอนตีสอง #เพื่อนกวน #เซเว่นตีสอง #เพื่อนสนิท #shorts
 ```
 
-- Playlist: ตอนตีสอง · เพื่อนกวน
+- Playlist: ตอนตีสอง · ไอ้เพื่อนรัก
 - Thumbnail: frame where the hook subtitle is fully shown
 - Audience: not made for kids · no age restriction
 - Show more -> Altered content: **Yes** (AI images + AI voices)

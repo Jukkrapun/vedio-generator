@@ -62,4 +62,4 @@ Pauses: `pause_sec` 0.3 — banter is fast; put the pause before the punchline.
 
 Read `catalog.md` and `ideas.md` first. `python tools/new_episode.py my-friend <slug>` → fill
 `episode.json` + `script.md` + `publish.md` → `python tools/produce.py <episode>`.
-Playlist: `ตอนตีสอง · เพื่อนกวน`. Good for daytime test slots (TikTok 12:00 / 19:00, YT 12:00).
+Playlist: `ตอนตีสอง · ไอ้เพื่อนรัก`. Good for daytime test slots (TikTok 12:00 / 19:00, YT 12:00).
