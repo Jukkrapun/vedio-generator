@@ -80,7 +80,7 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/produce.py", episode_path(a["episode"])]
     if t == "catalog":
         return [PY, "tools/catalog.py", series_path(a["series"])]
-    if t in ("publish_fb", "publish_yt"):
+    if t in ("publish_fb", "publish_yt", "publish_tt"):
         cmd = [PY, f"tools/{t}.py", episode_path(a["episode"]), "--at", a["when"]]
         if a.get("version"):
             cmd += ["--video", str(history_file(a["episode"], a["version"]))]
@@ -452,7 +452,7 @@ def archive_renders() -> int:
 def after(job: dict, code: int) -> None:
     """Record which render a FB/YouTube post used (publish_fb.py / publish_yt.py log the post itself)."""
     a = job.get("args", {})
-    platform = {"publish_fb": "facebook", "publish_yt": "youtube"}.get(job["type"])
+    platform = {"publish_fb": "facebook", "publish_yt": "youtube", "publish_tt": "tiktok"}.get(job["type"])
     if not platform or code != 0 or a.get("dry_run") or a.get("draft") or not a.get("version"):
         return
     path = ROOT / episode_path(a["episode"]) / "episode.json"

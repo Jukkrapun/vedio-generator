@@ -11,8 +11,8 @@ import type { Episode, JobType, Platform } from "./types";
 
 export const AUTO_PLATFORMS = ["youtube", "facebook", "tiktok"] as const;
 export type AutoPlatform = typeof AUTO_PLATFORMS[number];
-/** platforms that have a publish job today; tiktok comes in phase 3 */
-const JOB_OF: Partial<Record<AutoPlatform, JobType>> = { youtube: "publish_yt", facebook: "publish_fb" };
+/** publish job per platform */
+const JOB_OF: Partial<Record<AutoPlatform, JobType>> = { youtube: "publish_yt", facebook: "publish_fb", tiktok: "publish_tt" };
 /** minimum minutes between queueing and the slot (YouTube needs >= 30, Meta ~20) + time for the job itself */
 const LEAD_MIN: Record<AutoPlatform, number> = { youtube: 40, facebook: 25, tiktok: 40 };
 

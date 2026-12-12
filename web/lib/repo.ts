@@ -288,7 +288,7 @@ export async function getJob(id: string, tail = 400): Promise<Job | null> {
   return { ...job, log: log.slice(-tail) };
 }
 
-const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
+const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "publish_tt", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
 export async function createJob(type: JobType, args: Record<string, string | boolean>): Promise<Job> {
   if (!JOB_TYPES.includes(type)) throw new Error("unknown job type");
   let episodeId: string | undefined;
@@ -308,8 +308,8 @@ export async function createJob(type: JobType, args: Record<string, string | boo
     const [series, slug] = String(args.episode ?? "").split("/");
     if (!(await resolveEpisode(series, slug))) throw new Error("episode not found");
     episodeId = series + "/" + slug;
-    if ((type === "publish_fb" || type === "publish_yt") && !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(String(args.when))) throw new Error("bad time");
-    if (type === "publish_fb" || type === "publish_yt") args = { ...args, version: (await selectedVersionOf(series, slug)) ?? "" };
+    if ((type === "publish_fb" || type === "publish_yt" || type === "publish_tt") && !/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}$/.test(String(args.when))) throw new Error("bad time");
+    if (type === "publish_fb" || type === "publish_yt" || type === "publish_tt") args = { ...args, version: (await selectedVersionOf(series, slug)) ?? "" };
     if (type === "poster" && args.version && !VERSION_RE.test(String(args.version))) throw new Error("bad version");
     if (type === "revise" && !String(args.note ?? "").trim()) throw new Error("empty note");
     if (type === "regen_image" || type === "regen_voice") {

@@ -14,7 +14,7 @@ type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?
 type AutoResult = { date: string; at: string; dry_run: boolean; draft?: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
 type AutoSettings = { enabled: boolean; time: string; platforms: AutoPlatform[]; last?: AutoResult };
 const TIMES = Array.from({ length: 48 }, (_, i) => String(Math.floor(i / 2)).padStart(2, "0") + (i % 2 ? ":30" : ":00"));
-const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: false }];
+const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: true }];
 
 /** Daily auto-scheduler: switch, time, platforms, dry-run test for the selected day, last result. */
 export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: string }) {
@@ -29,7 +29,7 @@ export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: strin
     toast.success(next.enabled ? "โพสต์อัตโนมัติเปิดอยู่ · ทุกวัน " + next.time : "ปิดโพสต์อัตโนมัติแล้ว");
   };
   const test = async (kind: "dry" | "draft") => {
-    if (kind === "draft" && !window.confirm("อัปโหลดจริงแต่เก็บเป็น draft (ไม่เผยแพร่) ทุกช่องของ" + dayLabel + "?\n\nYouTube: เปิด Chrome กรอกทุกอย่างรวมวันเวลา แต่ไม่กด Schedule\nFacebook: อัปโหลดเป็น draft\n\nไม่บันทึกเป็นโพสต์ · ตรวจแล้วลบ draft เองใน Studio / Business Suite")) return;
+    if (kind === "draft" && !window.confirm("อัปโหลดจริงแต่เก็บเป็น draft (ไม่เผยแพร่) ทุกช่องของ" + dayLabel + "?\n\nYouTube: เปิด Chrome กรอกทุกอย่างรวมวันเวลา แต่ไม่กด Schedule\nFacebook: อัปโหลดเป็น draft\nTikTok: กรอกทุกอย่างแล้วกด Save draft\n\nไม่บันทึกเป็นโพสต์ · ตรวจแล้วลบ draft เองใน Studio / Business Suite")) return;
     setBusy(kind);
     try {
       const last = await api<AutoResult>("/api/autopost", { method: "POST", json: { date, ...(kind === "draft" ? { draft: true } : { dry_run: true }) } }).catch(fail);

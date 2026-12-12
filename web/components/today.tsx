@@ -17,8 +17,9 @@ import { Card } from "./ui/card";
 import { Confirm, Modal } from "./ui/dialog";
 
 type Active = { kind: "post" | "pick" | "publish"; slot: Slot };
-// platforms the web can schedule by itself (TikTok: phase 3)
+// platforms the web can schedule by itself
 const PUBLISH: Partial<Record<Platform, { job: JobType; short: string; lead: number; note: string }>> = {
+  tiktok: { job: "publish_tt", short: "TT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน TikTok Studio (ต้องรัน worker บน host) · ตั้งปก (เฟรมซับ hook) และเปิด AI-generated content ให้อัตโนมัติ" },
   youtube: { job: "publish_yt", short: "YT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน YouTube Studio (ต้องรัน worker บน host) · ติ๊ก Altered content ให้อัตโนมัติ" },
   facebook: { job: "publish_fb", short: "FB", lead: 25, note: "ตั้งปก (เฟรมซับ hook) และเปิดป้าย AI ให้อัตโนมัติ (Chrome บนเครื่องนี้ ต้องรัน worker บน host) · งานขึ้น failed = ป้าย AI ยังไม่ติด ให้ติดเอง" },
 };
