@@ -213,7 +213,7 @@ def youtube(today: dt.date, updates: list) -> dict:
     if not key:
         return {"skipped": "YOUTUBE_API_KEY not set"}
     posts = [(path, i, post, m.group(1)) for path, i, post in recent_posts("youtube", today)
-             if (m := re.search(r"(?:shorts/|v=)([\w-]{6,})", post.get("url", "")))]
+             if (m := re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{6,})", post.get("url", "")))]
     stats_out, comments = [], []
     for start in range(0, len(posts), 50):
         chunk = posts[start:start + 50]

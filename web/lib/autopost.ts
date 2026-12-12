@@ -9,12 +9,13 @@ import type { Episode, JobType, Platform } from "./types";
 // slot of that day, so clips go out without the owner pressing anything. Also used by the "ตั้งเวลาทั้งวัน"
 // buttons (any day of the week view) and the dry-run test. Settings + last result in .ops/autopost.json.
 
-export const AUTO_PLATFORMS = ["youtube", "facebook", "tiktok"] as const;
+export const AUTO_PLATFORMS = ["youtube", "facebook", "tiktok", "youtube_long"] as const;
 export type AutoPlatform = typeof AUTO_PLATFORMS[number];
 /** publish job per platform */
-const JOB_OF: Partial<Record<AutoPlatform, JobType>> = { youtube: "publish_yt", facebook: "publish_fb", tiktok: "publish_tt" };
+const JOB_OF: Partial<Record<AutoPlatform, JobType>> = { youtube: "publish_yt", facebook: "publish_fb", tiktok: "publish_tt", youtube_long: "publish_yt" };
+const EXTRA: Partial<Record<AutoPlatform, Record<string, boolean>>> = { youtube_long: { long: true } };
 /** minimum minutes between queueing and the slot (YouTube needs >= 30, Meta ~20) + time for the job itself */
-const LEAD_MIN: Record<AutoPlatform, number> = { youtube: 40, facebook: 25, tiktok: 40 };
+const LEAD_MIN: Record<AutoPlatform, number> = { youtube: 40, facebook: 25, tiktok: 40, youtube_long: 60 };
 
 export type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?: string; reason?: string };
 export type AutoResult = { date: string; at: string; dry_run: boolean; draft?: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
@@ -41,7 +42,7 @@ async function withPendingJobs(episodes: Episode[]): Promise<Episode[]> {
   const pending = (await repo.listJobs(300)).filter(job => (job.status === "queued" || job.status === "running") && !job.args.dry_run && !job.args.draft);
   return episodes.map(episode => {
     const extra = pending.filter(job => job.episodeId === episode.id).flatMap(job => {
-      const platform = (Object.entries(JOB_OF).find(([, type]) => type === job.type)?.[0]) as Platform | undefined;
+      const platform = (job.type === "publish_yt" && job.args.long ? "youtube_long" : Object.entries(JOB_OF).find(([, type]) => type === job.type)?.[0]) as Platform | undefined;
       const [date, time] = String(job.args.when ?? "").split(" ");
       return platform && date ? [{ platform, date, time, url: "", views: 0, likes: 0, saves: 0 }] : [];
     });
@@ -71,7 +72,7 @@ export async function runAutopost(date: string, opts: { dryRun: boolean; draft?:
       if (!type) { result.skipped.push({ ...item, reason: "ยังโพสต์อัตโนมัติไม่ได้" }); continue; }
       const lead = bangkokNow(new Date(Date.now() + LEAD_MIN[platform] * 60_000));
       if (date + " " + slot.time < lead.date + " " + lead.time) { result.skipped.push({ ...item, reason: "ใกล้เวลาเกินไป" }); continue; }
-      await repo.createJob(type, { episode: slot.episode.id, when: date + " " + slot.time, dry_run: opts.dryRun, draft: !!opts.draft && !opts.dryRun, source: opts.auto ? "autopost" : "web" });
+      await repo.createJob(type, { episode: slot.episode.id, when: date + " " + slot.time, dry_run: opts.dryRun, draft: !!opts.draft && !opts.dryRun, source: opts.auto ? "autopost" : "web", ...EXTRA[platform] });
       result.queued.push(item);
     }
   }

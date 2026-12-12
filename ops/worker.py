@@ -88,7 +88,9 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/catalog.py", series_path(a["series"])]
     if t in ("publish_fb", "publish_yt", "publish_tt"):
         cmd = [PY, f"tools/{t}.py", episode_path(a["episode"]), "--at", a["when"]]
-        if a.get("version"):
+        if a.get("long"):  # YouTube long-form story (night-stories): story mp4, chapters, thumbnail
+            cmd += ["--long"]
+        elif a.get("version"):
             cmd += ["--video", str(history_file(a["episode"], a["version"]))]
         return cmd + (["--dry-run"] if a.get("dry_run") else ["--draft"] if a.get("draft") else [])
     if t == "poster":
@@ -461,6 +463,8 @@ def after(job: dict, code: int) -> None:
     """Record which render a FB/YouTube post used (publish_fb.py / publish_yt.py log the post itself)."""
     a = job.get("args", {})
     platform = {"publish_fb": "facebook", "publish_yt": "youtube", "publish_tt": "tiktok"}.get(job["type"])
+    if platform == "youtube" and a.get("long"):
+        platform = "youtube_long"
     if not platform or code != 0 or a.get("dry_run") or a.get("draft") or not a.get("version"):
         return
     path = ROOT / episode_path(a["episode"]) / "episode.json"
@@ -486,7 +490,8 @@ def notify_failure(job: dict, code: int, started: float) -> None:
              if l.strip() and not l.startswith(" ")]
     shot_dir = LOGS / PUBLISH_SHOTS[job["type"]]
     shots = [f for f in shot_dir.glob("*.png") if f.stat().st_mtime >= started] if shot_dir.is_dir() else []
-    head = f"❌ ตั้งเวลา {PUBLISH_NAMES[job['type']]} ไม่สำเร็จ" + (" (draft test)" if a.get("draft") else "")
+    name = "YouTube คลิปยาว" if a.get("long") else PUBLISH_NAMES[job["type"]]
+    head = f"❌ ตั้งเวลา {name} ไม่สำเร็จ" + (" (draft test)" if a.get("draft") else "")
     text = "\n".join([head, str(a.get("episode")), f"ช่อง {a.get('when')}", "", "\n".join(lines[-6:])[:700], "",
                        "เปิดหน้า งาน ในเว็บเพื่อดู log · ช่องนี้ยังไม่ได้ตั้งเวลา (FB: ป้าย AI อาจยังไม่ติด)"])
     try:
@@ -709,8 +714,8 @@ def autopost_summary() -> None:
         lines.append(f"ตั้งเวลาสำเร็จ {ok}/{len(jobs)} ช่อง")
         for j in sorted(jobs, key=lambda j: (str(j["args"].get("when")), order.get(j["type"], 9))):
             mark = "✅" if j.get("status") == "done" else "❌"
-            lines.append(f"{mark} {PUBLISH_NAMES[j['type']]} {str(j['args']['when'])[11:]} · {j['args'].get('episode', '').split('/')[-1][:40]}")
-        names = {"tiktok": "TikTok", "youtube": "YouTube", "facebook": "Facebook"}
+            lines.append(f"{mark} {'YouTube คลิปยาว' if j['args'].get('long') else PUBLISH_NAMES[j['type']]} {str(j['args']['when'])[11:]} · {j['args'].get('episode', '').split('/')[-1][:40]}")
+        names = {"tiktok": "TikTok", "youtube": "YouTube", "facebook": "Facebook", "youtube_long": "YouTube คลิปยาว"}
         for item in last.get("skipped", []):
             lines.append(f"⏭ {names.get(item['platform'], item['platform'])} {item['time']} · ข้าม: {item.get('reason', '')}")
         if last.get("empty"):

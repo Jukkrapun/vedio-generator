@@ -41,10 +41,20 @@ PLAYLIST_RE = re.compile(r"^- Playlist:\s*(.+)$", re.M)
 UPLOAD_TIMEOUT_MS = 15 * 60 * 1000
 
 
-def read_publish(episode_dir: Path) -> tuple[str, str, str | None]:
+LONG_SECTION_RE = re.compile(r"## YouTube: Thai[^\n]*\n(.*?)(?:\n## |\Z)", re.S)
+PASTE_RE = re.compile(r"^<paste [^>]*chapters\.txt>$", re.M)
+
+
+def read_publish(episode_dir: Path, chapters: Path | None = None) -> tuple[str, str, str | None]:
+    """Shorts: the "## YouTube Shorts" section. Long-form (chapters given): "## YouTube: Thai (...)", with the
+    "<paste ...chapters.txt>" line replaced by the rendered chapters."""
     text = (episode_dir / "publish.md").read_text(encoding="utf-8")
-    section = SECTION_RE.search(text)
+    section = (LONG_SECTION_RE if chapters else SECTION_RE).search(text)
     blocks = BLOCK_RE.findall(section.group(1)) if section else []
+    if chapters and len(blocks) >= 2:
+        if not chapters.is_file():
+            sys.exit(f"chapters file not found: {chapters}")
+        blocks[1] = PASTE_RE.sub(chapters.read_text(encoding="utf-8").strip(), blocks[1])
     if len(blocks) < 2 or any("<" in b for b in blocks[:2]):
         sys.exit(f"No filled-in YouTube title/description in {episode_dir / 'publish.md'}")
     title, description = blocks[0].strip(), blocks[1].strip()
@@ -52,6 +62,59 @@ def read_publish(episode_dir: Path) -> tuple[str, str, str | None]:
         sys.exit(f"YouTube title is {len(title)} chars (max 100)")
     playlist = PLAYLIST_RE.search(section.group(1))
     return title, description, playlist.group(1).strip() if playlist else None
+
+
+def long_playlist(episode_dir: Path, episode: dict) -> str:
+    """Long-form playlist = episode.json "youtube_playlist", else the playlist holding the previous episode of the
+    same story set (slug before the part number, e.g. "sri-thanonchai"), found with the YouTube Data API.
+    publish.md lines like 'ตอนตีสอง · เรื่องเล่าก่อนนอน + "นิทานพื้นบ้านไทย"' are notes, not real names (2026-12-13)."""
+    if episode.get("youtube_playlist"):
+        return episode["youtube_playlist"]
+    import os
+    import urllib.request
+    try:
+        import truststore
+        truststore.inject_into_ssl()
+    except ImportError:
+        pass
+    from dotenv import load_dotenv
+    load_dotenv(ROOT / ".env")
+    key = os.environ.get("YOUTUBE_API_KEY")
+    slug = episode_dir.name.split("-", 4)[-1]                 # e.g. sri-thanonchai-09-seed-bigger-than-palace
+    prefix = re.split(r"-\d{2}-", slug, maxsplit=1)[0]
+    previous = []
+    for ep in sorted(episode_dir.parent.glob("*/episode.json")):
+        if ep.parent.name >= episode_dir.name or prefix not in ep.parent.name:
+            continue
+        for post in json.loads(ep.read_text(encoding="utf-8")).get("posts", []):
+            m = re.search(r"(?:youtu\.be/|v=|shorts/)([\w-]{6,})", post.get("url", ""))
+            if post.get("platform") == "youtube_long" and m:
+                previous.append(m.group(1))
+    if not key or not previous:
+        sys.exit("can't find the playlist: set \"youtube_playlist\" in episode.json"
+                 + ("" if key else " (or YOUTUBE_API_KEY in .env)"))
+    get = lambda url: json.loads(urllib.request.urlopen(url + f"&key={key}", timeout=30).read())
+    video = previous[-1]
+    channel = get(f"https://www.googleapis.com/youtube/v3/videos?part=snippet&id={video}")["items"][0]["snippet"]["channelId"]
+    for pl in get(f"https://www.googleapis.com/youtube/v3/playlists?part=snippet&channelId={channel}&maxResults=50")["items"]:
+        items = get(f"https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails&playlistId={pl['id']}&maxResults=50")
+        if any(i["contentDetails"]["videoId"] == video for i in items.get("items", [])):
+            return pl["snippet"]["title"]
+    sys.exit(f"previous episode's video {video} is in no playlist: set \"youtube_playlist\" in episode.json")
+
+
+def set_thumbnail(page: Page, image: Path) -> None:
+    """Details -> Thumbnail -> Upload file (custom thumbnails need a verified channel)."""
+    button = page.locator("ytcp-thumbnail-uploader, ytcp-thumbnails-compact-editor-uploader, #still-picker") \
+        .get_by_text(re.compile(r"^\s*Upload (file|thumbnail)\s*$", re.I))
+    if button.count():
+        human.pick_file(page, button.first, image)
+    else:
+        upload_input = page.locator("input[type=file][accept*='image']")
+        if not upload_input.count():
+            raise RuntimeError("thumbnail upload button not found")
+        upload_input.first.set_input_files(str(image))
+    human.read_page(3.0, 5.0)
 
 
 def parse_time(value: str) -> dt.datetime:
@@ -153,7 +216,7 @@ def check_text(box, expected: str, name: str) -> None:
         raise RuntimeError(f"{name} field mismatch - typed text went elsewhere?\n  want: {norm(expected)[:120]}\n  got:  {norm(actual)[:120]}")
 
 
-def set_details(page: Page, title: str, description: str, playlist: str | None) -> None:
+def set_details(page: Page, title: str, description: str, playlist: str | None, thumbnail: Path | None = None) -> None:
     page.locator("#title-textarea #textbox").wait_for()
     human.read_page()
     title_box = page.locator("#title-textarea #textbox")
@@ -162,6 +225,8 @@ def set_details(page: Page, title: str, description: str, playlist: str | None) 
     human.fill(page, desc_box, description)
     check_text(title_box, title, "title")
     check_text(desc_box, description, "description")
+    if thumbnail:
+        set_thumbnail(page, thumbnail)
     if playlist:
         set_playlist(page, playlist)  # raises -> job fails before anything is scheduled
     human.click(page, page.locator("tp-yt-paper-radio-button[name='VIDEO_MADE_FOR_KIDS_NOT_MFK']"))
@@ -216,7 +281,8 @@ def wait_upload(page: Page) -> None:
 
 
 def upload(video: Path, title: str, description: str, playlist: str | None,
-           when: dt.datetime | None, private: bool, rehearse: bool, draft: bool = False) -> str | None:
+           when: dt.datetime | None, private: bool, rehearse: bool, draft: bool = False,
+           thumbnail: Path | None = None) -> str | None:
     with sync_playwright() as pw:
         ctx, page = open_browser(pw, visible=rehearse)
         try:
@@ -230,11 +296,11 @@ def upload(video: Path, title: str, description: str, playlist: str | None,
             human.click(page, page.get_by_role("menuitem", name=re.compile("Upload videos")))
             human.read_page(1.5, 3.0)
             human.pick_file(page, page.locator("#select-files-button"), video)
-            set_details(page, title, description, playlist)
+            set_details(page, title, description, playlist, thumbnail)
             next_step(page, 3)  # Video elements -> Checks -> Visibility
             set_visibility(page, when, private)
             wait_upload(page)
-            link = page.locator("a[href*='youtube.com/shorts/']").last.get_attribute("href")
+            link = page.locator("a[href*='youtube.com/shorts/'], a[href*='youtu.be/']").last.get_attribute("href")
             print(f"Screenshot: {shot(page, 'ready')}")
             if draft:
                 print(f"DRAFT: {link} - everything filled (schedule {when:%Y-%m-%d %H:%M} set), final button NOT pressed. "
@@ -255,11 +321,11 @@ def upload(video: Path, title: str, description: str, playlist: str | None,
             ctx.close()
 
 
-def log_post(episode_dir: Path, url: str, when: dt.datetime) -> None:
+def log_post(episode_dir: Path, url: str, when: dt.datetime, platform: str = "youtube", lang: str | None = None) -> None:
     path = episode_dir / "episode.json"
     episode = json.loads(path.read_text(encoding="utf-8"))
-    post = {"platform": "youtube", "date": when.strftime("%Y-%m-%d"), "time": when.strftime("%H:%M"),
-            "url": url, "source": "publish_yt", "views": 0, "likes": 0, "saves": 0}
+    post = {"platform": platform, "date": when.strftime("%Y-%m-%d"), "time": when.strftime("%H:%M"),
+            "url": url, "source": "publish_yt", **({"lang": lang} if lang else {}), "views": 0, "likes": 0, "saves": 0}
     episode["posts"] = [*episode.get("posts", []), post]
     path.write_text(json.dumps(episode, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -277,6 +343,9 @@ def main() -> None:
     parser.add_argument("--draft", action="store_true", help="like --rehearse but unattended (worker test): leaves a private draft")
     parser.add_argument("--mode", choices=["image", "video"])
     parser.add_argument("--video", type=Path, help="exact mp4 to post (overrides --mode)")
+    parser.add_argument("--long", action="store_true", help="long-form story (night-stories): -story-<lang>.mp4, "
+                                                            "chapters, thumbnail, story-set playlist; logged as youtube_long")
+    parser.add_argument("--lang", default="th", help="long-form language (default th)")
     args = parser.parse_args()
 
     if args.login:
@@ -286,13 +355,24 @@ def main() -> None:
 
     episode_dir = args.episode_dir.resolve()
     series = episode_dir.parent.parent.name
-    video = args.video.resolve() if args.video else output_path(episode_dir, args.mode)
+    platform = "youtube_long" if args.long else "youtube"
+    out_dir = ROOT / "output" / series
+    if args.long:
+        video = args.video.resolve() if args.video else out_dir / f"{episode_dir.name}-story-{args.lang}.mp4"
+    else:
+        video = args.video.resolve() if args.video else output_path(episode_dir, args.mode)
     if not video.is_file():
         sys.exit(f"Rendered video not found: {video}")
     episode = json.loads((episode_dir / "episode.json").read_text(encoding="utf-8"))
-    if any(p.get("platform") == "youtube" for p in episode.get("posts", [])):
-        sys.exit("This episode already has a YouTube post in episode.json - refusing to post twice")
-    title, description, playlist = read_publish(episode_dir)
+    if any(p.get("platform") == platform and (not args.long or p.get("lang", "th") == args.lang) for p in episode.get("posts", [])):
+        sys.exit(f"This episode already has a {platform} post in episode.json - refusing to post twice")
+    chapters = out_dir / f"{episode_dir.name}-story-{args.lang}.chapters.txt" if args.long else None
+    title, description, playlist = read_publish(episode_dir, chapters)
+    thumbnail = None
+    if args.long:
+        playlist = long_playlist(episode_dir, episode)
+        from yt_thumbnail import make as make_thumbnail
+        thumbnail = make_thumbnail(episode_dir)
     when = parse_time(args.at) if args.at else None
     label = "private" if args.private else "now (public)" if when is None else f"{when:%Y-%m-%d %H:%M} Thai time"
 
@@ -304,13 +384,13 @@ def main() -> None:
 
     if args.draft and not when:
         parser.error("--draft needs --at (it tests the schedule)")
-    url = upload(video, title, description, playlist, when, args.private, args.rehearse, args.draft)
+    url = upload(video, title, description, playlist, when, args.private, args.rehearse, args.draft, thumbnail)
     if url is None:
         return
     if args.private:
         print(f"Private test upload: {url} (not logged in episode.json)")
         return
-    log_post(episode_dir, url, when or dt.datetime.now(THAI_TZ))
+    log_post(episode_dir, url, when or dt.datetime.now(THAI_TZ), platform, args.lang if args.long else None)
     build_catalog(series)
     print(f"Done: {url} ({label})")
 

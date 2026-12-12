@@ -9,12 +9,12 @@ import { Button } from "./ui/button";
 import { Card } from "./ui/card";
 
 // mirrors web/lib/autopost.ts (server-only)
-type AutoPlatform = "youtube" | "facebook" | "tiktok";
+type AutoPlatform = "youtube" | "facebook" | "tiktok" | "youtube_long";
 type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?: string; reason?: string };
 type AutoResult = { date: string; at: string; dry_run: boolean; draft?: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
 type AutoSettings = { enabled: boolean; time: string; platforms: AutoPlatform[]; last?: AutoResult };
 const TIMES = Array.from({ length: 48 }, (_, i) => String(Math.floor(i / 2)).padStart(2, "0") + (i % 2 ? ":30" : ":00"));
-const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: true }];
+const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: true }, { id: "youtube_long", ready: true }];
 
 /** Daily auto-scheduler: switch, time, platforms, dry-run test for the selected day, last result. */
 export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: string }) {

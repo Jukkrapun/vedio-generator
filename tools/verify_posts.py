@@ -55,7 +55,7 @@ def pending_posts(now: dt.datetime):
 
 
 def youtube_live(post: dict) -> bool:
-    match = re.search(r"(?:shorts/|v=)([\w-]{6,})", post.get("url", ""))
+    match = re.search(r"(?:shorts/|v=|youtu\.be/)([\w-]{6,})", post.get("url", ""))
     if not match:
         return False
     url = "https://www.youtube.com/oembed?format=json&url=" + urllib.parse.quote(f"https://www.youtube.com/watch?v={match.group(1)}")

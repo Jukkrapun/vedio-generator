@@ -19,8 +19,9 @@ import { Confirm, Modal } from "./ui/dialog";
 
 type Active = { kind: "post" | "pick" | "publish"; slot: Slot };
 // platforms the web can schedule by itself
-const PUBLISH: Partial<Record<Platform, { job: JobType; short: string; lead: number; note: string }>> = {
+const PUBLISH: Partial<Record<Platform, { job: JobType; short: string; lead: number; note: string; args?: Record<string, boolean> }>> = {
   tiktok: { job: "publish_tt", short: "TT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน TikTok Studio (ต้องรัน worker บน host) · ตั้งปก (เฟรมซับ hook) และเปิด AI-generated content ให้อัตโนมัติ" },
+  youtube_long: { job: "publish_yt", short: "YT ยาว", lead: 60, args: { long: true }, note: "คลิปยาว night-stories: อัปไฟล์ -story-th.mp4 ใส่ chapters + ปก (จาก publish.md) + playlist ชุดเรื่องเดียวกับตอนก่อน · ไฟล์ใหญ่ ใช้เวลาหลายนาที" },
   youtube: { job: "publish_yt", short: "YT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน YouTube Studio (ต้องรัน worker บน host) · ติ๊ก Altered content ให้อัตโนมัติ" },
   facebook: { job: "publish_fb", short: "FB", lead: 25, note: "ตั้งปก (เฟรมซับ hook) และเปิดป้าย AI ให้อัตโนมัติ (Chrome บนเครื่องนี้ ต้องรัน worker บน host) · งานขึ้น failed = ป้าย AI ยังไม่ติด ให้ติดเอง" },
 };
@@ -71,7 +72,7 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
     const info = PUBLISH[platform];
     if (!info) return [];
     const lead = bangkokNow(new Date(Date.now() + info.lead * 60_000));
-    const pending = new Set(jobs.filter(job => job.type === info.job && !job.args.dry_run && (job.status === "queued" || job.status === "running")).map(job => job.episodeId));
+    const pending = new Set(jobs.filter(job => job.type === info.job && !job.args.dry_run && !job.args.draft && (job.status === "queued" || job.status === "running")).map(job => job.episodeId));
     return today.slots.filter(slot => slot.platform === platform && slot.state !== "posted" && slot.episode
       && !pending.has(slot.episode.id) && today.date + " " + slot.time >= lead.date + " " + lead.time);
   };
@@ -149,7 +150,7 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
     {allFor && <Confirm open close={() => setAllFor(null)} title={"ตั้งเวลา " + platformNames[allFor] + " ทั้งวัน — " + thaiDate(today.date) + "?"}
       description={"อัปโหลดและตั้งเวลาโพสต์จริง " + allSlots.length + " คลิป · " + PUBLISH[allFor]!.note}
       confirmLabel={"ตั้งเวลา " + allSlots.length + " คลิป"} action={async () => {
-        for (const slot of allSlots) await enqueue(PUBLISH[allFor]!.job, { episode: slot.episode!.id, when: today.date + " " + slot.time, dry_run: dryRun });
+        for (const slot of allSlots) await enqueue(PUBLISH[allFor]!.job, { episode: slot.episode!.id, when: today.date + " " + slot.time, dry_run: dryRun, ...PUBLISH[allFor]!.args });
         toast.success("เพิ่มงานตั้งเวลา " + PUBLISH[allFor]!.short + " " + allSlots.length + " คลิป · ดูผลที่หน้างาน");
       }}>
       <ul className="fb-all-list">{allSlots.map(slot => <li key={slot.time}><strong>{slot.time}</strong> {slot.episode!.title}</li>)}</ul>
@@ -159,7 +160,7 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
       title={"โพสต์จริงไปที่ " + platformNames[active.slot.platform] + " — ยืนยัน?"}
       description={"อัปโหลดและตั้งเวลาโพสต์จริง " + thaiDate(today.date) + " " + active.slot.time + " (ถ้าไม่ติ๊ก dry-run) · " + PUBLISH[active.slot.platform]!.note}
       confirmLabel="ยืนยันตั้งเวลา" action={async () => {
-        await enqueue(PUBLISH[active.slot.platform]!.job, { episode: activeEpisode.id, when: today.date + " " + active.slot.time, dry_run: dryRun });
+        await enqueue(PUBLISH[active.slot.platform]!.job, { episode: activeEpisode.id, when: today.date + " " + active.slot.time, dry_run: dryRun, ...PUBLISH[active.slot.platform]!.args });
         toast.success("เพิ่มงานตั้งเวลาแล้ว ดูผลที่หน้างาน");
       }}>
       <label className="checkbox"><input type="checkbox" checked={dryRun} onChange={event => setDryRun(event.target.checked)} />ทดสอบคำสั่ง (dry-run)</label>
