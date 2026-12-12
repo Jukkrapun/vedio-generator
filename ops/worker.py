@@ -576,7 +576,10 @@ def pick_series(weights: dict, counts: dict) -> str:
 def take_idea(series: str, order_id: str) -> dict | None:
     """Best approved Scout idea of the series, else the best unreviewed one scoring >= 7.5; marks it used."""
     store = read(IDEAS_FILE) or {}
-    ideas = [i for i in store.get("ideas", []) if i.get("series") == series]
+    # a clip ordered now goes live ~target_days later: skip ideas tied to a date that is passed by then
+    earliest = (dt.datetime.now(THAI).date() + dt.timedelta(days=AUTOPROD_DEFAULT["target_days"])).isoformat()
+    ideas = [i for i in store.get("ideas", []) if i.get("series") == series
+             and not (i.get("expires") and str(i["expires"]) < earliest)]
     pick = max((i for i in ideas if i.get("status") == "approved"), key=lambda i: i.get("score", 0), default=None) \
         or max((i for i in ideas if i.get("status") == "new" and i.get("score", 0) >= 7.5), key=lambda i: i.get("score", 0), default=None)
     if pick:
