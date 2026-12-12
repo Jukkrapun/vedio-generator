@@ -1,0 +1,82 @@
+{
+  "total": 24.9,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: close-up direct-flash snapshot of one small slice of white cream cake with a single cherry on top and one thin unlit candle, on a cherry red plastic plate, on a white laminate condo table, hard flash shadow behind the slice. Cake centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปภาพแฟลชตรง เค้กครีมขาวชิ้นเล็กชิ้นเดียว มีเชอร์รีหนึ่งลูกบนยอดและเทียนเล่มเล็กหนึ่งเล่มที่ยังไม่จุด วางบนจานพลาสติกสีแดงเชอร์รี บนโต๊ะลามิเนตสีขาวในคอนโด มีเงาแข็งจากแฟลชอยู่ด้านหลังเค้ก เค้กอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] วันเกิดปีนี้… เงียบกว่าที่คิดไว้เยอะเลย",
+      "cards": [
+        "วันเกิดปีนี้",
+        "เงียบกว่าที่คิดไว้เยอะเลย"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.98,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "body-1",
+      "image": "images/02-body-1.png",
+      "image_prompt": "Shot: high-angle direct-flash snapshot of a small white condo table: an opened white bakery box with a cherry red ribbon, a phone lying face up with a dark blank screen, a set of keys and a plastic convenience-store fork, everything a little messy, flash glare on the box. Table centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, numbers, letters, logos, watermarks or signatures anywhere; the phone screen is blank.",
+      "image_prompt_th": "ช็อต: ภาพแฟลชตรงมุมสูง โต๊ะสีขาวตัวเล็กในคอนโด มีกล่องเบเกอรีสีขาวที่เปิดแล้วผูกริบบิ้นสีแดงเชอร์รี มือถือวางหงายจอดำว่าง ๆ พวงกุญแจ และส้อมพลาสติกจากร้านสะดวกซื้อ ทุกอย่างวางรก ๆ นิดหน่อย มีแสงแฟลชสะท้อนบนกล่อง โต๊ะอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น จอมือถือว่างเปล่า",
+      "text": "ไม่มีเซอร์ไพรส์… มีแค่แจ้งเตือนไม่กี่อัน กับเค้กที่ซื้อเอง",
+      "cards": [
+        "ไม่มีเซอร์ไพรส์",
+        "มีแค่เค้ก\nที่ซื้อเอง"
+      ],
+      "audio": "01-body-1.mp3",
+      "start": 4.43,
+      "end": 9.15,
+      "align": "01-body-1.align.json"
+    },
+    {
+      "id": "body-2",
+      "image": "images/03-body-2.png",
+      "image_prompt": "Shot: extreme close-up direct-flash snapshot of one hand holding a small plastic lighter just about to light the thin candle on the cake slice, simple relaxed fingers, wrist in a cherry red knit sleeve, dark plain background behind. Hand and candle centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. Natural hand with five fingers. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ ภาพแฟลชตรง มือข้างหนึ่งถือไฟแช็กพลาสติกอันเล็กกำลังจะจุดเทียนเล่มเล็กบนเค้ก นิ้วผ่อนคลายเรียบง่าย ข้อมือสวมแขนเสื้อไหมพรมสีแดงเชอร์รี ฉากหลังมืดเรียบ มือกับเทียนอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ มือเป็นธรรมชาติห้านิ้ว ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "เลยแอบคิดว่า… หรือเราสำคัญกับใครน้อยลง",
+      "cards": [
+        "หรือเรา\nสำคัญกับใครน้อยลง"
+      ],
+      "audio": "02-body-2.mp3",
+      "start": 9.6,
+      "end": 13.52,
+      "align": "02-body-2.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: medium direct-flash snapshot from behind of a young adult in a cherry red knit sweater sitting alone at the small white condo table, shoulders relaxed, the cake slice with a lit candle glowing in front of them, a plain white wall with the hard flash shadow of the person on it. Person centered, seen from behind, no face. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางแฟลชตรงจากด้านหลัง คนวัยทำงานใส่เสื้อไหมพรมสีแดงเชอร์รีนั่งคนเดียวที่โต๊ะสีขาวตัวเล็กในคอนโด ไหล่ผ่อนคลาย ข้างหน้ามีเค้กชิ้นเล็กกับเทียนที่จุดแล้วส่องแสง ผนังสีขาวเรียบมีเงาแข็งจากแฟลชของคนคนนั้นทาบอยู่ คนอยู่กลางเฟรม เห็นจากด้านหลัง ไม่เห็นหน้า แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[pause] แต่ปีนี้… เป็นปีแรก ที่เราซื้อเค้กให้ตัวเอง โดยไม่ต้องรอใคร",
+      "cards": [
+        "แต่ปีนี้ เป็นปีแรก",
+        "ที่ซื้อเค้กให้ตัวเอง\nโดยไม่ต้องรอใคร"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 13.97,
+      "end": 19.65,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: close-up direct-flash snapshot of the cake slice right after the candle was blown out, a thin curl of white smoke rising from the wick, one bite taken with the plastic fork resting on the cherry red plate, white table, dark plain background. Cake centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, numbers, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: โคลสอัปภาพแฟลชตรง เค้กชิ้นเล็กหลังเพิ่งเป่าเทียน ควันสีขาวเส้นบาง ๆ ม้วนลอยขึ้นจากไส้เทียน เค้กถูกกินไปหนึ่งคำ ส้อมพลาสติกวางพาดบนจานสีแดงเชอร์รี โต๊ะสีขาว ฉากหลังมืดเรียบ เค้กอยู่กลางเฟรม แนวตั้ง 9:16 วัตถุหลักอยู่ในพื้นที่กลาง 60% ของเฟรม ไม่มีสิ่งสำคัญใน 15% บนและ 25% ล่าง แยกฉากหน้า/กลาง/หลังชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[warmly] สุขสันต์วันเกิดนะ… คนที่ดูแลตัวเองมาได้ทั้งปี",
+      "cards": [
+        "สุขสันต์วันเกิดนะ",
+        "คนที่ดูแลตัวเอง\nมาได้ทั้งปี"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 20.1,
+      "end": 23.7,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

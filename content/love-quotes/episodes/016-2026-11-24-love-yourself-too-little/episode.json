@@ -21,12 +21,15 @@
       "platform": "facebook",
       "date": "2026-12-10",
       "time": "20:00",
-      "url": "https://www.facebook.com/reel/1472615354366720",
+      "url": "https://www.facebook.com/reel/1472615354366720/",
       "video_id": "1472615354366720",
       "views": 0,
       "likes": 0,
       "saves": 0,
-      "version": "20261125-153133-image"
+      "version": "20261125-153133-image",
+      "source": "publish_fb",
+      "checked_at": "2026-12-12T22:04+07:00",
+      "verified": "live"
     }
   ],
   "tts": "elevenlabs",

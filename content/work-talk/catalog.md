@@ -26,9 +26,9 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 | 017-2026-12-09-when-to-quit | สามสัญญาณว่าถึงเวลาลาออก ข้อสุดท้ายคนมองข้ามที่สุด | quitting, career-doubt, burnout, list, reframe | image | posted | 34.9s | 0 views / 0 likes / 0 saves |
 | 018-2026-12-09-lunch-alone-is-fine | กินข้าวเที่ยงคนเดียวก็ได้ มันคือชั่วโมงเดียวที่เป็นของเรา | lunch-alone, coworkers, me-time, reframe | image | posted | 32.0s | 0 views / 0 likes / 0 saves |
 | 019-2026-12-09-sunday-night-dread-work | คืนก่อนวันจันทร์ ที่เราเผลอเปิดไลน์งาน | sunday-night, work-boundaries, boss-line, anxiety, reframe | image | posted | 37.9s | 0 views / 0 likes / 0 saves |
-| 020-2026-12-11-salary-gone-day-5 | เงินเดือนออกวันที่ 25 หมดวันที่ 5 | salary, money, humor, survival, reframe | image | draft | - | - |
-| 021-2026-12-11-meeting-could-be-email | ประชุมที่ส่งอีเมลก็ได้ | meeting, office-life, decision, humor, reframe | image | draft | - | - |
-| 022-2026-12-11-praise-yourself | ไม่มีใครชม ก็ชมตัวเองได้ | self-worth, recognition, after-work, self-kindness, reframe | image | draft | - | - |
+| 020-2026-12-11-salary-gone-day-5 | เงินเดือนออกวันที่ 25 หมดวันที่ 5 | salary, money, humor, survival, reframe | image | rendered | 42.1s | - |
+| 021-2026-12-11-meeting-could-be-email | ประชุมที่ส่งอีเมลก็ได้ | meeting, office-life, decision, humor, reframe | image | rendered | 36.0s | - |
+| 022-2026-12-11-praise-yourself | ไม่มีใครชม ก็ชมตัวเองได้ | self-worth, recognition, after-work, self-kindness, reframe | image | rendered | 30.8s | - |
 
 ## Tags
 

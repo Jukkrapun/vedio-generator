@@ -1,0 +1,114 @@
+{
+  "total": 30.84,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-elevator-alone.png",
+      "image_prompt": "Shot: medium shot from behind of the woman standing alone in an empty office elevator lobby, her reflection faint in the closed steel doors, low orange sunset light striping across the floor and her shoulders. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางจากด้านหลัง ผู้หญิงยืนอยู่คนเดียวในโถงลิฟต์ออฟฟิศที่ว่างเปล่า เงาสะท้อนจาง ๆ บนประตูลิฟต์สเตนเลสที่ปิดอยู่ แสงพระอาทิตย์ตกสีส้มต่ำพาดเป็นแถบบนพื้นและไหล่ของเธอ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "ปิดงานใหญ่ได้ทั้งโปรเจกต์... ไม่มีใครพูดว่าเก่งเลยสักคำ",
+      "cards": [
+        "ปิดงานใหญ่ได้ทั้งโปรเจกต์",
+        "ไม่มีใครพูดว่าเก่งเลยสักคำ"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.54,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "loop",
+      "image": "images/02-phone-ok-reply.png",
+      "image_prompt": "Shot: close-up over the shoulder of her hand holding a phone at waist height, the screen softly out of focus showing a single short blank chat bubble, warm orange sunlight on her fingers and lanyard. Phone centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะใกล้ข้ามไหล่ มือเธอถือโทรศัพท์ระดับเอว จอเบลอนุ่ม ๆ เห็นกรอบแชตสั้น ๆ ว่าง ๆ อันเดียว แสงแดดส้มอุ่นตกบนนิ้วและสายคล้องบัตร โทรศัพท์อยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "หัวหน้าตอบมาคำเดียว... รับทราบ",
+      "cards": [
+        "หัวหน้าตอบมาคำเดียว",
+        "รับทราบ"
+      ],
+      "audio": "01-loop.mp3",
+      "start": 4.99,
+      "end": 7.87,
+      "align": "01-loop.align.json"
+    },
+    {
+      "id": "waiting",
+      "image": "images/03-fire-stairs-sit.png",
+      "image_prompt": "Shot: wide shot of a concrete fire-escape stairwell, she sits alone on a middle step hugging her tote bag, a tall window above throwing a long orange rectangle of sunset light down the stairs beside her. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพกว้างบันไดหนีไฟคอนกรีต เธอนั่งคนเดียวบนขั้นกลาง ๆ กอดกระเป๋าผ้าไว้ หน้าต่างสูงด้านบนส่องแสงพระอาทิตย์ตกเป็นสี่เหลี่ยมสีส้มยาวทอดลงบันไดข้างตัวเธอ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เราเลยนั่งรอ... ให้ใครสักคนเห็นว่าเราเหนื่อยแค่ไหน",
+      "cards": [
+        "เราเลยนั่งรอ",
+        "ให้ใครสักคนเห็น",
+        "ว่าเราเหนื่อยแค่ไหน"
+      ],
+      "audio": "02-waiting.mp3",
+      "start": 8.32,
+      "end": 13.04,
+      "align": "02-waiting.align.json"
+    },
+    {
+      "id": "detail",
+      "image": "images/04-tired-hands.png",
+      "image_prompt": "Shot: extreme close-up of her hands resting on her knees on the stair, a pen mark on one finger and a crumpled sticky note in her palm, staff card hanging between them, golden light catching the dust in the air. Hands centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ มือเธอวางบนเข่าขณะนั่งบนบันได มีรอยปากกาที่นิ้วหนึ่ง และโพสต์อิทยับ ๆ ในฝ่ามือ บัตรพนักงานห้อยอยู่ระหว่างมือ แสงทองจับฝุ่นที่ลอยในอากาศ มืออยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "คืนที่อยู่ถึงสามทุ่ม... ไฟล์ที่แก้ไปสิบรอบ",
+      "cards": [
+        "คืนที่อยู่ถึงสามทุ่ม",
+        "ไฟล์ที่แก้ไปสิบรอบ"
+      ],
+      "audio": "03-detail.mp3",
+      "start": 13.49,
+      "end": 17.17,
+      "align": "03-detail.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/05-window-light-face.png",
+      "image_prompt": "Shot: close-up profile of her face turned toward the stairwell window, eyes half closed, warm orange sunset on her cheek, soft focus, calm breath. Face centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะใกล้ด้านข้างใบหน้าเธอหันไปทางหน้าต่างบันได ตาหรี่ครึ่งหนึ่ง แสงพระอาทิตย์ตกสีส้มอุ่นบนแก้ม โฟกัสนุ่ม หายใจสงบ ใบหน้าอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แล้วเราก็นึกได้...",
+      "cards": [
+        "แล้วเราก็นึกได้..."
+      ],
+      "audio": "04-beat.mp3",
+      "start": 17.62,
+      "end": 19.06,
+      "align": "04-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-reflection-door.png",
+      "image_prompt": "Shot: medium close-up of her looking at her own reflection in the steel elevator door, the reflection sharp and the real her softly out of focus in the foreground, orange sunset glow between them. Reflection centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางค่อนใกล้ เธอมองเงาสะท้อนของตัวเองบนประตูลิฟต์สเตนเลส เงาสะท้อนคมชัด ส่วนตัวจริงเบลอนุ่ม ๆ อยู่ด้านหน้า มีแสงพระอาทิตย์ตกสีส้มเรืองอยู่ระหว่างกัน เงาสะท้อนอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "คนเดียวที่เห็นทุกนาทีที่เราเหนื่อย... คือตัวเราเอง",
+      "cards": [
+        "คนเดียวที่เห็นทุกนาที",
+        "ที่เราเหนื่อย",
+        "คือตัวเราเอง"
+      ],
+      "audio": "05-twist.mp3",
+      "start": 19.51,
+      "end": 23.43,
+      "align": "05-twist.align.json"
+    },
+    {
+      "id": "takeaway",
+      "image": "images/07-elevator-doors-open.png",
+      "image_prompt": "Shot: medium shot from behind as the elevator doors slide open in front of her, bright warm orange light spilling out over her, she stands a little straighter, tote bag on her shoulder. Subject centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางจากด้านหลัง ขณะประตูลิฟต์ตรงหน้าเธอเลื่อนเปิด แสงส้มอุ่นสว่างทะลักออกมาอาบตัวเธอ เธอยืนตัวตรงขึ้นนิดหนึ่ง สะพายกระเป๋าผ้าที่ไหล่ ตัวหลักอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[warmly] เย็นนี้ก่อนลงลิฟต์... ลองพูดกับตัวเองเบา ๆ ว่า วันนี้เก่งมากนะ",
+      "cards": [
+        "เย็นนี้ก่อนลงลิฟต์",
+        "ลองพูดกับตัวเองว่า",
+        "วันนี้เก่งมากนะ"
+      ],
+      "audio": "06-takeaway.mp3",
+      "start": 23.88,
+      "end": 29.64,
+      "align": "06-takeaway.align.json"
+    }
+  ]
+}

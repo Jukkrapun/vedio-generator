@@ -1,0 +1,130 @@
+{
+  "total": 42.09,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-wallet-empty.png",
+      "image_prompt": "Shot: close-up isometric clay scene of the little clay office worker holding an open clay wallet upside down, a single tiny clay coin falling out, shocked round mouth. Bright coral background tile. Character centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ฉากดินปั้นไอโซเมตริกระยะใกล้ พนักงานออฟฟิศตัวดินปั้นตัวเล็กถือกระเป๋าสตางค์ดินปั้นที่เปิดคว่ำลง มีเหรียญดินปั้นเหรียญเดียวร่วงออกมา ปากกลมอ้าตกใจ พื้นหลังเป็นแผ่นสีปะการังสดใส ตัวละครอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "เงินเดือนออกวันที่ยี่สิบห้า... หมดวันที่ห้า",
+      "cards": [
+        "เงินเดือนออกวันที่ 25",
+        "หมดวันที่ 5"
+      ],
+      "sfx_note": "clay coin drop 'tink'",
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.74,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "loop",
+      "image": "images/02-calendar-island.png",
+      "image_prompt": "Shot: wide isometric clay diorama, the tiny clay worker standing alone on a small grass-green clay island shaped like a calendar page with twenty blank squares, a long sea of teal clay around it, looking far into the distance. Island centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, numbers, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพกว้างไดโอรามาดินปั้นไอโซเมตริก พนักงานดินปั้นตัวเล็กยืนอยู่คนเดียวบนเกาะดินปั้นสีเขียวหญ้าขนาดเล็กที่มีรูปเป็นหน้าปฏิทินมีช่องว่างยี่สิบช่อง รอบเกาะเป็นทะเลดินปั้นสีเขียวอมฟ้ายาวไกล ตัวละครมองไปไกล เกาะอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร ตัวเลข โลโก้ หรือลายน้ำ",
+      "text": "แล้วอีกยี่สิบวันที่เหลือ... เรารอดมาได้ยังไง",
+      "cards": [
+        "แล้วอีกยี่สิบวัน",
+        "เรารอดมาได้ยังไง"
+      ],
+      "audio": "01-loop.mp3",
+      "start": 4.19,
+      "end": 8.11,
+      "align": "01-loop.align.json"
+    },
+    {
+      "id": "rich-day",
+      "image": "images/03-bubble-tea-king.png",
+      "image_prompt": "Shot: medium isometric clay shot, the clay worker wearing a tiny yellow clay crown, sitting on a pile of clay shopping bags, happily sipping an oversized clay bubble tea with big black pearls, confetti of clay dots around. Sunny yellow background. Character centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางดินปั้นไอโซเมตริก พนักงานดินปั้นสวมมงกุฎดินปั้นสีเหลืองอันเล็ก นั่งบนกองถุงช้อปปิ้งดินปั้น ดูดชาไข่มุกดินปั้นแก้วใหญ่เกินจริงที่มีไข่มุกดำเม็ดโตอย่างมีความสุข มีเม็ดดินปั้นสีต่าง ๆ โปรยเหมือนกระดาษสีรอบตัว พื้นหลังสีเหลืองสดใส ตัวละครอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "[laughs] วันที่ยี่สิบห้า เราคือเศรษฐี... สั่งชาไข่มุกไม่ดูราคา",
+      "cards": [
+        "วันที่ 25 เราคือเศรษฐี",
+        "สั่งชาไข่มุกไม่ดูราคา"
+      ],
+      "audio": "02-rich-day.mp3",
+      "start": 8.56,
+      "end": 14.8,
+      "align": "02-rich-day.align.json"
+    },
+    {
+      "id": "bills-knock",
+      "image": "images/04-bills-at-door.png",
+      "image_prompt": "Shot: isometric clay two-shot at a tiny clay apartment door, a queue of cute clay envelope characters with little legs (coral, teal, yellow, blank faces, no writing) lining up and knocking, the clay worker peeking out from behind the door with a nervous face. Door centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพสองฝั่งดินปั้นไอโซเมตริกที่ประตูห้องเช่าดินปั้นบานเล็ก มีตัวซองจดหมายดินปั้นน่ารักมีขาเล็ก ๆ (สีปะการัง เขียวอมฟ้า เหลือง หน้าเปล่า ไม่มีตัวเขียน) ต่อแถวเคาะประตู พนักงานดินปั้นแอบโผล่หน้าจากหลังประตูด้วยสีหน้ากังวล ประตูอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "วันที่หนึ่ง บิลบัตรมาเคาะประตู... ค่าห้องต่อคิวมาติด ๆ",
+      "cards": [
+        "วันที่ 1 บิลมาเคาะประตู",
+        "ค่าห้องต่อคิวมาติด ๆ"
+      ],
+      "audio": "03-bills-knock.mp3",
+      "start": 15.25,
+      "end": 20.21,
+      "align": "03-bills-knock.align.json"
+    },
+    {
+      "id": "day-5",
+      "image": "images/05-peek-bank-app.png",
+      "image_prompt": "Shot: extreme close-up clay shot, the clay worker's face peeking through clay fingers at a clay phone whose screen is a blank pale-teal rectangle, one eye open, sweat drop made of clear clay. Phone and face centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, numbers, logos or watermarks.",
+      "image_prompt_th": "ช็อต: โคลสอัปสุด ๆ ดินปั้น หน้าพนักงานดินปั้นแอบมองผ่านนิ้วมือดินปั้นไปที่โทรศัพท์ดินปั้นซึ่งจอเป็นสี่เหลี่ยมสีเขียวอมฟ้าอ่อนว่างเปล่า ลืมตาข้างเดียว มีหยดเหงื่อทำจากดินปั้นใส โทรศัพท์และใบหน้าอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร ตัวเลข โลโก้ หรือลายน้ำ",
+      "text": "วันที่ห้า... เปิดแอปธนาคาร แล้วรีบปิด",
+      "cards": [
+        "วันที่ 5",
+        "เปิดแอปธนาคาร แล้วรีบปิด"
+      ],
+      "audio": "04-day-5.mp3",
+      "start": 20.66,
+      "end": 24.18,
+      "align": "04-day-5.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/06-instant-noodle-hero.png",
+      "image_prompt": "Shot: medium clay shot, quiet beat, the clay worker sitting cross-legged on the floor calmly eating a clay cup of instant noodles, a neat row of clay egg, clay tofu and clay rice ball beside him lined up like tools, small proud smile. Soft grass-green background. Character centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะกลางดินปั้น จังหวะเงียบ พนักงานดินปั้นนั่งขัดสมาธิบนพื้น กินบะหมี่ถ้วยดินปั้นอย่างใจเย็น ข้างตัวมีไข่ดินปั้น เต้าหู้ดินปั้น และข้าวปั้นดินปั้นเรียงเป็นแถวเหมือนอุปกรณ์ ยิ้มภูมิใจเล็ก ๆ พื้นหลังสีเขียวหญ้าอ่อน ตัวละครอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร โลโก้ หรือลายน้ำ",
+      "text": "แต่รู้อะไรไหม...",
+      "cards": [
+        "แต่รู้อะไรไหม..."
+      ],
+      "audio": "05-beat.mp3",
+      "start": 24.63,
+      "end": 26.47,
+      "align": "05-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/07-survival-medal.png",
+      "image_prompt": "Shot: close-up isometric clay shot, the clay worker standing on a small clay podium, a big round clay medal hanging on his chest (plain gold clay, no writing), clay noodle cup raised like a trophy, tiny clay sparkles. Teal background. Character centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, numbers, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพระยะใกล้ดินปั้นไอโซเมตริก พนักงานดินปั้นยืนบนแท่นรางวัลดินปั้นเล็ก ๆ มีเหรียญรางวัลดินปั้นกลมใหญ่ห้อยที่อก (ดินปั้นสีทองเรียบ ไม่มีตัวเขียน) ชูถ้วยบะหมี่ดินปั้นขึ้นเหมือนถ้วยรางวัล มีประกายดินปั้นเล็ก ๆ พื้นหลังสีเขียวอมฟ้า ตัวละครอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร ตัวเลข โลโก้ หรือลายน้ำ",
+      "text": "เงินหมดวันที่ห้า ไม่ได้แปลว่าเราล้มเหลว... แปลว่าอีกยี่สิบวัน เราเอาตัวรอดเก่งที่สุดในโลก",
+      "cards": [
+        "เงินหมดวันที่ 5",
+        "ไม่ได้แปลว่าเราล้มเหลว",
+        "แปลว่าอีกยี่สิบวัน",
+        "เราเอาตัวรอดเก่งที่สุดในโลก"
+      ],
+      "audio": "06-twist.mp3",
+      "start": 26.92,
+      "end": 34.36,
+      "align": "06-twist.align.json"
+    },
+    {
+      "id": "takeaway",
+      "image": "images/08-two-jars.png",
+      "image_prompt": "Shot: top-down isometric clay detail, two clay hands dropping clay coins into two small clay jars on a sunny yellow table, one jar coral, one jar teal with a tiny clay rice bowl shape on its lid (no writing). Jars centered. Vertical 9:16. Main subject inside the central 60% of the frame, nothing important in the top 15% or bottom 25%. Clear foreground / midground / background separation for depth parallax. No text, letters, numbers, logos or watermarks.",
+      "image_prompt_th": "ช็อต: ภาพรายละเอียดมุมบนลงล่างแบบไอโซเมตริกดินปั้น มือดินปั้นสองข้างหยอดเหรียญดินปั้นลงโหลดินปั้นเล็ก ๆ สองใบบนโต๊ะสีเหลืองสดใส ใบหนึ่งสีปะการัง อีกใบสีเขียวอมฟ้ามีรูปชามข้าวดินปั้นเล็ก ๆ บนฝา (ไม่มีตัวเขียน) โหลอยู่กลางภาพ แนวตั้ง 9:16 ตัวหลักอยู่ในช่วงกลาง 60% ของความกว้าง ไม่มีของสำคัญใน 15% บนหรือ 25% ล่าง แยกชั้นหน้า/กลาง/หลังชัดเจนสำหรับพารัลแลกซ์ ไม่มีตัวหนังสือ ตัวอักษร ตัวเลข โลโก้ หรือลายน้ำ",
+      "text": "[warmly] เดือนหน้า วันที่เงินเข้า... แบ่งค่าข้าวไว้อีกกระเป๋าก่อน แล้วค่อยเป็นเศรษฐีนะ",
+      "cards": [
+        "เดือนหน้า แบ่งค่าข้าว",
+        "ไว้อีกกระเป๋าก่อน",
+        "แล้วค่อยเป็นเศรษฐีนะ"
+      ],
+      "audio": "07-takeaway.mp3",
+      "start": 34.81,
+      "end": 40.89,
+      "align": "07-takeaway.align.json"
+    }
+  ]
+}

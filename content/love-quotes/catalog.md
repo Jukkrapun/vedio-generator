@@ -33,6 +33,8 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 | 025-2026-12-06-choose-peace | ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ | letting-go, self-love, relationship-red-flags | image | rendered | 22.1s | - |
 | 026-2026-12-09-kept-the-screenshot | เลิกกันนานแล้ว แต่แคปแชตนั้นยังไม่กล้าลบ | moving-on, memories, self-love | image | rendered | 23.0s | - |
 | 027-2026-12-09-love-in-small-chores | เขาไม่เคยพูดว่ารัก แต่จานในซิงก์ไม่เคยค้างถึงเช้า | small-things, healthy-love, love-language | image | rendered | 20.9s | - |
+| 028-2026-12-11-almost-relationship | ไม่เคยเป็นแฟนกัน แต่ทำไมเจ็บเหมือนเลิก | situationship, moving-on, unrequited-love | image | draft | - | - |
+| 029-2026-12-11-loving-yourself-first | ดอกไม้ในแจกันนี้ ไม่มีใครซื้อให้ฉัน | self-love, self-worth, healing | image | draft | - | - |
 
 ## Tags
 
@@ -40,25 +42,27 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - **friendship** (1): 019
 - **gratitude** (1): 015
 - **habit** (1): 022
+- **healing** (1): 029
 - **healthy-love** (1): 027
 - **humor** (3): 018, 019, 020
 - **letting-go** (6): 007, 009, 015, 017, 021, 025
 - **love-language** (1): 027
 - **memories** (1): 026
 - **missing** (4): 001, 014, 022, 023
-- **moving-on** (5): 001, 003, 011, 022, 026
+- **moving-on** (6): 001, 003, 011, 022, 026, 028
 - **partnership** (3): 010, 023, 024
 - **relationship-red-flags** (2): 005, 025
-- **self-love** (8): 003, 004, 008, 011, 012, 016, 025, 026
-- **self-worth** (5): 004, 005, 009, 017, 024
+- **self-love** (9): 003, 004, 008, 011, 012, 016, 025, 026, 029
+- **self-worth** (6): 004, 005, 009, 017, 024, 029
 - **signs-list** (1): 016
-- **situationship** (1): 018
+- **situationship** (2): 018, 028
 - **small-gestures** (1): 006
 - **small-things** (1): 027
 - **texting** (2): 021, 023
 - **timing** (2): 007, 014
 - **true-love** (3): 006, 010, 024
 - **unrequited** (1): 013
+- **unrequited-love** (1): 028
 - **waiting** (1): 021
 
 ## Best performing (by views)
@@ -225,3 +229,18 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - ข้าวต้มตอนเราป่วย... ร่มที่วางไว้หน้าประตู
 - บางคนไม่พูดว่ารัก... เพราะเขาทำมันอยู่ทุกวัน
 - คนข้าง ๆ คุณ... บอกรักด้วยอะไร
+
+### 028-2026-12-11-almost-relationship - ไม่เคยเป็นแฟนกัน แต่ทำไมเจ็บเหมือนเลิก
+- เราไม่เคยเป็นแฟนกัน... แต่ทำไมเจ็บเหมือนเลิก
+- คุยกันทุกคืน... รู้ด้วยว่าเขาชอบกาแฟแบบไหน
+- เกือบได้ไปดูหนังด้วยกัน... เกือบได้จับมือ
+- แล้ววันนึง... เขาก็มีคนนั้น
+- ที่เจ็บ ไม่ใช่เพราะเสียเขาไป... แต่เพราะเสียทุกอย่างที่เกือบจะเป็น
+- ไม่ได้เริ่ม... ก็เสียใจได้นะ เคยเกือบกับใครไหม
+
+### 029-2026-12-11-loving-yourself-first - ดอกไม้ในแจกันนี้ ไม่มีใครซื้อให้ฉัน
+- ดอกไม้ในแจกันนี้... ไม่มีใครซื้อให้ฉัน
+- เคยรอให้ใครสักคน... มาทำให้วันธรรมดามีความหมาย
+- รอจนลืมไปว่า... ตัวเองก็เหี่ยวลงทุกวัน
+- จนวันที่ฉันเปลี่ยนน้ำในแจกันเอง... ถึงรู้ว่า ฉันให้ตัวเองได้
+- รักตัวเองก่อนนะ... ใครจะมา ก็แค่มาเติม วันนี้ให้อะไรตัวเองบ้าง
