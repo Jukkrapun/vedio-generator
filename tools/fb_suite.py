@@ -99,6 +99,16 @@ def open_post(page: Page, when: dt.datetime, caption_start: str):
     return None
 
 
+def save_button(editor):
+    """The editor's wide footer "บันทึก" - NOT the bookmark icon ("บันทึก" = save post) next to the preview."""
+    buttons = editor.get_by_role("button", name=SAVE)
+    for i in range(buttons.count()):
+        box = buttons.nth(i).bounding_box()
+        if box and box["width"] > 200:
+            return buttons.nth(i)
+    raise RuntimeError("editor save button not found")
+
+
 def ai_label(when: dt.datetime, caption: str, check_only: bool = False) -> bool:
     """Turn on "เพิ่มป้าย AI" for the Reel scheduled at `when`. Returns True when the label is on afterwards."""
     caption_start = re.sub(r"\s+", " ", caption).strip()
@@ -127,8 +137,10 @@ def ai_label(when: dt.datetime, caption: str, check_only: bool = False) -> bool:
             human.click(page, switch)
             if switch.get_attribute("aria-checked") != "true":
                 raise RuntimeError("AI switch did not turn on")
-            human.click(page, editor.get_by_role("button", name=SAVE).last, before=(0.8, 1.6))
-            human.read_page(4.0, 7.0)
+            human.click(page, save_button(editor), before=(0.8, 1.6))
+            # wait until Facebook finishes "กำลังบันทึก" and closes the editor - leaving earlier can abort the save
+            page.get_by_text(re.compile(r"^(แก้ไขคลิป Reels|Edit reel)$")).first.wait_for(state="hidden", timeout=120_000)
+            human.read_page(3.0, 5.0)
             print(f"Screenshot: {shot(page, 'saved')}")
             # verify: reopen and read the switch again (no second save)
             dialog = open_post(page, when, caption_start)
