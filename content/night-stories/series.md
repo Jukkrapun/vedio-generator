@@ -43,6 +43,22 @@ made from the same images. Plan: `docs/long-form/PLAN.md`.
     Framing (user, 2026-12-04: "ภาพติดขอบเกินไป"): `"parallax": {"margin": 0.04, "zoom": 0.05, "pan": 0.015}`
     (default margin 0.18 cropped too much) + image_style asks for empty space around characters.
     **Thai only from 016 (user, 2026-12-04):** `languages` has only `th`, segments `text: {"th"}`; English later.
+  - **Main line from 022 (user, 2026-12-13): "ไอ้เพื่อนรัก: เอาตัวรอดตอนตีสอง"** — long-form spin-off of the
+    my-friend shorts (the channel's best performer; folk tales got 0–7 views per episode, the relatable tonkla
+    episodes 30–90). **Entertainment format, NOT the bedtime rules above** (no lullaby ending, comedy beats allowed,
+    a light twist is fine). Best friends แบงค์ `bank` (deadpan) and ก้อง `kong` (hype) survive everyday Thai adult
+    life at 2 a.m. (money running out, wedding envelopes, the boss's late LINE, nosy relatives, a pyramid-scheme
+    friend) plus occasional **comedy ghost** episodes (never scary for real, no gore/jump-scare images; the
+    "ghost" has an ordinary explanation or is gentler than the boys). Ends with one short warm line between them.
+    - 6–8 min, **Thai only**, mode `story`, 16:9. Each segment sets `"speaker": "bank"|"kong"` (their voices from
+      `character.json`); narration segments without speaker use the TH voice (Mind) as narrator ใบเตย.
+    - Look = the my-friend caricature digital painting (big heads), wide 16:9: `"characters": ["bank", "kong"]`,
+      `"image_refs": ["content/my-friend/style-anchor.png"]`, `"style_anchor": false`; vary location/light per
+      episode (art-director anti-repetition).
+    - Several mini-gags per episode: setup → 3–4 escalating beats → reversal → warm closer. Chapters per beat.
+    - No real people/brands, no real financial/legal/medical advice (it is comedy, not a guide), no politics.
+    - Playlist **`ตอนตีสอง · ไอ้เพื่อนรัก เอาตัวรอดตอนตีสอง`**: the first episode sets `"youtube_playlist"` to it
+      in episode.json (publish_yt.py --long creates it); later ones inherit it automatically.
   - Lots of sense detail: sounds, smells, warm light, blankets. A repeated sound motif works well (e.g. "กึก… กัก…").
   - No shocks, no strong twist. The turn is a gentle reframe at about 70% of the story.
   - Pace slows in the second half: shorter lines, `pause_sec` about 1.0.
