@@ -4,10 +4,11 @@ import { useEffect, useState } from "react";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { ArrowLeftRight, ArrowUpRight, CalendarClock, Check, Clock3, Film, Star } from "lucide-react";
 import { toast } from "sonner";
-import { candidates, planToday } from "@/lib/planner";
+import { candidates, nextDates, planDays } from "@/lib/planner";
 import type { PublishField } from "@/lib/publish";
 import { bangkokNow, thaiDate } from "@/lib/time";
-import { platforms, type Platform, type Slot, type Today } from "@/lib/types";
+import { platforms, type JobType, type Platform, type Slot, type Today } from "@/lib/types";
+import { AutopostCard } from "./autopost-card";
 import { api, fail, useOps } from "./ops-provider";
 import { CopyButton, Empty, FileName, ModeBadge, VersionBadge, takeMode, PlatformBadge, Poster, SeriesChip, SlotBadge, episodeHref, platformNames } from "./common";
 import { PostForm } from "./post-form";
@@ -15,11 +16,16 @@ import { Button } from "./ui/button";
 import { Card } from "./ui/card";
 import { Confirm, Modal } from "./ui/dialog";
 
-type Active = { kind: "post" | "pick" | "facebook"; slot: Slot };
+type Active = { kind: "post" | "pick" | "publish"; slot: Slot };
+// platforms the web can schedule by itself (TikTok: phase 3)
+const PUBLISH: Partial<Record<Platform, { job: JobType; short: string; lead: number; note: string }>> = {
+  youtube: { job: "publish_yt", short: "YT", lead: 40, note: "Chrome บนเครื่องนี้อัปโหลดผ่าน YouTube Studio (ต้องรัน worker บน host) · ติ๊ก Altered content ให้อัตโนมัติ" },
+  facebook: { job: "publish_fb", short: "FB", lead: 25, note: "อย่าลืมติดป้าย AI info ใน Meta Business Suite" },
+};
 
 export function TodayScreen({ initial, fields }: { initial: Today; fields: Record<string, Record<Platform, PublishField[]>> }) {
   const { episodes, schedule, picks, setPick, addPost, removePost, enqueue, jobs } = useOps();
-  const [fbAll, setFbAll] = useState(false);
+  const [allFor, setAllFor] = useState<Platform | null>(null);
   const [active, setActive] = useState<Active | null>(null);
   const [dryRun, setDryRun] = useState(true);
   const [now, setNow] = useState(initial.time);
@@ -32,24 +38,14 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
   const DAYS = 7;
   const dayParam = params.get("d");
   const day = dayParam === "tomorrow" ? 1 : Math.min(DAYS - 1, Math.max(0, Number(dayParam) || 0));
-  const dates = Array.from({ length: DAYS }, (_, i) => new Date(Date.parse(initial.date + "T12:00:00+07:00") + i * 86_400_000).toISOString().slice(0, 10));
+  const dates = nextDates(initial.date, DAYS);
   const [futurePicks, setFuturePicks] = useState<Record<string, Record<string, string>>>({});
   useEffect(() => {
     void Promise.all(dates.slice(1).map(date => api<Record<string, string>>("/api/picks?date=" + date).then(p => [date, p] as const).catch(() => [date, {}] as const)))
       .then(entries => setFuturePicks(Object.fromEntries(entries)));
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [initial.date]);
-  const plans: Today[] = [];
-  let pool = episodes;
-  for (let i = 0; i <= day; i++) {
-    const plan = planToday(pool, schedule, i === 0 ? picks : futurePicks[dates[i]] ?? {}, dates[i], i === 0 ? now : "00:00");
-    plans.push(plan);
-    pool = pool.map(episode => {
-      const reserved = plan.slots.filter(slot => slot.state !== "posted" && slot.episode?.id === episode.id)
-        .map(slot => ({ platform: slot.platform, date: dates[i], time: slot.time, url: "", views: 0, likes: 0, saves: 0 }));
-      return reserved.length ? { ...episode, posts: [...episode.posts, ...reserved] } : episode;
-    });
-  }
+  const plans: Today[] = planDays(episodes, schedule, { ...futurePicks, [dates[0]]: picks }, dates.slice(0, day + 1), now);
   const today = plans[day];
   async function pickFor(platform: Platform, time: string, episodeId: string) {
     if (day === 0) return setPick(platform, time, episodeId);
@@ -67,12 +63,17 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
   const dayLabel = (i: number) => i === 0 ? "วันนี้" : i === 1 ? "พรุ่งนี้"
     : new Intl.DateTimeFormat("th-TH", { timeZone: "Asia/Bangkok", weekday: "short", day: "numeric" }).format(new Date(dates[i] + "T12:00:00+07:00"));
   const posted = today.slots.filter(slot => slot.state === "posted").length;
-  // "ตั้งเวลา FB ทั้งวัน": every FB slot of this day that has a clip, isn't posted, has no FB job pending,
-  // and is still >= 25 min away (Meta needs ~20 min lead time for scheduled Reels)
-  const lead = bangkokNow(new Date(Date.now() + 25 * 60_000));
-  const fbPending = new Set(jobs.filter(job => job.type === "publish_fb" && (job.status === "queued" || job.status === "running")).map(job => job.episodeId));
-  const fbSlots = today.slots.filter(slot => slot.platform === "facebook" && slot.state !== "posted" && slot.episode
-    && !fbPending.has(slot.episode.id) && today.date + " " + slot.time >= lead.date + " " + lead.time);
+  // "ตั้งเวลา <platform> ทั้งวัน": every slot of this day that has a clip, isn't posted, has no publish job
+  // pending and is still far enough away (YouTube >= 30 min, Meta ~20 min + time for the job itself)
+  const openSlots = (platform: Platform) => {
+    const info = PUBLISH[platform];
+    if (!info) return [];
+    const lead = bangkokNow(new Date(Date.now() + info.lead * 60_000));
+    const pending = new Set(jobs.filter(job => job.type === info.job && !job.args.dry_run && (job.status === "queued" || job.status === "running")).map(job => job.episodeId));
+    return today.slots.filter(slot => slot.platform === platform && slot.state !== "posted" && slot.episode
+      && !pending.has(slot.episode.id) && today.date + " " + slot.time >= lead.date + " " + lead.time);
+  };
+  const allSlots = allFor ? openSlots(allFor) : [];
   const times = [...new Set(today.slots.map(slot => slot.time))].sort();
   const close = () => setActive(null);
   const activeEpisode = active?.slot.episode;
@@ -99,9 +100,12 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
       </Card>)}
     </section>
 
+    <AutopostCard date={today.date} dayLabel={dayLabel(day)} />
+
     <section className="schedule-section"><div className="section-heading"><div><h2>คิวลงคลิป</h2><p className="muted">เวลาไทย · {times.length} ช่วงเวลา</p></div><span className="main-slot"><Star size={14} fill="currentColor" /> รอบหลัก {schedule.main_slot}</span></div>
-      {(!tab || tab === "facebook") && fbSlots.length > 0 && <div className="fb-all"><Button variant="outline" className="facebook-action" onClick={() => { setDryRun(false); setFbAll(true); }}>
-        <CalendarClock size={15} /> ตั้งเวลา FB ทั้งวัน ({fbSlots.length} คลิป)</Button></div>}
+      <div className="fb-all">{(Object.keys(PUBLISH) as Platform[]).filter(platform => (!tab || tab === platform) && openSlots(platform).length > 0).map(platform =>
+        <Button key={platform} variant="outline" className={platform === "facebook" ? "facebook-action" : undefined} onClick={() => { setDryRun(false); setAllFor(platform); }}>
+          <CalendarClock size={15} /> ตั้งเวลา {PUBLISH[platform]!.short} ทั้งวัน ({openSlots(platform).length} คลิป)</Button>)}</div>
       <div className="segmented platform-tabs" role="tablist" aria-label="เลือกแพลตฟอร์ม">
         <button role="tab" aria-pressed={!tab} onClick={() => setTab(null)}>ทั้งหมด <span className="tab-count">{posted}/{today.slots.length}</span></button>
         {platforms.map(platform => { const mine = today.slots.filter(slot => slot.platform === platform); return <button key={platform} role="tab" aria-pressed={tab === platform} onClick={() => setTab(platform)}>
@@ -139,20 +143,20 @@ export function TodayScreen({ initial, fields }: { initial: Today; fields: Recor
         }}><Poster episode={episode} /><span><strong>{episode.title}</strong><SeriesChip series={episode.series} /><ModeBadge mode={takeMode(episode)} /><VersionBadge episode={episode} /></span>{episode.id === activeEpisode?.id && <Check size={18} />}</button>) : <Empty>ไม่มีคลิปที่เลือกได้</Empty>;
       })()}</div>
     </Modal>}
-    {fbAll && <Confirm open close={() => setFbAll(false)} title={"ตั้งเวลา Facebook Reels ทั้งวัน — " + thaiDate(today.date) + "?"}
-      description={"อัปโหลดและตั้งเวลาโพสต์จริง " + fbSlots.length + " คลิป · หลังตั้งเวลาแล้วอย่าลืมติดป้าย AI info ใน Meta Business Suite ทุกคลิป"}
-      confirmLabel={"ตั้งเวลา " + fbSlots.length + " คลิป"} action={async () => {
-        for (const slot of fbSlots) await enqueue("publish_fb", { episode: slot.episode!.id, when: today.date + " " + slot.time, dry_run: dryRun });
-        toast.success("เพิ่มงานตั้งเวลา FB " + fbSlots.length + " คลิป · ดูผลที่หน้างาน");
+    {allFor && <Confirm open close={() => setAllFor(null)} title={"ตั้งเวลา " + platformNames[allFor] + " ทั้งวัน — " + thaiDate(today.date) + "?"}
+      description={"อัปโหลดและตั้งเวลาโพสต์จริง " + allSlots.length + " คลิป · " + PUBLISH[allFor]!.note}
+      confirmLabel={"ตั้งเวลา " + allSlots.length + " คลิป"} action={async () => {
+        for (const slot of allSlots) await enqueue(PUBLISH[allFor]!.job, { episode: slot.episode!.id, when: today.date + " " + slot.time, dry_run: dryRun });
+        toast.success("เพิ่มงานตั้งเวลา " + PUBLISH[allFor]!.short + " " + allSlots.length + " คลิป · ดูผลที่หน้างาน");
       }}>
-      <ul className="fb-all-list">{fbSlots.map(slot => <li key={slot.time}><strong>{slot.time}</strong> {slot.episode!.title}</li>)}</ul>
+      <ul className="fb-all-list">{allSlots.map(slot => <li key={slot.time}><strong>{slot.time}</strong> {slot.episode!.title}</li>)}</ul>
       <label className="checkbox"><input type="checkbox" checked={dryRun} onChange={event => setDryRun(event.target.checked)} />ทดสอบคำสั่ง (dry-run)</label>
     </Confirm>}
-    {active?.kind === "facebook" && activeEpisode && <Confirm open close={close}
-      title="โพสต์จริงไปที่ Facebook Page — ยืนยัน?"
-      description="อัปโหลด Reel และตั้งเวลาโพสต์จริง (ถ้าไม่ติ๊ก dry-run) · อย่าลืมติดป้าย AI info ใน Meta Business Suite"
+    {active?.kind === "publish" && activeEpisode && PUBLISH[active.slot.platform] && <Confirm open close={close}
+      title={"โพสต์จริงไปที่ " + platformNames[active.slot.platform] + " — ยืนยัน?"}
+      description={"อัปโหลดและตั้งเวลาโพสต์จริง " + thaiDate(today.date) + " " + active.slot.time + " (ถ้าไม่ติ๊ก dry-run) · " + PUBLISH[active.slot.platform]!.note}
       confirmLabel="ยืนยันตั้งเวลา" action={async () => {
-        await enqueue("publish_fb", { episode: activeEpisode.id, when: today.date + " " + active.slot.time, dry_run: dryRun });
+        await enqueue(PUBLISH[active.slot.platform]!.job, { episode: activeEpisode.id, when: today.date + " " + active.slot.time, dry_run: dryRun });
         toast.success("เพิ่มงานตั้งเวลาแล้ว ดูผลที่หน้างาน");
       }}>
       <label className="checkbox"><input type="checkbox" checked={dryRun} onChange={event => setDryRun(event.target.checked)} />ทดสอบคำสั่ง (dry-run)</label>
@@ -172,7 +176,7 @@ function SlotCard({ slot, main, fields, onAction, future = false }: { slot: Slot
         {caption && <CopyButton value={caption} label="คัดลอกแคปชัน" />}
         <Button variant="outline" asChild><Link href={episodeHref(episode)}><Film size={15} /> ดูคลิป</Link></Button>
         {state !== "posted" && <><Button variant="outline" onClick={() => onAction("pick")}><ArrowLeftRight size={15} /> เปลี่ยนคลิป</Button>{!future && <Button onClick={() => onAction("post")}><Check size={16} /> ลงแล้ว</Button>}</>}
-        {platform === "facebook" && state !== "posted" && <Button className="facebook-action" variant="ghost" onClick={() => onAction("facebook")}><CalendarClock size={15} /> ตั้งเวลา FB</Button>}
+        {PUBLISH[platform] && state !== "posted" && <Button className={platform === "facebook" ? "facebook-action" : undefined} variant="ghost" onClick={() => onAction("publish")}><CalendarClock size={15} /> ตั้งเวลา {PUBLISH[platform]!.short}</Button>}
         {slot.post?.url && <Button asChild variant="ghost"><a href={slot.post.url} target="_blank" rel="noreferrer"><ArrowUpRight size={15} /> เปิดโพสต์</a></Button>}
       </div>
     </> : <p className="empty-slot-text muted">ไม่มีคลิปพร้อมลงในรอบนี้</p>}

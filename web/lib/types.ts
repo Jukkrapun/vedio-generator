@@ -4,7 +4,7 @@ export type Mode = "image" | "video" | "story" | "post";
 export type EpisodeStatus = "draft" | "rendered" | "posted";
 /** where a post can be logged: the clip platforms + instagram (quote posts only) */
 export type PostedOn = Platform | "instagram";
-export type Post = { platform: PostedOn; date: string; time: string; url: string; views: number; likes: number; saves: number; video_id?: string; source?: "web" | "publish_fb"; version?: string };
+export type Post = { platform: PostedOn; date: string; time: string; url: string; views: number; likes: number; saves: number; video_id?: string; source?: "web" | "publish_fb" | "publish_yt"; version?: string };
 export type Version = { id: string; number: number; mode: Mode; variant: string; source: string; rendered_at: string; duration: number | null; lines: string[]; videoUrl: string; posterUrl: string };
 export const stages = ["script", "images", "voice", "render"] as const;
 export type Stage = typeof stages[number] | "done" | "dropped";
@@ -22,7 +22,7 @@ export type Schedule = { timezone: "Asia/Bangkok"; slots: Record<Platform, strin
 export type Slot = { platform: Platform; time: string; state: "posted" | "due" | "upcoming" | "empty"; episode: Episode | null; post?: Post };
 export type Summary = { platform: Platform; posted: number; total: number; left: number; days: number };
 export type Today = { date: string; time: string; slots: Slot[]; summary: Summary[] };
-export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
+export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "publish_yt" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
 export type ClaudeAccount = { dir: string; email: string; plan: string };
 export type WorkerInfo = { kind: "host" | "docker"; claude: boolean; codex: boolean; online: boolean; accounts: ClaudeAccount[]; account: string | null } | null;
 /** mode "post": single quote image output/<series>/<slug>-post.png (tools/render_post.py) */

@@ -517,3 +517,9 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .side-nav a, .bottom-nav a { position: relative; }
 .nav-count { position: absolute; top: 4px; right: calc(50% - 22px); min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--accent); color: #1a1420; font-size: .68rem; font-weight: 700; line-height: 18px; text-align: center; }
 .side-nav .nav-count { position: static; margin-left: auto; }
+.autopost-card { margin-bottom: 16px; padding: 14px 16px; }
+.autopost-card h2 { display: flex; align-items: center; gap: 6px; }
+.autopost-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 8px; }
+.autopost-row input[type="time"] { margin-left: 6px; }
+.autopost-last { margin-top: 10px; }
+.low-stock-text { color: #c2410c; margin-top: 6px; }

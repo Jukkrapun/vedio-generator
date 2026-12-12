@@ -1,0 +1,59 @@
+"use client";
+import { useEffect, useState } from "react";
+import { Bot, FlaskConical } from "lucide-react";
+import { toast } from "sonner";
+import { thaiDate } from "@/lib/time";
+import { api, fail } from "./ops-provider";
+import { platformNames } from "./common";
+import { Button } from "./ui/button";
+import { Card } from "./ui/card";
+
+// mirrors web/lib/autopost.ts (server-only)
+type AutoPlatform = "youtube" | "facebook" | "tiktok";
+type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?: string; reason?: string };
+type AutoResult = { date: string; at: string; dry_run: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
+type AutoSettings = { enabled: boolean; time: string; platforms: AutoPlatform[]; last?: AutoResult };
+const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: false }];
+
+/** Daily auto-scheduler: switch, time, platforms, dry-run test for the selected day, last result. */
+export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: string }) {
+  const [settings, setSettings] = useState<AutoSettings | null>(null);
+  const [busy, setBusy] = useState(false);
+  useEffect(() => { void api<AutoSettings>("/api/autopost").then(setSettings).catch(() => setSettings(null)); }, []);
+  if (!settings) return null;
+
+  const save = async (change: Partial<AutoSettings>) => {
+    const next = await api<AutoSettings>("/api/autopost", { method: "PUT", json: change }).catch(fail);
+    setSettings(next);
+    toast.success(next.enabled ? "โพสต์อัตโนมัติเปิดอยู่ · ทุกวัน " + next.time : "ปิดโพสต์อัตโนมัติแล้ว");
+  };
+  const test = async () => {
+    setBusy(true);
+    try {
+      const last = await api<AutoResult>("/api/autopost", { method: "POST", json: { date, dry_run: true } }).catch(fail);
+      setSettings(current => current && { ...current, last });
+      toast.success("dry-run: เพิ่มงานทดสอบ " + last.queued.length + " งาน · ดู log ที่หน้างาน");
+    } finally { setBusy(false); }
+  };
+  const last = settings.last;
+  const line = (item: AutoItem) => <li key={item.platform + item.time}><strong>{platformNames[item.platform]} {item.time}</strong> {item.title ?? ""}{item.reason ? " · " + item.reason : ""}</li>;
+
+  return <Card className="autopost-card">
+    <div className="section-heading"><div><h2><Bot size={18} /> โพสต์อัตโนมัติ</h2>
+      <p className="small muted">ทุกวันเวลาที่ตั้งไว้ ระบบจะตั้งเวลาโพสต์ทุกช่องของวันนั้นตามคิวด้านล่าง · ต้องการเปลี่ยนคลิปให้ "เปลี่ยนคลิป" ก่อนเวลานี้ · คอมและ worker บนเครื่องต้องเปิดอยู่</p></div></div>
+    <div className="autopost-row">
+      <label className="checkbox"><input type="checkbox" checked={settings.enabled} onChange={e => void save({ enabled: e.target.checked })} /> เปิดใช้งาน (โพสต์จริง)</label>
+      <label className="checkbox">เวลา <input type="time" value={settings.time} onChange={e => e.target.value && void save({ time: e.target.value })} /></label>
+      {ALL.map(p => <label key={p.id} className="checkbox"><input type="checkbox" disabled={!p.ready} checked={settings.platforms.includes(p.id)}
+        onChange={e => void save({ platforms: e.target.checked ? [...settings.platforms, p.id] : settings.platforms.filter(x => x !== p.id) })} />
+        {platformNames[p.id]}{!p.ready && " (เร็วๆ นี้)"}</label>)}
+      <Button variant="outline" pending={busy} onClick={() => void test()}><FlaskConical size={15} /> ทดสอบ dry-run ({dayLabel})</Button>
+    </div>
+    {last && <div className="small autopost-last">
+      <p className="muted">ล่าสุด: {thaiDate(last.date)} · {last.auto ? "รอบอัตโนมัติ" : "สั่งจากเว็บ"}{last.dry_run ? " · dry-run" : ""} · ตั้งเวลา {last.queued.length} · ข้าม {last.skipped.length} · ช่องว่าง {last.empty.length}</p>
+      {last.queued.length > 0 && <ul className="fb-all-list">{last.queued.map(line)}</ul>}
+      {last.skipped.length > 0 && <ul className="fb-all-list muted">{last.skipped.map(line)}</ul>}
+      {last.empty.length > 0 && <p className="low-stock-text">⚠️ คลิปในคิวไม่พอ: {last.empty.map(i => platformNames[i.platform] + " " + i.time).join(", ")} — สั่งผลิตคลิปเพิ่ม</p>}
+    </div>}
+  </Card>;
+}

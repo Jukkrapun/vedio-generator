@@ -80,8 +80,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/produce.py", episode_path(a["episode"])]
     if t == "catalog":
         return [PY, "tools/catalog.py", series_path(a["series"])]
-    if t == "publish_fb":
-        cmd = [PY, "tools/publish_fb.py", episode_path(a["episode"]), "--at", a["when"]]
+    if t in ("publish_fb", "publish_yt"):
+        cmd = [PY, f"tools/{t}.py", episode_path(a["episode"]), "--at", a["when"]]
         if a.get("version"):
             cmd += ["--video", str(history_file(a["episode"], a["version"]))]
         return cmd + (["--dry-run"] if a.get("dry_run") else [])
@@ -450,15 +450,16 @@ def archive_renders() -> int:
 
 
 def after(job: dict, code: int) -> None:
-    """Record which render a Facebook post used (publish_fb.py logs the post itself)."""
+    """Record which render a FB/YouTube post used (publish_fb.py / publish_yt.py log the post itself)."""
     a = job.get("args", {})
-    if job["type"] != "publish_fb" or code != 0 or a.get("dry_run") or not a.get("version"):
+    platform = {"publish_fb": "facebook", "publish_yt": "youtube"}.get(job["type"])
+    if not platform or code != 0 or a.get("dry_run") or not a.get("version"):
         return
     path = ROOT / episode_path(a["episode"]) / "episode.json"
     episode = read(path) or {}
     posts = episode.get("posts", [])
     for post in reversed(posts):
-        if post.get("platform") == "facebook":
+        if post.get("platform") == platform:
             post["version"] = a["version"]
             break
     write(path, episode)

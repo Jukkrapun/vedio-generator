@@ -201,11 +201,11 @@ def upload(video: Path, title: str, description: str, playlist: str | None,
             ctx.close()
 
 
-def log_post(episode_dir: Path, url: str, when: dt.datetime, version: Path) -> None:
+def log_post(episode_dir: Path, url: str, when: dt.datetime) -> None:
     path = episode_dir / "episode.json"
     episode = json.loads(path.read_text(encoding="utf-8"))
     post = {"platform": "youtube", "date": when.strftime("%Y-%m-%d"), "time": when.strftime("%H:%M"),
-            "url": url, "version": version.name, "views": 0, "likes": 0, "saves": 0}
+            "url": url, "source": "publish_yt", "views": 0, "likes": 0, "saves": 0}
     episode["posts"] = [*episode.get("posts", []), post]
     path.write_text(json.dumps(episode, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 
@@ -253,7 +253,7 @@ def main() -> None:
     if args.private:
         print(f"Private test upload: {url} (not logged in episode.json)")
         return
-    log_post(episode_dir, url, when or dt.datetime.now(THAI_TZ), video)
+    log_post(episode_dir, url, when or dt.datetime.now(THAI_TZ))
     build_catalog(series)
     print(f"Done: {url} ({label})")
 
