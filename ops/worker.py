@@ -598,7 +598,8 @@ def autoprod_prompt(series: str, idea: dict | None) -> str:
             "เขียนเฉพาะสคริปต์: episode.json + script.md + publish.md (ใช้ tools/new_episode.py สร้างโฟลเดอร์) "
             "ใส่ image_prompt_th ทุก segment ห้ามสร้างภาพ/เสียง/เรนเดอร์ ใช้ skill art-director + story-hook-framework + "
             "vertical-edit-techniques + packaging; เขียนส่วน Look ใน script.md และลุคต้องไม่ซ้ำกับ 4 ตอนล่าสุดของซีรีส์; "
-            "publish.md ต้องครบทุกแพลตฟอร์ม (YouTube title/description/playlist ชื่อเดียวกับ series.md, TikTok caption, Facebook caption)")
+            "publish.md ต้องครบทุกแพลตฟอร์ม (YouTube title/description/playlist ชื่อเดียวกับ series.md, TikTok caption, Facebook caption); "
+            "ถ้าหัวข้อตรงกับบรรทัดใน ideas.md ห้ามลบบรรทัด ให้ใช้ Edit เติม ' ✅ ใช้แล้ว (ตอน <NNN>)' ต่อท้ายบรรทัดนั้นแทน")
 
 
 def autoprod_tick() -> None:
