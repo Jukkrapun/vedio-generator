@@ -520,6 +520,6 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .autopost-card { margin-bottom: 16px; padding: 14px 16px; }
 .autopost-card h2 { display: flex; align-items: center; gap: 6px; }
 .autopost-row { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 16px; margin-top: 8px; }
-.autopost-row input[type="time"] { margin-left: 6px; }
+.autopost-row select { margin-left: 6px; }
 .autopost-last { margin-top: 10px; }
 .low-stock-text { color: #c2410c; margin-top: 6px; }

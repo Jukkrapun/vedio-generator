@@ -13,6 +13,7 @@ type AutoPlatform = "youtube" | "facebook" | "tiktok";
 type AutoItem = { platform: AutoPlatform; time: string; episode?: string; title?: string; reason?: string };
 type AutoResult = { date: string; at: string; dry_run: boolean; auto: boolean; queued: AutoItem[]; skipped: AutoItem[]; empty: AutoItem[] };
 type AutoSettings = { enabled: boolean; time: string; platforms: AutoPlatform[]; last?: AutoResult };
+const TIMES = Array.from({ length: 48 }, (_, i) => String(Math.floor(i / 2)).padStart(2, "0") + (i % 2 ? ":30" : ":00"));
 const ALL: { id: AutoPlatform; ready: boolean }[] = [{ id: "youtube", ready: true }, { id: "facebook", ready: true }, { id: "tiktok", ready: false }];
 
 /** Daily auto-scheduler: switch, time, platforms, dry-run test for the selected day, last result. */
@@ -43,7 +44,9 @@ export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: strin
       <p className="small muted">ทุกวันเวลาที่ตั้งไว้ ระบบจะตั้งเวลาโพสต์ทุกช่องของวันนั้นตามคิวด้านล่าง · ต้องการเปลี่ยนคลิปให้ "เปลี่ยนคลิป" ก่อนเวลานี้ · คอมและ worker บนเครื่องต้องเปิดอยู่</p></div></div>
     <div className="autopost-row">
       <label className="checkbox"><input type="checkbox" checked={settings.enabled} onChange={e => void save({ enabled: e.target.checked })} /> เปิดใช้งาน (โพสต์จริง)</label>
-      <label className="checkbox">เวลา <input type="time" value={settings.time} onChange={e => e.target.value && void save({ time: e.target.value })} /></label>
+      <label className="checkbox">เวลา <select value={settings.time} onChange={e => void save({ time: e.target.value })} aria-label="เวลาตั้งเวลาโพสต์อัตโนมัติ">
+        {TIMES.includes(settings.time) ? null : <option value={settings.time}>{settings.time}</option>}
+        {TIMES.map(t => <option key={t} value={t}>{t} น.</option>)}</select></label>
       {ALL.map(p => <label key={p.id} className="checkbox"><input type="checkbox" disabled={!p.ready} checked={settings.platforms.includes(p.id)}
         onChange={e => void save({ platforms: e.target.checked ? [...settings.platforms, p.id] : settings.platforms.filter(x => x !== p.id) })} />
         {platformNames[p.id]}{!p.ready && " (เร็วๆ นี้)"}</label>)}
