@@ -33,13 +33,13 @@ async function elevenlabs(): Promise<Service> {
 }
 
 async function facebook(): Promise<Service> {
-  const base = { id: "facebook", name: "Facebook Page", use: "ตั้งเวลาโพสต์ Reels อัตโนมัติ", where: "publish_fb.py · ปุ่มตั้งเวลา FB", link: "https://business.facebook.com/" };
+  const base = { id: "facebook", name: "Facebook Page", use: "ตั้งเวลาโพสต์ Reels ปก และเช็คว่าโพสต์ขึ้นจริง", where: "publish_fb.py · ปุ่มตั้งเวลา FB", link: "https://business.facebook.com/" };
   if (!env("FB_PAGE_TOKEN") || !env("FB_PAGE_ID")) return { ...base, state: "off", detail: "ยังไม่ได้ใส่ FB_PAGE_ID / FB_PAGE_TOKEN", facts: [] };
   try {
     const page = await getJson(`https://graph.facebook.com/v21.0/${env("FB_PAGE_ID")}?fields=name,followers_count&access_token=${encodeURIComponent(env("FB_PAGE_TOKEN"))}`);
     return { ...base, state: "ok", detail: `เพจ ${page.name}`, facts: [
       ...(page.followers_count !== undefined ? [{ label: "ผู้ติดตาม", value: fmt(page.followers_count) }] : []),
-      { label: "หมายเหตุ", value: "API ใส่ป้าย AI ไม่ได้ ต้องกดเองใน Business Suite" },
+      { label: "ป้าย AI", value: "ใส่อัตโนมัติผ่าน Meta Business Suite (ดูการ์ดถัดไป)" },
     ] };
   } catch (e) { return { ...base, state: "warn", detail: "token ใช้ไม่ได้: " + (e as Error).message, facts: [] }; }
 }
@@ -76,22 +76,49 @@ async function workerServices(): Promise<Service[]> {
   ];
 }
 
+async function telegram(): Promise<Service> {
+  const base = { id: "telegram", name: "Telegram Bot", use: "แจ้งเตือนงานล้มเหลว สรุปโพสต์อัตโนมัติรายวัน คลิปใหม่รอตรวจ และสรุปไอเดียรายสัปดาห์", where: "notify.py · worker" };
+  if (!env("TELEGRAM_BOT_TOKEN") || !env("TELEGRAM_CHAT_ID")) return { ...base, state: "off", detail: "ยังไม่ได้ตั้งค่า (รัน notify.py --setup)", facts: [] };
+  try {
+    const me = await getJson(`https://api.telegram.org/bot${env("TELEGRAM_BOT_TOKEN")}/getMe`);
+    return { ...base, state: "ok", detail: `บอท @${me.result?.username ?? "?"}`, facts: [] };
+  } catch (e) { return { ...base, state: "warn", detail: "เชื่อมต่อไม่ได้: " + (e as Error).message.replace(env("TELEGRAM_BOT_TOKEN"), "***"), facts: [] }; }
+}
+
+async function browserProfile(name: string) {
+  try { return (await fs.readdir(path.join(ROOT, ".ops", "browser", name))).length > 0; } catch { return false; }
+}
+async function browserServices(): Promise<Service[]> {
+  const [yt, tt, fb] = await Promise.all([browserProfile("youtube"), browserProfile("tiktok"), browserProfile("facebook")]);
+  const st = (on: boolean) => (on ? "ok" : "off") as ServiceState;
+  return [
+    { id: "youtube", name: "YouTube Studio", use: "อัปโหลด + ตั้งเวลา Shorts และคลิปยาว (ปก, playlist, ป้าย AI)", where: "publish_yt.py · Chrome บนเครื่อง (worker บนเครื่องเท่านั้น)", link: "https://studio.youtube.com/", state: st(yt),
+      detail: yt ? "ล็อกอิน Chrome ไว้แล้ว · ใช้ระหว่างรอ API audit" : "ยังไม่ได้ล็อกอิน (publish_yt.py --login)", facts: [] },
+    { id: "tiktok", name: "TikTok Studio", use: "อัปโหลด + ตั้งเวลาคลิป ปก และสวิตช์ AI-generated", where: "publish_tt.py · Chrome บนเครื่อง", link: "https://www.tiktok.com/tiktokstudio", state: st(tt),
+      detail: tt ? "ล็อกอิน Chrome ไว้แล้ว · ใช้ระหว่างรอ app audit" : "ยังไม่ได้ล็อกอิน", facts: [] },
+    { id: "fb_suite", name: "Meta Business Suite", use: "ใส่ป้าย AI ให้ Reels ที่ตั้งเวลาไว้ (API ทำไม่ได้)", where: "fb_suite.py · Chrome บนเครื่อง", link: "https://business.facebook.com/", state: st(fb),
+      detail: fb ? "ล็อกอิน Chrome ไว้แล้ว" : "ยังไม่ได้ล็อกอิน", facts: [] },
+    { id: "youtube_api", name: "YouTube Data API", use: "ดึงยอดวิว/ไลก์/คอมเมนต์ และหา playlist ของคลิปยาว", where: "scout_sources.py · publish_yt.py --long", link: "https://console.cloud.google.com/apis/dashboard",
+      state: env("YOUTUBE_API_KEY") ? "ok" : "off", detail: env("YOUTUBE_API_KEY") ? "มี YOUTUBE_API_KEY แล้ว (อ่านอย่างเดียว)" : "ยังไม่ได้ใส่ YOUTUBE_API_KEY", facts: [] },
+  ];
+}
+
 const fixed: Service[] = [
+  { id: "scout", name: "แหล่งเทรนด์ (Content Scout)", use: "หาไอเดียทุกวัน: Google Trends TH, เทรนด์ X (trends24), Pantip, TikTok Creative Center, ปฏิทินไทย", where: "scout_sources.py · job scout 03:00 ทุกวัน", state: "ok", detail: "เว็บสาธารณะ ไม่ต้องใช้ key · ผลดูที่เมนู \"ไอเดีย\"", facts: [] },
+  { id: "hyperframes", name: "HyperFrames", use: "ซับแบบเคลื่อนไหว ฝุ่น vignette และ end card (เลือกเปิดรายตอน)", where: "overlay_hf.py · npx บนเครื่อง (Node + Chrome)", state: "ok", detail: "ฟรี รันในเครื่อง · เปิดด้วย \"overlay\": \"hyperframes\"", facts: [] },
   { id: "edge", name: "Edge TTS (Microsoft)", use: "เสียงพากย์ฟรี และสำรองเมื่อเครดิต ElevenLabs หมด", where: "tts.py", state: "ok", detail: "ฟรี ไม่ต้องใช้ key", facts: [] },
   { id: "whisper", name: "Whisper (faster-whisper)", use: "ถอดเสียงพูดจากคลิปเป็นข้อความ (speech-to-text) เช่นฟังว่าคลิปทดสอบพูดอะไร", where: "transcribe.py บนเครื่อง (CPU)", state: "ok", detail: "รันในเครื่อง ไม่มีค่าใช้จ่าย · โมเดล large-v3-turbo · สั่งจากเทอร์มินัล ยังไม่มีปุ่มในเว็บ", facts: [] },
   { id: "depth", name: "Depth Anything V2", use: "แผนที่ความลึกสำหรับ parallax", where: "parallax.py บนเครื่อง (CPU)", state: "ok", detail: "รันในเครื่อง ไม่มีค่าใช้จ่าย", facts: [] },
-  { id: "youtube", name: "YouTube", use: "Shorts และคลิปยาว", where: "ลงเอง (API ต้องผ่าน audit ก่อน)", state: "manual", detail: "ยังไม่ได้เชื่อม บันทึกลิงก์ด้วยปุ่ม \"ลงแล้ว\"", facts: [] },
-  { id: "tiktok", name: "TikTok", use: "คลิปและโพสต์ภาพ", where: "ลงเอง (API ต้องผ่าน audit ก่อน)", state: "manual", detail: "ยังไม่ได้เชื่อม บันทึกลิงก์ด้วยปุ่ม \"ลงแล้ว\"", facts: [] },
 ];
 
 // category of each service; the page shows the groups top to bottom in GROUPS order
-const GROUP: Record<string, string> = {"claude": "ai", "codex": "ai", "elevenlabs": "voice", "edge": "voice", "whisper": "voice", "depth": "motion", "fal": "motion", "vast": "motion", "facebook": "publish", "youtube": "publish", "tiktok": "publish"};
+const GROUP: Record<string, string> = {"claude": "ai", "codex": "ai", "elevenlabs": "voice", "edge": "voice", "whisper": "voice", "depth": "motion", "fal": "motion", "vast": "motion", "facebook": "publish", "youtube": "publish", "tiktok": "publish", "fb_suite": "publish", "hyperframes": "motion", "telegram": "notify", "youtube_api": "research", "scout": "research"};
 
 let cache: { at: number; data: Service[] } | null = null;
 export async function listServices(force = false): Promise<{ checkedAt: string; services: Service[] }> {
   if (force || !cache || Date.now() - cache.at > 5 * 60_000) {
-    const [eleven, fb, vastai, worker] = await Promise.all([elevenlabs(), facebook(), vast(), workerServices()]);
-    const all = [...worker, eleven, fb, fal(), vastai, ...fixed];
+    const [eleven, fb, vastai, worker, tg, browser] = await Promise.all([elevenlabs(), facebook(), vast(), workerServices(), telegram(), browserServices()]);
+    const all = [...worker, eleven, fb, ...browser, tg, fal(), vastai, ...fixed];
     cache = { at: Date.now(), data: all.map(x => ({ ...x, group: GROUP[x.id] ?? "other" })) };
   }
   return { checkedAt: new Date(cache.at).toISOString(), services: cache.data };

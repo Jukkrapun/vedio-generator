@@ -11,7 +11,9 @@ const GROUPS = [
   { id: "ai", title: "AI เขียนบทและสร้างภาพ", note: "รันผ่าน worker บนเครื่อง" },
   { id: "voice", title: "เสียงพากย์และถอดเสียง", note: "" },
   { id: "motion", title: "ภาพเคลื่อนไหวและ lip-sync", note: "" },
-  { id: "publish", title: "แพลตฟอร์มโพสต์", note: "" },
+  { id: "publish", title: "แพลตฟอร์มโพสต์", note: "โพสต์อัตโนมัติผ่าน API และ Chrome บนเครื่อง" },
+  { id: "research", title: "หาไอเดียและสถิติ", note: "" },
+  { id: "notify", title: "แจ้งเตือน", note: "" },
   { id: "other", title: "อื่นๆ", note: "" },
 ];
 const label = { ok: "เชื่อมต่อแล้ว", warn: "มีปัญหา", off: "ไม่ได้ตั้งค่า", manual: "ทำเอง" };
