@@ -31,8 +31,21 @@ def check(rows: list, area: str, rule: str, status: str, detail: str, segment: s
     rows.append({"area": area, "rule": rule, "status": status, "detail": detail, "segment": segment, "fix": fix})
 
 
+def is_story(episode: dict) -> bool:
+    return episode.get("mode") == "story"
+
+
+def seg_text(seg: dict) -> str:
+    text = seg.get("text", "")
+    return str(text.get("th", "") if isinstance(text, dict) else text)  # story: {"th": ...}
+
+
 def spoken_text(episode: dict) -> str:
-    return " ".join(re.sub(r"\[[^\]]*\]", "", str(s.get("text", ""))) for s in episode.get("segments", []) if not s.get("skip"))
+    return " ".join(re.sub(r"\[[^\]]*\]", "", seg_text(s)) for s in episode.get("segments", []) if not s.get("skip"))
+
+
+def timeline_file(ep_dir: Path, episode: dict) -> Path:
+    return ep_dir / "audio" / ("th/timeline.json" if is_story(episode) else "timeline.json")
 
 
 def norm(s: str) -> str:
@@ -46,7 +59,10 @@ def measured(ep_dir: Path, episode: dict, video: Path) -> list:
     dur = float(run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(video)]).strip())
     hard = re.search(r"Max duration\s*\|\s*(\d+)", series_md)
     target = re.search(r"Target duration\s*\|[^|\d]*(\d+)\s*(?:[–-]\s*(\d+))?", series_md)
-    if hard and dur > int(hard.group(1)):
+    if is_story(episode):  # long-form (night-stories): 6-15 min, series.md gives minutes
+        status = OK if 300 <= dur <= 1080 else WARN
+        check(rows, "render", "ความยาว", status, f"{dur / 60:.1f} นาที (เป้า 6-15 นาที)")
+    elif hard and dur > int(hard.group(1)):
         check(rows, "render", "ความยาว", BAD, f"{dur:.1f}s เกิน {hard.group(1)}s", fix="ตัด segment หรือย่อบท")
     elif target:
         lo, hi = int(target.group(1)), int(target.group(2) or target.group(1))
@@ -83,22 +99,32 @@ def measured(ep_dir: Path, episode: dict, video: Path) -> list:
         from faster_whisper import WhisperModel
         from transcribe import load_audio
         model = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8")
-        segs, _ = model.transcribe(load_audio(str(video)), language="th", vad_filter=True, beam_size=5)
+        audio, expected = load_audio(str(video)), spoken_text(episode)
+        if is_story(episode):  # whisper on CPU takes >15 min for 7 min: check the first 2 min only
+            tl = timeline_file(ep_dir, episode)
+            done = {t["id"] for t in json.loads(tl.read_text(encoding="utf-8")).get("segments", []) if t.get("end", 1e9) <= 120}
+            audio = audio[: 16000 * 120]
+            expected = " ".join(re.sub(r"\[[^\]]*\]", "", seg_text(s)) for s in episode.get("segments", [])
+                                if s.get("id") in done and not s.get("skip"))
+        segs, _ = model.transcribe(audio, language="th", vad_filter=True, beam_size=5)
         heard = " ".join(s.text.strip() for s in segs)
-        ratio = difflib.SequenceMatcher(None, norm(spoken_text(episode)), norm(heard)).ratio()
+        ratio = difflib.SequenceMatcher(None, norm(expected), norm(heard), autojunk=False).ratio()
         check(rows, "voice", "เสียงตรงบท", OK if ratio >= 0.75 else WARN if ratio >= 0.6 else BAD,
               f"ตรง {ratio:.0%} · ได้ยิน: {heard[:160]}", fix="" if ratio >= 0.75 else "ฟังช่วงที่เพี้ยน / อัดเสียง segment นั้นใหม่")
     except Exception as exc:
         check(rows, "voice", "เสียงตรงบท", WARN, f"ตรวจไม่ได้ ({exc.__class__.__name__})")
     # publish.md
     pub = (ep_dir / "publish.md").read_text(encoding="utf-8") if (ep_dir / "publish.md").exists() else ""
-    for name, head in (("YouTube", "## YouTube"), ("TikTok", "## TikTok"), ("Facebook", "## Facebook")):
+    blocks = (("YouTube", "## YouTube: Thai"),) if is_story(episode) else (("YouTube", "## YouTube"), ("TikTok", "## TikTok"), ("Facebook", "## Facebook"))
+    for name, head in blocks:
         sec = re.search(re.escape(head) + r"(.*?)(?:\n## |\Z)", pub, re.S)
         block = re.search(r"```\n(.*?)\n```", sec.group(1), re.S) if sec else None
-        status = OK if block and "<" not in block.group(1) else BAD
+        status = OK if block and not re.search(r"<(?!paste )", block.group(1)) else BAD
         check(rows, "publish", f"publish.md · {name}", status, "ครบ" if status == OK else "ยังไม่ได้กรอก", fix="" if status == OK else "เขียนแคปชันให้ครบ")
     want = re.search(r"Playlist:\s*`([^`]+)`", series_md)
     have = re.search(r"^- Playlist:\s*(.+)$", pub, re.M)
+    if is_story(episode):  # night-stories playlist lines are notes; publish_yt.py --long resolves the real one
+        want = None
     if want:
         same = bool(have) and have.group(1).strip() == want.group(1).strip()
         check(rows, "publish", "playlist", OK if same else BAD, have.group(1).strip() if have else "ไม่มี",
@@ -137,11 +163,19 @@ def claude_review(ep_dir: Path, episode: dict, video: Path, rows: list) -> dict:
     # one frame per segment (middle of its time window in audio/timeline.json): no guessing inside a tiled strip
     for old in build.glob("qa-frame-*.jpg"):
         old.unlink()
-    timeline = json.loads((ep_dir / "audio" / "timeline.json").read_text(encoding="utf-8")) if (ep_dir / "audio" / "timeline.json").exists() else {}
+    tl = timeline_file(ep_dir, episode)
+    timeline = json.loads(tl.read_text(encoding="utf-8")) if tl.exists() else {}
     frame_files = []
+    image_of = {s.get("id"): s.get("image") for s in episode.get("segments", [])}
+    seen_images = set()
     for n, seg in enumerate(timeline.get("segments", [])):
         if "start" not in seg or "end" not in seg:
             continue
+        if is_story(episode):  # long-form: one frame per image (60+ segments share ~10 images)
+            img = image_of.get(seg.get("id"))
+            if img in seen_images:
+                continue
+            seen_images.add(img)
         f = build / f"qa-frame-{n:02d}-{seg.get('id', n)}.jpg"
         run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{(seg['start'] + seg['end']) / 2:.2f}", "-i", str(video),
              "-frames:v", "1", "-vf", "scale=540:-1", str(f)])
@@ -150,7 +184,10 @@ def claude_review(ep_dir: Path, episode: dict, video: Path, rows: list) -> dict:
     out.unlink(missing_ok=True)
     rel = lambda p: p.relative_to(ROOT).as_posix()
     images = sorted({rel(ep_dir / s["image"]) for s in episode.get("segments", []) if s.get("image") and (ep_dir / s["image"]).exists()})
-    prompt = CLAUDE_PROMPT.format(ep=rel(ep_dir), series=rel(ep_dir.parent.parent), images=", ".join(images),
+    template = CLAUDE_PROMPT
+    if is_story(episode):
+        template = template.replace("short clip below", "LONG-FORM 16:9 YouTube video below (6-8 min, Thai, story mode)")             .replace("one frame from the middle of each segment", "one frame for each image as it first appears")             .replace("subtitle readability/safe zones", "subtitle readability, chapters per beat, thumbnail line in publish.md, warm closer")
+    prompt = template.format(ep=rel(ep_dir), series=rel(ep_dir.parent.parent), images=", ".join(images),
                                   frames=", ".join(rel(f) for f in frame_files),
                                   measured=json.dumps([{k: r[k] for k in ("rule", "status", "detail")} for r in rows], ensure_ascii=False),
                                   out=rel(out))
@@ -159,7 +196,7 @@ def claude_review(ep_dir: Path, episode: dict, video: Path, rows: list) -> dict:
     docs = [("episode.json", ep_dir / "episode.json"), ("script.md", ep_dir / "script.md"),
             ("publish.md", ep_dir / "publish.md"), ("series.md", ep_dir.parent.parent / "series.md")]
     docs += [(f"skill {n}", skills / n / "SKILL.md")
-             for n in ("story-hook-framework", "vertical-edit-techniques", "art-director", "policy-check")]
+             for n in ("story-hook-framework", "packaging" if is_story(episode) else "vertical-edit-techniques", "art-director", "policy-check")]
     sep = chr(10) * 2
     prompt += "".join(f"{sep}# {title}{sep}{read(path)}" for title, path in docs)
     prompt_file = build / "qa-prompt.md"
@@ -179,7 +216,7 @@ def main() -> None:
     args = parser.parse_args()
     ep_dir = args.episode_dir.resolve()
     episode = json.loads((ep_dir / "episode.json").read_text(encoding="utf-8"))
-    video = output_path(ep_dir)
+    video = output_path(ep_dir, "story-th") if is_story(episode) else output_path(ep_dir)
     if not video.exists():
         sys.exit(f"no render: {video}")
     rows = measured(ep_dir, episode, video)

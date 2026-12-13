@@ -539,8 +539,79 @@ def queue_scout() -> None:
 # episode waits at review stage "render" for the owner (Telegram ping); approving it puts it in the posting queue.
 AUTOPROD_FILE = OPS / "autoprod.json"
 AUTOPROD_DEFAULT = {"enabled": True, "at": "01:00", "target_days": 3, "per_day": 3,
-                    "weights": {"my-friend": 0.4, "living-life": 0.2, "work-talk": 0.2, "love-quotes": 0.2}}
+                    "weights": {"my-friend": 0.4, "living-life": 0.2, "work-talk": 0.2, "love-quotes": 0.2},
+                    # long-form (user, 2026-12-13): keep target_days of 21:00 YouTube long slots, 1 script a night;
+                    # the owner approves the SCRIPT first (long renders cost ~5k voice chars + ~10 images)
+                    "long": {"enabled": True, "target_days": 3, "per_day": 1, "series": "night-stories",
+                             "line": "ไอ้เพื่อนรัก: เอาตัวรอดตอนตีสอง"}}
 IDEAS_FILE = OPS / "scout" / "ideas.json"
+LONG_STAGES = ("script", "images", "voice", "render")
+
+
+def long_counts(series: str) -> tuple[int, int]:
+    """long-form (story mode) episodes: ready (approved, rendered TH, not on YouTube long yet), in progress."""
+    ready = in_progress = 0
+    for path in sorted((ROOT / "content" / series / "episodes").glob("*/episode.json")):
+        data = read(path) or {}
+        if data.get("mode") != "story":
+            continue
+        stage = (data.get("review") or {}).get("stage", "done")
+        posted = any(p.get("platform") == "youtube_long" for p in data.get("posts", []))
+        rendered = (ROOT / "output" / series / f"{path.parent.name}-story-th.mp4").exists()
+        if stage in LONG_STAGES:
+            in_progress += 1
+        elif stage == "done" and rendered and not posted:
+            ready += 1
+    return ready, in_progress
+
+
+def long_prompt(cfg: dict, idea: dict | None) -> str:
+    series, line = cfg["series"], cfg["line"]
+    topic = (f"หัวข้อ (จาก Content Scout ที่เจ้าของอนุมัติ): {idea['title']} — {idea.get('angle', '')}\n"
+             f"hook ที่เสนอ: {' / '.join(idea.get('hooks', []))}\nเหตุผล: {idea.get('why', '')}\n"
+             "ปรับมุมได้ถ้าทำให้ดีขึ้น แต่คงแก่นของไอเดีย") if idea else \
+        "หัวข้อ: คิดเองจาก ideas.md (บรรทัดที่ยังไม่ ✅) หรือเรื่องใหม่ที่คนนอนดึกเจอจริง ไม่ซ้ำกับ catalog.md ของ night-stories และ my-friend"
+    return (f"ทำ 1 ตอนต่อไปของสายคลิปยาว \"{line}\" ในซีรีส์ {series} (สั่งอัตโนมัติ เพื่อให้คิวคลิปยาวพอ 3 วัน) "
+            f"โหมด story ภาษาไทยอย่างเดียว ยาว 6-8 นาที อ่าน content/{series}/series.md (ส่วน Main line from 022 = กฎของสายนี้) "
+            f"+ content/my-friend/series.md + shared/characters/bank และ kong + catalog.md ของทั้งสองซีรีส์ + ตอนล่าสุดของสายนี้ 2 ตอน "
+            "(ดูเลขตอน #N ในชื่อ, ลุค, playlist) ก่อน\n"
+            f"{topic}\n\n"
+            "ทุก segment ที่เป็นบทพูดต้องมี speaker bank|kong ส่วนบรรยายไม่มี speaker; characters [\"bank\",\"kong\"] + "
+            "image_refs [\"content/my-friend/style-anchor.png\"] + style_anchor false ภาพ 16:9 ประมาณ 10 ภาพ ลุค/สถานที่/แสงไม่ซ้ำ 4 ตอนล่าสุด; "
+            "โครง: ฮุกขำใน 10 วิ → มุกไต่ระดับ 3-4 จังหวะ (chapter ทุกจังหวะ) → พลิกตอนท้าย → ประโยคอบอุ่นสั้นๆ ระหว่างสองคน; "
+            "ชื่อตอน \"ไอ้เพื่อนรัก #<เลขถัดไป>: ...\"; ห้ามใส่ youtube_playlist (ตอนแรกตั้งไว้แล้ว ระบบหา playlist เอง)\n\n"
+            f"เขียนเฉพาะสคริปต์: episode.json + script.md + publish.md (ใช้ tools/new_episode.py {series} <slug> --mode story) "
+            "languages มีแค่ th, segment text เป็น {\"th\": ...} ใส่ image + image_prompt + image_prompt_th ทุกภาพ "
+            "ห้ามสร้างภาพ/เสียง/เรนเดอร์ ใช้ skill story-hook-framework + art-director + packaging; เขียนส่วน Look ใน script.md; "
+            "publish.md ใช้หัวข้อ \"## YouTube: Thai (`<slug>-story-th.mp4`)\" มี Title, Description (มีบรรทัด <paste <slug>-story-th.chapters.txt>), "
+            f"- Playlist: ตอนตีสอง · {line}, - Thumbnail: 16:9, image <ไฟล์ภาพ> + \"<ข้อความปก 3-6 คำ>\", Altered content: Yes; "
+            "ถ้าหัวข้อมาจากบรรทัดใน ideas.md ห้ามลบ ให้ Edit เติม ' ✅ ใช้แล้ว (night-stories ตอน <NNN>)' ต่อท้ายบรรทัดนั้น")
+
+
+def autoprod_long(cfg: dict, today: str) -> dict:
+    """Order the next long-form script when fewer than target_days of 21:00 long slots are covered."""
+    lcfg = {**AUTOPROD_DEFAULT["long"], **(cfg.get("long") or {})}
+    if not lcfg.get("enabled"):
+        return {}
+    slots = len((read(OPS / "schedule.json") or {}).get("slots", {}).get("youtube_long", [])) or 1
+    ready, in_progress = long_counts(lcfg["series"])
+    need = max(0, min(lcfg["per_day"], lcfg["target_days"] * slots - ready - in_progress))
+    ordered = []
+    for _ in range(need):
+        order_id = f"{dt.datetime.now(THAI).strftime('%Y%m%d-%H%M%S')}-{uuid.uuid4().hex[:4]}"
+        idea = take_idea(lcfg["series"], order_id)
+        prompt = long_prompt(lcfg, idea)
+        title = f"อัตโนมัติ · คลิปยาว · {idea['title'] if idea else 'เลือกหัวข้อเอง'}"[:120]
+        write(OPS / "orders" / f"{order_id}.json", {"id": order_id, "template": "auto", "title": title, "series": lcfg["series"],
+                                                     "prompt": prompt, "created_at": now(), "job_id": order_id,
+                                                     "episodes": [], "auto": True, "long": True})
+        write(JOBS / f"{order_id}.json", {"id": order_id, "type": "claude", "args": {"prompt": prompt, "order": order_id},
+                                          "episodeId": None, "status": "queued", "created_at": now(),
+                                          "started_at": None, "finished_at": None, "exit_code": None})
+        ordered.append(title)
+        time.sleep(1.1)
+    print(f"autoprod long: ready {ready}, in progress {in_progress}, ordered {len(ordered)}", flush=True)
+    return {"ready": ready, "in_progress": in_progress, "ordered": ordered}
 
 
 def short_clips() -> list[tuple[str, dict]]:
@@ -636,14 +707,35 @@ def autoprod_tick() -> None:
         per_series[series] = per_series.get(series, 0) + 1
         ordered.append(title)
         time.sleep(1.1)  # distinct ids
+    try:
+        long_last = autoprod_long(cfg, today)
+    except Exception as error:
+        print(f"autoprod long error: {error!r}", flush=True)
+        long_last = {"error": repr(error)}
     write(AUTOPROD_FILE, {**cfg, "last_date": today, "last": {"at": now(), "ready": ready, "in_progress": in_progress,
-                                                              "ordered": ordered}})
+                                                              "ordered": ordered, "long": long_last}})
     print(f"autoprod: ready {ready}, in progress {in_progress}, ordered {len(ordered)}", flush=True)
 
 
 def autoprod_after_claude(order_id: str, new: list[str]) -> None:
     """Auto orders skip the script/images/voice approvals: run produce.py, then wait at stage render."""
-    if not (read(OPS / "orders" / f"{order_id}.json") or {}).get("auto"):
+    order = read(OPS / "orders" / f"{order_id}.json") or {}
+    if not order.get("auto"):
+        return
+    if order.get("long"):  # long-form: the owner reads the script first, then "ทำทุกขั้นที่เหลือ" on the review page
+        for ep in new:
+            path = ROOT / episode_path(ep) / "episode.json"
+            episode = read(path) or {}
+            episode["review"] = {**episode.get("review", {}), "stage": "script", "auto": True}
+            write(path, episode)
+            try:
+                sys.path.insert(0, str(ROOT / "tools"))
+                from notify import notify
+                notify("\n".join(["📝 บทคลิปยาวตอนใหม่รอตรวจ (สั่งอัตโนมัติ)", str(episode.get("title", ep)), ep,
+                                  "อ่านบท แล้วกด \"ทำทุกขั้นที่เหลือ\" เพื่อผลิต (ภาพ + เสียง + เรนเดอร์)",
+                                  f"ตรวจ: /review/{ep}"]))
+            except Exception as error:
+                print(f"autoprod notify error: {error!r}", flush=True)
         return
     for ep in new:
         path = ROOT / episode_path(ep) / "episode.json"
@@ -655,19 +747,19 @@ def autoprod_after_claude(order_id: str, new: list[str]) -> None:
 
 def autoprod_notify(job: dict, code: int) -> None:
     """Auto episodes: produce done -> QA job (tools/qa_clip.py); QA done -> Telegram with the score (phase B)."""
-    if job["type"] not in ("produce", "qa"):
+    if job["type"] not in ("produce", "render", "qa"):
         return
     ep = job.get("args", {}).get("episode", "")
     episode = (read(ROOT / episode_path(ep) / "episode.json") or {}) if ep else {}
     if not (episode.get("review") or {}).get("auto"):
         return
-    if job["type"] == "produce" and code == 0:
+    if job["type"] in ("produce", "render") and code == 0:
         queue_job("qa", {"episode": ep})
         return
     try:
         sys.path.insert(0, str(ROOT / "tools"))
         from notify import notify
-        if job["type"] == "produce":
+        if job["type"] in ("produce", "render"):
             notify("\n".join(["❌ ผลิตคลิปอัตโนมัติไม่สำเร็จ", str(episode.get("title", ep)), ep, "ดู log ในหน้า งาน"]))
             return
         qa = read(ROOT / episode_path(ep) / "qa.json") or {}

@@ -49,6 +49,9 @@ Rules:
 - Never: real people or celebrity drama, politics, tragedies/accidents, medical/financial advice, copied song
   lyrics or other creators' scripts, brands as the subject. Pantip stories = inspiration only, never retell a
   specific person's post.
+- night-stories = LONG-FORM YouTube (6-8 min, 16:9): propose ideas ONLY for its current line "ไอ้เพื่อนรัก:
+  เอาตัวรอดตอนตีสอง" (แบงค์ + ก้อง survive adult life at 2 a.m., or a comedy ghost; setup -> 3-4 escalating
+  beats -> twist -> warm closer). Include 1-2 of them in every run (more in weekly runs). Not folk tales, not bedtime.
 - {count} ideas{web_note}. Thai for title/angle/hooks/why.
 {proposals_note}
 Write ONLY this JSON (UTF-8) to {out_path} with the Write tool, nothing else:
@@ -75,7 +78,7 @@ def load_ideas() -> dict:
 
 def series_list() -> list[str]:
     return sorted(p.parent.name for p in (ROOT / "content").glob("*/series.md")
-                  if not p.parent.name.startswith(("poc", "night-stories")))
+                  if not p.parent.name.startswith("poc"))
 
 
 def build_prompt(mode: str, raw_path: Path, out_path: Path, store: dict, today: str) -> str:

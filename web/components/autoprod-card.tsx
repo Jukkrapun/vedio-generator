@@ -9,7 +9,9 @@ import { Card } from "./ui/card";
 // mirrors web/lib/autoprod.ts (server-only)
 type Status = {
   enabled: boolean; at: string; target_days: number; per_day: number; weights: Record<string, number>;
-  last_date?: string; last?: { at: string; ready: number; in_progress: number; ordered: string[] };
+  long: { enabled: boolean; target_days: number; per_day: number; series: string; line: string };
+  long_queue: { ready: number; in_progress: number; target: number; slots: number };
+  last_date?: string; last?: { at: string; ready: number; in_progress: number; ordered: string[]; long?: { ordered?: string[]; error?: string } };
   queue: { ready: number; in_progress: number; target: number; slots: number; per_series: Record<string, { ready: number; in_progress: number }> };
   series: string[];
 };
@@ -54,6 +56,16 @@ export function AutoprodCard() {
         <select value={pct(name)} onChange={e => setWeight(name, Number(e.target.value))}>{Array.from({ length: 11 }, (_, i) => i * 10).concat(pct(name) % 10 ? [pct(name)] : []).sort((a, b) => a - b).map(v => <option key={v} value={v}>{v}%</option>)}</select>
         <span className="small muted">พร้อม {row.ready} · ผลิต {row.in_progress}</span></label>;
     })}</div>
-    {s.last && <p className="small muted">รอบล่าสุด {s.last_date}: พร้อม {s.last.ready} · กำลังผลิต {s.last.in_progress} · สั่งผลิต {s.last.ordered.length}{s.last.ordered.length ? " — " + s.last.ordered.join(", ") : ""}</p>}
+    <div className="autoprod-long">
+      <p className="small"><strong>คลิปยาว YouTube ({s.long.line}):</strong> พร้อมลง {s.long_queue.ready} · กำลังผลิต/รอตรวจ {s.long_queue.in_progress} · เป้า {s.long_queue.target} ({s.long.target_days} วัน × {s.long_queue.slots} ช่อง)
+        {" · "}{s.long.enabled && s.long_queue.target - s.long_queue.ready - s.long_queue.in_progress > 0 ? <strong className="low-stock-text">รอบถัดไปจะสั่งเขียนบท {Math.min(s.long.per_day, s.long_queue.target - s.long_queue.ready - s.long_queue.in_progress)} ตอน</strong> : "รอบถัดไปยังไม่ต้องผลิต"}</p>
+      <p className="small muted">คลิปยาว: ระบบเขียนบทให้แล้วแจ้ง Telegram → คุณอ่านบท แล้วกด "ทำทุกขั้นที่เหลือ" → ภาพ เสียง เรนเดอร์ → ตรวจด้วย AI → อนุมัติคลิป</p>
+      <div className="autopost-row">
+        <label className="checkbox"><input type="checkbox" checked={s.long.enabled} onChange={e => void save({ long: { ...s.long, enabled: e.target.checked } }, e.target.checked ? "เปิดผลิตคลิปยาวแล้ว" : "ปิดผลิตคลิปยาวแล้ว")} /> ผลิตคลิปยาวอัตโนมัติ</label>
+        <label className="checkbox">สูงสุด <select value={s.long.per_day} onChange={e => void save({ long: { ...s.long, per_day: Number(e.target.value) } })}>{[1, 2].map(n => <option key={n} value={n}>{n}</option>)}</select> ตอน/วัน</label>
+        <label className="checkbox">เก็บคิว <select value={s.long.target_days} onChange={e => void save({ long: { ...s.long, target_days: Number(e.target.value) } })}>{[1, 2, 3, 4, 5, 6, 7].map(n => <option key={n} value={n}>{n}</option>)}</select> วัน</label>
+      </div>
+    </div>
+    {s.last && <p className="small muted">รอบล่าสุด {s.last_date}: พร้อม {s.last.ready} · กำลังผลิต {s.last.in_progress} · สั่งผลิต {s.last.ordered.length}{s.last.ordered.length ? " — " + s.last.ordered.join(", ") : ""}{s.last.long?.ordered?.length ? " · คลิปยาว: " + s.last.long.ordered.join(", ") : ""}</p>}
   </Card>;
 }
