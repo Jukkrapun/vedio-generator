@@ -139,17 +139,37 @@ export function OrdersScreen({ initial, templates }: { initial: Order[]; templat
   const [orders, setOrders] = useOrders(initial);
   const [creating, setCreating] = useState(false);
   const router = useRouter();
-  const tab = useSearchParams().get("tab") === "orders" ? "orders" : "review";
-  const waiting = reviewQueue(episodes).length;
+  const param = useSearchParams().get("tab");
+  const tab = param === "orders" || param === "queue" ? param : "review";
+  const waiting = reviewQueue(episodes).length + episodes.filter(e => !e.review && e.status === "draft").length;
+  const active = jobs.filter(j => j.status === "queued" || j.status === "running").length;
+  const orderState = (order: Order) => {
+    const p = orderProgress(order, episodes, jobs), job = jobs.find(j => j.id === order.job_id);
+    const writing = !p.items.length && (job?.status === "queued" || job?.status === "running");
+    return writing || p.review + p.busy > 0 ? "open" : "closed";
+  };
+  const openOrders = orders.filter(o => orderState(o) === "open");
+  const [showClosed, setShowClosed] = useState(false);
+  const shownOrders = showClosed ? orders : openOrders;
   return <>
     <header className="page-heading"><div><h1>งาน</h1><p className="muted">สั่งทำคลิปจาก PROMPTS.md แล้วตรวจทีละขั้น</p></div>
       <div className="heading-actions"><Button onClick={() => setCreating(true)}><Sparkles size={16} /> สั่งงานใหม่</Button></div></header>
     <WorkerBanner need="claude" />
-    <Tabs value={tab} onValueChange={value => router.replace(value === "orders" ? "/jobs?tab=orders" : "/jobs", { scroll: false })}>
-      <TabsList><TabsTrigger value="review">ตรวจงาน{waiting ? ` (${waiting})` : ""}</TabsTrigger><TabsTrigger value="orders">คำสั่งงาน ({orders.length})</TabsTrigger></TabsList>
+    <Tabs value={tab} onValueChange={value => router.replace(value === "review" ? "/jobs" : "/jobs?tab=" + value, { scroll: false })}>
+      <TabsList>
+        <TabsTrigger value="review">ตรวจงาน{waiting ? ` (${waiting})` : ""}</TabsTrigger>
+        <TabsTrigger value="orders">คำสั่งงาน{openOrders.length ? ` (${openOrders.length})` : ""}</TabsTrigger>
+        <TabsTrigger value="queue">คิวงาน{active ? ` (${active})` : ""}</TabsTrigger>
+      </TabsList>
     </Tabs>
-    {tab === "review" ? <ReviewInbox /> : <>
-    {orders.length ? <div className="order-grid">{orders.map(order => {
+    {tab === "review" && <><ReviewInbox /><UnreviewedDrafts /></>}
+    {tab === "queue" && <JobQueue />}
+    {tab === "orders" && <>
+    <div className="queue-filter">
+      <button className={showClosed ? "" : "on"} onClick={() => setShowClosed(false)}>กำลังทำ / รอตรวจ ({openOrders.length})</button>
+      <button className={showClosed ? "on" : ""} onClick={() => setShowClosed(true)}>ทั้งหมด ({orders.length})</button>
+    </div>
+    {shownOrders.length ? <div className="order-grid">{shownOrders.map(order => {
       const job = jobs.find(j => j.id === order.job_id);
       const p = orderProgress(order, episodes, jobs);
       const total = p.items.length - p.dropped;
@@ -161,9 +181,7 @@ export function OrdersScreen({ initial, templates }: { initial: Order[]; templat
           <p className="small"><strong>{p.done}/{total}</strong> พร้อมลง{p.review ? ` · ${p.review} รอตรวจ` : ""}{p.busy ? ` · ${p.busy} กำลังทำ` : ""}{p.dropped ? ` · ทิ้ง ${p.dropped}` : ""}</p>
         </>}
       </Link>;
-    })}</div> : <Empty>ยังไม่มีงาน กด "สั่งงานใหม่" เพื่อเริ่ม</Empty>}
-    <UnreviewedDrafts />
-    <SystemJobs />
+    })}</div> : <Empty>{orders.length ? "ไม่มีคำสั่งที่ค้างอยู่ — กด \"ทั้งหมด\" เพื่อดูคำสั่งที่เสร็จแล้ว" : "ยังไม่มีงาน กด \"สั่งงานใหม่\" เพื่อเริ่ม"}</Empty>}
     </>}
     {creating && <NewOrder templates={templates} close={() => setCreating(false)} created={order => setOrders(current => [order, ...current])} />}
   </>;
@@ -217,16 +235,32 @@ function UnreviewedDrafts() {
   </Card>;
 }
 
-function SystemJobs() {
+const queueFilters = [
+  { id: "active", label: "กำลังทำ / รอคิว", match: (j: Job) => j.status === "queued" || j.status === "running" },
+  { id: "failed", label: "ล้มเหลว", match: (j: Job) => j.status === "failed" },
+  { id: "done", label: "เสร็จแล้ว", match: (j: Job) => j.status === "done" },
+] as const;
+const QUIET_JOBS = new Set(["poster", "catalog"]);  // background housekeeping, hidden unless asked
+
+/** "คิวงาน" tab: worker jobs by status (running/queued first), housekeeping jobs hidden by default. */
+function JobQueue() {
   const { jobs } = useOps();
-  const [open, setOpen] = useState(false);
-  const visible = jobs.filter(job => job.type !== "poster");
-  return <section className="system-jobs">
-    <button className="link-button" onClick={() => setOpen(!open)}>{open ? "ซ่อน" : "ดู"}คิวงานทั้งหมด ({visible.length})</button>
-    {open && <div className="stack">{visible.map(job => <Link key={job.id} className="job-row card" href={"/jobs/" + job.id}>
-      <div><strong>{jobLabels[job.type]}</strong><p className="muted small">{job.episodeId ?? String(job.args.series ?? "")}</p></div>
+  const [filter, setFilter] = useState<(typeof queueFilters)[number]["id"]>("active");
+  const [quiet, setQuiet] = useState(false);
+  const [limit, setLimit] = useState(40);
+  const base = jobs.filter(j => quiet || !QUIET_JOBS.has(j.type));
+  const current = queueFilters.find(f => f.id === filter)!;
+  const list = base.filter(current.match).sort((a, b) => (b.status === "running" ? 1 : 0) - (a.status === "running" ? 1 : 0));
+  return <section className="stack">
+    <div className="queue-filter">
+      {queueFilters.map(f => <button key={f.id} className={f.id === filter ? "on" : ""} onClick={() => { setFilter(f.id); setLimit(40); }}>{f.label} ({base.filter(f.match).length})</button>)}
+      <label className="small muted queue-quiet"><input type="checkbox" checked={quiet} onChange={e => setQuiet(e.target.checked)} /> แสดงงานเบื้องหลัง (poster, catalog)</label>
+    </div>
+    {list.length ? <div className="stack">{list.slice(0, limit).map(job => <Link key={job.id} className="job-row card" href={"/jobs/" + job.id}>
+      <div><strong>{jobLabels[job.type] ?? job.type}</strong><p className="muted small">{job.episodeId ?? String(job.args.series ?? "")}</p></div>
       <div className="job-row-end"><JobBadge status={job.status} /><span className="small muted">{duration(job.started_at, job.finished_at)}</span></div><ArrowRight size={17} />
-    </Link>)}</div>}
+    </Link>)}</div> : <Empty>ไม่มีงานในกลุ่มนี้</Empty>}
+    {list.length > limit && <button className="link-button" onClick={() => setLimit(limit + 40)}>ดูเพิ่ม ({list.length - limit})</button>}
   </section>;
 }
 
