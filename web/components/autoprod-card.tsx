@@ -39,17 +39,23 @@ export function AutoprodCard() {
   const { ready, in_progress, target } = s.queue;
   const need = Math.max(0, Math.min(s.per_day, target - ready - in_progress));
 
-  return <Card className="autopost-card">
-    <div className="section-heading"><div><h2><Factory size={18} /> ผลิตคลิปอัตโนมัติ</h2>
-      <p className="small muted">ทุกวันเวลาที่ตั้ง ระบบนับคลิปพร้อมลง TikTok + ที่กำลังผลิต/รอตรวจ ถ้าไม่ถึงเป้า จะสั่ง Claude เขียนบท → สร้างภาพ เสียง เรนเดอร์ → ตรวจด้วย AI → แจ้ง Telegram ให้คุณอนุมัติ</p></div></div>
-    <p className="small"><strong>คิวตอนนี้:</strong> พร้อมลง {ready} · กำลังผลิต/รอตรวจ {in_progress} · เป้า {target} ({s.target_days} วัน × {s.queue.slots} ช่อง TikTok)
-      {" · "}{need > 0 ? <strong className="low-stock-text">รอบถัดไปจะสั่งผลิต {need} คลิป</strong> : "รอบถัดไปยังไม่ต้องผลิต"}</p>
-    <div className="autopost-row">
-      <label className="checkbox"><input type="checkbox" checked={s.enabled} onChange={e => void save({ enabled: e.target.checked }, e.target.checked ? "เปิดผลิตอัตโนมัติแล้ว" : "ปิดผลิตอัตโนมัติแล้ว")} /> เปิดใช้งาน</label>
-      <label className="checkbox">เวลา <select value={s.at} onChange={e => void save({ at: e.target.value })}>{TIMES.map(t => <option key={t} value={t}>{t} น.</option>)}</select></label>
-      <label className="checkbox">สูงสุด <select value={s.per_day} onChange={e => void save({ per_day: Number(e.target.value) })}>{[1, 2, 3, 4, 5, 6].map(n => <option key={n} value={n}>{n}</option>)}</select> คลิป/วัน</label>
-      <label className="checkbox">เก็บคิว <select value={s.target_days} onChange={e => void save({ target_days: Number(e.target.value) })}>{[1, 2, 3, 4, 5, 6, 7].map(n => <option key={n} value={n}>{n}</option>)}</select> วัน</label>
+  return <Card className="autopost-card auto-card">
+    <div className="auto-head"><h2><Factory size={18} /> ผลิตคลิปอัตโนมัติ</h2>
+      <span className={"auto-status" + (s.enabled ? " on" : "")}>{s.enabled ? "เปิดอยู่ · " + s.at + " น." : "ปิดอยู่"}</span></div>
+    <p className="small muted">ทุกวันเวลาที่ตั้ง ระบบนับคลิปพร้อมลง TikTok + ที่กำลังผลิต/รอตรวจ ถ้าไม่ถึงเป้า จะสั่ง Claude เขียนบท → สร้างภาพ เสียง เรนเดอร์ → ตรวจด้วย AI → แจ้ง Telegram ให้คุณอนุมัติ</p>
+    <div className="auto-stats">
+      <div><strong>{ready}</strong><span>พร้อมลง</span></div>
+      <div><strong>{in_progress}</strong><span>กำลังผลิต/รอตรวจ</span></div>
+      <div><strong>{target}</strong><span>เป้า ({s.target_days} วัน × {s.queue.slots} ช่อง)</span></div>
     </div>
+    <p className="small">{need > 0 ? <strong className="low-stock-text">รอบถัดไปจะสั่งผลิต {need} คลิป</strong> : <span className="muted">รอบถัดไปยังไม่ต้องผลิต</span>}</p>
+    <div className="auto-fields">
+      <label className="auto-field"><span>สถานะ</span><span className="checkbox"><input type="checkbox" checked={s.enabled} onChange={e => void save({ enabled: e.target.checked }, e.target.checked ? "เปิดผลิตอัตโนมัติแล้ว" : "ปิดผลิตอัตโนมัติแล้ว")} /> เปิดใช้งาน</span></label>
+      <label className="auto-field"><span>เวลาทำงาน</span><select value={s.at} onChange={e => void save({ at: e.target.value })}>{TIMES.map(t => <option key={t} value={t}>{t} น.</option>)}</select></label>
+      <label className="auto-field"><span>สูงสุดต่อวัน</span><select value={s.per_day} onChange={e => void save({ per_day: Number(e.target.value) })}>{[1, 2, 3, 4, 5, 6].map(n => <option key={n} value={n}>{n} คลิป</option>)}</select></label>
+      <label className="auto-field"><span>เก็บคิวไว้</span><select value={s.target_days} onChange={e => void save({ target_days: Number(e.target.value) })}>{[1, 2, 3, 4, 5, 6, 7].map(n => <option key={n} value={n}>{n} วัน</option>)}</select></label>
+    </div>
+    <h3 className="auto-sub">สัดส่วนซีรีส์</h3>
     <div className="autoprod-weights">{s.series.map(name => {
       const row = s.queue.per_series[name] ?? { ready: 0, in_progress: 0 };
       return <label key={name} className="autoprod-weight"><span>{seriesLabel(name)}</span>
@@ -57,7 +63,8 @@ export function AutoprodCard() {
         <span className="small muted">พร้อม {row.ready} · ผลิต {row.in_progress}</span></label>;
     })}</div>
     <div className="autoprod-long">
-      <p className="small"><strong>คลิปยาว YouTube ({s.long.line}):</strong> พร้อมลง {s.long_queue.ready} · กำลังผลิต/รอตรวจ {s.long_queue.in_progress} · เป้า {s.long_queue.target} ({s.long.target_days} วัน × {s.long_queue.slots} ช่อง)
+      <h3 className="auto-sub">คลิปยาว YouTube</h3>
+      <p className="small"><strong>{s.long.line}:</strong> พร้อมลง {s.long_queue.ready} · กำลังผลิต/รอตรวจ {s.long_queue.in_progress} · เป้า {s.long_queue.target} ({s.long.target_days} วัน × {s.long_queue.slots} ช่อง)
         {" · "}{s.long.enabled && s.long_queue.target - s.long_queue.ready - s.long_queue.in_progress > 0 ? <strong className="low-stock-text">รอบถัดไปจะสั่งเขียนบท {Math.min(s.long.per_day, s.long_queue.target - s.long_queue.ready - s.long_queue.in_progress)} ตอน</strong> : "รอบถัดไปยังไม่ต้องผลิต"}</p>
       <p className="small muted">คลิปยาว: ระบบเขียนบทให้แล้วแจ้ง Telegram → คุณอ่านบท แล้วกด "ทำทุกขั้นที่เหลือ" → ภาพ เสียง เรนเดอร์ → ตรวจด้วย AI → อนุมัติคลิป</p>
       <div className="autopost-row">

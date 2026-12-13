@@ -40,18 +40,21 @@ export function AutopostCard({ date, dayLabel }: { date: string; dayLabel: strin
   const last = settings.last;
   const line = (item: AutoItem) => <li key={item.platform + item.time}><strong>{platformNames[item.platform]} {item.time}</strong> {item.title ?? ""}{item.reason ? " · " + item.reason : ""}</li>;
 
-  return <Card className="autopost-card">
-    <div className="section-heading"><div><h2><Bot size={18} /> โพสต์อัตโนมัติ</h2>
-      <p className="small muted">ทุกวันเวลาที่ตั้งไว้ ระบบจะตั้งเวลาโพสต์ทุกช่องของวันนั้นตามคิวด้านล่าง · ต้องการเปลี่ยนคลิปให้ "เปลี่ยนคลิป" ก่อนเวลานี้ · คอมและ worker บนเครื่องต้องเปิดอยู่</p></div></div>
-    <div className="autopost-row">
-      <label className="checkbox"><input type="checkbox" checked={settings.enabled} onChange={e => void save({ enabled: e.target.checked })} /> เปิดใช้งาน (โพสต์จริง)</label>
-      <label className="checkbox">เวลา <select value={settings.time} onChange={e => void save({ time: e.target.value })} aria-label="เวลาตั้งเวลาโพสต์อัตโนมัติ">
+  return <Card className="autopost-card auto-card">
+    <div className="auto-head"><h2><Bot size={18} /> โพสต์อัตโนมัติ</h2>
+      <span className={"auto-status" + (settings.enabled ? " on" : "")}>{settings.enabled ? "เปิดอยู่ · " + settings.time + " น." : "ปิดอยู่"}</span></div>
+    <p className="small muted">ทุกวันเวลาที่ตั้งไว้ ระบบจะตั้งเวลาโพสต์ทุกช่องของวันนั้นตามคิวในหน้า "วันนี้" · ต้องการเปลี่ยนคลิปให้กด "เปลี่ยนคลิป" ก่อนเวลานี้ · คอมและ worker บนเครื่องต้องเปิดอยู่</p>
+    <div className="auto-fields">
+      <label className="auto-field"><span>สถานะ</span><span className="checkbox"><input type="checkbox" checked={settings.enabled} onChange={e => void save({ enabled: e.target.checked })} /> เปิดใช้งาน (โพสต์จริง)</span></label>
+      <label className="auto-field"><span>เวลาทำงาน</span><select value={settings.time} onChange={e => void save({ time: e.target.value })} aria-label="เวลาตั้งเวลาโพสต์อัตโนมัติ">
         {TIMES.includes(settings.time) ? null : <option value={settings.time}>{settings.time}</option>}
         {TIMES.map(t => <option key={t} value={t}>{t} น.</option>)}</select></label>
-      {ALL.map(p => <label key={p.id} className="checkbox"><input type="checkbox" disabled={!p.ready} checked={settings.platforms.includes(p.id)}
+    </div>
+    <div className="auto-field"><span>แพลตฟอร์ม</span><div className="auto-chips">
+      {ALL.map(p => <label key={p.id} className={"auto-chip" + (settings.platforms.includes(p.id) ? " on" : "")}><input type="checkbox" disabled={!p.ready} checked={settings.platforms.includes(p.id)}
         onChange={e => void save({ platforms: e.target.checked ? [...settings.platforms, p.id] : settings.platforms.filter(x => x !== p.id) })} />
         {platformNames[p.id]}{!p.ready && " (เร็วๆ นี้)"}</label>)}
-    </div>
+    </div></div>
     <details className="autopost-tools">
       <summary className="small muted">เครื่องมือทดสอบ</summary>
       <div className="autopost-row">

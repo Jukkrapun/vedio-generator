@@ -8,6 +8,10 @@ import { thaiDate } from "@/lib/time";
 import { useOps } from "./ops-provider";
 import { PlatformBadge } from "./common";
 import { Card } from "./ui/card";
+import { AutopostCard } from "./autopost-card";
+import { AutoprodCard } from "./autoprod-card";
+
+const todayBkk = () => new Date().toLocaleDateString("sv-SE", { timeZone: "Asia/Bangkok" });
 import { Button } from "./ui/button";
 
 export function SettingsScreen() {
@@ -23,7 +27,11 @@ export function SettingsScreen() {
     });
   }
   return <>
-    <header className="page-heading"><div><h1>ตั้งค่า</h1><p className="muted">จัดการเวลาลงคลิปในแต่ละแพลตฟอร์ม</p></div></header>
+    <header className="page-heading"><div><h1>ตั้งค่า</h1><p className="muted">ระบบอัตโนมัติ และเวลาลงคลิปในแต่ละแพลตฟอร์ม</p></div></header>
+    <section className="auto-section"><h2 className="auto-section-title">ระบบอัตโนมัติ</h2>
+      <div className="auto-grid"><AutopostCard date={todayBkk()}dayLabel="วันนี้" /><AutoprodCard /></div>
+    </section>
+    <h2 className="auto-section-title">ตารางและบัญชี</h2>
     <div className="settings-grid">
       <Card className="section-card"><div className="subheading-icon"><Clock3 size={20} /><h2>ตารางลงคลิป</h2></div>
         <p className="muted">เขตเวลาไทย (Asia/Bangkok)</p>
