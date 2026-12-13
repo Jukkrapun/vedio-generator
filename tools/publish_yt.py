@@ -216,13 +216,22 @@ def check_text(box, expected: str, name: str) -> None:
         raise RuntimeError(f"{name} field mismatch - typed text went elsewhere?\n  want: {norm(expected)[:120]}\n  got:  {norm(actual)[:120]}")
 
 
+def close_hashtag_popup(page: Page) -> None:
+    page.keyboard.type(" ")  # no Escape: it can close the whole upload dialog
+    human.pause(0.6, 1.2)
+
+
 def set_details(page: Page, title: str, description: str, playlist: str | None, thumbnail: Path | None = None) -> None:
     page.locator("#title-textarea #textbox").wait_for()
     human.read_page()
     title_box = page.locator("#title-textarea #textbox")
     desc_box = page.locator("#description-textarea #textbox")
+    # a field ending in "#tag" opens the hashtag popup; moving on can pick a suggestion
+    # (2026-12-13: "#shorts" became "#shortsyoutube"), so end the tag with a space first
     human.fill(page, title_box, title)
+    close_hashtag_popup(page)
     human.fill(page, desc_box, description)
+    close_hashtag_popup(page)
     check_text(title_box, title, "title")
     check_text(desc_box, description, "description")
     if thumbnail:
