@@ -1,0 +1,60 @@
+{
+  "at": "2026-12-13T08:36+07:00",
+  "video": "023-2026-12-13-wedding-envelopes-story-th.mp4",
+  "score": null,
+  "summary": "",
+  "bad": 0,
+  "warn": 0,
+  "verdict": "ok",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "6.4 นาที (เป้า 6-15 นาที)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.7 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 88% · ได้ยิน: ตี 2 ตรง กล้องถือกาแต่งงาน 3 ใบ คลี่ออกเหมือนไพทย 3 งาน เดือนเดียว งานเดือนยังไม่ออก นั่นไม่ใช่กาแต่งงาน นั่นคือบิล พรุ่งนี้คืองานแรก และคือนี้ สองคนนี้มีคำถามใ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    }
+  ],
+  "regen": []
+}

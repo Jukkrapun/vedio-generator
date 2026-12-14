@@ -14,7 +14,20 @@
     "season-finale",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-14",
+      "time": "21:00",
+      "url": "https://youtu.be/AZWjArN1qEo",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261205-211549-story-th"
+    }
+  ],
   "review": {
     "stage": "done"
   },

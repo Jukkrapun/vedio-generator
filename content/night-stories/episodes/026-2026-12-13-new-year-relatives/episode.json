@@ -1,0 +1,656 @@
+{
+  "mode": "story",
+  "title": "ไอ้เพื่อนรัก #5: วงข้าวปีใหม่ กับสามคำถามจากญาติ",
+  "tags": [
+    "bank",
+    "kong",
+    "new-year",
+    "relatives",
+    "family-dinner",
+    "when-marry",
+    "salary-question",
+    "no-car",
+    "comparison",
+    "upcountry-home",
+    "friend-line",
+    "comedy",
+    "season-1",
+    "th-only"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "ไอ้เพื่อนรัก #5: วงข้าวปีใหม่ กับสามคำถามจากญาติ",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 0.5,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "characters": [
+    "bank",
+    "kong"
+  ],
+  "image_refs": [
+    "content/my-friend/style-anchor.png"
+  ],
+  "style_anchor": false,
+  "image_rules": "painterly digital caricature illustration, NOT photorealistic, horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no brand names, no watermarks, no real people, relatives are original fictional characters shown from behind, from the side or partly out of frame, keep both main characters and key objects well inside the frame with empty space around them, nothing cut off by the edges, calm slightly darker lower third for subtitles",
+  "image_style": "painterly digital caricature illustration in the same style as the attached my-friend style anchor: soft brush rendering, clean readable silhouettes, big heads on small bodies, funny but likeable, wide cinematic 16:9 composition, original characters only, no text; a wooden family house in the Thai countryside on New Year's night, long dinner table on the porch under a big mango tree strung with old multicoloured round light bulbs, distant small fireworks, warm festive light, palette festive red #C8423B, marigold yellow #F2B33D, banana-leaf green #4E7D3A, warm wood brown #7A5233, deep night blue #1E2A44",
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "ไก่ชิ้นที่สาม"
+      },
+      "image": "images/01-hook-plate.png",
+      "image_prompt": "New Year's night on a countryside porch under multicoloured bulbs: an aunt's hand with a gold bangle (her face out of frame) piling a third big piece of fried chicken onto Kong's already full plate; Kong frozen with a huge stiff smile; Bank beside him sitting very straight, sweating politely, chopsticks in mid-air. Medium two-shot, festive red and yellow light.",
+      "image_prompt_th": "คืนปีใหม่ที่ชานบ้านต่างจังหวัดใต้หลอดไฟหลากสี มือของป้าใส่กำไลทอง (ไม่เห็นหน้า) กำลังตักไก่ทอดชิ้นใหญ่ชิ้นที่สามใส่จานของก้องที่เต็มอยู่แล้ว ก้องนิ่งค้างยิ้มกว้างแบบแข็ง ๆ แบงค์นั่งข้าง ๆ หลังตรงมาก เหงื่อตกอย่างสุภาพ ตะเกียบค้างกลางอากาศ ภาพสองคนระยะกลาง แสงเทศกาลสีแดงกับเหลือง",
+      "text": {
+        "th": "ตีสอง คืนวันที่หนึ่งมกราคม\nป้าใหญ่ตักไก่ทอดชิ้นที่สามใส่จานก้อง"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-hook-plate.png",
+      "text": {
+        "th": "แล้วถามด้วยรอยยิ้มที่หวานที่สุดของปี\nแล้วเมื่อไหร่จะแต่งงานล่ะลูก"
+      }
+    },
+    {
+      "id": "s03",
+      "speaker": "kong",
+      "image": "images/01-hook-plate.png",
+      "text": {
+        "th": "[whispers] แบงค์ แผนเอ"
+      }
+    },
+    {
+      "id": "s04",
+      "speaker": "bank",
+      "image": "images/01-hook-plate.png",
+      "text": {
+        "th": "[whispers] แผนเอใช้ไปเจ็ดรอบแล้ว\nท้องนายรับไม่ไหวแล้ว"
+      }
+    },
+    {
+      "id": "s05",
+      "image": "images/01-hook-plate.png",
+      "text": {
+        "th": "สองคนนี้มีแผนเอาตัวรอด\nเตรียมมาตั้งแต่บนรถทัวร์\nแต่ไม่มีใครบอกว่า ญาติจะนั่งยาวถึงตีสอง"
+      }
+    },
+    {
+      "id": "s06",
+      "chapter": {
+        "th": "แผนบนรถทัวร์"
+      },
+      "image": "images/02-bus-playbook.png",
+      "image_prompt": "Earlier that evening on a night bus: Bank and Kong in neighbouring seats under a dim reading light, Bank drawing a sports-style game plan with circles, arrows and little stick figures in a notebook (no letters or numbers), Kong leaning over with his afro squashed against the window, nodding seriously like a soldier. Warm reading light, blue window, medium shot.",
+      "image_prompt_th": "ก่อนหน้านั้นตอนหัวค่ำบนรถทัวร์กลางคืน แบงค์กับก้องนั่งติดกันใต้ไฟอ่านหนังสือสลัว ๆ แบงค์วาดแผนแบบโค้ชกีฬาด้วยวงกลม ลูกศร และตัวคนก้านไม้ขีดลงในสมุด (ไม่มีตัวหนังสือหรือตัวเลข) ก้องโน้มเข้ามาดู ผมแอฟโฟรเบียดติดหน้าต่าง พยักหน้าจริงจังเหมือนทหาร แสงไฟอ่านหนังสืออุ่น ๆ หน้าต่างโทนน้ำเงิน ภาพระยะกลาง",
+      "text": {
+        "th": "ปีนี้พ่อแม่แบงค์ไปเที่ยวต่างประเทศ\nก้องเลยชวนแบงค์กลับบ้านต่างจังหวัดด้วยกัน\nบ้านที่มีญาติสามสิบสองคน"
+      }
+    },
+    {
+      "id": "s07",
+      "speaker": "kong",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "ฟังนะ ญาติเรามีคำถามสามข้อ\nถามทุกปี ไม่เคยเปลี่ยน"
+      }
+    },
+    {
+      "id": "s08",
+      "speaker": "kong",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "หนึ่ง เมื่อไหร่จะแต่ง\nสอง เงินเดือนเท่าไหร่\nสาม ทำไมยังไม่มีรถ"
+      }
+    },
+    {
+      "id": "s09",
+      "speaker": "bank",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "สามข้อ\nเราเตรียมแผนไว้สามแผน"
+      }
+    },
+    {
+      "id": "s10",
+      "speaker": "bank",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "แผนเอ ถ้าถามเรื่องแต่ง\nชมกับข้าว\nคนไทยถ้าถูกชมกับข้าว จะลืมทุกอย่าง"
+      }
+    },
+    {
+      "id": "s11",
+      "speaker": "bank",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "แผนบี ถ้าถามเงินเดือน\nตอบเป็นช่วง\nห้ามบอกตัวเลข"
+      }
+    },
+    {
+      "id": "s12",
+      "speaker": "bank",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "แผนซี ถ้าถามเรื่องรถ\nเราจัดการเอง"
+      }
+    },
+    {
+      "id": "s13",
+      "speaker": "kong",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "แล้วถ้าสามแผนไม่ได้ผล"
+      }
+    },
+    {
+      "id": "s14",
+      "speaker": "bank",
+      "image": "images/02-bus-playbook.png",
+      "text": {
+        "th": "[flatly] แผนดี\nแกล้งปวดท้อง แล้วหายไปหลังบ้าน"
+      }
+    },
+    {
+      "id": "s15",
+      "chapter": {
+        "th": "แผนเอ ชมกับข้าว"
+      },
+      "image": "images/03-porch-wide.png",
+      "image_prompt": "Wide establishing shot of a wooden countryside house on New Year's night: a long dinner table on the porch under a huge mango tree strung with old multicoloured round bulbs, many dishes, a crowd of fictional relatives seen from behind and out of focus, small fireworks blooming far away in the dark blue sky; Bank and Kong small in the middle of the long table. Festive, warm.",
+      "image_prompt_th": "ภาพกว้างเปิดฉากบ้านไม้ต่างจังหวัดคืนปีใหม่ โต๊ะกินข้าวยาวบนชานบ้านใต้ต้นมะม่วงใหญ่ที่ห้อยหลอดไฟกลมหลากสีแบบเก่า มีกับข้าวเต็มโต๊ะ ญาติ ๆ (ตัวละครสมมติ) หลายคนหันหลังและเบลอ ไกลออกไปมีพลุเล็ก ๆ บานบนฟ้าสีน้ำเงินเข้ม แบงค์กับก้องตัวเล็ก ๆ นั่งอยู่กลางโต๊ะยาว บรรยากาศเทศกาล อบอุ่น",
+      "text": {
+        "th": "สองทุ่ม วงข้าวใต้ต้นมะม่วง\nหลอดไฟหลากสีที่ใช้มาตั้งแต่ก้องเกิด\nกับญาติที่นั่งล้อมโต๊ะยาว เหมือนคณะกรรมการ"
+      }
+    },
+    {
+      "id": "s16",
+      "image": "images/03-porch-wide.png",
+      "text": {
+        "th": "คำถามแรกมาถึง ภายในห้านาที\nจากน้าเล็ก\nก้องคนนี้ มีแฟนหรือยัง จะแต่งเมื่อไหร่"
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/04-praise-curry.png",
+      "image_prompt": "Kong standing up at the festive table holding a ladle of red curry up to the coloured light like a sacred treasure, eyes closed in exaggerated bliss; two fictional aunties seen from behind clapping happily; Bank next to him deadpan, slowly sliding a glass of water toward him. Warm red and yellow bulbs, medium shot.",
+      "image_prompt_th": "ก้องยืนขึ้นที่โต๊ะเทศกาล ชูทัพพีแกงแดงขึ้นส่องกับแสงไฟหลากสีเหมือนสมบัติศักดิ์สิทธิ์ หลับตาฟินเกินจริง ป้าสองคน (ตัวละครสมมติ) หันหลังปรบมืออย่างดีใจ แบงค์อยู่ข้าง ๆ หน้านิ่ง ค่อย ๆ เลื่อนแก้วน้ำไปให้ ไฟหลอดสีแดงกับเหลืองอุ่น ๆ ภาพระยะกลาง",
+      "text": {
+        "th": "ก้องลุกขึ้นยืน\nตักแกงขึ้นมาหนึ่งทัพพี ชูขึ้นส่องกับหลอดไฟ"
+      }
+    },
+    {
+      "id": "s18",
+      "speaker": "kong",
+      "image": "images/04-praise-curry.png",
+      "text": {
+        "th": "แกงหม้อนี้ใครทำครับ\nทำไมมันหอมขนาดนี้\nนี่มันแกงที่ทำให้คนลืมความเหงา"
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/04-praise-curry.png",
+      "text": {
+        "th": "แผนเอได้ผลทันที\nน้าเล็กเล่าสูตรแกงยาวสิบห้านาที\nไม่มีใครพูดเรื่องแต่งงานอีกเลย"
+      }
+    },
+    {
+      "id": "s20",
+      "speaker": "bank",
+      "image": "images/04-praise-curry.png",
+      "text": {
+        "th": "[whispers] เก่ง\nแต่นายต้องกินให้หมดทัพพีนะ"
+      }
+    },
+    {
+      "id": "s21",
+      "image": "images/04-praise-curry.png",
+      "text": {
+        "th": "ปัญหาคือ ญาติก้องมีสามสิบสองคน\nและแต่ละคนทำกับข้าวมาคนละอย่าง"
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/04-praise-curry.png",
+      "text": {
+        "th": "ลุงหนวดถามเรื่องแต่ง ก้องชมปลาทอด\nป้าแว่นถามเรื่องแต่ง ก้องชมไข่พะโล้\nยายถามเรื่องแต่ง ก้องชมน้ำพริกจนน้ำตาไหล"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/05-seven-plates.png",
+      "image_prompt": "Kong slumped in his chair behind a tall stack of seven empty plates, belly comically round, sweating, eyes half closed; Bank holding a glass of water to Kong's mouth like a nurse, deadpan; a fictional relative's arm entering the frame with yet another dish. Festive bulbs, comic medium shot.",
+      "image_prompt_th": "ก้องนั่งทรุดบนเก้าอี้ ข้างหน้ามีจานเปล่าซ้อนสูงเจ็ดใบ ท้องกลมป่องแบบการ์ตูน เหงื่อตก ตาปรือ แบงค์ถือแก้วน้ำป้อนก้องเหมือนพยาบาล หน้านิ่ง มีแขนของญาติ (ตัวละครสมมติ) ยื่นเข้ามาในภาพพร้อมกับข้าวอีกจาน หลอดไฟเทศกาล ภาพระยะกลางตลก",
+      "text": {
+        "th": "สี่ทุ่ม\nคำถามเรื่องแต่งงานถูกถามไปเจ็ดครั้ง\nก้องชมกับข้าวไปเจ็ดอย่าง และกินไปเจ็ดจาน"
+      }
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/05-seven-plates.png",
+      "text": {
+        "th": "[whispers] แบงค์\nเราว่า แต่งงานยังง่ายกว่า"
+      }
+    },
+    {
+      "id": "s25",
+      "speaker": "bank",
+      "image": "images/05-seven-plates.png",
+      "text": {
+        "th": "[whispers] แต่งงาน ก็มีงานเลี้ยง\nนายก็ต้องกินอีก"
+      }
+    },
+    {
+      "id": "s26",
+      "chapter": {
+        "th": "แผนบี ตอบเป็นช่วง"
+      },
+      "image": "images/06-uncle-calculator.png",
+      "image_prompt": "Bank sitting very straight facing a cheerful fictional uncle with a big bushy moustache (seen mostly from the side and behind) who is holding up an old chunky calculator with a glowing blank screen, beaming; Bank deadpan, one bead of sweat; Kong behind them peeking over a tall stack of plates. Festive bulbs, medium two-shot.",
+      "image_prompt_th": "แบงค์นั่งหลังตรงมาก หันหน้าเข้าหาลุงอารมณ์ดีหนวดดกหนา (ตัวละครสมมติ เห็นด้านข้างค่อนไปด้านหลัง) ที่ชูเครื่องคิดเลขเก่าอันใหญ่ หน้าจอว่างเรืองแสง ยิ้มแป้น แบงค์หน้านิ่ง มีเหงื่อหยดเดียว ก้องอยู่ด้านหลังโผล่มองข้ามกองจาน หลอดไฟเทศกาล ภาพสองคนระยะกลาง",
+      "text": {
+        "th": "ห้าทุ่ม ลุงหนวดย้ายเก้าอี้มานั่งข้างแบงค์\nลุงหนวดเป็นคนที่พกเครื่องคิดเลขมางานปีใหม่"
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "แล้วหนูแบงค์ ทำงานอะไร\nเงินเดือนเท่าไหร่ลูก"
+      }
+    },
+    {
+      "id": "s28",
+      "speaker": "bank",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "[flatly] ระหว่างศูนย์\nถึงหนึ่งล้านครับลุง"
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "ลุงพยักหน้า กดเครื่องคิดเลข\nแล้วถามต่อ ใกล้ศูนย์ หรือใกล้ล้าน"
+      }
+    },
+    {
+      "id": "s30",
+      "speaker": "bank",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "ขึ้นอยู่กับว่า เป็นวันที่เท่าไหร่ของเดือนครับ"
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "ลุงหันไปถามก้อง\nก้องยังพูดไม่ได้ เพราะปากเต็มไปด้วยข้าวเหนียว"
+      }
+    },
+    {
+      "id": "s32",
+      "speaker": "kong",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "เงินเดือนผม เท่ากับมาม่า\nวันละสองห่อ ยี่สิบห้าวันครับลุง"
+      }
+    },
+    {
+      "id": "s33",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "ลุงกดเครื่องคิดเลขอยู่นาน\nแล้ววางมันลงเงียบ ๆ\nตักไก่ให้ก้องเพิ่มอีกชิ้น ด้วยความสงสาร"
+      }
+    },
+    {
+      "id": "s34",
+      "speaker": "bank",
+      "image": "images/06-uncle-calculator.png",
+      "text": {
+        "th": "[whispers] แผนบีได้ผล\nแต่นายได้ไก่เพิ่ม"
+      }
+    },
+    {
+      "id": "s35",
+      "chapter": {
+        "th": "แผนซี รถ"
+      },
+      "image": "images/07-toy-car.png",
+      "image_prompt": "Kong standing proudly holding up a small shiny red toy car toward the table with both hands like a trophy, big toothy grin; Bank next to him with his face in his palm; blurred fictional relatives seen from behind, one of them raising a hand in confusion. Festive bulbs, comic medium shot.",
+      "image_prompt_th": "ก้องยืนภูมิใจ ชูรถของเล่นคันเล็กสีแดงเงาวับด้วยสองมือเหมือนถ้วยรางวัลไปทางโต๊ะ ยิ้มกว้างเห็นฟัน แบงค์อยู่ข้าง ๆ เอามือกุมหน้า ญาติ ๆ (ตัวละครสมมติ) เบลอหันหลัง มีคนหนึ่งยกมืองง ๆ หลอดไฟเทศกาล ภาพระยะกลางตลก",
+      "text": {
+        "th": "เที่ยงคืน พลุดังไกล ๆ\nทุกคนนับถอยหลังพร้อมกัน\nแล้วป้าแว่นก็ถามคำถามที่สาม"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "ทำงานกรุงเทพฯ ตั้งหลายปี\nทำไมยังไม่มีรถสักคันล่ะลูก"
+      }
+    },
+    {
+      "id": "s37",
+      "speaker": "bank",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "[whispers] แผนซี เราจัดการเอง\nนายนั่งเฉย ๆ"
+      }
+    },
+    {
+      "id": "s38",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "แต่ก้องลุกขึ้นก่อน\nหยิบรถของเล่นของหลานที่วิ่งผ่านมา\nชูขึ้นสุดแขน"
+      }
+    },
+    {
+      "id": "s39",
+      "speaker": "kong",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "มีครับป้า\nคันเล็ก ประหยัดน้ำมัน\nจอดในกระเป๋าเสื้อได้"
+      }
+    },
+    {
+      "id": "s40",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "หลานร้องไห้ เพราะรถหาย\nป้าแว่นหัวเราะจนแว่นเอียง\nแบงค์อยากหายไปหลังบ้านตั้งแต่ตอนนั้น"
+      }
+    },
+    {
+      "id": "s41",
+      "speaker": "bank",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "ป้าครับ ที่กรุงเทพฯ เรามีรถไฟฟ้า\nหลายคันมาก มาทุกห้านาที\nไม่ต้องผ่อน ไม่ต้องหาที่จอด"
+      }
+    },
+    {
+      "id": "s42",
+      "image": "images/07-toy-car.png",
+      "text": {
+        "th": "ป้าแว่นพยักหน้า\nแล้วพูดประโยคที่ทำให้สองคนเงียบกริบ"
+      }
+    },
+    {
+      "id": "s43",
+      "chapter": {
+        "th": "ลูกน้าเล็ก"
+      },
+      "image": "images/08-perfect-cousin.png",
+      "image_prompt": "Imagined golden spotlight scene: a tall fictional cousin in a neat polo shirt seen from behind, glowing like a hero, car keys sparkling in one raised hand, a halo of soft gold light and applause hands from out-of-focus relatives around him; in the dark corner of the frame Bank and Kong small and grey, slumped, holding chicken legs. Funny contrast.",
+      "image_prompt_th": "ฉากในจินตนาการมีสปอตไลต์สีทอง ลูกพี่ลูกน้องตัวสูง (ตัวละครสมมติ) ใส่เสื้อโปโลเรียบร้อย เห็นจากด้านหลัง เปล่งแสงเหมือนฮีโร่ ชูกุญแจรถระยิบระยับมือหนึ่ง มีรัศมีทองนุ่ม ๆ และมือปรบจากญาติที่เบลอรอบตัว ที่มุมมืดของภาพแบงค์กับก้องตัวเล็ก ๆ โทนเทา นั่งคอตก ถือน่องไก่ ตัดกันแบบตลก",
+      "text": {
+        "th": "ดูอย่างพี่ตั้ม ลูกน้าเล็กสิ\nมีรถ มีคอนโด แต่งงานแล้ว\nเงินเดือนก็ไม่ต้องตอบเป็นช่วง"
+      }
+    },
+    {
+      "id": "s44",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "พี่ตั้ม คือคนที่ญาติทุกบ้านต้องมีหนึ่งคน\nคนที่ถูกยกมาเทียบ ตั้งแต่ก้องสอบเข้า ป.หนึ่ง"
+      }
+    },
+    {
+      "id": "s45",
+      "speaker": "kong",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "[whispers] ปีที่แล้วพี่ตั้มได้โบนัส\nปีนี้พี่ตั้มได้รถ\nปีหน้าพี่ตั้มคงได้ดาวเทียมเป็นของตัวเอง"
+      }
+    },
+    {
+      "id": "s46",
+      "speaker": "bank",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "[whispers] แล้วพี่ตั้มอยู่ไหน\nเราไม่เห็นตั้งแต่สองทุ่ม"
+      }
+    },
+    {
+      "id": "s47",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "ทั้งโต๊ะหันไปมองเก้าอี้ของพี่ตั้ม\nว่างเปล่า"
+      }
+    },
+    {
+      "id": "s48",
+      "speaker": "bank",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "[whispers] ก้อง\nแผนดี"
+      }
+    },
+    {
+      "id": "s49",
+      "speaker": "kong",
+      "image": "images/08-perfect-cousin.png",
+      "text": {
+        "th": "[groans] โอ๊ย ปวดท้อง\nปวดท้องมาก กินเจ็ดจานครับ"
+      }
+    },
+    {
+      "id": "s50",
+      "chapter": {
+        "th": "หลังบ้าน ตีสอง"
+      },
+      "image": "images/09-behind-house.png",
+      "image_prompt": "Behind the wooden house in moonlight next to big round clay water jars: the tall fictional cousin in a polo shirt crouching and hiding, startled mid-bite of a skewer of grilled squid, eyes wide; Bank and Kong tiptoeing around the corner, also startled; all three frozen looking at each other. Cool moonlight blue with a little warm spill from the porch, comic medium-wide shot.",
+      "image_prompt_th": "หลังบ้านไม้ใต้แสงจันทร์ ข้างโอ่งดินกลมใบใหญ่ ลูกพี่ลูกน้องตัวสูง (ตัวละครสมมติ) ใส่เสื้อโปโล นั่งยองหลบอยู่ ตกใจตอนกำลังกัดปลาหมึกย่างเสียบไม้ ตาโต แบงค์กับก้องย่องมาจากมุมบ้าน ตกใจเหมือนกัน ทั้งสามคนนิ่งค้างมองหน้ากัน แสงจันทร์โทนฟ้าเย็น มีแสงอุ่นจากชานบ้านเล็กน้อย ภาพระยะกลางค่อนกว้างแบบตลก",
+      "text": {
+        "th": "หลังบ้าน ข้างโอ่งน้ำใบใหญ่\nแสงจันทร์สว่างกว่าหลอดไฟหลากสี"
+      }
+    },
+    {
+      "id": "s51",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "และมีคนนั่งยองอยู่ตรงนั้นแล้ว\nกำลังกินปลาหมึกย่าง\nพี่ตั้ม"
+      }
+    },
+    {
+      "id": "s52",
+      "speaker": "kong",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "[gasps] พี่ตั้ม\nพี่มาทำอะไรตรงนี้"
+      }
+    },
+    {
+      "id": "s53",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "พี่ตั้มยกนิ้วแตะปาก\nแล้วกระซิบ ด้วยเสียงคนที่เหนื่อยมาทั้งคืน\nหนีญาติ"
+      }
+    },
+    {
+      "id": "s54",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "พอแต่งงานแล้ว เขาถามว่าเมื่อไหร่จะมีลูก\nพอมีคอนโด เขาถามว่าผ่อนอีกกี่ปี\nพอมีรถ เขาถามว่าทำไมไม่ซื้อคันใหญ่กว่านี้"
+      }
+    },
+    {
+      "id": "s55",
+      "speaker": "bank",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "[softly] แปลว่าคำถามมันไม่มีวันหมด\nมันแค่… เลื่อนชั้น"
+      }
+    },
+    {
+      "id": "s56",
+      "speaker": "kong",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "เหมือนเกม\nผ่านด่านแล้ว บอสก็โหดขึ้น"
+      }
+    },
+    {
+      "id": "s57",
+      "image": "images/09-behind-house.png",
+      "text": {
+        "th": "พี่ตั้มหัวเราะครั้งแรกของคืน\nแล้วยื่นปลาหมึกให้คนละไม้"
+      }
+    },
+    {
+      "id": "s58",
+      "chapter": {
+        "th": "ชมรมคนหนีญาติ"
+      },
+      "image": "images/10-escape-club.png",
+      "image_prompt": "Three young men sitting in a row on an upturned wooden crate and a low stool behind the house beside the clay water jars, sharing skewers of grilled squid, laughing; the tall fictional cousin on the left seen from the side, Kong in the middle laughing with his head back, Bank on the right with a small smile; small fireworks far away, moonlight and a warm spill of coloured bulb light from the porch. Cosy medium-wide shot.",
+      "image_prompt_th": "ชายหนุ่มสามคนนั่งเรียงกันบนลังไม้คว่ำกับเก้าอี้เตี้ยหลังบ้านข้างโอ่งดิน แบ่งกันกินปลาหมึกย่างเสียบไม้ หัวเราะกัน ลูกพี่ลูกน้องตัวสูง (ตัวละครสมมติ) อยู่ซ้าย เห็นด้านข้าง ก้องอยู่ตรงกลางหัวเราะเงยหน้า แบงค์อยู่ขวายิ้มเล็ก ๆ พลุเล็ก ๆ ไกล ๆ แสงจันทร์กับแสงหลอดไฟหลากสีจากชานบ้านส่องมาอุ่น ๆ ภาพระยะกลางค่อนกว้าง อบอุ่น",
+      "text": {
+        "th": "ตีสอง\nชมรมคนหนีญาติ ก่อตั้งขึ้นข้างโอ่งน้ำ\nสมาชิกสามคน ปลาหมึกหกไม้"
+      }
+    },
+    {
+      "id": "s59",
+      "image": "images/10-escape-club.png",
+      "text": {
+        "th": "พี่ตั้มบอกว่า ทุกปีก็นั่งตรงนี้คนเดียว\nปีนี้ดีใจที่มีคนมาด้วย"
+      }
+    },
+    {
+      "id": "s60",
+      "speaker": "kong",
+      "image": "images/10-escape-club.png",
+      "text": {
+        "th": "พี่ตั้ม ปีหน้าพี่ซ้อมโดนถามเรื่องลูกไว้เลย\nเดี๋ยวผมสอนแผนเอให้ ชมกับข้าว"
+      }
+    },
+    {
+      "id": "s61",
+      "speaker": "bank",
+      "image": "images/10-escape-club.png",
+      "text": {
+        "th": "อย่าเชื่อเขาครับพี่\nแผนเอทำให้เขากินไปเจ็ดจาน"
+      }
+    },
+    {
+      "id": "s62",
+      "image": "images/10-escape-club.png",
+      "text": {
+        "th": "แล้วเสียงฝีเท้าเล็ก ๆ ก็ดังมาจากประตูหลังบ้าน\nทั้งสามคนนิ่ง กอดไม้ปลาหมึกไว้แน่น"
+      }
+    },
+    {
+      "id": "s63",
+      "image": "images/11-grandma-door.png",
+      "image_prompt": "At the back door of the wooden house, warm yellow light spilling out: a tiny fictional grandmother seen from behind, white hair in a bun, holding a plate of sticky rice and a bowl; in front of her, lit by the doorway, Bank, Kong and the tall cousin sitting on crates looking up at her, caught but smiling sheepishly. Soft, warm, gentle medium shot, moon above.",
+      "image_prompt_th": "ที่ประตูหลังบ้านไม้ แสงเหลืองอุ่นสาดออกมา ยายตัวเล็ก ๆ (ตัวละครสมมติ) เห็นจากด้านหลัง ผมขาวมวย ถือจานข้าวเหนียวกับถ้วยกับข้าว ตรงหน้ายายมีแบงค์ ก้อง และลูกพี่ลูกน้องตัวสูงนั่งบนลังเงยหน้ามอง โดนจับได้แต่ยิ้มเขิน ๆ ภาพระยะกลางนุ่มนวล อบอุ่น พระจันทร์อยู่ด้านบน",
+      "text": {
+        "th": "ยายของก้อง\nยืนอยู่ที่ประตู ถือจานข้าวเหนียวมาหนึ่งจาน"
+      }
+    },
+    {
+      "id": "s64",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "ยายมองสามคนอยู่นาน\nแล้วถามคำถามเดียว"
+      }
+    },
+    {
+      "id": "s65",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "กินข้าวอิ่มกันหรือยังลูก"
+      }
+    },
+    {
+      "id": "s66",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "ไม่มีใครถามเรื่องแต่งงาน ไม่มีใครถามเงินเดือน\nตลอดทั้งคืน\nยายเป็นคนเดียว ที่ถามคำถามที่ตอบง่ายที่สุด"
+      }
+    },
+    {
+      "id": "s67",
+      "speaker": "kong",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "[softly] อิ่มแล้วครับยาย\nอิ่มมาตั้งแต่จานที่สาม"
+      }
+    },
+    {
+      "id": "s68",
+      "chapter": {
+        "th": "ปีหน้า"
+      },
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "ยายวางข้าวเหนียวไว้ แล้วเดินกลับเข้าบ้าน\nพี่ตั้มกลับไปนั่งที่โต๊ะ\nเหลือสองคนข้างโอ่งน้ำ"
+      }
+    },
+    {
+      "id": "s69",
+      "speaker": "kong",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "[softly] ขอโทษนะแบงค์\nพามาโดนถามทั้งคืน"
+      }
+    },
+    {
+      "id": "s70",
+      "speaker": "bank",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "[softly] ปีหน้า ถ้ามีใครถามเราว่ามีอะไรบ้าง\nเราจะตอบว่า มีเพื่อนหนึ่งคน\nพอแล้ว"
+      }
+    },
+    {
+      "id": "s71",
+      "speaker": "kong",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "[softly] …ซึ้งเลย"
+      }
+    },
+    {
+      "id": "s72",
+      "speaker": "kong",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "แต่ปีหน้านายซื้อรถด้วยนะ\nป้าแว่นจะได้เลิกถามเรา"
+      }
+    },
+    {
+      "id": "s73",
+      "speaker": "bank",
+      "image": "images/11-grandma-door.png",
+      "text": {
+        "th": "เราซื้อแล้ว\nคันสีแดง จอดในกระเป๋าเสื้อนาย"
+      }
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261213-005556-0wlb",
+    "session": "d3d9d435-77c1-5fb8-b71a-bdf870b595ca"
+  }
+}

@@ -1,0 +1,161 @@
+{
+  "total": 28.76,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Extreme close-up of Kong lying on the lower bunk, face lit cyan from below by his phone, eyes wide like he just discovered a secret of the universe, one finger raised. Face centered in the middle third, empty dark space above and below. Subject centered, inside the safe zone, clear depth separation between face and dark dorm background, vertical 9:16.",
+      "image_prompt_th": "ก้องระยะใกล้มาก นอนอยู่เตียงล่างของเตียงสองชั้น หน้าถูกแสงฟ้าจากมือถือส่องจากด้านล่าง ตาโตเหมือนเพิ่งค้นพบความลับของจักรวาล ชูนิ้วหนึ่งนิ้ว หน้าอยู่กลางเฟรมช่วงกลาง มีที่ว่างมืดด้านบนและล่าง ตัวละครอยู่กลางเฟรมในเซฟโซน แยกชั้นระหว่างหน้ากับห้องมืดด้านหลังชัดเจน แนวตั้ง 9:16",
+      "text": "คนที่ตอบแชตตอนตีสองภายในสิบวิ คือคนเหงาที่สุด",
+      "cards": [
+        "ตอบแชตตอนตีสองในสิบวิ",
+        "คือคนเหงาที่สุด"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.54,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "push-back",
+      "speaker": "bank",
+      "image": "images/02-bank-flat.png",
+      "image_prompt": "Wide establishing shot of the dark hostel bunk bed from the side: Bank on the top bunk lying on his back with his phone above his face, deadpan half-closed eyes; Kong on the lower bunk below, a small phone glow. Warm amber reading lamp clipped on the top bunk. Both inside the middle of the frame, empty space top and bottom, vertical 9:16.",
+      "image_prompt_th": "ช็อตกว้างเปิดฉาก เตียงสองชั้นในห้องโฮสเทลมืดมองจากด้านข้าง แบงค์นอนหงายเตียงบน ถือมือถือเหนือหน้า ตาปรือหน้านิ่ง ก้องอยู่เตียงล่างมีแสงมือถือเล็ก ๆ โคมอ่านหนังสือสีอำพันหนีบอยู่ที่เตียงบน ทั้งคู่อยู่กลางเฟรม มีที่ว่างด้านบนและล่าง แนวตั้ง 9:16",
+      "text": "ไร้สาระ นอนได้แล้ว",
+      "cards": [
+        "ไร้สาระ นอนได้แล้ว"
+      ],
+      "audio": "01-push-back.mp3",
+      "start": 4.84,
+      "end": 6.92,
+      "align": "01-push-back.align.json"
+    },
+    {
+      "id": "escalate",
+      "speaker": "kong",
+      "image": "images/03-kong-type.png",
+      "image_prompt": "Close-up of Kong's face with a mischievous squint and sly grin, his thumb hovering over the glowing phone screen like pressing a big red button, cyan light on his afro. Face centered, phone screen blank glow only, vertical 9:16.",
+      "image_prompt_th": "ก้องระยะใกล้ หรี่ตาเจ้าเล่ห์ ยิ้มกวน ๆ นิ้วโป้งลอยอยู่เหนือจอมือถือที่เรืองแสงเหมือนกำลังกดปุ่มแดงใหญ่ แสงฟ้าตกบนผมแอฟโฟร หน้าอยู่กลางเฟรม จอมือถือเป็นแสงเปล่า ๆ ไม่มีตัวหนังสือ แนวตั้ง 9:16",
+      "text": "งั้นพิสูจน์ ทักไปละ",
+      "cards": [
+        "งั้นพิสูจน์",
+        "ทักไปละ"
+      ],
+      "audio": "02-escalate.mp3",
+      "start": 7.22,
+      "end": 9.22,
+      "align": "02-escalate.align.json"
+    },
+    {
+      "id": "countdown",
+      "speaker": "kong",
+      "image": "images/04-top-bunk-glow.png",
+      "image_prompt": "Low angle from the lower bunk looking up at the slats of the top bunk: a phone screen suddenly lights up above, casting a cyan glow through the gaps; Bank's silhouette freezes. Kong's hand in the foreground counting with fingers. Key subject in the middle of the frame, vertical 9:16.",
+      "image_prompt_th": "มุมต่ำจากเตียงล่างมองขึ้นไปที่ไม้กระดานของเตียงบน จอมือถือด้านบนสว่างขึ้นทันที แสงฟ้าลอดช่องไม้ลงมา เงาของแบงค์ชะงักนิ่ง มือของก้องอยู่ด้านหน้ากำลังนับนิ้ว จุดสำคัญอยู่กลางเฟรม แนวตั้ง 9:16",
+      "text": "หนึ่ง… สอง…",
+      "cards": [
+        "หนึ่ง… สอง…"
+      ],
+      "audio": "03-countdown.mp3",
+      "start": 9.52,
+      "end": 11.52,
+      "align": "03-countdown.align.json"
+    },
+    {
+      "id": "caught",
+      "speaker": "kong",
+      "image": "images/05-caught.png",
+      "image_prompt": "Two-shot: Kong popping his head up beside the top bunk ladder, pointing triumphantly with a huge open-mouth grin; Bank on the top bunk caught mid-typing, eyes suddenly wide, phone glow on his round face. Both faces in the middle third, vertical 9:16.",
+      "image_prompt_th": "สองคน: ก้องโผล่หัวขึ้นมาข้างบันไดเตียงบน ชี้นิ้วอย่างผู้ชนะ อ้าปากยิ้มกว้าง แบงค์บนเตียงบนโดนจับได้ขณะกำลังพิมพ์ ตาโตขึ้นทันที แสงมือถือส่องหน้ากลม ๆ หน้าทั้งสองอยู่ช่วงกลางของเฟรม แนวตั้ง 9:16",
+      "text": "[excited] อ่านแล้ว ตอบแล้ว สามวิ! ใครวะ",
+      "cards": [
+        "อ่านแล้ว ตอบแล้ว",
+        "สามวิ! ใครวะ"
+      ],
+      "audio": "04-caught.mp3",
+      "start": 11.82,
+      "end": 14.94,
+      "align": "04-caught.align.json"
+    },
+    {
+      "id": "excuse",
+      "speaker": "bank",
+      "image": "images/06-bank-excuse.png",
+      "image_prompt": "Close-up of Bank, deadpan face trying to stay cool, eyes sliding sideways away from camera, phone pressed against his chest to hide the screen, tiny sweat drop. Face centered, vertical 9:16.",
+      "image_prompt_th": "แบงค์ระยะใกล้ พยายามทำหน้านิ่งเท่ ๆ ตาเหลือบหลบไปด้านข้าง กดมือถือแนบอกซ่อนจอ เหงื่อหยดเล็ก ๆ หน้าอยู่กลางเฟรม แนวตั้ง 9:16",
+      "text": "…เน็ตแรงเฉย ๆ",
+      "cards": [
+        "…เน็ตแรงเฉย ๆ"
+      ],
+      "audio": "05-excuse.mp3",
+      "start": 15.24,
+      "end": 16.84,
+      "align": "05-excuse.align.json"
+    },
+    {
+      "id": "push",
+      "speaker": "kong",
+      "image": "images/07-kong-push.png",
+      "image_prompt": "Close-up of Kong resting his chin on the edge of the top bunk mattress, smug knowing eyebrows raised, amber lamp rim light on his afro. Face centered, empty space top and bottom, vertical 9:16.",
+      "image_prompt_th": "ก้องระยะใกล้ เท้าคางบนขอบฟูกเตียงบน เลิกคิ้วแบบรู้ทัน ยิ้มกวน แสงโคมอำพันขอบผมแอฟโฟร หน้าอยู่กลางเฟรม มีที่ว่างบนล่าง แนวตั้ง 9:16",
+      "text": "เน็ตแรง หรือใจว่าง",
+      "cards": [
+        "เน็ตแรง หรือใจว่าง"
+      ],
+      "audio": "06-push.mp3",
+      "start": 17.14,
+      "end": 19.3,
+      "align": "06-push.align.json"
+    },
+    {
+      "id": "honest",
+      "speaker": "bank",
+      "style": "Hook",
+      "image": "images/08-bank-honest.png",
+      "image_prompt": "Medium close-up of Bank lying back on the top bunk, phone lowered onto his chest so its glow softly lights his chin, looking up at the ceiling with a small tired honest smile, no smugness. Quiet, soft, still. Face centered, vertical 9:16.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ นอนหงายบนเตียงบน วางมือถือลงบนอก แสงจอส่องคางเบา ๆ มองเพดาน ยิ้มเล็ก ๆ แบบเหนื่อยและจริงใจ ไม่กวนแล้ว เงียบ นุ่ม นิ่ง หน้าอยู่กลางเฟรม แนวตั้ง 9:16",
+      "text": "[softly] ก็… เหงาจริงแหละ",
+      "cards": [
+        "ก็… เหงาจริงแหละ"
+      ],
+      "audio": "07-honest.mp3",
+      "start": 19.6,
+      "end": 21.68,
+      "align": "07-honest.align.json"
+    },
+    {
+      "id": "reaction",
+      "speaker": "kong",
+      "image": "images/09-kong-soft.png",
+      "image_prompt": "Reaction close-up of Kong, his grin fading into a warm surprised softness, eyes gentle, lit by the amber lamp. Face centered, vertical 9:16.",
+      "image_prompt_th": "ช็อตรีแอคชันก้องระยะใกล้ รอยยิ้มกวนค่อย ๆ จางเป็นความอบอุ่นแบบแปลกใจ ตาอ่อนลง แสงโคมอำพันส่อง หน้าอยู่กลางเฟรม แนวตั้ง 9:16",
+      "text": "เออ… เหมือนกันแหละ",
+      "cards": [
+        "เออ… เหมือนกันแหละ"
+      ],
+      "audio": "08-reaction.mp3",
+      "start": 21.98,
+      "end": 24.06,
+      "align": "08-reaction.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "bank",
+      "image": "images/10-button.png",
+      "image_prompt": "Two-shot from the side of the bunk bed: Bank smirking down over the edge of the top bunk, pointing at Kong's still-glowing phone; Kong below frozen with an embarrassed wide-eyed face, clutching his phone. Both in the middle of the frame, vertical 9:16.",
+      "image_prompt_th": "สองคนมองจากด้านข้างเตียงสองชั้น แบงค์ยิ้มมุมปากชะโงกลงมาจากขอบเตียงบน ชี้ไปที่มือถือของก้องที่ยังเรืองแสง ก้องข้างล่างชะงัก ตาโตอาย ๆ กำมือถือแน่น ทั้งคู่อยู่กลางเฟรม แนวตั้ง 9:16",
+      "text": "แต่นายทักมาตอนตีสอง นายเหงากว่า",
+      "cards": [
+        "แต่นายทักมาตอนตีสอง",
+        "นายเหงากว่า"
+      ],
+      "audio": "09-button.mp3",
+      "start": 24.36,
+      "end": 27.56,
+      "align": "09-button.align.json"
+    }
+  ]
+}

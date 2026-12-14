@@ -1,0 +1,677 @@
+{
+  "mode": "story",
+  "title": "ไอ้เพื่อนรัก #7: เพื่อนเก่าชวนกินข้าว แต่ทำไมมีรูปสามเหลี่ยม (ตอนจบซีซัน)",
+  "tags": [
+    "bank",
+    "kong",
+    "old-friend",
+    "pyramid-scheme",
+    "saying-no",
+    "friendship",
+    "diner",
+    "food-court",
+    "season-finale",
+    "friend-line",
+    "comedy",
+    "season-1",
+    "th-only"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "ไอ้เพื่อนรัก #7: เพื่อนเก่าชวนกินข้าว แต่ทำไมมีรูปสามเหลี่ยม (ตอนจบซีซัน)",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 0.5,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "characters": [
+    "bank",
+    "kong"
+  ],
+  "image_refs": [
+    "content/my-friend/style-anchor.png"
+  ],
+  "style_anchor": false,
+  "image_rules": "painterly digital caricature illustration, NOT photorealistic, horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no brand names, no watermarks, no real people, products are unlabelled plain bottles and jars, keep both main characters and key objects well inside the frame with empty space around them, nothing cut off by the edges, calm slightly darker lower third for subtitles",
+  "image_style": "painterly digital caricature illustration in the same style as the attached my-friend style anchor: soft brush rendering, clean readable silhouettes, big heads on small bodies, funny but likeable, wide cinematic 16:9 composition, original characters only, no text; a retro 24-hour diner at 2 a.m. with cherry-red vinyl booths, mint-green wall tiles, chrome edges and warm pendant lamps, rain on the big window, palette cherry red #C73E3A, mint #A8D8C4, cream #F4ECD8, chrome grey #9AA3AB, night teal #1F3B45; their old school friend Jay is an original fictional 26-year-old man with slicked-back gelled hair and a shiny too-formal grey suit with a big pin on the lapel, always shown from behind, from the side or partly turned away",
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "สามเหลี่ยมบนกระดาษทิชชู"
+      },
+      "image": "images/01-napkin-triangle.png",
+      "image_prompt": "2 a.m. in a retro diner booth: their old friend Jay (seen from behind and slightly to the side, slicked-back hair, shiny grey suit) holding up a paper napkin with a big triangle drawn on it full of little dots and arrows (no letters); across the table Kong leaning in with sparkling starry eyes; Bank beside him sipping a drink through a straw, completely deadpan. Cherry-red booth, warm pendant lamp, medium three-shot.",
+      "image_prompt_th": "ตีสองในบูธร้านอาหารสไตล์เรโทร เพื่อนเก่าชื่อเจ (เห็นจากด้านหลังเฉียงข้าง ผมเสยเจล ใส่สูทสีเทามันวาว) ชูกระดาษทิชชูที่วาดรูปสามเหลี่ยมใหญ่ มีจุดเล็ก ๆ กับลูกศรเต็มไปหมด (ไม่มีตัวหนังสือ) อีกฝั่งโต๊ะก้องโน้มตัวเข้ามา ตาเป็นประกายเหมือนดาว แบงค์นั่งข้าง ๆ ดูดน้ำผ่านหลอด หน้านิ่งสนิท บูธสีแดงเชอร์รี โคมไฟห้อยแสงอุ่น ภาพสามคนระยะกลาง",
+      "text": {
+        "th": "ตีสองตรง ร้านอาหารยี่สิบสี่ชั่วโมง\nเพื่อนเก่าที่ไม่ได้เจอกันแปดปี\nหยิบปากกาขึ้นมา วาดรูปสามเหลี่ยมลงบนกระดาษทิชชู"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-napkin-triangle.png",
+      "text": {
+        "th": "นี่คือโอกาสครั้งเดียวในชีวิต\nที่จะทำให้พวกนายเป็นอิสระ"
+      }
+    },
+    {
+      "id": "s03",
+      "speaker": "kong",
+      "image": "images/01-napkin-triangle.png",
+      "text": {
+        "th": "[whispers] แบงค์ เขาบอกว่าอิสระ"
+      }
+    },
+    {
+      "id": "s04",
+      "speaker": "bank",
+      "image": "images/01-napkin-triangle.png",
+      "text": {
+        "th": "[whispers] เราได้ยิน\nเรากำลังนับว่าบนกระดาษมีลูกศรชี้มาที่พวกเรากี่อัน"
+      }
+    },
+    {
+      "id": "s05",
+      "image": "images/01-napkin-triangle.png",
+      "text": {
+        "th": "สามชั่วโมงก่อน ทุกอย่างเริ่มจากข้อความเดียว\nสองคำที่สองคนนี้เริ่มกลัวมาตั้งแต่เดือนก่อน"
+      }
+    },
+    {
+      "id": "s06",
+      "chapter": {
+        "th": "ข้อความจากเพื่อนเก่า"
+      },
+      "image": "images/02-message-split.png",
+      "image_prompt": "Split composition at 11 p.m.: on the left, Kong in his own small room jumping on his bed holding up his glowing phone, overjoyed; on the right, Bank in his own room lying flat on his back holding his phone above his face, eyes narrowed with suspicion; a soft diagonal divide between the two warm and cool rooms; phone screens show only a chat bubble shape (no text).",
+      "image_prompt_th": "ภาพแบ่งสองฝั่งตอนห้าทุ่ม ฝั่งซ้ายก้องอยู่ในห้องเล็ก ๆ ของตัวเอง กระโดดบนเตียงชูมือถือที่เรืองแสง ดีใจสุด ๆ ฝั่งขวาแบงค์อยู่ในห้องของตัวเอง นอนหงายถือมือถือเหนือหน้า หรี่ตาอย่างระแวง มีเส้นแบ่งเฉียงนุ่ม ๆ ระหว่างห้องโทนอุ่นกับห้องโทนเย็น บนจอมือถือมีแค่รูปฟองแชต (ไม่มีตัวหนังสือ)",
+      "text": {
+        "th": "ห้าทุ่ม ข้อความจากเจ\nเพื่อนสมัยมัธยมที่นั่งหลังห้อง\nส่งมาหาทั้งสองคนพร้อมกัน"
+      }
+    },
+    {
+      "id": "s07",
+      "speaker": "kong",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "ว่างไหม\nไปกินข้าวกันหน่อย คิดถึงพวกนาย"
+      }
+    },
+    {
+      "id": "s08",
+      "speaker": "kong",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "แบงค์! เจคิดถึงเรา!\nแปดปีแล้ว เขายังคิดถึงเรา"
+      }
+    },
+    {
+      "id": "s09",
+      "speaker": "bank",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "[flatly] คนไม่คุยกันแปดปี\nทักมาตอนห้าทุ่ม\nมีได้สามอย่าง"
+      }
+    },
+    {
+      "id": "s10",
+      "speaker": "bank",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "หนึ่ง จะแต่งงาน\nสอง จะยืมเงิน\nสาม จะขายของ"
+      }
+    },
+    {
+      "id": "s11",
+      "speaker": "kong",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "สี่ คิดถึงจริง ๆ\nนายมองโลกในแง่ร้ายเกินไป"
+      }
+    },
+    {
+      "id": "s12",
+      "speaker": "bank",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "เราไม่ได้มองโลกในแง่ร้าย\nเราแค่ใส่ซองงานแต่งไปสามงานแล้วเดือนนี้"
+      }
+    },
+    {
+      "id": "s13",
+      "image": "images/02-message-split.png",
+      "text": {
+        "th": "แต่สุดท้าย แบงค์ก็ใส่รองเท้า\nเพราะถ้าเป็นข้อสาม\nก้องคนเดียวจะกลับมาพร้อมของเต็มรถ"
+      }
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "คำว่าอิสระ"
+      },
+      "image": "images/03-diner-wide.png",
+      "image_prompt": "Wide establishing shot of a retro 24-hour diner at night: cherry-red vinyl booths, mint tiles, chrome counter, warm pendant lamps, rain streaking down the big front window, the street outside dark teal; the diner nearly empty except one booth where Bank and Kong sit facing Jay (seen from behind, slicked hair, shiny grey suit) who has a big briefcase beside him. Cosy, a little absurd.",
+      "image_prompt_th": "ภาพกว้างเปิดฉากร้านอาหารเรโทร 24 ชั่วโมงตอนกลางคืน บูธหนังสีแดงเชอร์รี กระเบื้องสีมิ้นต์ เคาน์เตอร์โครเมียม โคมไฟห้อยแสงอุ่น สายฝนไหลบนกระจกหน้าร้านบานใหญ่ ถนนข้างนอกโทนเขียวอมฟ้ามืด ร้านเกือบว่าง มีแค่บูธเดียวที่แบงค์กับก้องนั่งหันหน้าหาเจ (เห็นด้านหลัง ผมเสย ใส่สูทเทามันวาว) ที่มีกระเป๋าเอกสารใบใหญ่วางข้างตัว อบอุ่นและดูแปลก ๆ นิดหน่อย",
+      "text": {
+        "th": "ตีหนึ่ง ร้านข้าวยี่สิบสี่ชั่วโมง\nเจมาถึงก่อน ในสูทสีเทามันวาว\nกับกระเป๋าเอกสารใบใหญ่กว่าตัวเอง"
+      }
+    },
+    {
+      "id": "s15",
+      "speaker": "kong",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "[whispers] เขาใส่สูทมากินข้าวมันไก่"
+      }
+    },
+    {
+      "id": "s16",
+      "speaker": "bank",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "[whispers] ข้อสาม\nเรารู้ตั้งแต่เห็นเข็มกลัดที่ปกเสื้อ"
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "สิบห้านาทีแรก เจถามสารทุกข์สุกดิบ\nทำงานที่ไหน เหนื่อยไหม\nเงินเดือนพอใช้ไหม"
+      }
+    },
+    {
+      "id": "s18",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "แล้วก็ถามคำถามที่ทุกคนในวงการนี้ถามเหมือนกันหมด"
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "พวกนายอยากมีอิสระไหม\nไม่ต้องมีเจ้านาย\nตื่นกี่โมงก็ได้"
+      }
+    },
+    {
+      "id": "s20",
+      "speaker": "kong",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "อยาก!\nตื่นกี่โมงก็ได้ อยากมาก"
+      }
+    },
+    {
+      "id": "s21",
+      "speaker": "bank",
+      "image": "images/03-diner-wide.png",
+      "text": {
+        "th": "นายตื่นกี่โมงก็ได้อยู่แล้ว\nนายแค่ไปทำงานสาย"
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/04-glowing-bottles.png",
+      "image_prompt": "Jay (seen from the side, slicked hair, shiny grey suit) opening his big briefcase on the diner table like a treasure chest: rows of colourful unlabelled bottles and jars glowing with golden light; Kong dazzled with sparkle eyes and open mouth; Bank's narrow eyes reflecting the glow with deep scepticism, holding his chicken-rice spoon mid-air. Comic medium shot, warm diner light.",
+      "image_prompt_th": "เจ (เห็นด้านข้าง ผมเสย สูทเทามันวาว) เปิดกระเป๋าเอกสารใบใหญ่บนโต๊ะร้านเหมือนหีบสมบัติ ข้างในมีขวดกับกระปุกหลากสีไม่มีฉลากเรียงเป็นแถว เปล่งแสงสีทอง ก้องตาลุกเป็นประกาย อ้าปากค้าง ตาหยีของแบงค์สะท้อนแสงนั้นด้วยความสงสัยเต็มที่ ถือช้อนข้าวมันไก่ค้างกลางอากาศ ภาพระยะกลางตลก แสงอุ่นของร้าน",
+      "text": {
+        "th": "แล้วกระเป๋าเอกสารก็เปิดออก\nแสงสีทองแทบจะพุ่งออกมา"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "ขวดสีชมพู กาแฟลดความเครียด\nขวดสีเขียว น้ำผักปั่นพลังชีวิต\nกระปุกสีม่วง ครีมทาแล้วนอนหลับง่าย"
+      }
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "[gasps] ทาแล้วนอนหลับง่าย\nแบงค์ นี่คือของที่คนตีสองอย่างเราต้องการ"
+      }
+    },
+    {
+      "id": "s25",
+      "speaker": "bank",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "เราไม่ต้องการครีม\nเราต้องการให้นายเลิกจิ้มเราตอนตีสอง"
+      }
+    },
+    {
+      "id": "s26",
+      "speaker": "bank",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "เจ กาแฟลดความเครียด\nมันลดยังไง"
+      }
+    },
+    {
+      "id": "s27",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "เจยิ้มอย่างมั่นใจ\nแล้วตอบด้วยประโยคที่ซ้อมมาอย่างดี\nดื่มแล้วรู้สึกดี เพราะรู้ว่ากำลังลงทุนกับตัวเอง"
+      }
+    },
+    {
+      "id": "s28",
+      "speaker": "bank",
+      "image": "images/04-glowing-bottles.png",
+      "text": {
+        "th": "[flatly] แปลว่า มันคือกาแฟ\nที่แพงจนเราต้องรู้สึกดี"
+      }
+    },
+    {
+      "id": "s29",
+      "chapter": {
+        "th": "ไม่ใช่พีระมิด เป็นสามเหลี่ยม"
+      },
+      "image": "images/05-triangle-dream.png",
+      "image_prompt": "Kong's golden daydream: Kong standing on top of a giant glowing golden triangle built from stacked tiny cartoon figures and bottles, wearing his sunglasses, arms raised in victory, confetti falling; at the very bottom corner Bank holding up the whole triangle on his back with a flat deadpan face. Playful fantasy bubble over the diner, gold and cherry red.",
+      "image_prompt_th": "ฝันกลางวันสีทองของก้อง ก้องยืนอยู่บนยอดสามเหลี่ยมสีทองยักษ์ที่สร้างจากตัวการ์ตูนเล็ก ๆ กับขวดซ้อนกันเปล่งแสง ใส่แว่นกันแดด ชูแขนฉลองชัย มีกระดาษสีโปรยลงมา ที่มุมล่างสุดแบงค์แบกสามเหลี่ยมทั้งอันไว้บนหลังด้วยหน้านิ่งสนิท ฟองความฝันขี้เล่นลอยเหนือร้านอาหาร โทนทองกับแดงเชอร์รี",
+      "text": {
+        "th": "ตีหนึ่งครึ่ง\nเจหยิบกระดาษทิชชูขึ้นมา แล้ววาดรูปที่ทุกคนรู้ว่าจะต้องมา"
+      }
+    },
+    {
+      "id": "s30",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "นายหาเพื่อนมาสองคน\nสองคนนั้นก็หามาอีกคนละสองคน\nนายนั่งอยู่บนสุด รับส่วนแบ่งจากทุกคนข้างล่าง"
+      }
+    },
+    {
+      "id": "s31",
+      "speaker": "kong",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "เดี๋ยวนะเจ\nนี่มันพีระมิดหรือเปล่า"
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "ไม่ใช่พีระมิด\nเป็นสามเหลี่ยม"
+      }
+    },
+    {
+      "id": "s33",
+      "speaker": "bank",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "[flatly] พีระมิด\nคือสามเหลี่ยมที่ใส่สูท"
+      }
+    },
+    {
+      "id": "s34",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "แต่ก้องไม่ได้ยินแล้ว\nในหัวของก้อง เขากำลังยืนอยู่บนยอดสามเหลี่ยมสีทอง\nใส่แว่นกันแดด โบกมือให้ทะเล"
+      }
+    },
+    {
+      "id": "s35",
+      "speaker": "kong",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "แบงค์ ถ้าเราอยู่บนสุด\nนายก็อยู่ใต้เรา\nเราจะดูแลนายอย่างดี"
+      }
+    },
+    {
+      "id": "s36",
+      "speaker": "bank",
+      "image": "images/05-triangle-dream.png",
+      "text": {
+        "th": "สิบปีที่รู้จักกัน\nนี่คือครั้งแรกที่นายพยายามขายเรา"
+      }
+    },
+    {
+      "id": "s37",
+      "chapter": {
+        "th": "แผนปฏิเสธ"
+      },
+      "image": "images/06-restroom-huddle.png",
+      "image_prompt": "A narrow diner corridor by the restrooms with mint tiles and a flickering warm light: Bank and Kong huddled close like football players in a secret meeting, Kong holding a paper towel scribbled with circles and arrows (no letters), Bank whispering seriously; a small potted plant and a mop bucket beside them. Comic medium two-shot.",
+      "image_prompt_th": "ทางเดินแคบ ๆ หน้าห้องน้ำของร้าน กระเบื้องสีมิ้นต์ ไฟอุ่นกะพริบ แบงค์กับก้องเบียดหัวชนกันเหมือนนักฟุตบอลประชุมลับ ก้องถือกระดาษเช็ดมือที่ขีดวงกลมกับลูกศร (ไม่มีตัวหนังสือ) แบงค์กระซิบจริงจัง มีกระถางต้นไม้เล็กกับถังไม้ถูพื้นอยู่ข้าง ๆ ภาพสองคนระยะกลางตลก",
+      "text": {
+        "th": "สองคนขอตัวไปห้องน้ำพร้อมกัน\nซึ่งในวงการเพื่อนผู้ชาย แปลว่าเรื่องใหญ่มาก"
+      }
+    },
+    {
+      "id": "s38",
+      "speaker": "bank",
+      "image": "images/06-restroom-huddle.png",
+      "text": {
+        "th": "ฟังนะ\nเราจะปฏิเสธ แต่ไม่เสียเพื่อน"
+      }
+    },
+    {
+      "id": "s39",
+      "speaker": "kong",
+      "image": "images/06-restroom-huddle.png",
+      "text": {
+        "th": "ทำได้ด้วยเหรอ\nในอินเทอร์เน็ต เขาบอกว่าต้องเลือกอย่างใดอย่างหนึ่ง"
+      }
+    },
+    {
+      "id": "s40",
+      "speaker": "bank",
+      "image": "images/06-restroom-huddle.png",
+      "text": {
+        "th": "ข้ออ้างที่หนึ่ง ขอไปปรึกษาที่บ้านก่อน\nข้ออ้างที่สอง เราแพ้กาแฟ\nข้ออ้างที่สาม ตอนนี้ไม่มีเงินจริง ๆ"
+      }
+    },
+    {
+      "id": "s41",
+      "speaker": "kong",
+      "image": "images/06-restroom-huddle.png",
+      "text": {
+        "th": "ข้อสามไม่ต้องโกหกเลย\nเงินเดือนเราหมดตั้งแต่วันที่ห้า"
+      }
+    },
+    {
+      "id": "s42",
+      "image": "images/07-excuses-fail.png",
+      "image_prompt": "Back in the cherry-red booth: Jay (seen from behind, shiny grey suit) pushing even more glowing unlabelled bottles across the table, the briefcase now overflowing; Kong sweating with a forced smile, leaning back as far as the booth allows; Bank pinching the bridge of his nose, eyes closed. Comic escalation, warm diner light, rain on the window.",
+      "image_prompt_th": "กลับมาที่บูธสีแดงเชอร์รี เจ (เห็นด้านหลัง สูทเทามันวาว) ดันขวดเรืองแสงไม่มีฉลากมาบนโต๊ะเพิ่มอีก กระเป๋าเอกสารตอนนี้ล้นทะลัก ก้องเหงื่อตก ยิ้มฝืน เอนหลังหนีจนสุดเบาะ แบงค์บีบสันจมูก หลับตา มุกไต่ระดับแบบตลก แสงอุ่นของร้าน ฝนบนกระจก",
+      "text": {
+        "th": "กลับมาที่โต๊ะ ก้องเปิดด้วยข้ออ้างที่หนึ่ง"
+      }
+    },
+    {
+      "id": "s43",
+      "speaker": "kong",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "เจ เดี๋ยวขอไปปรึกษาแม่ก่อนนะ"
+      }
+    },
+    {
+      "id": "s44",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "เจยิ้มกว้างขึ้นอีก\nดีเลย พาแม่มาด้วย\nแม่ก็อยู่ในสามเหลี่ยมได้"
+      }
+    },
+    {
+      "id": "s45",
+      "speaker": "bank",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "เราแพ้กาแฟ"
+      }
+    },
+    {
+      "id": "s46",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "เจหยิบขวดสีเขียวขึ้นมาทันที\nงั้นน้ำผักปั่นพลังชีวิต ไม่มีคาเฟอีน"
+      }
+    },
+    {
+      "id": "s47",
+      "speaker": "kong",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "ไม่มีเงินจริง ๆ เจ\nเรากินมาม่ามาทั้งเดือน"
+      }
+    },
+    {
+      "id": "s48",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "มีผ่อนได้ สิบงวด\nแล้วถ้าหาเพื่อนได้สองคน งวดที่สามก็ฟรี"
+      }
+    },
+    {
+      "id": "s49",
+      "speaker": "kong",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "[whispers] แบงค์ ข้ออ้างหมดแล้ว\nเขามีคำตอบให้ทุกข้อ"
+      }
+    },
+    {
+      "id": "s50",
+      "speaker": "bank",
+      "image": "images/07-excuses-fail.png",
+      "text": {
+        "th": "[whispers] งั้นเหลือวิธีเดียว\nที่เราไม่ได้ซ้อมมา"
+      }
+    },
+    {
+      "id": "s51",
+      "chapter": {
+        "th": "ความจริงตอนตีสอง"
+      },
+      "image": "images/08-bank-honest.png",
+      "image_prompt": "Close-up of Bank across the diner table, sitting straight, calm and sincere for once, no smirk, his narrow eyes gentle, both hands resting on the table; in the soft foreground Jay's shoulders and slicked hair from behind, slightly slumped. Warm pendant light on Bank's face, quiet moment, rain blurred on the window behind.",
+      "image_prompt_th": "ภาพใกล้แบงค์ฝั่งตรงข้ามโต๊ะ นั่งหลังตรง สงบและจริงใจเป็นครั้งแรก ไม่ยิ้มมุมปาก ตาหยีดูอ่อนโยน มือทั้งสองวางบนโต๊ะ ด้านหน้าเบลอ ๆ เป็นไหล่กับผมเสยของเจจากด้านหลัง ไหล่ห่อลงเล็กน้อย แสงโคมไฟอุ่นบนหน้าแบงค์ ช่วงเงียบ ๆ ฝนเบลออยู่บนกระจกด้านหลัง",
+      "text": {
+        "th": "แบงค์วางช้อนลง\nแล้วพูดด้วยเสียงที่ก้องไม่ค่อยได้ยิน\nเสียงที่ไม่มีมุก"
+      }
+    },
+    {
+      "id": "s52",
+      "speaker": "bank",
+      "image": "images/08-bank-honest.png",
+      "text": {
+        "th": "[softly] เจ เราไม่ซื้อ แล้วก็ไม่ขาย\nไม่ใช่เพราะไม่มีเงิน\nแต่เพราะไม่อยากให้เพื่อนเป็นลูกค้า"
+      }
+    },
+    {
+      "id": "s53",
+      "speaker": "bank",
+      "image": "images/08-bank-honest.png",
+      "text": {
+        "th": "[softly] แต่ถ้านายทักมาว่างไหม\nแค่อยากกินข้าว\nเรามา ทุกครั้ง"
+      }
+    },
+    {
+      "id": "s54",
+      "image": "images/08-bank-honest.png",
+      "text": {
+        "th": "ร้านเงียบไปนาน\nได้ยินแต่เสียงฝน กับเสียงตู้เย็นหลังเคาน์เตอร์"
+      }
+    },
+    {
+      "id": "s55",
+      "image": "images/08-bank-honest.png",
+      "text": {
+        "th": "แล้วเจก็ค่อย ๆ ปิดกระเป๋าเอกสาร"
+      }
+    },
+    {
+      "id": "s56",
+      "image": "images/09-friend-relief.png",
+      "image_prompt": "Three-shot in the booth: Jay (seen from the side, face mostly hidden behind his hand, slicked hair a little messy now, suit jacket off) laughing and wiping his eyes; the napkin triangle torn in half on the table; Kong's long arm wrapped around Jay's shoulders, big warm grin; Bank sliding a plate of chicken rice toward Jay with a tiny smile. Warm, relieved, cosy diner light.",
+      "image_prompt_th": "ภาพสามคนในบูธ เจ (เห็นด้านข้าง หน้าส่วนใหญ่ถูกมือบังไว้ ผมเสยเริ่มยุ่ง ถอดสูทออกแล้ว) หัวเราะไปปาดน้ำตาไป กระดาษทิชชูรูปสามเหลี่ยมถูกฉีกครึ่งวางบนโต๊ะ แขนยาว ๆ ของก้องโอบไหล่เจ ยิ้มกว้างอบอุ่น แบงค์เลื่อนจานข้าวมันไก่ไปให้เจ ยิ้มเล็ก ๆ อบอุ่น โล่งใจ แสงร้านอบอุ่น",
+      "text": {
+        "th": "เจเล่าว่า สามเดือนที่ผ่านมา\nเขาทักเพื่อนไปสี่สิบคน ด้วยประโยคเดียวกัน\nว่างไหม ไปกินข้าวกัน"
+      }
+    },
+    {
+      "id": "s57",
+      "image": "images/09-friend-relief.png",
+      "text": {
+        "th": "สามสิบแปดคนไม่ตอบ\nบางคนบล็อก\nมีแค่สองคนที่มาจริง และนั่งอยู่ถึงตีสอง"
+      }
+    },
+    {
+      "id": "s58",
+      "image": "images/09-friend-relief.png",
+      "text": {
+        "th": "เขาบอกว่า ที่จริงเขาก็ไม่ชอบขายของ\nแค่คืนนี้ อยากรู้ว่ายังมีใครมาไหม\nถ้าเขาไม่ได้ขายอะไรเลย"
+      }
+    },
+    {
+      "id": "s59",
+      "speaker": "kong",
+      "image": "images/09-friend-relief.png",
+      "text": {
+        "th": "[softly] มีสิ\nแค่บอกว่าคิดถึง เรากระโดดบนเตียงเลยนะ"
+      }
+    },
+    {
+      "id": "s60",
+      "image": "images/09-friend-relief.png",
+      "text": {
+        "th": "เจฉีกกระดาษทิชชูรูปสามเหลี่ยมเป็นสองท่อน\nแล้วสั่งข้าวมันไก่เพิ่มอีกสามจาน"
+      }
+    },
+    {
+      "id": "s61",
+      "image": "images/10-bill-laugh.png",
+      "image_prompt": "Wide-ish shot of the diner booth near 3 a.m.: all three laughing hard together, Jay (seen from behind, jacket off) holding up the bill with a big gesture; Kong laughing with his head thrown back, afro bouncing; Bank covering a real laugh with his hand for the first time; empty plates stacked, rain stopping outside, warm glow. Joyful medium-wide shot.",
+      "image_prompt_th": "ภาพค่อนกว้างของบูธร้านใกล้ตีสาม ทั้งสามคนหัวเราะลั่นด้วยกัน เจ (เห็นด้านหลัง ถอดสูทแล้ว) ชูบิลค่าอาหารขึ้นทำท่าใหญ่โต ก้องหัวเราะเงยหน้า ผมแอฟโฟรเด้ง แบงค์เอามือปิดปากหัวเราะจริง ๆ เป็นครั้งแรก จานเปล่าซ้อนกัน ฝนข้างนอกเริ่มหยุด แสงอุ่น ภาพระยะกลางค่อนกว้าง สนุกสนาน",
+      "text": {
+        "th": "ตีสองครึ่ง บิลมาถึงโต๊ะ"
+      }
+    },
+    {
+      "id": "s62",
+      "speaker": "kong",
+      "image": "images/10-bill-laugh.png",
+      "text": {
+        "th": "ใครจ่าย"
+      }
+    },
+    {
+      "id": "s63",
+      "image": "images/10-bill-laugh.png",
+      "text": {
+        "th": "เจหยิบบิลขึ้นมา\nตามระบบสามเหลี่ยม\nคนที่อยู่บนสุด เป็นคนจ่าย"
+      }
+    },
+    {
+      "id": "s64",
+      "speaker": "bank",
+      "image": "images/10-bill-laugh.png",
+      "text": {
+        "th": "[softly] ระบบนี้\nเราสมัครได้"
+      }
+    },
+    {
+      "id": "s65",
+      "image": "images/10-bill-laugh.png",
+      "text": {
+        "th": "แล้วแบงค์ก็หัวเราะออกมา\nเสียงดัง จริง ๆ\nครั้งแรกในรอบหลายเดือน ที่ก้องได้ยิน"
+      }
+    },
+    {
+      "id": "s66",
+      "speaker": "kong",
+      "image": "images/10-bill-laugh.png",
+      "text": {
+        "th": "[gasps] แบงค์หัวเราะ!\nเจ นายได้ยินไหม นายเป็นพยานนะ"
+      }
+    },
+    {
+      "id": "s67",
+      "chapter": {
+        "th": "ร้านเดิมตอนตีสาม"
+      },
+      "image": "images/11-food-court-3am.png",
+      "image_prompt": "3 a.m. at a quiet old night food court: Bank and Kong sitting at a small plastic table with two steaming bowls of noodles, a noodle stall glowing warm in the background with steam rising, a few empty tables, soft fluorescent light mixed with the warm stall lamp, wet ground reflecting after the rain; Kong talking with his hands, Bank listening with his little smug half-smile. Calm, nostalgic, season-finale wide shot.",
+      "image_prompt_th": "ตีสามที่ศูนย์อาหารกลางคืนเก่า ๆ ที่เงียบสงบ แบงค์กับก้องนั่งที่โต๊ะพลาสติกเล็ก ๆ มีก๋วยเตี๋ยวสองชามควันกรุ่น ร้านก๋วยเตี๋ยวด้านหลังเปิดไฟอุ่นมีไอน้ำลอย มีโต๊ะว่างไม่กี่ตัว แสงนีออนนุ่ม ๆ ผสมแสงโคมอุ่นจากร้าน พื้นเปียกสะท้อนแสงหลังฝนหยุด ก้องพูดไปทำมือไป แบงค์ฟังพร้อมยิ้มมุมปากเล็ก ๆ ภาพกว้าง สงบ ชวนคิดถึง แบบตอนจบซีซัน",
+      "text": {
+        "th": "ตีสาม หลังส่งเจขึ้นแท็กซี่\nสองคนเดินมานั่งที่ศูนย์อาหารเจ้าเดิม\nโต๊ะเดิม ตั้งแต่สมัยมัธยม"
+      }
+    },
+    {
+      "id": "s68",
+      "speaker": "kong",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "เดือนนี้เราผ่านอะไรมาเยอะนะ\nมาม่า ซองงานแต่ง ผีตำน้ำพริก"
+      }
+    },
+    {
+      "id": "s69",
+      "speaker": "bank",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "หัวหน้าในชุดนอน\nญาติสามสิบสองคน\nหมาที่กรนเหมือนเรา"
+      }
+    },
+    {
+      "id": "s70",
+      "speaker": "kong",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "ยอมรับแล้วว่ากรน"
+      }
+    },
+    {
+      "id": "s71",
+      "speaker": "bank",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "เราพูดว่า หมาที่กรน"
+      }
+    },
+    {
+      "id": "s72",
+      "speaker": "kong",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "[softly] แบงค์\nโตไป เพื่อนจะเหลือน้อยลงเรื่อย ๆ ใช่ไหม"
+      }
+    },
+    {
+      "id": "s73",
+      "speaker": "bank",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "[softly] อาจจะ\nแต่เราไม่ได้ต้องการสามเหลี่ยม\nเหลือหนึ่งคน ที่มาทุกครั้ง ก็พอ"
+      }
+    },
+    {
+      "id": "s74",
+      "speaker": "kong",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "[softly] งั้นเราคืออัปไลน์ของนาย"
+      }
+    },
+    {
+      "id": "s75",
+      "speaker": "bank",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "นายคือคนที่ยังไม่จ่ายค่าก๋วยเตี๋ยว\nตั้งแต่สมัยมัธยม"
+      }
+    },
+    {
+      "id": "s76",
+      "image": "images/11-food-court-3am.png",
+      "text": {
+        "th": "ไอ้เพื่อนรัก จะกลับมาเอาตัวรอดตอนตีสองกันอีก\nในซีซันหน้า"
+      }
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261213-005556-0wlb",
+    "session": "d3d9d435-77c1-5fb8-b71a-bdf870b595ca"
+  }
+}

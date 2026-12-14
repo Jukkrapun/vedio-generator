@@ -1,0 +1,728 @@
+{
+  "mode": "story",
+  "title": "ไอ้เพื่อนรัก #4: เจ้านายทักมาตีสองว่า \"ว่างไหม\"",
+  "tags": [
+    "bank",
+    "kong",
+    "work",
+    "boss",
+    "late-chat",
+    "overthinking",
+    "reply-anxiety",
+    "laundromat",
+    "friend-line",
+    "comedy",
+    "season-1",
+    "th-only"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "ไอ้เพื่อนรัก #4: เจ้านายทักมาตีสองว่า \"ว่างไหม\"",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 0.5,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "characters": [
+    "bank",
+    "kong"
+  ],
+  "image_refs": [
+    "content/my-friend/style-anchor.png"
+  ],
+  "style_anchor": false,
+  "image_rules": "painterly digital caricature illustration, NOT photorealistic, horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no brand names, no watermarks, no real people, phone screens show only abstract shapes and bubbles never readable text, keep both characters and key objects well inside the frame with empty space around them, nothing cut off by the edges, calm slightly darker lower third for subtitles",
+  "image_style": "painterly digital caricature illustration in the same style as the attached my-friend style anchor: soft brush rendering, clean readable silhouettes, big heads on small bodies, funny but likeable, wide cinematic 16:9 composition, original characters only, no text; a small 24-hour self-service laundromat at 2 a.m., rows of round front-loading machine windows glowing, violet and cyan neon tube light mixed with soft white ceiling light, glossy tiled floor reflections, palette violet #6C4AB6, cyan #3FC1C9, soft white #EDEFF5, midnight navy #1C2340",
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "สองคำตอนตีสอง"
+      },
+      "image": "images/01-hook-phone.png",
+      "image_prompt": "2 a.m. inside a small 24-hour laundromat under violet and cyan neon: Bank sitting on a bench, frozen, his phone glowing in his hand, narrow eyes suddenly wide open for the first time, a basket of socks tipping off his lap with socks mid-air; Kong asleep leaning on a dryer beside him, mouth open. Medium two-shot.",
+      "image_prompt_th": "ตีสองในร้านซักผ้าหยอดเหรียญ 24 ชั่วโมงเล็ก ๆ ใต้แสงนีออนม่วงกับฟ้า แบงค์นั่งบนม้านั่ง นิ่งค้าง มือถือในมือเรืองแสง ตาที่ปกติหยีเบิกกว้างเป็นครั้งแรก ตะกร้าถุงเท้าบนตักกำลังคว่ำ ถุงเท้าลอยกลางอากาศ ก้องหลับพิงเครื่องอบผ้าอยู่ข้าง ๆ อ้าปาก ภาพสองคนระยะกลาง",
+      "text": {
+        "th": "ตีสองตรง\nโทรศัพท์ของแบงค์สั่นหนึ่งที"
+      }
+    },
+    {
+      "id": "s02",
+      "image": "images/01-hook-phone.png",
+      "text": {
+        "th": "ข้อความจากหัวหน้า\nมีแค่สองคำ"
+      }
+    },
+    {
+      "id": "s03",
+      "speaker": "bank",
+      "image": "images/01-hook-phone.png",
+      "text": {
+        "th": "[whispers] ว่าง… ไหม"
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/01-hook-phone.png",
+      "text": {
+        "th": "แบงค์ คนที่หน้านิ่งที่สุดในโลก\nทำตะกร้าถุงเท้าหล่นทั้งตะกร้า"
+      }
+    },
+    {
+      "id": "s05",
+      "speaker": "kong",
+      "image": "images/01-hook-phone.png",
+      "text": {
+        "th": "[gasps] อะไร ๆ ใครตาย"
+      }
+    },
+    {
+      "id": "s06",
+      "speaker": "bank",
+      "image": "images/01-hook-phone.png",
+      "text": {
+        "th": "ยังไม่มีใครตาย\nแต่อาจจะเป็นเรา ในอีกไม่กี่นาที"
+      }
+    },
+    {
+      "id": "s07",
+      "image": "images/02-laundromat-wide.png",
+      "image_prompt": "Wide establishing shot of the tiny 24-hour laundromat at night: a row of round machine windows glowing and spinning with colourful clothes, violet and cyan neon tubes, glossy floor reflections, rain-wet empty street visible through the glass front; Bank small on the bench staring at his phone, Kong stretching and yawning, laundry baskets at their feet.",
+      "image_prompt_th": "ภาพกว้างเปิดฉากร้านซักผ้า 24 ชั่วโมงเล็ก ๆ ตอนกลางคืน แถวหน้าต่างกลมของเครื่องซักผ้าเรืองแสงและหมุนเสื้อผ้าหลากสี หลอดนีออนม่วงกับฟ้า พื้นมันสะท้อนแสง มองเห็นถนนว่างเปียกฝนผ่านกระจกหน้าร้าน แบงค์ตัวเล็ก ๆ นั่งบนม้านั่งจ้องมือถือ ก้องบิดขี้เกียจหาว มีตะกร้าผ้าวางที่เท้า",
+      "text": {
+        "th": "ร้านซักผ้าหยอดเหรียญ ยี่สิบสี่ชั่วโมง\nเครื่องซักผ้าที่คอนโดแบงค์พัง\nก้องอาสามาด้วย บอกว่าเครื่องที่ห้องตัวเองก็พังเหมือนกัน"
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/02-laundromat-wide.png",
+      "text": {
+        "th": "เสียงเครื่องหมุน ครืน… ครืน…\nเป็นเสียงเดียวในร้าน\nจนกระทั่งคืนนี้ มีเสียงหัวใจแบงค์เพิ่มมาอีกหนึ่ง"
+      }
+    },
+    {
+      "id": "s09",
+      "speaker": "kong",
+      "image": "images/02-laundromat-wide.png",
+      "text": {
+        "th": "แล้วนายตอบยัง"
+      }
+    },
+    {
+      "id": "s10",
+      "speaker": "bank",
+      "image": "images/02-laundromat-wide.png",
+      "text": {
+        "th": "ยัง\nยังไม่ได้เปิดด้วย\nเห็นแค่ในแจ้งเตือน"
+      }
+    },
+    {
+      "id": "s11",
+      "image": "images/03-fingertip-phone.png",
+      "image_prompt": "Close-up of Bank holding his glowing phone very carefully by the very edges with only two fingertips, as if it were a bomb, sweat drops on his round face, eyes locked on the notification bubble (abstract shape only, no text); Kong's big afro and bright eyes peeking over his shoulder. Violet and cyan glow.",
+      "image_prompt_th": "ภาพใกล้แบงค์ถือมือถือที่เรืองแสงอย่างระวังสุด ๆ จับแค่ขอบด้วยปลายนิ้วสองนิ้วเหมือนถือระเบิด เหงื่อเม็ดเล็กบนหน้ากลม ตาจ้องฟองแจ้งเตือน (เป็นแค่รูปทรง ไม่มีตัวหนังสือ) ผมแอฟโฟรกับตาเป็นประกายของก้องโผล่มองข้ามไหล่ แสงม่วงกับฟ้า",
+      "text": {
+        "th": "แบงค์ถือโทรศัพท์ด้วยปลายนิ้ว\nเหมือนถือระเบิด"
+      }
+    },
+    {
+      "id": "s12",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "ถ้าเปิดอ่าน เขาจะเห็นว่าอ่านแล้ว\nถ้าอ่านแล้วไม่ตอบ คือหยิ่ง\nถ้าตอบ คือยอมทำงานตอนตีสอง"
+      }
+    },
+    {
+      "id": "s13",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "แล้วถ้าไม่อ่าน"
+      }
+    },
+    {
+      "id": "s14",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "พรุ่งนี้เขาจะถามว่าทำไมไม่อ่าน\nแล้วเราต้องโกหกว่าหลับ\nทั้งที่ตอนนี้ตาเราสว่างที่สุดในชีวิต"
+      }
+    },
+    {
+      "id": "s15",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "ใจเย็น\nปล่อยให้ผู้เชี่ยวชาญจัดการ"
+      }
+    },
+    {
+      "id": "s16",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "นายเชี่ยวชาญอะไร"
+      }
+    },
+    {
+      "id": "s17",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": {
+        "th": "เราโดนทิ้งทางแชตมาสี่ครั้ง\nเราอ่านสองคำได้ลึกกว่านักภาษาศาสตร์"
+      }
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ก้องถอดรหัส ว่างไหม"
+      },
+      "image": "images/04-foggy-diagram.png",
+      "image_prompt": "Kong drawing with his finger on the fogged-up round glass door of a dryer like a detective's evidence board: arrows, a crying face, a microphone, a money bag and question marks (no letters), very serious expression; Bank hugging his laundry basket on the bench, watching with dread. Neon violet and cyan glow.",
+      "image_prompt_th": "ก้องใช้นิ้ววาดบนกระจกกลมที่เป็นฝ้าของเครื่องอบผ้า เหมือนกระดานหลักฐานของนักสืบ มีลูกศร หน้าร้องไห้ ไมโครโฟน ถุงเงิน และเครื่องหมายคำถาม (ไม่มีตัวหนังสือ) หน้าจริงจังมาก แบงค์กอดตะกร้าผ้าบนม้านั่งมองอย่างหวาดหวั่น แสงนีออนม่วงกับฟ้า",
+      "text": {
+        "th": "ก้องเป่าลมใส่กระจกเครื่องอบผ้า ให้เป็นฝ้า\nแล้วเริ่มวาดลงไปด้วยนิ้ว"
+      }
+    },
+    {
+      "id": "s19",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "ว่างไหม ตอนตีสอง\nมีความหมายได้สี่แบบ"
+      }
+    },
+    {
+      "id": "s20",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "แบบที่หนึ่ง\nงานพัง ลูกค้าโวย ต้องแก้ด่วนก่อนเช้า"
+      }
+    },
+    {
+      "id": "s21",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "เป็นไปได้"
+      }
+    },
+    {
+      "id": "s22",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "แบบที่สอง\nเขาจะขอยืมเงิน"
+      }
+    },
+    {
+      "id": "s23",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "หัวหน้าเงินเดือนมากกว่าเราสามเท่า"
+      }
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "คนเงินเดือนเยอะ ก็หมดวันที่ห้าได้\nเราเชื่อในความเท่าเทียม"
+      }
+    },
+    {
+      "id": "s25",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "แบบที่สาม\nเขาเมาอยู่ร้านคาราโอเกะ\nจะชวนนายไปร้องเพลงคู่"
+      }
+    },
+    {
+      "id": "s26",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "ถ้าเป็นแบบนั้น\nเราขอลาออกตอนนี้เลย"
+      }
+    },
+    {
+      "id": "s27",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "แบบที่สี่\nแบบที่น่ากลัวที่สุด"
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "ก้องวาดหน้าคนร้องไห้ลงบนกระจก\nแล้วหันมาพูดเสียงเบา"
+      }
+    },
+    {
+      "id": "s29",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "[softly] เขาไม่ได้มีอะไรเลย\nแค่เหงา"
+      }
+    },
+    {
+      "id": "s30",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": {
+        "th": "[sighs] นั่นแหละ น่ากลัวที่สุดจริง\nเพราะเราไม่รู้จะตอบยังไง"
+      }
+    },
+    {
+      "id": "s31",
+      "chapter": {
+        "th": "จุดสามจุด"
+      },
+      "image": "images/05-typing-dots.png",
+      "image_prompt": "Extreme close-up of the phone screen showing only a chat bubble with three bouncing dots (no letters), glowing; reflected in the dark glass edges are Bank's horrified narrow eyes and Kong's wide eyes pressed cheek to cheek, both holding their breath. Cyan glow, comic tension.",
+      "image_prompt_th": "ภาพใกล้มากที่หน้าจอมือถือ มีแค่ฟองแชตที่มีจุดสามจุดกำลังเด้ง (ไม่มีตัวหนังสือ) เรืองแสง ขอบกระจกมืด ๆ สะท้อนตาหยีที่ตกใจของแบงค์กับตาโตของก้อง เบียดแก้มชิดกัน กลั้นหายใจทั้งคู่ แสงฟ้า ตึงเครียดแบบตลก",
+      "text": {
+        "th": "แล้วบนแจ้งเตือน\nก็มีบางอย่างขึ้นมา"
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "จุดสามจุด\nหัวหน้ากำลังพิมพ์"
+      }
+    },
+    {
+      "id": "s33",
+      "speaker": "kong",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "[whispers] พิมพ์อยู่ ๆ\nเขากำลังพิมพ์ประโยคยาว"
+      }
+    },
+    {
+      "id": "s34",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "จุดสามจุดหายไป"
+      }
+    },
+    {
+      "id": "s35",
+      "speaker": "bank",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "[whispers] หายแล้ว\nเขาลบ"
+      }
+    },
+    {
+      "id": "s36",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "จุดสามจุดกลับมาอีก"
+      }
+    },
+    {
+      "id": "s37",
+      "speaker": "kong",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "[whispers] กลับมาแล้ว!\nเขากำลังพิมพ์ใหม่ ให้สุภาพขึ้น\nแปลว่าเรื่องใหญ่"
+      }
+    },
+    {
+      "id": "s38",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "จุดสามจุดหายไปอีกครั้ง\nแล้วไม่กลับมาอีกเลย"
+      }
+    },
+    {
+      "id": "s39",
+      "speaker": "bank",
+      "image": "images/05-typing-dots.png",
+      "text": {
+        "th": "[flatly] เราขอลาป่วย\nตั้งแต่ตอนนี้ จนถึงวันเกษียณ"
+      }
+    },
+    {
+      "id": "s40",
+      "chapter": {
+        "th": "ร่างคำตอบ"
+      },
+      "image": "images/06-phone-tugofwar.png",
+      "image_prompt": "Comic tug-of-war on the laundromat bench: Kong holding Bank's phone up high with his long arm, typing with one thumb and grinning; Bank stretching up trying to grab it back, his small body almost lying across Kong; socks and a towel flying in the air; neon glow, energetic medium shot.",
+      "image_prompt_th": "ฉากยื้อแย่งแบบตลกบนม้านั่งร้านซักผ้า ก้องชูมือถือของแบงค์ขึ้นสูงด้วยแขนยาว ๆ พิมพ์ด้วยนิ้วโป้งข้างเดียว ยิ้มกว้าง แบงค์เอื้อมสุดตัวพยายามแย่งคืน ตัวเล็ก ๆ แทบนอนพาดตัวก้อง ถุงเท้ากับผ้าเช็ดตัวลอยกลางอากาศ แสงนีออน ภาพระยะกลางมีพลัง",
+      "text": {
+        "th": "ก้องคว้าโทรศัพท์ไป\nด้วยแขนที่ยาวกว่าแบงค์ประมาณหนึ่งไม้บรรทัด"
+      }
+    },
+    {
+      "id": "s41",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ร่างที่หนึ่ง\nว่างครับหัวหน้า มีอะไรให้ช่วยครับ"
+      }
+    },
+    {
+      "id": "s42",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ไม่ได้\nตอบว่าว่างตอนตีสอง\nต่อไปเขาจะทักตีสองทุกคืน"
+      }
+    },
+    {
+      "id": "s43",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ร่างที่สอง\nไม่ว่างครับ"
+      }
+    },
+    {
+      "id": "s44",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "แล้วเขาจะถามว่า\nตีสอง ไม่ว่าง ทำอะไรอยู่"
+      }
+    },
+    {
+      "id": "s45",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ก็ตอบตามจริง\nซักผ้าอยู่กับเพื่อนครับ"
+      }
+    },
+    {
+      "id": "s46",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ประโยคนั้น พรุ่งนี้จะกลายเป็นข่าวลือทั้งแผนก"
+      }
+    },
+    {
+      "id": "s47",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "ร่างที่สาม\nส่งสติกเกอร์หมีนอนหลับ"
+      }
+    },
+    {
+      "id": "s48",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": {
+        "th": "คนหลับ ส่งสติกเกอร์ไม่ได้ ก้อง\nนั่นคือหลักฐานว่าเราตื่น"
+      }
+    },
+    {
+      "id": "s49",
+      "image": "images/07-work-flashback.png",
+      "image_prompt": "A cloud-shaped daydream bubble above Bank's worried head showing a funny montage of tiny office mishaps: Bank guiltily eating a yogurt cup from a shared office fridge, Bank sending an email with a big paper-plane flying to a crowd of tiny faceless colleagues, Bank asleep in a meeting behind a laptop; soft pastel office tones inside the bubble, neon laundromat around it.",
+      "image_prompt_th": "ฟองความคิดรูปเมฆลอยเหนือหัวแบงค์ที่กังวล ข้างในเป็นภาพตัดต่อความผิดพลาดเล็ก ๆ ในออฟฟิศแบบตลก แบงค์แอบกินโยเกิร์ตจากตู้เย็นกลางของออฟฟิศอย่างรู้สึกผิด แบงค์ส่งอีเมลเป็นเครื่องบินกระดาษลำใหญ่บินไปหาเพื่อนร่วมงานตัวเล็ก ๆ ไม่เห็นหน้าจำนวนมาก แบงค์หลับในห้องประชุมหลังแล็ปท็อป โทนพาสเทลออฟฟิศในฟอง รอบ ๆ เป็นร้านซักผ้านีออน",
+      "text": {
+        "th": "ตีสองสิบห้า\nแบงค์เริ่มทบทวนชีวิตการทำงานทั้งหมด"
+      }
+    },
+    {
+      "id": "s50",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "เมื่อเดือนที่แล้ว เรากินโยเกิร์ตในตู้เย็นออฟฟิศ\nที่ไม่ได้เขียนชื่อ"
+      }
+    },
+    {
+      "id": "s51",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "ของใคร"
+      }
+    },
+    {
+      "id": "s52",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "ไม่รู้\nแต่ถ้าเป็นของหัวหน้า\nคืนนี้คือวันพิพากษาโยเกิร์ต"
+      }
+    },
+    {
+      "id": "s53",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "แล้วอาทิตย์ก่อน เรากดตอบกลับทุกคน\nในอีเมลที่ควรตอบแค่คนเดียว"
+      }
+    },
+    {
+      "id": "s54",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "เขียนว่าอะไร"
+      }
+    },
+    {
+      "id": "s55",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "[flatly] ประชุมนี้ ควรเป็นอีเมล"
+      }
+    },
+    {
+      "id": "s56",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "[gasps] แล้วหัวหน้าอยู่ในนั้นไหม"
+      }
+    },
+    {
+      "id": "s57",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": {
+        "th": "หัวหน้าเป็นคนนัดประชุม"
+      }
+    },
+    {
+      "id": "s58",
+      "image": "images/08-folding-therapy.png",
+      "image_prompt": "Bank lying flat on his back on the laundromat bench staring at the ceiling, arms crossed on his chest, dramatic surrender; Kong sitting at his feet calmly folding Bank's T-shirts into perfect neat squares and stacking them, a gentle caring smile; a dryer window spinning hypnotically behind them. Soft neon, quieter mood, medium wide.",
+      "image_prompt_th": "แบงค์นอนหงายราบบนม้านั่งร้านซักผ้า จ้องเพดาน กอดอก ยอมแพ้แบบดราม่า ก้องนั่งที่ปลายเท้า พับเสื้อยืดของแบงค์เป็นสี่เหลี่ยมเป๊ะ ๆ แล้ววางซ้อนอย่างใจเย็น ยิ้มอ่อนโยน หน้าต่างเครื่องอบผ้าหมุนวนเหมือนสะกดจิตอยู่ด้านหลัง แสงนีออนนุ่ม ๆ อารมณ์เงียบลง ภาพระยะกลางค่อนกว้าง",
+      "text": {
+        "th": "แบงค์นอนราบลงบนม้านั่ง\nเหมือนคนที่ยอมแพ้ให้ระบบ"
+      }
+    },
+    {
+      "id": "s59",
+      "image": "images/08-folding-therapy.png",
+      "text": {
+        "th": "ก้องไม่พูดอะไร\nหยิบเสื้อของแบงค์ออกจากเครื่องอบ\nแล้วพับทีละตัว"
+      }
+    },
+    {
+      "id": "s60",
+      "speaker": "kong",
+      "image": "images/08-folding-therapy.png",
+      "text": {
+        "th": "[softly] พรุ่งนี้ถ้าโดนด่า\nอย่างน้อยนายก็ได้ใส่เสื้อที่พับสวยไปโดนด่า"
+      }
+    },
+    {
+      "id": "s61",
+      "speaker": "bank",
+      "image": "images/08-folding-therapy.png",
+      "text": {
+        "th": "[softly] …ขอบใจ\nนายพับเสื้อเป็นด้วยเหรอ"
+      }
+    },
+    {
+      "id": "s62",
+      "speaker": "kong",
+      "image": "images/08-folding-therapy.png",
+      "text": {
+        "th": "ไม่เป็น\nเราดูคลิปสอนตอนนายกำลังสารภาพเรื่องโยเกิร์ต"
+      }
+    },
+    {
+      "id": "s63",
+      "chapter": {
+        "th": "เครื่องที่สาม"
+      },
+      "image": "images/09-boss-behind.png",
+      "image_prompt": "Bank and Kong on the bench slowly turning around in shock, mouths open, a folded shirt falling from Kong's hands; behind them, seen from behind and slightly to the side, a tired middle-aged fictional man in striped pyjamas and slippers, reading glasses pushed up on his head, holding a laundry basket and his glowing phone, standing next to an empty machine with its round door open. Comic reveal, neon light, medium wide.",
+      "image_prompt_th": "แบงค์กับก้องบนม้านั่งค่อย ๆ หันหลังกลับไปอย่างตกใจ อ้าปากค้าง เสื้อที่พับแล้วหล่นจากมือก้อง ด้านหลังพวกเขา (เห็นจากด้านหลังเฉียงข้างเล็กน้อย) เป็นผู้ชายวัยกลางคนท่าทางเหนื่อย ๆ (ตัวละครสมมติ) ใส่ชุดนอนลายทางกับรองเท้าแตะ แว่นสายตาดันไว้บนหัว ถือตะกร้าผ้ากับมือถือที่เรืองแสง ยืนข้างเครื่องซักผ้าว่างที่ฝากลมเปิดอยู่ เฉลยแบบตลก แสงนีออน ภาพระยะกลางค่อนกว้าง",
+      "text": {
+        "th": "ตีสองยี่สิบ\nโทรศัพท์สั่นอีกครั้ง"
+      }
+    },
+    {
+      "id": "s64",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "ข้อความที่สองจากหัวหน้า"
+      }
+    },
+    {
+      "id": "s65",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "[whispers] ว่างไหม…\nเครื่องที่สาม ข้างหลังนายอะ"
+      }
+    },
+    {
+      "id": "s66",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "สองคนค่อย ๆ หันหลังกลับไป"
+      }
+    },
+    {
+      "id": "s67",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "หัวหน้าของแบงค์ ในชุดนอนลายทาง\nรองเท้าแตะ แว่นดันไว้บนหัว\nยืนถือตะกร้าผ้าอยู่หน้าเครื่องที่สาม"
+      }
+    },
+    {
+      "id": "s68",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "หัวหน้าบอกว่า เครื่องที่คอนโดพัง\nมายืนรอตั้งแต่ตีสองแล้ว\nเห็นแบงค์นั่งอยู่ แต่ไม่กล้าทัก เพราะดูเครียดมาก"
+      }
+    },
+    {
+      "id": "s69",
+      "speaker": "kong",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "[whispers] หัวหน้านาย\nไม่กล้าทักนาย"
+      }
+    },
+    {
+      "id": "s70",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "[whispers] เลยพิมพ์มาถามจากข้างหลัง\nห่างไปสามเมตร"
+      }
+    },
+    {
+      "id": "s71",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": {
+        "th": "ว่างครับหัวหน้า\nเครื่องที่สาม ว่างครับ"
+      }
+    },
+    {
+      "id": "s72",
+      "image": "images/10-three-folding.png",
+      "image_prompt": "Cosy scene on the laundromat bench: Bank and Kong and the tired fictional boss in striped pyjamas (shown from the side, face mostly turned away toward his laundry) sitting in a row, all three folding clothes together, Kong talking with big hands, Bank with a tiny relieved smile; machines glowing behind them, softer violet light. Medium wide.",
+      "image_prompt_th": "ฉากอบอุ่นบนม้านั่งร้านซักผ้า แบงค์ ก้อง และหัวหน้าท่าทางเหนื่อย ๆ ในชุดนอนลายทาง (ตัวละครสมมติ เห็นด้านข้าง หน้าส่วนใหญ่หันไปทางกองผ้า) นั่งเรียงกัน พับผ้าด้วยกันทั้งสามคน ก้องพูดพร้อมทำมือใหญ่ ๆ แบงค์ยิ้มนิด ๆ อย่างโล่งใจ เครื่องซักผ้าเรืองแสงอยู่ด้านหลัง แสงม่วงนุ่มลง ภาพระยะกลางค่อนกว้าง",
+      "text": {
+        "th": "สิบนาทีต่อมา\nสามคนนั่งพับผ้าอยู่บนม้านั่งตัวเดียวกัน"
+      }
+    },
+    {
+      "id": "s73",
+      "image": "images/10-three-folding.png",
+      "text": {
+        "th": "หัวหน้าเล่าว่านอนไม่หลับมาหลายคืน\nก้องเล่าว่าเคยโดนทิ้งทางแชตสี่ครั้ง\nหัวหน้าหัวเราะจนแว่นตก"
+      }
+    },
+    {
+      "id": "s74",
+      "image": "images/10-three-folding.png",
+      "text": {
+        "th": "ก่อนกลับ หัวหน้าหันมาบอกแบงค์อีกประโยค\nเรื่องอีเมลประชุมเมื่ออาทิตย์ก่อน\nเขาเห็นด้วย ประชุมนั้นควรเป็นอีเมลจริง ๆ"
+      }
+    },
+    {
+      "id": "s75",
+      "speaker": "kong",
+      "image": "images/10-three-folding.png",
+      "text": {
+        "th": "แล้วโยเกิร์ตล่ะ\nถามเลย ถามตอนนี้"
+      }
+    },
+    {
+      "id": "s76",
+      "speaker": "bank",
+      "image": "images/10-three-folding.png",
+      "text": {
+        "th": "[whispers] บางความลับ\nควรซักไปกับผ้า"
+      }
+    },
+    {
+      "id": "s77",
+      "chapter": {
+        "th": "เดินกลับตอนตีสาม"
+      },
+      "image": "images/11-walk-home.png",
+      "image_prompt": "3 a.m. on an empty wet city street: Bank and Kong walking home side by side carrying bulging laundry bags over their shoulders, seen from a low side angle, a single warm streetlamp and the violet glow of the laundromat behind them, puddle reflections, Kong mid-laugh, Bank with a tiny smile. Calm wide shot.",
+      "image_prompt_th": "ตีสามบนถนนในเมืองที่ว่างเปล่าและเปียก แบงค์กับก้องเดินกลับบ้านเคียงกัน แบกถุงผ้าที่ป่องไว้บนไหล่ มองจากมุมข้างต่ำ ๆ มีไฟถนนสีอุ่นดวงเดียวกับแสงม่วงของร้านซักผ้าด้านหลัง เงาสะท้อนในแอ่งน้ำ ก้องกำลังหัวเราะ แบงค์ยิ้มเล็ก ๆ ภาพกว้าง สงบ",
+      "text": {
+        "th": "ตีสาม สองคนแบกถุงผ้าเดินกลับ\nถนนเปียก ไฟถนนสีส้ม\nเสื้อทุกตัวในถุงของแบงค์ พับเป็นสี่เหลี่ยมเป๊ะ"
+      }
+    },
+    {
+      "id": "s78",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": {
+        "th": "เห็นไหม หัวหน้าก็แค่คนธรรมดา\nเครื่องซักผ้าพังได้ นอนไม่หลับได้"
+      }
+    },
+    {
+      "id": "s79",
+      "speaker": "bank",
+      "image": "images/11-walk-home.png",
+      "text": {
+        "th": "[softly] ก้อง\nขอบใจที่มานั่งเป็นเพื่อน ตอนตีสอง"
+      }
+    },
+    {
+      "id": "s80",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": {
+        "th": "ใครมาเป็นเพื่อน\nเครื่องที่ห้องเราก็พัง"
+      }
+    },
+    {
+      "id": "s81",
+      "speaker": "bank",
+      "image": "images/11-walk-home.png",
+      "text": {
+        "th": "ห้องนายไม่มีเครื่องซักผ้า\nนายซักมือมาตลอดชีวิต"
+      }
+    },
+    {
+      "id": "s82",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": {
+        "th": "[softly] …ก็มือเรามันพังไง"
+      }
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261213-005556-0wlb",
+    "session": "d3d9d435-77c1-5fb8-b71a-bdf870b595ca"
+  }
+}

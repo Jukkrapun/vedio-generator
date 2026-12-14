@@ -7,26 +7,34 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 0 views / 0 likes / 0 saves |
-| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 0 views / 0 likes / 0 saves |
+| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 5,619 views / 66 likes / 0 saves |
+| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 1,939 views / 11 likes / 0 saves |
+| 003-2026-12-12-fast-reply-theory | ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด | chat, fast-reply, loneliness, hostel, theory, 2am-phone | image | posted | 28.8s | 431 views / 9 likes / 0 saves |
 
 ## Tags
 
+- **2am-phone** (1): 003
 - **2am-shopping** (1): 001
 - **7-eleven** (1): 001
+- **chat** (1): 003
+- **fast-reply** (1): 003
 - **getting-lost** (1): 002
 - **gps** (1): 002
+- **hostel** (1): 003
+- **loneliness** (1): 003
 - **money** (1): 001
 - **road-trip** (1): 002
 - **sea** (1): 002
 - **snacks** (1): 001
 - **sunrise** (1): 002
+- **theory** (1): 003
 - **who-pays** (1): 001
 
 ## Best performing (by views)
 
-1. 001-2026-12-09-seven-eleven-2am - 0 views / 0 likes / 0 saves
-2. 002-2026-12-09-road-trip-gps - 0 views / 0 likes / 0 saves
+1. 001-2026-12-09-seven-eleven-2am - 5,619 views / 66 likes / 0 saves
+2. 002-2026-12-09-road-trip-gps - 1,939 views / 11 likes / 0 saves
+3. 003-2026-12-12-fast-reply-theory - 431 views / 9 likes / 0 saves
 
 ## Lines already used
 
@@ -52,3 +60,15 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - เห็นไหม! ทะเลจริง ๆ!
 - …ก็สวยดีนะ หลงกับนายเนี่ย
 - ใช่ เพราะเราไม่ได้เปิด GPS ตั้งแต่แรก
+
+### 003-2026-12-12-fast-reply-theory - ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด
+- คนที่ตอบแชตตอนตีสองภายในสิบวิ คือคนเหงาที่สุด
+- ไร้สาระ นอนได้แล้ว
+- งั้นพิสูจน์ ทักไปละ
+- หนึ่ง… สอง…
+- อ่านแล้ว ตอบแล้ว สามวิ! ใครวะ
+- …เน็ตแรงเฉย ๆ
+- เน็ตแรง หรือใจว่าง
+- ก็… เหงาจริงแหละ
+- เออ… เหมือนกันแหละ
+- แต่นายทักมาตอนตีสอง นายเหงากว่า

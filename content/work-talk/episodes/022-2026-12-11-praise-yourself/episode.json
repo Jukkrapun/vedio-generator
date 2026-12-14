@@ -8,7 +8,21 @@
     "self-kindness",
     "reframe"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-14",
+      "time": "12:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7718931659038461236",
+      "source": "publish_tt",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261212-221924-image",
+      "checked_at": "2026-12-14T12:37+07:00",
+      "verified": "live"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",
@@ -106,7 +120,7 @@
     }
   ],
   "review": {
-    "stage": "render",
+    "stage": "done",
     "order": "20261211-110901-j8xl",
     "session": "7d04c5d9-4922-5355-bc03-e90d9911ba98"
   }

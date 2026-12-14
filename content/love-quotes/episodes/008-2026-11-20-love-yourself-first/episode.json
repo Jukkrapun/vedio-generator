@@ -22,21 +22,25 @@
       "time": "22:00",
       "url": "https://www.facebook.com/reel/1112097898322078",
       "video_id": "1112097898322078",
-      "views": 0,
-      "likes": 0,
+      "views": 2,
+      "likes": 1,
       "saves": 0,
-      "version": "20261120-145251-image"
+      "version": "20261120-145251-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     },
     {
       "platform": "youtube",
       "date": "2026-12-03",
       "time": "20:00",
       "url": "https://youtube.com/shorts/LjggjB8z8lY?feature=share",
-      "views": 0,
-      "likes": 0,
+      "views": 1000,
+      "likes": 17,
       "saves": 0,
       "source": "web",
-      "version": "20261120-145251-image"
+      "version": "20261120-145251-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

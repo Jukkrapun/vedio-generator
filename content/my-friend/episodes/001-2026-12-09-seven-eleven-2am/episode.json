@@ -14,22 +14,26 @@
       "date": "2026-12-11",
       "time": "22:00",
       "url": "https://www.tiktok.com/@tonteesong/video/7717871558231985414",
-      "views": 0,
-      "likes": 0,
+      "views": 74,
+      "likes": 1,
       "saves": 0,
       "source": "web",
-      "version": "20261210-011323-image"
+      "version": "20261210-011323-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     },
     {
       "platform": "youtube",
       "date": "2026-12-11",
       "time": "12:00",
       "url": "https://youtube.com/shorts/k5Ci9sm6CEQ?feature=share",
-      "views": 0,
-      "likes": 0,
+      "views": 5545,
+      "likes": 65,
       "saves": 0,
       "source": "web",
-      "version": "20261210-011323-image"
+      "version": "20261210-011323-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     }
   ],
   "characters": [

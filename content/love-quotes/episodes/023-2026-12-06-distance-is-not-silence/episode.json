@@ -12,11 +12,13 @@
       "date": "2026-12-10",
       "time": "19:00",
       "url": "https://www.tiktok.com/@tonteesong/video/7717311004300021013",
-      "views": 0,
-      "likes": 0,
+      "views": 123,
+      "likes": 6,
       "saves": 0,
       "source": "web",
-      "version": "20261206-234636-image"
+      "version": "20261206-234636-image",
+      "comments": 0,
+      "stats_at": "2026-12-13T03:00+07:00"
     },
     {
       "platform": "facebook",

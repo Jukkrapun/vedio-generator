@@ -23,12 +23,17 @@
       "platform": "facebook",
       "date": "2026-12-13",
       "time": "22:00",
-      "url": "https://www.facebook.com/reel/1692470159195233",
+      "url": "https://www.facebook.com/reel/1692470159195233/",
       "video_id": "1692470159195233",
-      "views": 0,
-      "likes": 0,
+      "views": 5,
+      "likes": 1,
       "saves": 0,
-      "version": "20261206-234015-image"
+      "version": "20261206-234015-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00",
+      "source": "publish_fb",
+      "checked_at": "2026-12-13T22:36+07:00",
+      "verified": "live"
     }
   ],
   "tts": "elevenlabs",

@@ -1,0 +1,716 @@
+{
+  "total": 411.38,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "ใบเสร็จยาวหนึ่งเมตร"
+      },
+      "image": "images/01-hook-receipt.png",
+      "image_prompt": "2 a.m. on a small apartment balcony under cool moonlight: Bank sitting at a tiny folding table with a calculator, a very long paper receipt draping from his hand all the way to the floor and curling around his sneakers; Kong beside him staring at his glowing phone in pure horror, hands on his afro. Medium two-shot, moon blue with a warm lamp from the room behind.",
+      "image_prompt_th": "ตีสองที่ระเบียงห้องเช่าเล็ก ๆ ใต้แสงจันทร์เย็น ๆ แบงค์นั่งที่โต๊ะพับตัวเล็กกับเครื่องคิดเลข ใบเสร็จกระดาษยาวมากห้อยจากมือลงไปถึงพื้นแล้วม้วนพันรองเท้าผ้าใบ ก้องอยู่ข้าง ๆ จ้องมือถือที่เรืองแสงด้วยความตกใจสุดขีด มือกุมผมแอฟโฟร ภาพสองคนระยะกลาง โทนฟ้าจันทร์กับแสงไฟอุ่นจากห้องด้านหลัง",
+      "text": "ตีสองตรง\nแบงค์ถือใบเสร็จหมูกระทะ ยาวเกือบหนึ่งเมตร",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 5.18
+    },
+    {
+      "id": "s02",
+      "image": "images/01-hook-receipt.png",
+      "text": "ส่วนก้อง เพิ่งโอนเงินไปสี่ร้อยสิบสองบาท\nให้คนที่ไม่ได้ไปกินด้วย",
+      "audio": "01-s02.mp3",
+      "start": 5.68,
+      "end": 10.88
+    },
+    {
+      "id": "s03",
+      "speaker": "kong",
+      "image": "images/01-hook-receipt.png",
+      "text": "[whispers] แบงค์…\nใครคือโต้งช่างแอร์",
+      "audio": "02-s03.mp3",
+      "start": 11.38,
+      "end": 14.1
+    },
+    {
+      "id": "s04",
+      "speaker": "bank",
+      "image": "images/01-hook-receipt.png",
+      "text": "[flatly] ไม่รู้\nแต่คืนนี้ เขารวยขึ้นสี่ร้อยสิบสองบาท",
+      "audio": "03-s04.mp3",
+      "start": 14.6,
+      "end": 18.68
+    },
+    {
+      "id": "s05",
+      "image": "images/01-hook-receipt.png",
+      "text": "ทั้งหมดนี้ เริ่มจากประโยคเดียวในกลุ่มแชต\nเมื่อตอนหกโมงเย็น\nไปหมูกระทะกันไหม แล้วค่อยหารกัน",
+      "audio": "04-s05.mp3",
+      "start": 19.18,
+      "end": 26.94
+    },
+    {
+      "id": "s06",
+      "chapter": {
+        "th": "หมูกระทะแปดคน"
+      },
+      "image": "images/02-mukata-wide.png",
+      "image_prompt": "Wide shot of an open-air grill-and-hotpot shop at night under a corrugated roof: one long table with four glowing charcoal grill pans, eight friends on plastic stools, six of them fictional and seen from behind or blurred in smoke, Bank and Kong in the middle, Kong laughing with tongs raised, Bank sitting neatly with his phone; amber charcoal glow, smoke haze, bare fluorescent tubes above.",
+      "image_prompt_th": "ภาพกว้างร้านหมูกระทะเปิดโล่งตอนกลางคืนใต้หลังคาสังกะสี โต๊ะยาวหนึ่งตัวมีกระทะเตาถ่านเรืองแสงสี่ใบ เพื่อนแปดคนนั่งเก้าอี้พลาสติก หกคนเป็นตัวละครสมมติ หันหลังหรือเบลออยู่ในควัน แบงค์กับก้องอยู่ตรงกลาง ก้องหัวเราะชูที่คีบ แบงค์นั่งเรียบร้อยถือมือถือ แสงถ่านสีส้มอำพัน ควันจาง ๆ หลอดนีออนเปลือยด้านบน",
+      "text": "สองทุ่ม ร้านหมูกระทะหลังคาสังกะสี\nแปดคน เตาสี่เตา\nเพื่อนกลุ่มเดียวกันตั้งแต่มหาลัย",
+      "audio": "05-s06.mp3",
+      "start": 27.44,
+      "end": 35.68
+    },
+    {
+      "id": "s07",
+      "speaker": "kong",
+      "image": "images/02-mukata-wide.png",
+      "text": "คืนนี้ไม่ต้องคิดเยอะ\nกินให้สุด แล้วหารเท่า",
+      "audio": "06-s07.mp3",
+      "start": 36.18,
+      "end": 40.1
+    },
+    {
+      "id": "s08",
+      "speaker": "bank",
+      "image": "images/02-mukata-wide.png",
+      "text": "หารเท่า\nคือคำที่คนสั่งเยอะชอบพูดที่สุด",
+      "audio": "07-s08.mp3",
+      "start": 40.6,
+      "end": 44.04
+    },
+    {
+      "id": "s09",
+      "speaker": "kong",
+      "image": "images/02-mukata-wide.png",
+      "text": "นายคิดมาก\nเพื่อนกันทั้งนั้น",
+      "audio": "08-s09.mp3",
+      "start": 44.54,
+      "end": 47.1
+    },
+    {
+      "id": "s10",
+      "image": "images/02-mukata-wide.png",
+      "text": "แบงค์สั่งน้ำเปล่าหนึ่งขวด กับผักหนึ่งตะกร้า\nเพราะเขารู้จักเพื่อนกลุ่มนี้ดีกว่าใคร",
+      "audio": "09-s10.mp3",
+      "start": 47.6,
+      "end": 53.84
+    },
+    {
+      "id": "s11",
+      "image": "images/03-tong-orders.png",
+      "image_prompt": "At the grill table, a big cheerful fictional friend named Tong seen from behind, broad back in a loud floral shirt, waving one hand at a waiter while a tall tower of stacked meat plates and a basket of giant prawns rises beside him; Kong watching the tower with admiration; Bank in the foreground with narrow eyes, quietly counting the plates on his fingers. Smoke, amber glow, comic medium shot.",
+      "image_prompt_th": "ที่โต๊ะปิ้งย่าง เพื่อนตัวใหญ่อารมณ์ดีชื่อโต้ง (ตัวละครสมมติ) เห็นจากด้านหลัง หลังกว้างใส่เสื้อลายดอกฉูดฉาด โบกมือเรียกพนักงาน ข้าง ๆ มีจานหมูซ้อนกันสูงเป็นหอคอยกับตะกร้ากุ้งตัวใหญ่ ก้องมองหอคอยอย่างชื่นชม แบงค์อยู่ด้านหน้า ตาหยี แอบนับจานด้วยนิ้วเงียบ ๆ ควัน แสงส้มอำพัน ภาพระยะกลางตลก",
+      "text": "และคนที่ทุกกลุ่มต้องมีหนึ่งคน\nกลุ่มนี้ชื่อโต้ง",
+      "audio": "10-s11.mp3",
+      "start": 54.34,
+      "end": 58.82
+    },
+    {
+      "id": "s12",
+      "image": "images/03-tong-orders.png",
+      "text": "โต้งสั่งหมูสามชั้นหกจาน\nกุ้งแม่น้ำหนึ่งตะกร้า\nแล้วก็ถามพนักงานว่า มีชีสเพิ่มได้ไหม",
+      "audio": "11-s12.mp3",
+      "start": 59.32,
+      "end": 66.76
+    },
+    {
+      "id": "s13",
+      "speaker": "kong",
+      "image": "images/03-tong-orders.png",
+      "text": "[whispers] โต้งกินเก่งเนอะ\nน่าอิจฉา",
+      "audio": "12-s13.mp3",
+      "start": 67.26,
+      "end": 69.9
+    },
+    {
+      "id": "s14",
+      "speaker": "bank",
+      "image": "images/03-tong-orders.png",
+      "text": "[whispers] ไม่ใช่กินเก่ง\nสั่งเก่ง\nกุ้งสามตัวนั้น เท่ากับผักเราสิบตะกร้า",
+      "audio": "13-s14.mp3",
+      "start": 70.4,
+      "end": 76.08
+    },
+    {
+      "id": "s15",
+      "image": "images/03-tong-orders.png",
+      "text": "โต้งยื่นกุ้งตัวใหญ่ที่สุดให้ก้องหนึ่งตัว\nก้องรับไว้ด้วยสองมือ\nเหมือนรับเหรียญรางวัล",
+      "audio": "14-s15.mp3",
+      "start": 76.58,
+      "end": 83.3
+    },
+    {
+      "id": "s16",
+      "speaker": "kong",
+      "image": "images/03-tong-orders.png",
+      "text": "เห็นไหม โต้งใจดี",
+      "audio": "15-s16.mp3",
+      "start": 83.8,
+      "end": 85.8
+    },
+    {
+      "id": "s17",
+      "speaker": "bank",
+      "image": "images/03-tong-orders.png",
+      "text": "[flatly] เขาใจดีด้วยเงินของเราแปดคน",
+      "audio": "16-s17.mp3",
+      "start": 86.3,
+      "end": 88.7
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "คนที่หายไป"
+      },
+      "image": "images/04-empty-stool.png",
+      "image_prompt": "The same grill table later in the night: an empty plastic stool where Tong sat, a loud floral shirt-coloured jacket gone, only a half-eaten giant prawn left on the grill pan and wisps of smoke curling up like a ghost of him; Bank and Kong on the other side staring at the empty stool, Kong's mouth open, Bank's eyes narrowed. Amber light, comic still moment, medium shot.",
+      "image_prompt_th": "โต๊ะปิ้งย่างตัวเดิมตอนดึกขึ้น เก้าอี้พลาสติกที่โต้งเคยนั่งว่างเปล่า เหลือแค่กุ้งตัวใหญ่ที่กินไปครึ่งตัวบนกระทะ กับควันที่ลอยวนขึ้นเหมือนร่างของเขาที่หายไป แบงค์กับก้องอยู่อีกฝั่งจ้องเก้าอี้ว่าง ก้องอ้าปาก แบงค์หรี่ตา แสงส้มอำพัน ช่วงนิ่งแบบตลก ภาพระยะกลาง",
+      "text": "ห้าทุ่ม ถ่านเริ่มมอด\nพนักงานเดินมาพร้อมใบเสร็จ",
+      "audio": "17-s18.mp3",
+      "start": 89.2,
+      "end": 93.92
+    },
+    {
+      "id": "s19",
+      "image": "images/04-empty-stool.png",
+      "text": "ทุกคนหันไปมองที่นั่งของโต้ง\nว่างเปล่า\nเหลือแค่กุ้งครึ่งตัว กับควันที่ลอยขึ้นช้า ๆ",
+      "audio": "18-s19.mp3",
+      "start": 94.42,
+      "end": 102.1
+    },
+    {
+      "id": "s20",
+      "speaker": "kong",
+      "image": "images/04-empty-stool.png",
+      "text": "โต้งไปไหน",
+      "audio": "19-s20.mp3",
+      "start": 102.6,
+      "end": 103.64
+    },
+    {
+      "id": "s21",
+      "image": "images/04-empty-stool.png",
+      "text": "เพื่อนคนหนึ่งบอกว่า ไปห้องน้ำ\nอีกคนบอกว่า ไปเอารถ\nอีกคนบอกว่า เห็นรีบเดินออกไปตอนสี่ทุ่มครึ่ง",
+      "audio": "20-s21.mp3",
+      "start": 104.14,
+      "end": 113.18
+    },
+    {
+      "id": "s22",
+      "speaker": "bank",
+      "image": "images/04-empty-stool.png",
+      "text": "[flatly] ไปห้องน้ำ ครึ่งชั่วโมง\nห้องน้ำนั้นต้องอยู่อีกจังหวัด",
+      "audio": "21-s22.mp3",
+      "start": 113.68,
+      "end": 118.16
+    },
+    {
+      "id": "s23",
+      "speaker": "kong",
+      "image": "images/04-empty-stool.png",
+      "text": "เดี๋ยว ๆ ๆ ฟังก่อน\nโต้งอาจจะโดนลักพาตัว",
+      "audio": "22-s23.mp3",
+      "start": 118.66,
+      "end": 122.18
+    },
+    {
+      "id": "s24",
+      "speaker": "bank",
+      "image": "images/04-empty-stool.png",
+      "text": "ใครจะลักพาตัวคนที่เพิ่งกินหมูไปหกจาน\nเขายกไม่ไหว",
+      "audio": "23-s24.mp3",
+      "start": 122.68,
+      "end": 126.92
+    },
+    {
+      "id": "s25",
+      "image": "images/05-bill-point.png",
+      "image_prompt": "The long receipt unrolled across the whole grill table like a scroll; around the table six blurred fictional friends from behind all pointing at each other in a circle; Kong pointing at himself confused; Bank calmly holding out his phone to photograph the receipt. Smoke, amber and fluorescent light, comic wide-medium shot.",
+      "image_prompt_th": "ใบเสร็จยาวคลี่ออกทั่วโต๊ะปิ้งย่างเหมือนม้วนคัมภีร์ รอบโต๊ะมีเพื่อนหกคน (ตัวละครสมมติ) เบลอและหันหลัง ชี้นิ้วใส่กันเป็นวงกลม ก้องชี้ตัวเองงง ๆ แบงค์ใจเย็นยกมือถือถ่ายรูปใบเสร็จ ควัน แสงส้มอำพันกับนีออน ภาพระยะกลางค่อนกว้างตลก",
+      "text": "ยอดรวม สามพันเก้าร้อยสิบสองบาท",
+      "audio": "24-s25.mp3",
+      "start": 127.42,
+      "end": 130.62
+    },
+    {
+      "id": "s26",
+      "image": "images/05-bill-point.png",
+      "text": "ไม่มีใครมีเงินสด\nทุกคนบอกว่า เดี๋ยวโอน\nแล้วทุกคนก็มองไปที่คนเดียวกัน",
+      "audio": "25-s26.mp3",
+      "start": 131.12,
+      "end": 137.52
+    },
+    {
+      "id": "s27",
+      "speaker": "kong",
+      "image": "images/05-bill-point.png",
+      "text": "แบงค์จ่ายก่อนเลย\nแบงค์เก่งเลข",
+      "audio": "26-s27.mp3",
+      "start": 138.02,
+      "end": 140.5
+    },
+    {
+      "id": "s28",
+      "speaker": "bank",
+      "image": "images/05-bill-point.png",
+      "text": "[sighs] เก่งเลข ไม่ได้แปลว่ารวย\nแปลว่าเราจะรู้ ว่าเราขาดทุนเท่าไหร่",
+      "audio": "27-s28.mp3",
+      "start": 141.0,
+      "end": 147.16
+    },
+    {
+      "id": "s29",
+      "image": "images/05-bill-point.png",
+      "text": "แบงค์รูดบัตรจ่ายไปทั้งบิล\nแล้วถ่ายรูปใบเสร็จไว้หนึ่งรูป\nเหมือนนักสืบเก็บหลักฐาน",
+      "audio": "28-s29.mp3",
+      "start": 147.66,
+      "end": 153.82
+    },
+    {
+      "id": "s30",
+      "chapter": {
+        "th": "คิดเลขทีละบาท"
+      },
+      "image": "images/06-bank-calc.png",
+      "image_prompt": "1 a.m. on the balcony: close-up of Bank hunched over the tiny folding table, calculator in one hand, pen in the other, the receipt spread out with little circles and arrows drawn on it (no readable text), a row of coins lined up perfectly, his narrow eyes intensely focused; Kong's afro and sleepy face resting on the table edge in soft focus. Moonlight and warm lamp, medium close-up.",
+      "image_prompt_th": "ตีหนึ่งที่ระเบียง ภาพใกล้แบงค์ก้มตัวเหนือโต๊ะพับเล็ก ๆ มือหนึ่งถือเครื่องคิดเลข อีกมือถือปากกา ใบเสร็จกางออกมีวงกลมกับลูกศรวาดไว้ (ไม่มีตัวหนังสืออ่านได้) เหรียญเรียงเป็นแถวเป๊ะ ตาหยีตั้งใจสุด ๆ ผมแอฟโฟรกับหน้าง่วง ๆ ของก้องพาดอยู่ขอบโต๊ะ เบลอ ๆ แสงจันทร์กับโคมไฟอุ่น ภาพระยะกลางค่อนใกล้",
+      "text": "ตีหนึ่ง ระเบียงห้องแบงค์\nก้องตามมานอนค้าง เพราะอ้างว่ากลับบ้านไม่ไหว",
+      "audio": "29-s30.mp3",
+      "start": 154.32,
+      "end": 160.32
+    },
+    {
+      "id": "s31",
+      "speaker": "kong",
+      "image": "images/06-bank-calc.png",
+      "text": "หารแปด จบ\nคนละสี่ร้อยแปดสิบเก้าบาท",
+      "audio": "30-s31.mp3",
+      "start": 160.82,
+      "end": 164.34
+    },
+    {
+      "id": "s32",
+      "speaker": "bank",
+      "image": "images/06-bank-calc.png",
+      "text": "ไม่จบ\nเรากินผักกับน้ำเปล่า\nเราจะไม่จ่ายค่ากุ้งของโต้ง",
+      "audio": "31-s32.mp3",
+      "start": 164.84,
+      "end": 169.4
+    },
+    {
+      "id": "s33",
+      "image": "images/06-bank-calc.png",
+      "text": "แบงค์เริ่มวงใบเสร็จทีละบรรทัด\nหมูหกจาน ของโต้ง\nกุ้งหนึ่งตะกร้า ของโต้ง\nชีสเพิ่ม ของโต้ง",
+      "audio": "32-s33.mp3",
+      "start": 169.9,
+      "end": 179.98
+    },
+    {
+      "id": "s34",
+      "speaker": "bank",
+      "image": "images/06-bank-calc.png",
+      "text": "น้ำแข็งหกถัง\nหารเจ็ด เพราะเราดื่มน้ำเปล่าไม่ใส่น้ำแข็ง",
+      "audio": "33-s34.mp3",
+      "start": 180.48,
+      "end": 184.88
+    },
+    {
+      "id": "s35",
+      "speaker": "kong",
+      "image": "images/06-bank-calc.png",
+      "text": "นายหารน้ำแข็งด้วยเหรอ",
+      "audio": "34-s35.mp3",
+      "start": 185.38,
+      "end": 186.9
+    },
+    {
+      "id": "s36",
+      "speaker": "bank",
+      "image": "images/06-bank-calc.png",
+      "text": "น้ำแข็งคือเงิน\nที่ละลายไปต่อหน้าต่อตา",
+      "audio": "35-s36.mp3",
+      "start": 187.4,
+      "end": 191.0
+    },
+    {
+      "id": "s37",
+      "speaker": "kong",
+      "image": "images/06-bank-calc.png",
+      "text": "แล้วกุ้งตัวที่โต้งให้เรา\nนับเป็นของใคร",
+      "audio": "36-s37.mp3",
+      "start": 191.5,
+      "end": 194.46
+    },
+    {
+      "id": "s38",
+      "image": "images/06-bank-calc.png",
+      "text": "แบงค์หยุดเขียน\nมองก้องนานสามวินาที\nแล้วย้ายกุ้งหนึ่งตัว ไปอยู่ในช่องของก้อง",
+      "audio": "37-s38.mp3",
+      "start": 194.96,
+      "end": 201.76
+    },
+    {
+      "id": "s39",
+      "speaker": "kong",
+      "image": "images/06-bank-calc.png",
+      "text": "[offended] นายคิดเงินเพื่อนเหรอ",
+      "audio": "38-s39.mp3",
+      "start": 202.26,
+      "end": 204.02
+    },
+    {
+      "id": "s40",
+      "speaker": "bank",
+      "image": "images/06-bank-calc.png",
+      "text": "เราคิดเงินกุ้ง\nเพื่อนแถมให้",
+      "audio": "39-s40.mp3",
+      "start": 204.52,
+      "end": 207.0
+    },
+    {
+      "id": "s41",
+      "image": "images/07-group-chat.png",
+      "image_prompt": "Close-up of Bank's phone held between the two boys, the screen showing a group chat as a long column of abstract coloured bubbles and a big tidy table-like block (no readable text); Bank's thumb pressing send with pride; Kong reading over his shoulder, eyes going crossed from the numbers. Cool phone glow on faces, moonlit balcony behind.",
+      "image_prompt_th": "ภาพใกล้มือถือของแบงค์ที่ถืออยู่ระหว่างสองหนุ่ม บนจอเป็นกลุ่มแชตที่มีฟองข้อความสีต่าง ๆ เรียงยาวกับบล็อกเหมือนตารางเรียบร้อยก้อนใหญ่ (ไม่มีตัวหนังสืออ่านได้) นิ้วโป้งแบงค์กดส่งอย่างภูมิใจ ก้องอ่านข้ามไหล่ ตาเหล่เพราะตัวเลขเยอะ แสงจอเย็น ๆ บนหน้า ระเบียงใต้แสงจันทร์ด้านหลัง",
+      "text": "ตีหนึ่งครึ่ง\nแบงค์ส่งตารางเข้ากลุ่มแชต\nแปดชื่อ ยี่สิบสามรายการ ทศนิยมสองตำแหน่ง",
+      "audio": "40-s41.mp3",
+      "start": 207.5,
+      "end": 215.18
+    },
+    {
+      "id": "s42",
+      "image": "images/07-group-chat.png",
+      "text": "สามสิบวินาทีต่อมา\nมีคนอ่านแล้วเจ็ดคน\nตอบกลับ ศูนย์คน",
+      "audio": "41-s42.mp3",
+      "start": 215.68,
+      "end": 221.76
+    },
+    {
+      "id": "s43",
+      "speaker": "kong",
+      "image": "images/07-group-chat.png",
+      "text": "เขาคงตกใจกับความละเอียด",
+      "audio": "42-s43.mp3",
+      "start": 222.26,
+      "end": 224.34
+    },
+    {
+      "id": "s44",
+      "image": "images/07-group-chat.png",
+      "text": "แล้วก็มีสติกเกอร์หมีไหว้ขอบคุณมาหนึ่งอัน\nสติกเกอร์แมวบอกว่าเดี๋ยวโอนพรุ่งนี้หนึ่งอัน\nและเงียบ",
+      "audio": "43-s44.mp3",
+      "start": 224.84,
+      "end": 232.6
+    },
+    {
+      "id": "s45",
+      "speaker": "bank",
+      "image": "images/07-group-chat.png",
+      "text": "[flatly] สติกเกอร์\nโอนเป็นเงินไม่ได้",
+      "audio": "44-s45.mp3",
+      "start": 233.1,
+      "end": 235.5
+    },
+    {
+      "id": "s46",
+      "speaker": "kong",
+      "image": "images/07-group-chat.png",
+      "text": "ไม่เป็นไร\nเราจะเป็นตัวอย่างที่ดี\nเราโอนก่อนเลย คนแรก",
+      "audio": "45-s46.mp3",
+      "start": 236.0,
+      "end": 240.16
+    },
+    {
+      "id": "s47",
+      "chapter": {
+        "th": "ก้องโอนผิดคน"
+      },
+      "image": "images/08-wrong-transfer.png",
+      "image_prompt": "Extreme close-up of Kong's face lit cold blue by his phone, the screen showing only a big green tick circle shape (no text), his eyes slowly widening, sweat appearing, mouth stretching into a horrified frozen grin, his afro filling the top of the frame; Bank's narrow eye peeking in from the edge. Comic horror beat, moonlight.",
+      "image_prompt_th": "ภาพใกล้มากที่หน้าก้องโดนแสงฟ้าเย็นจากมือถือ บนจอมีแค่รูปวงกลมเครื่องหมายถูกสีเขียวใหญ่ ๆ (ไม่มีตัวหนังสือ) ตาค่อย ๆ เบิกกว้าง เหงื่อเริ่มผุด ปากยิ้มค้างแบบตกใจสุดขีด ผมแอฟโฟรเต็มด้านบนของภาพ ตาหยีของแบงค์โผล่มองมาจากขอบภาพ จังหวะตกใจแบบตลก แสงจันทร์",
+      "text": "ก้องเปิดแอปธนาคาร\nพิมพ์ชื่อ โต้ง\nกดคนแรกที่ขึ้นมา โอนค่าส่วนของตัวเอง สี่ร้อยสิบสองบาท",
+      "audio": "46-s47.mp3",
+      "start": 240.66,
+      "end": 249.38
+    },
+    {
+      "id": "s48",
+      "speaker": "kong",
+      "image": "images/08-wrong-transfer.png",
+      "text": "เรียบร้อย\nเห็นไหม ง่ายนิดเดียว",
+      "audio": "47-s48.mp3",
+      "start": 249.88,
+      "end": 252.68
+    },
+    {
+      "id": "s49",
+      "speaker": "bank",
+      "image": "images/08-wrong-transfer.png",
+      "text": "ก้อง\nเราเป็นคนจ่ายบิล\nทำไมนายโอนให้โต้ง",
+      "audio": "48-s49.mp3",
+      "start": 253.18,
+      "end": 256.7
+    },
+    {
+      "id": "s50",
+      "image": "images/08-wrong-transfer.png",
+      "text": "ก้องนิ่งไป\nแล้วค่อย ๆ มองชื่อบนหน้าจออีกครั้ง",
+      "audio": "49-s50.mp3",
+      "start": 257.2,
+      "end": 261.36
+    },
+    {
+      "id": "s51",
+      "speaker": "kong",
+      "image": "images/08-wrong-transfer.png",
+      "text": "[whispers] แล้วก็…\nนี่ไม่ใช่โต้งเพื่อนเรา\nนี่คือ โต้งช่างแอร์",
+      "audio": "50-s51.mp3",
+      "start": 261.86,
+      "end": 266.58
+    },
+    {
+      "id": "s52",
+      "speaker": "bank",
+      "image": "images/08-wrong-transfer.png",
+      "text": "นายโอนผิดสองชั้น\nผิดคน แล้วก็ผิดโต้ง",
+      "audio": "51-s52.mp3",
+      "start": 267.08,
+      "end": 271.0
+    },
+    {
+      "id": "s53",
+      "speaker": "kong",
+      "image": "images/08-wrong-transfer.png",
+      "text": "เขามาล้างแอร์ให้เราเมื่อปีที่แล้ว\nเราเซฟเบอร์ไว้ เผื่อแอร์มีน้ำหยด",
+      "audio": "52-s53.mp3",
+      "start": 271.5,
+      "end": 276.7
+    },
+    {
+      "id": "s54",
+      "image": "images/09-kong-call.png",
+      "image_prompt": "Kong standing on the balcony holding his phone to his ear with both hands, bowing politely to nobody again and again, eyes squeezed shut, sweat drops flying; Bank sitting behind him with arms crossed, face resting in one hand, trying not to laugh, the long receipt still curled at his feet. Moonlight and warm room lamp, comic medium shot.",
+      "image_prompt_th": "ก้องยืนที่ระเบียงถือมือถือแนบหูด้วยสองมือ โค้งขอโทษซ้ำ ๆ ทั้งที่ไม่มีใครเห็น หลับตาแน่น เหงื่อกระเด็น แบงค์นั่งด้านหลังกอดอก เท้าคางด้วยมือข้างเดียว พยายามกลั้นหัวเราะ ใบเสร็จยาวยังม้วนอยู่ที่เท้า แสงจันทร์กับโคมไฟอุ่นจากในห้อง ภาพระยะกลางตลก",
+      "text": "ตีหนึ่งห้าสิบ\nก้องตัดสินใจ โทรหาโต้งช่างแอร์",
+      "audio": "53-s54.mp3",
+      "start": 277.2,
+      "end": 281.84
+    },
+    {
+      "id": "s55",
+      "speaker": "bank",
+      "image": "images/09-kong-call.png",
+      "text": "นายจะโทรหาช่างแอร์ ตอนตีสอง",
+      "audio": "54-s55.mp3",
+      "start": 282.34,
+      "end": 285.06
+    },
+    {
+      "id": "s56",
+      "speaker": "kong",
+      "image": "images/09-kong-call.png",
+      "text": "สี่ร้อยสิบสองบาท แบงค์\nมันคือหมูสองจาน กับกุ้งครึ่งตัว",
+      "audio": "55-s56.mp3",
+      "start": 285.56,
+      "end": 290.84
+    },
+    {
+      "id": "s57",
+      "image": "images/09-kong-call.png",
+      "text": "ตู๊ด… ตู๊ด…\nแล้วก็มีเสียงงัวเงียรับสาย",
+      "audio": "56-s57.mp3",
+      "start": 291.34,
+      "end": 295.98
+    },
+    {
+      "id": "s58",
+      "speaker": "kong",
+      "image": "images/09-kong-call.png",
+      "text": "[softly] ขอโทษนะครับพี่ ผมก้อง\nคนที่แอร์มีน้ำหยด เมื่อปีที่แล้ว",
+      "audio": "57-s58.mp3",
+      "start": 296.48,
+      "end": 301.68
+    },
+    {
+      "id": "s59",
+      "image": "images/09-kong-call.png",
+      "text": "ช่างแอร์ฟังจนจบ\nแล้วถามประโยคเดียว\nน้องโอนค่าอะไรมาเหรอ",
+      "audio": "58-s59.mp3",
+      "start": 302.18,
+      "end": 307.46
+    },
+    {
+      "id": "s60",
+      "speaker": "kong",
+      "image": "images/09-kong-call.png",
+      "text": "ค่าหมูกระทะครับ",
+      "audio": "59-s60.mp3",
+      "start": 307.96,
+      "end": 309.24
+    },
+    {
+      "id": "s61",
+      "image": "images/09-kong-call.png",
+      "text": "ปลายสายเงียบไปนาน\nแล้วหัวเราะ\nบอกว่าพรุ่งนี้เช้าจะโอนคืนให้ แต่ขอนอนก่อน",
+      "audio": "60-s61.mp3",
+      "start": 309.74,
+      "end": 316.38
+    },
+    {
+      "id": "s62",
+      "speaker": "kong",
+      "image": "images/09-kong-call.png",
+      "text": "[softly] ขอบคุณครับพี่\nแอร์ไม่หยดแล้วครับ",
+      "audio": "61-s62.mp3",
+      "start": 316.88,
+      "end": 319.44
+    },
+    {
+      "id": "s63",
+      "speaker": "bank",
+      "image": "images/09-kong-call.png",
+      "text": "[flatly] นายรายงานผลงานช่างตอนตีสอง",
+      "audio": "62-s63.mp3",
+      "start": 319.94,
+      "end": 322.42
+    },
+    {
+      "id": "s64",
+      "chapter": {
+        "th": "โต้งตอบแล้ว"
+      },
+      "image": "images/10-tong-reply.png",
+      "image_prompt": "Both boys pressed cheek to cheek staring at Bank's phone, the screen glowing with one big new chat bubble and a small photo-shaped square (no readable text); Kong's mouth wide open, Bank's narrow eyes finally wide open in shock, the calculator slipping from his hand. Cool phone glow, comic reveal, medium close two-shot.",
+      "image_prompt_th": "สองหนุ่มเบียดแก้มชิดกันจ้องมือถือของแบงค์ บนจอเรืองแสงด้วยฟองแชตใหม่ฟองใหญ่หนึ่งฟองกับสี่เหลี่ยมเล็กที่เป็นรูปภาพ (ไม่มีตัวหนังสืออ่านได้) ก้องอ้าปากกว้าง ตาหยีของแบงค์เบิกกว้างเป็นครั้งแรกด้วยความตกใจ เครื่องคิดเลขกำลังหลุดจากมือ แสงจอเย็น ๆ เฉลยแบบตลก ภาพสองคนระยะกลางค่อนใกล้",
+      "text": "ตีสองตรง\nกลุ่มแชตที่เงียบมาครึ่งชั่วโมง\nเด้งขึ้นมาหนึ่งข้อความ",
+      "audio": "63-s64.mp3",
+      "start": 322.92,
+      "end": 328.36
+    },
+    {
+      "id": "s65",
+      "image": "images/10-tong-reply.png",
+      "text": "จากโต้ง\nเพื่อนโต้ง ไม่ใช่โต้งช่างแอร์",
+      "audio": "64-s65.mp3",
+      "start": 328.86,
+      "end": 332.7
+    },
+    {
+      "id": "s66",
+      "image": "images/10-tong-reply.png",
+      "text": "ขอโทษที่หายไปนะ แฟนโทรมาให้ไปรับ\nแต่ก่อนออกจากร้าน จ่ายบิลไว้ที่เคาน์เตอร์แล้วนะ\nวันนี้เราเลี้ยงเอง เพิ่งได้งานใหม่",
+      "audio": "65-s66.mp3",
+      "start": 333.2,
+      "end": 342.16
+    },
+    {
+      "id": "s67",
+      "image": "images/10-tong-reply.png",
+      "text": "พร้อมรูปใบเสร็จหนึ่งใบ\nยอดเดียวกัน สามพันเก้าร้อยสิบสองบาท\nเวลาสี่ทุ่มครึ่ง",
+      "audio": "66-s67.mp3",
+      "start": 342.66,
+      "end": 349.86
+    },
+    {
+      "id": "s68",
+      "speaker": "kong",
+      "image": "images/10-tong-reply.png",
+      "text": "[gasps] เดี๋ยวนะ\nถ้าโต้งจ่ายแล้ว\nแล้วแบงค์รูดบัตรจ่ายอะไร",
+      "audio": "67-s68.mp3",
+      "start": 350.36,
+      "end": 354.6
+    },
+    {
+      "id": "s69",
+      "image": "images/10-tong-reply.png",
+      "text": "แบงค์หยิบใบเสร็จยาวหนึ่งเมตรขึ้นมาดูอีกครั้ง\nบรรทัดสุดท้าย\nทอนเงิน… โปรดติดต่อร้านค้า",
+      "audio": "68-s69.mp3",
+      "start": 355.1,
+      "end": 363.1
+    },
+    {
+      "id": "s70",
+      "speaker": "bank",
+      "image": "images/10-tong-reply.png",
+      "text": "[flatly] ร้านเก็บเงินเราซ้ำ\nเราจ่ายบิลที่ถูกจ่ายไปแล้ว",
+      "audio": "69-s70.mp3",
+      "start": 363.6,
+      "end": 367.2
+    },
+    {
+      "id": "s71",
+      "speaker": "kong",
+      "image": "images/10-tong-reply.png",
+      "text": "แปลว่าคืนนี้\nคนที่คิดเลขละเอียดที่สุด\nเป็นคนเดียวที่จ่ายเงินฟรี",
+      "audio": "70-s71.mp3",
+      "start": 367.7,
+      "end": 372.66
+    },
+    {
+      "id": "s72",
+      "image": "images/10-tong-reply.png",
+      "text": "แบงค์นั่งนิ่งไปนาน\nแล้วค่อย ๆ พับตารางยี่สิบสามรายการ ใส่กระเป๋า",
+      "audio": "71-s72.mp3",
+      "start": 373.16,
+      "end": 378.76
+    },
+    {
+      "id": "s73",
+      "chapter": {
+        "th": "หารสอง"
+      },
+      "image": "images/11-paper-plane.png",
+      "image_prompt": "Pre-dawn on the balcony: Bank and Kong sitting side by side on the floor with their backs against the railing, Kong launching a paper plane folded from the long receipt into the pale blue-pink sky, Bank watching it with a tiny smug half-smile, the calculator resting on his knee; city rooftops soft in the distance. Calm, warm wide shot.",
+      "image_prompt_th": "ก่อนรุ่งสางที่ระเบียง แบงค์กับก้องนั่งพื้นเคียงกันพิงราวระเบียง ก้องร่อนเครื่องบินกระดาษที่พับจากใบเสร็จยาวขึ้นไปบนฟ้าสีฟ้าอมชมพูจาง ๆ แบงค์มองตามด้วยรอยยิ้มมุมปากเล็ก ๆ เครื่องคิดเลขวางบนเข่า หลังคาเมืองนุ่ม ๆ อยู่ไกล ๆ ภาพกว้าง สงบและอบอุ่น",
+      "text": "ตีสองครึ่ง\nร้านบอกว่าพรุ่งนี้จะคืนเงินให้แบงค์\nช่างแอร์บอกว่าพรุ่งนี้จะคืนเงินให้ก้อง",
+      "audio": "72-s73.mp3",
+      "start": 379.26,
+      "end": 386.86
+    },
+    {
+      "id": "s74",
+      "image": "images/11-paper-plane.png",
+      "text": "สรุปแล้ว คืนนี้ไม่มีใครเสียเงินเลยสักบาท\nมีแค่สองคนที่ไม่ได้นอน",
+      "audio": "73-s74.mp3",
+      "start": 387.36,
+      "end": 393.28
+    },
+    {
+      "id": "s75",
+      "speaker": "kong",
+      "image": "images/11-paper-plane.png",
+      "text": "[softly] แบงค์\nขอบใจนะ ที่ยอมจ่ายก่อนทุกครั้ง\nทั้งที่รู้ว่าเพื่อนกลุ่มนี้โอนช้า",
+      "audio": "74-s75.mp3",
+      "start": 393.78,
+      "end": 399.54
+    },
+    {
+      "id": "s76",
+      "speaker": "bank",
+      "image": "images/11-paper-plane.png",
+      "text": "[softly] ถ้ามีนายนั่งด้วย\nเราจ่ายก่อนได้ทุกมื้อแหละ",
+      "audio": "75-s76.mp3",
+      "start": 400.04,
+      "end": 403.32
+    },
+    {
+      "id": "s77",
+      "speaker": "kong",
+      "image": "images/11-paper-plane.png",
+      "text": "งั้นมื้อหน้า เราเลี้ยงนายเอง",
+      "audio": "76-s77.mp3",
+      "start": 403.82,
+      "end": 406.38
+    },
+    {
+      "id": "s78",
+      "speaker": "bank",
+      "image": "images/11-paper-plane.png",
+      "text": "หารสอง\nทีละบาท",
+      "audio": "77-s78.mp3",
+      "start": 406.88,
+      "end": 408.88
+    }
+  ]
+}

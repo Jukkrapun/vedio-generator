@@ -1,0 +1,725 @@
+{
+  "total": 397.32,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "ห้องละพันห้า"
+      },
+      "image": "images/01-hook-blanket.png",
+      "image_prompt": "2 a.m. in a small old wooden room: Bank and Kong sitting up on a thin mattress huddled together under ONE blanket pulled up to their noses, only their eyes and Kong's big round afro showing, both staring sideways at the plain wooden wall; mint fluorescent light leaking under the door, blue moonlight through louvred window. Funny, not scary. Medium two-shot.",
+      "image_prompt_th": "ตีสองในห้องไม้เก่าเล็ก ๆ แบงค์กับก้องนั่งเบียดกันบนที่นอนบาง ๆ คลุมผ้าห่มผืนเดียวกันขึ้นมาถึงจมูก เห็นแค่ตากับผมแอฟโฟรกลมโตของก้อง ทั้งคู่จ้องไปที่ผนังไม้เรียบ ๆ ด้านข้าง แสงนีออนสีเขียวมิ้นต์ลอดใต้ประตู แสงจันทร์สีฟ้าผ่านหน้าต่างบานเกล็ด ตลก ไม่น่ากลัว ภาพสองคนระยะกลาง",
+      "text": "ตีสองตรง\nป๊อก… ป๊อก… ป๊อก…",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 3.66
+    },
+    {
+      "id": "s02",
+      "speaker": "kong",
+      "image": "images/01-hook-blanket.png",
+      "text": "[whispers] แบงค์ ได้ยินไหม\nมันมาอีกแล้ว",
+      "audio": "01-s02.mp3",
+      "start": 4.16,
+      "end": 6.96
+    },
+    {
+      "id": "s03",
+      "speaker": "bank",
+      "image": "images/01-hook-blanket.png",
+      "text": "[whispers] ได้ยิน\nแล้วทำไมนายต้องมาอยู่ในผ้าห่มเรา",
+      "audio": "02-s03.mp3",
+      "start": 7.46,
+      "end": 10.74
+    },
+    {
+      "id": "s04",
+      "speaker": "kong",
+      "image": "images/01-hook-blanket.png",
+      "text": "[whispers] ผ้าห่มนายหนากว่า\nผีน่าจะทะลุยากกว่า",
+      "audio": "03-s04.mp3",
+      "start": 11.24,
+      "end": 14.84
+    },
+    {
+      "id": "s05",
+      "image": "images/01-hook-blanket.png",
+      "text": "นี่คือคืนที่สาม\nที่เสียงเคาะดังขึ้นตอนตีสองตรง ทุกคืน\nไม่เร็ว ไม่ช้า ไม่เคยสาย",
+      "audio": "04-s05.mp3",
+      "start": 15.34,
+      "end": 24.3
+    },
+    {
+      "id": "s06",
+      "image": "images/01-hook-blanket.png",
+      "text": "และทั้งหมด เริ่มจากห้องเช่า\nที่ถูกผิดปกติ",
+      "audio": "05-s06.mp3",
+      "start": 24.8,
+      "end": 28.96
+    },
+    {
+      "id": "s07",
+      "image": "images/02-old-building.png",
+      "image_prompt": "Evening, moving day: exterior of an old three-storey teak wooden walk-up apartment with louvred windows and potted plants on the stairs, one mint-green corridor light flickering; Kong in front hugging a cardboard box, beaming with excitement; Bank behind him carrying a standing fan, looking up at the building with deep suspicion. Wide shot, blue dusk.",
+      "image_prompt_th": "ตอนค่ำวันย้ายห้อง ด้านนอกตึกห้องเช่าไม้สักเก่าสามชั้น มีหน้าต่างบานเกล็ดและกระถางต้นไม้บนบันได ไฟทางเดินสีเขียวมิ้นต์ดวงหนึ่งกะพริบ ก้องอยู่ด้านหน้ากอดกล่องลัง ยิ้มตื่นเต้นสุด ๆ แบงค์อยู่ด้านหลังถือพัดลมตั้งพื้น เงยหน้ามองตึกอย่างระแวงสุด ๆ ภาพมุมกว้าง ฟ้าสีน้ำเงินยามโพล้เพล้",
+      "text": "สามวันก่อน\nก้องเจอห้องเช่าเดือนละหนึ่งพันห้าร้อยบาท\nมีแอร์ มีน้ำอุ่น ใกล้รถไฟฟ้า",
+      "audio": "06-s07.mp3",
+      "start": 29.46,
+      "end": 36.98
+    },
+    {
+      "id": "s08",
+      "speaker": "kong",
+      "image": "images/02-old-building.png",
+      "text": "แบงค์ ดูดิ\nพันห้า มีแอร์\nโชคชะตาเลือกเราแล้ว",
+      "audio": "07-s08.mp3",
+      "start": 37.48,
+      "end": 42.6
+    },
+    {
+      "id": "s09",
+      "speaker": "bank",
+      "image": "images/02-old-building.png",
+      "text": "[flatly] พันห้ามีแอร์ ใกล้รถไฟฟ้า\nโชคชะตาไม่ได้เลือกนาย\nโชคชะตากำลังหาคนมาแทน",
+      "audio": "08-s09.mp3",
+      "start": 43.1,
+      "end": 49.58
+    },
+    {
+      "id": "s10",
+      "image": "images/02-old-building.png",
+      "text": "ป้าเจ้าของห้องยื่นกุญแจให้ ยิ้มแป้น\nแล้วพูดประโยคเดียว ที่ก้องฟังไม่ทันเพราะมัวแต่ดีใจ",
+      "audio": "09-s10.mp3",
+      "start": 50.08,
+      "end": 57.68
+    },
+    {
+      "id": "s11",
+      "image": "images/02-old-building.png",
+      "text": "ตีสองอาจจะมีเสียงนิดหน่อยนะจ๊ะ\nแต่ไม่ต้องกลัว ไม่ทำอะไรใคร",
+      "audio": "10-s11.mp3",
+      "start": 58.18,
+      "end": 63.14
+    },
+    {
+      "id": "s12",
+      "speaker": "kong",
+      "image": "images/02-old-building.png",
+      "text": "ได้ยินไหม ไม่ทำอะไรใคร\nเป็นมิตรด้วย",
+      "audio": "11-s12.mp3",
+      "start": 63.64,
+      "end": 67.16
+    },
+    {
+      "id": "s13",
+      "speaker": "bank",
+      "image": "images/02-old-building.png",
+      "text": "ประโยคนี้\nในหนังผีทุกเรื่อง เขาพูดก่อนจะมีเรื่อง",
+      "audio": "12-s13.mp3",
+      "start": 67.66,
+      "end": 72.06
+    },
+    {
+      "id": "s14",
+      "chapter": {
+        "th": "เสียงเคาะคืนแรก"
+      },
+      "image": "images/03-ear-on-wall.png",
+      "image_prompt": "Inside the small wooden room at night: Kong pressing his ear and both palms flat against the plain teak wall, eyes huge, afro squashed against the wall; Bank sitting cross-legged on the mattress holding up his phone like a stopwatch (screen shows only a glowing circle, no text), deadpan. Blue moonlight and mint door glow.",
+      "image_prompt_th": "ในห้องไม้เล็ก ๆ ตอนกลางคืน ก้องเอาหูกับฝ่ามือทั้งสองแนบผนังไม้สักเรียบ ๆ ตาโตมาก ผมแอฟโฟรบี้ติดผนัง แบงค์นั่งขัดสมาธิบนที่นอนชูมือถือเหมือนนาฬิกาจับเวลา บนจอมีแค่วงกลมเรืองแสง ไม่มีตัวหนังสือ หน้านิ่ง แสงจันทร์สีฟ้ากับแสงเขียวมิ้นต์จากประตู",
+      "text": "คืนแรก ตีสองตรง\nป๊อก… ป๊อก… ป๊อก…\nเสียงมาจากผนังฝั่งซ้าย",
+      "audio": "13-s14.mp3",
+      "start": 72.56,
+      "end": 79.36
+    },
+    {
+      "id": "s15",
+      "speaker": "kong",
+      "image": "images/03-ear-on-wall.png",
+      "text": "[whispers] มันเป็นจังหวะ\nแบงค์ มันเป็นจังหวะ",
+      "audio": "14-s15.mp3",
+      "start": 79.86,
+      "end": 82.74
+    },
+    {
+      "id": "s16",
+      "speaker": "bank",
+      "image": "images/03-ear-on-wall.png",
+      "text": "นาทีละหกสิบครั้ง\nเท่ากับเพลงช้า",
+      "audio": "15-s16.mp3",
+      "start": 83.24,
+      "end": 86.12
+    },
+    {
+      "id": "s17",
+      "speaker": "kong",
+      "image": "images/03-ear-on-wall.png",
+      "text": "นายจับเวลาผีเหรอ",
+      "audio": "16-s17.mp3",
+      "start": 86.62,
+      "end": 88.22
+    },
+    {
+      "id": "s18",
+      "speaker": "bank",
+      "image": "images/03-ear-on-wall.png",
+      "text": "ถ้าจะกลัว ก็ต้องกลัวอย่างมีข้อมูล",
+      "audio": "17-s18.mp3",
+      "start": 88.72,
+      "end": 91.6
+    },
+    {
+      "id": "s19",
+      "image": "images/04-flashlight-theory.png",
+      "image_prompt": "Kong holding a small flashlight under his own chin to make a silly spooky face, grinning wide, wiggling his fingers; Bank beside him calmly eating a bag of plain chips, completely unimpressed. Funny campfire-story parody inside the dark wooden room, flashlight glow, no real scary elements.",
+      "image_prompt_th": "ก้องถือไฟฉายเล็ก ๆ ส่องใต้คางตัวเองทำหน้าผีแบบเห่ย ๆ ยิ้มกว้าง กระดิกนิ้ว แบงค์อยู่ข้าง ๆ นั่งกินมันฝรั่งถุงเรียบ ๆ อย่างใจเย็น ไม่สะทกสะท้านเลย ล้อเลียนการเล่าเรื่องผีรอบกองไฟในห้องไม้มืด ๆ มีแสงไฟฉาย ไม่มีอะไรน่ากลัวจริง",
+      "text": "ก้องหยิบไฟฉายขึ้นมาส่องใต้คางตัวเอง\nแบบที่ทำทุกครั้งตั้งแต่ ม.สาม",
+      "audio": "18-s19.mp3",
+      "start": 92.1,
+      "end": 98.5
+    },
+    {
+      "id": "s20",
+      "speaker": "kong",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ทฤษฎีที่หนึ่ง\nเป็นผีคนเช่าคนเก่า ที่ค้างค่าห้อง\nกลับมาเคาะ ขอผ่อน",
+      "audio": "19-s20.mp3",
+      "start": 99.0,
+      "end": 105.72
+    },
+    {
+      "id": "s21",
+      "speaker": "bank",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ผีค้างค่าห้อง จะกลับมาทำไม\nตายแล้ว หนี้ก็จบ",
+      "audio": "20-s21.mp3",
+      "start": 106.22,
+      "end": 111.02
+    },
+    {
+      "id": "s22",
+      "speaker": "kong",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ทฤษฎีที่สอง\nเป็นผีช่างไม้ ที่สร้างตึกนี้\nยังตอกตะปูไม่เสร็จ",
+      "audio": "21-s22.mp3",
+      "start": 111.52,
+      "end": 117.12
+    },
+    {
+      "id": "s23",
+      "speaker": "bank",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ตอกตะปูตีสองทุกคืน มาห้าสิบปี\nตึกนี้ควรจะสูงร้อยชั้นแล้ว",
+      "audio": "22-s23.mp3",
+      "start": 117.62,
+      "end": 123.14
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ทฤษฎีที่สาม…",
+      "audio": "23-s24.mp3",
+      "start": 123.64,
+      "end": 125.16
+    },
+    {
+      "id": "s25",
+      "speaker": "bank",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ทฤษฎีที่สาม คือนายปิดไฟฉาย\nแล้วนอน",
+      "audio": "24-s25.mp3",
+      "start": 125.66,
+      "end": 129.74
+    },
+    {
+      "id": "s26",
+      "image": "images/04-flashlight-theory.png",
+      "text": "ตีสองสิบห้า เสียงเงียบไปเอง\nก้องหลับคาไฟฉาย\nแบงค์นอนไม่หลับทั้งคืน เพราะแสงไฟฉายส่องหน้า",
+      "audio": "25-s26.mp3",
+      "start": 130.24,
+      "end": 139.2
+    },
+    {
+      "id": "s27",
+      "chapter": {
+        "th": "คุยกับผีผ่านผนัง"
+      },
+      "image": "images/05-knock-talk.png",
+      "image_prompt": "Kong kneeling seriously in front of the wooden wall, knocking on it with one knuckle like a detective, his face full of determination; Bank sitting behind him holding a small notebook and pen as a tally keeper, pretending not to care but listening closely. Blue moonlight, mint glow, playful.",
+      "image_prompt_th": "ก้องคุกเข่าอย่างจริงจังหน้าผนังไม้ ใช้ข้อนิ้วเคาะผนังเหมือนนักสืบ หน้าตามุ่งมั่นเต็มที่ แบงค์นั่งด้านหลังถือสมุดเล่มเล็กกับปากกาคอยจด ทำท่าไม่สนใจแต่ตั้งใจฟังอยู่ แสงจันทร์สีฟ้า แสงเขียวมิ้นต์ ขี้เล่น",
+      "text": "คืนที่สอง ก้องเปลี่ยนแผน\nถ้าไล่ไม่ได้ ก็คุยกันดี ๆ",
+      "audio": "26-s27.mp3",
+      "start": 139.7,
+      "end": 144.9
+    },
+    {
+      "id": "s28",
+      "speaker": "kong",
+      "image": "images/05-knock-talk.png",
+      "text": "เคาะหนึ่งที แปลว่าใช่\nเคาะสองที แปลว่าไม่",
+      "audio": "27-s28.mp3",
+      "start": 145.4,
+      "end": 149.64
+    },
+    {
+      "id": "s29",
+      "speaker": "kong",
+      "image": "images/05-knock-talk.png",
+      "text": "[softly] ขอโทษนะครับ\nคุณเป็นผีหรือเปล่าครับ",
+      "audio": "28-s29.mp3",
+      "start": 150.14,
+      "end": 153.02
+    },
+    {
+      "id": "s30",
+      "image": "images/05-knock-talk.png",
+      "text": "ป๊อก… ป๊อก… ป๊อก… ป๊อก… ป๊อก…",
+      "audio": "29-s30.mp3",
+      "start": 153.52,
+      "end": 156.64
+    },
+    {
+      "id": "s31",
+      "speaker": "bank",
+      "image": "images/05-knock-talk.png",
+      "text": "ห้าที\nไม่มีในกติกา",
+      "audio": "30-s31.mp3",
+      "start": 157.14,
+      "end": 159.46
+    },
+    {
+      "id": "s32",
+      "speaker": "kong",
+      "image": "images/05-knock-talk.png",
+      "text": "แปลว่า ใช่มาก ๆ",
+      "audio": "31-s32.mp3",
+      "start": 159.96,
+      "end": 162.12
+    },
+    {
+      "id": "s33",
+      "speaker": "kong",
+      "image": "images/05-knock-talk.png",
+      "text": "คุณหิวไหมครับ",
+      "audio": "32-s33.mp3",
+      "start": 162.62,
+      "end": 163.66
+    },
+    {
+      "id": "s34",
+      "image": "images/05-knock-talk.png",
+      "text": "ป๊อก… ป๊อก… ป๊อก… ป๊อก… ป๊อก… ป๊อก…",
+      "audio": "33-s34.mp3",
+      "start": 164.16,
+      "end": 167.12
+    },
+    {
+      "id": "s35",
+      "speaker": "kong",
+      "image": "images/05-knock-talk.png",
+      "text": "หกที แบงค์ หิวมาก",
+      "audio": "34-s35.mp3",
+      "start": 167.62,
+      "end": 170.18
+    },
+    {
+      "id": "s36",
+      "speaker": "bank",
+      "image": "images/05-knock-talk.png",
+      "text": "[sighs] นายถามอะไร มันก็ตอบเยอะขึ้นเรื่อย ๆ\nนี่ไม่ใช่ผี นี่คือคนที่ไม่ได้ฟังนาย",
+      "audio": "35-s36.mp3",
+      "start": 170.68,
+      "end": 178.2
+    },
+    {
+      "id": "s37",
+      "image": "images/06-noodle-treaty.png",
+      "image_prompt": "A tiny peace offering placed neatly against the wooden wall: one cup of instant noodles with a pair of chopsticks laid on top and a small glass of milk tea; Kong and Bank kneeling politely in front of it, Kong with hands pressed together in a playful 'please be nice' pose, Bank side-eyeing him. Warm flashlight glow, comic and cosy, no religious objects.",
+      "image_prompt_th": "ของสงบศึกชิ้นเล็ก ๆ วางเรียบร้อยชิดผนังไม้ มาม่าถ้วยหนึ่งถ้วยมีตะเกียบวางข้างบน กับชานมแก้วเล็กหนึ่งแก้ว ก้องกับแบงค์คุกเข่าอย่างสุภาพตรงหน้า ก้องประนมมือแบบเล่น ๆ ทำท่าขอร้องให้ใจดี แบงค์เหลือบตามองก้อง แสงไฟฉายอุ่น ๆ ตลกและอบอุ่น ไม่มีวัตถุทางศาสนา",
+      "text": "ก้องเลยทำสิ่งที่คนไทยทำ เวลาไม่อยากมีเรื่องกับใคร",
+      "audio": "36-s37.mp3",
+      "start": 178.7,
+      "end": 183.1
+    },
+    {
+      "id": "s38",
+      "image": "images/06-noodle-treaty.png",
+      "text": "เลี้ยงข้าว",
+      "audio": "37-s38.mp3",
+      "start": 183.6,
+      "end": 184.8
+    },
+    {
+      "id": "s39",
+      "speaker": "kong",
+      "image": "images/06-noodle-treaty.png",
+      "text": "มาม่าหนึ่งถ้วย ชานมหนึ่งแก้ว\nถือว่าเราเป็นเพื่อนบ้านที่ดีนะครับ\nขอเคาะเบา ๆ หน่อย",
+      "audio": "38-s39.mp3",
+      "start": 185.3,
+      "end": 191.3
+    },
+    {
+      "id": "s40",
+      "speaker": "bank",
+      "image": "images/06-noodle-treaty.png",
+      "text": "นายรู้ไหม ชานมแก้วนั้น\nคือแก้วที่เราซื้อมาให้ตัวเอง",
+      "audio": "39-s40.mp3",
+      "start": 191.8,
+      "end": 196.12
+    },
+    {
+      "id": "s41",
+      "speaker": "kong",
+      "image": "images/06-noodle-treaty.png",
+      "text": "เพื่อความปลอดภัยของเราสองคน\nนายต้องเสียสละ",
+      "audio": "40-s41.mp3",
+      "start": 196.62,
+      "end": 199.9
+    },
+    {
+      "id": "s42",
+      "image": "images/06-noodle-treaty.png",
+      "text": "เช้าวันต่อมา มาม่ากับชานมยังอยู่ที่เดิม ไม่ขยับ\nแบงค์ดื่มชานมของตัวเอง ที่อุ่นเท่าอุณหภูมิห้องไปแล้ว",
+      "audio": "41-s42.mp3",
+      "start": 200.4,
+      "end": 209.92
+    },
+    {
+      "id": "s43",
+      "chapter": {
+        "th": "คืนที่สาม กลิ่นพริก"
+      },
+      "image": "images/07-chili-sneeze.png",
+      "image_prompt": "Both boys sneezing at the same time, eyes watering, faces scrunched, Kong's afro puffing out from the sneeze, tiny glowing red chili flakes and garlic sparkles drifting through the moonlit wooden room from a crack in the wall. Funny, energetic, medium two-shot.",
+      "image_prompt_th": "หนุ่มสองคนจามพร้อมกัน น้ำตาไหล หน้ายู่ ผมแอฟโฟรของก้องพองออกเพราะแรงจาม มีเกล็ดพริกแดงเรืองแสงเล็ก ๆ กับประกายกระเทียมลอยมาจากรอยแยกของผนังผ่านห้องไม้ที่มีแสงจันทร์ ตลก มีพลัง ภาพสองคนระยะกลาง",
+      "text": "คืนที่สาม\nก่อนเสียงเคาะจะมา\nมีอย่างอื่นมาก่อน",
+      "audio": "42-s43.mp3",
+      "start": 210.42,
+      "end": 215.06
+    },
+    {
+      "id": "s44",
+      "image": "images/07-chili-sneeze.png",
+      "text": "กลิ่น",
+      "audio": "43-s44.mp3",
+      "start": 215.56,
+      "end": 216.36
+    },
+    {
+      "id": "s45",
+      "image": "images/07-chili-sneeze.png",
+      "text": "กลิ่นพริกแห้งคั่ว กระเทียมเจียว\nลอยผ่านรอยแยกของผนังเข้ามา\nฮัดชิ้ว!",
+      "audio": "44-s45.mp3",
+      "start": 216.86,
+      "end": 223.26
+    },
+    {
+      "id": "s46",
+      "speaker": "kong",
+      "image": "images/07-chili-sneeze.png",
+      "text": "[gasps] ทฤษฎีที่สี่\nผีแม่ครัว!\nกำลังทำกับข้าวให้ลูกที่ตายไปแล้ว",
+      "audio": "45-s46.mp3",
+      "start": 223.76,
+      "end": 229.6
+    },
+    {
+      "id": "s47",
+      "speaker": "bank",
+      "image": "images/07-chili-sneeze.png",
+      "text": "ผีที่ไหน คั่วพริกจนเพื่อนบ้านจาม\nผีต้องการความเป็นส่วนตัวมากกว่านี้",
+      "audio": "46-s47.mp3",
+      "start": 230.1,
+      "end": 235.94
+    },
+    {
+      "id": "s48",
+      "speaker": "bank",
+      "image": "images/07-chili-sneeze.png",
+      "text": "ห้องข้าง ๆ มีคนอยู่ ก้อง\nกลิ่นมันมาจากห้องข้าง ๆ",
+      "audio": "47-s48.mp3",
+      "start": 236.44,
+      "end": 240.92
+    },
+    {
+      "id": "s49",
+      "speaker": "kong",
+      "image": "images/07-chili-sneeze.png",
+      "text": "ป้าเจ้าของห้องบอกว่าห้องข้าง ๆ เป็นห้องเก็บของ",
+      "audio": "48-s49.mp3",
+      "start": 241.42,
+      "end": 245.02
+    },
+    {
+      "id": "s50",
+      "image": "images/07-chili-sneeze.png",
+      "text": "สองคนมองหน้ากัน\nแล้วตัดสินใจเรื่องที่โง่ที่สุดของสัปดาห์",
+      "audio": "49-s50.mp3",
+      "start": 245.52,
+      "end": 250.4
+    },
+    {
+      "id": "s51",
+      "chapter": {
+        "th": "เปิดประตูห้องข้าง ๆ"
+      },
+      "image": "images/08-corridor-mop.png",
+      "image_prompt": "The narrow wooden corridor at 2 a.m. under a buzzing mint-green fluorescent tube: Bank in front holding his phone flashlight forward, deadpan; Kong hiding behind him gripping a floor mop like a sword, knees bent, afro trembling; at the end of the corridor a door with warm orange light glowing from under it. Comic tiptoe pose, wide.",
+      "image_prompt_th": "ทางเดินไม้แคบ ๆ ตอนตีสองใต้หลอดนีออนสีเขียวมิ้นต์ที่ส่งเสียงหึ่ง แบงค์อยู่ด้านหน้าชูไฟฉายมือถือไปข้างหน้า หน้านิ่ง ก้องหลบอยู่ข้างหลังกำไม้ถูพื้นเหมือนดาบ ย่อเข่า ผมแอฟโฟรสั่น สุดทางเดินมีประตูที่แสงสีส้มอุ่นเรืองลอดออกมาจากใต้ประตู ท่าย่องแบบตลก ภาพมุมกว้าง",
+      "text": "ตีหนึ่งห้าสิบแปด\nทางเดินชั้นสอง ไฟนีออนกะพริบเป็นจังหวะ\nเหมือนจงใจ",
+      "audio": "50-s51.mp3",
+      "start": 250.9,
+      "end": 257.38
+    },
+    {
+      "id": "s52",
+      "image": "images/08-corridor-mop.png",
+      "text": "แบงค์ถือไฟฉายมือถือ\nก้องถือไม้ถูพื้น\nเป็นอาวุธชิ้นเดียวที่หาได้ในห้อง",
+      "audio": "51-s52.mp3",
+      "start": 257.88,
+      "end": 264.52
+    },
+    {
+      "id": "s53",
+      "speaker": "bank",
+      "image": "images/08-corridor-mop.png",
+      "text": "[whispers] ไม้ถูพื้นจะช่วยอะไร",
+      "audio": "52-s53.mp3",
+      "start": 265.02,
+      "end": 266.94
+    },
+    {
+      "id": "s54",
+      "speaker": "kong",
+      "image": "images/08-corridor-mop.png",
+      "text": "[whispers] ถ้าเป็นผี เราตี\nถ้าเป็นคน เราถูพื้นให้ ขอโทษ",
+      "audio": "53-s54.mp3",
+      "start": 267.44,
+      "end": 272.32
+    },
+    {
+      "id": "s55",
+      "image": "images/08-corridor-mop.png",
+      "text": "ตีสองตรง\nป๊อก… ป๊อก… ป๊อก…\nดังมาจากหลังประตูบานนั้น",
+      "audio": "54-s55.mp3",
+      "start": 272.82,
+      "end": 278.18
+    },
+    {
+      "id": "s56",
+      "image": "images/08-corridor-mop.png",
+      "text": "แบงค์ยื่นมือไปเคาะ\nเสียงเคาะข้างในหยุด",
+      "audio": "55-s56.mp3",
+      "start": 278.68,
+      "end": 282.04
+    },
+    {
+      "id": "s57",
+      "image": "images/08-corridor-mop.png",
+      "text": "แล้วประตูก็เปิดออก",
+      "audio": "56-s57.mp3",
+      "start": 282.54,
+      "end": 284.54
+    },
+    {
+      "id": "s58",
+      "image": "images/09-auntie-reveal.png",
+      "image_prompt": "The door wide open revealing a cosy warm orange kitchen full of glass jars of red chili paste, steam and hanging garlic: a cheerful plump fictional Thai auntie in her sixties in a floral apron and hair net, holding a big stone mortar and wooden pestle, smiling wide; in the doorway Bank with phone light still raised, frozen, and Kong behind him with the mop drooping, mouth open. Warm, funny reveal, medium wide.",
+      "image_prompt_th": "ประตูเปิดกว้าง เผยให้เห็นครัวอบอุ่นแสงสีส้ม เต็มไปด้วยขวดโหลน้ำพริกสีแดง ไอน้ำ และกระเทียมแขวน ป้าคนไทยตัวอวบ อายุราวหกสิบ (ตัวละครสมมติ) ใส่ผ้ากันเปื้อนลายดอก สวมเน็ตคลุมผม ถือครกหินใบใหญ่กับสากไม้ ยิ้มกว้าง ที่ประตูแบงค์ยังชูไฟมือถือค้าง นิ่งไป ก้องอยู่ข้างหลังไม้ถูพื้นห้อยลง อ้าปากค้าง เฉลยแบบอบอุ่นและตลก ภาพระยะกลางค่อนกว้าง",
+      "text": "ป้าคนหนึ่ง ผ้ากันเปื้อนลายดอก\nถือสาก ยืนอยู่ในห้องที่เต็มไปด้วยขวดน้ำพริก\nกลิ่นหอมพุ่งออกมาเหมือนโดนกอด",
+      "audio": "57-s58.mp3",
+      "start": 285.04,
+      "end": 294.64
+    },
+    {
+      "id": "s59",
+      "image": "images/09-auntie-reveal.png",
+      "text": "อ้าว หนูห้องข้าง ๆ\nเสียงดังไปเหรอจ๊ะ\nป้าตำน้ำพริกไปขายตลาดเช้า ต้องเริ่มตีสองทุกวัน",
+      "audio": "58-s59.mp3",
+      "start": 295.14,
+      "end": 303.14
+    },
+    {
+      "id": "s60",
+      "speaker": "kong",
+      "image": "images/09-auntie-reveal.png",
+      "text": "[softly] ป้าครับ\nเมื่อคืนป้าเคาะตอบเราไหมครับ",
+      "audio": "59-s60.mp3",
+      "start": 303.64,
+      "end": 306.84
+    },
+    {
+      "id": "s61",
+      "image": "images/09-auntie-reveal.png",
+      "text": "ป้าหัวเราะ\nป้าไม่ได้ตอบใคร ป้าตำพริก\nพริกเยอะ ก็ตำเยอะ",
+      "audio": "60-s61.mp3",
+      "start": 307.34,
+      "end": 313.42
+    },
+    {
+      "id": "s62",
+      "speaker": "bank",
+      "image": "images/09-auntie-reveal.png",
+      "text": "[flatly] หิวมาก หกที\nคือพริกหกเม็ด",
+      "audio": "61-s62.mp3",
+      "start": 313.92,
+      "end": 317.68
+    },
+    {
+      "id": "s63",
+      "image": "images/09-auntie-reveal.png",
+      "text": "ป้าชี้ไปที่ถ้วยมาม่ากับชานม ที่ยังวางอยู่ฝั่งห้องพวกเขา",
+      "audio": "62-s63.mp3",
+      "start": 318.18,
+      "end": 322.82
+    },
+    {
+      "id": "s64",
+      "image": "images/09-auntie-reveal.png",
+      "text": "ป้าก็เห็นผนังมันบาง\nคิดว่าหนูจะให้ป้า แต่ป้าเข้าไปเอาไม่ได้",
+      "audio": "63-s64.mp3",
+      "start": 323.32,
+      "end": 328.92
+    },
+    {
+      "id": "s65",
+      "chapter": {
+        "th": "ทำไมห้องถึงถูก"
+      },
+      "image": "images/10-pounding-together.png",
+      "image_prompt": "Inside the warm orange kitchen: Kong pounding chili in the big stone mortar with wild enthusiasm, afro bouncing, tiny chili sparks flying; Bank sitting neatly at a small table filling and lidding glass jars in a perfect row, focused; the cheerful auntie laughing beside them holding a pot of sticky rice. Steam, hanging garlic, cosy medium-wide shot.",
+      "image_prompt_th": "ในครัวแสงส้มอบอุ่น ก้องตำพริกในครกหินใบใหญ่อย่างกระตือรือร้นสุด ๆ ผมแอฟโฟรเด้ง มีประกายพริกเล็ก ๆ กระเด็น แบงค์นั่งเรียบร้อยที่โต๊ะเล็ก ตักน้ำพริกใส่ขวดแล้วปิดฝาเรียงเป็นแถวเป๊ะ ตั้งใจมาก ป้าใจดีหัวเราะอยู่ข้าง ๆ ถือหม้อข้าวเหนียว ไอน้ำ กระเทียมแขวน ภาพระยะกลางค่อนกว้าง อบอุ่น",
+      "text": "ตีสองครึ่ง\nคนที่ถือไม้ถูพื้นมาสู้ผี\nกำลังตำน้ำพริกอยู่ในครัวของป้า",
+      "audio": "64-s65.mp3",
+      "start": 329.42,
+      "end": 335.98
+    },
+    {
+      "id": "s66",
+      "speaker": "kong",
+      "image": "images/10-pounding-together.png",
+      "text": "ป้าครับ ตำแบบนี้ถูกไหมครับ",
+      "audio": "65-s66.mp3",
+      "start": 336.48,
+      "end": 338.96
+    },
+    {
+      "id": "s67",
+      "image": "images/10-pounding-together.png",
+      "text": "ถูกจ้ะ แต่เบาหน่อย\nเดี๋ยวห้องข้าง ๆ ตื่น",
+      "audio": "66-s67.mp3",
+      "start": 339.46,
+      "end": 343.14
+    },
+    {
+      "id": "s68",
+      "speaker": "bank",
+      "image": "images/10-pounding-together.png",
+      "text": "[flatly] ห้องข้าง ๆ คือพวกเราครับ",
+      "audio": "67-s68.mp3",
+      "start": 343.64,
+      "end": 345.96
+    },
+    {
+      "id": "s69",
+      "image": "images/10-pounding-together.png",
+      "text": "แล้วป้าก็เฉลยเรื่องสุดท้าย\nที่ป้าเจ้าของห้องลืมบอก",
+      "audio": "68-s69.mp3",
+      "start": 346.46,
+      "end": 350.78
+    },
+    {
+      "id": "s70",
+      "image": "images/10-pounding-together.png",
+      "text": "ป้าคนนี้ คือพี่สาวของเจ้าของตึก\nใครเช่าห้องติดกับครัวนี้ ได้ราคาพิเศษ\nเพราะต้องทนเสียงสากตอนตีสอง",
+      "audio": "69-s70.mp3",
+      "start": 351.28,
+      "end": 360.32
+    },
+    {
+      "id": "s71",
+      "speaker": "kong",
+      "image": "images/10-pounding-together.png",
+      "text": "งั้นที่ห้องถูก ไม่ใช่เพราะผี",
+      "audio": "70-s71.mp3",
+      "start": 360.82,
+      "end": 363.62
+    },
+    {
+      "id": "s72",
+      "speaker": "bank",
+      "image": "images/10-pounding-together.png",
+      "text": "ห้องถูก เพราะรวมค่าแรงตำน้ำพริกไว้แล้ว\nนายเพิ่งเริ่มงานคืนแรก",
+      "audio": "71-s72.mp3",
+      "start": 364.12,
+      "end": 369.0
+    },
+    {
+      "id": "s73",
+      "chapter": {
+        "th": "ข้าวเหนียวตอนตีสาม"
+      },
+      "image": "images/11-stairs-sticky-rice.png",
+      "image_prompt": "3 a.m. on the old building's outdoor wooden stair landing: Bank and Kong sitting side by side eating sticky rice with small bowls of red chili paste, Kong's eyes watering from the spice but smiling, Bank calm with a tiny smile; warm orange light from the auntie's kitchen window behind them, a big soft moon above the rooftops, cool blue night. Calm, cosy medium shot.",
+      "image_prompt_th": "ตีสามบนชานพักบันไดไม้ด้านนอกตึกเก่า แบงค์กับก้องนั่งเคียงกันกินข้าวเหนียวกับน้ำพริกแดงถ้วยเล็ก ก้องน้ำตาไหลเพราะเผ็ดแต่ยังยิ้ม แบงค์ใจเย็นยิ้มนิด ๆ แสงส้มอุ่นจากหน้าต่างครัวของป้าอยู่ด้านหลัง พระจันทร์ดวงใหญ่นุ่ม ๆ เหนือหลังคา กลางคืนโทนฟ้าเย็น ภาพระยะกลาง สงบและอบอุ่น",
+      "text": "ตีสาม\nสองคนนั่งกินข้าวเหนียวน้ำพริกบนบันได\nค่าจ้างคืนแรก ได้มาสองถุง",
+      "audio": "72-s73.mp3",
+      "start": 369.5,
+      "end": 376.22
+    },
+    {
+      "id": "s74",
+      "speaker": "kong",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "[softly] แบงค์\nถ้าเมื่อกี้เป็นผีจริงอะ นายจะทำไง",
+      "audio": "73-s74.mp3",
+      "start": 376.72,
+      "end": 380.16
+    },
+    {
+      "id": "s75",
+      "speaker": "bank",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "ก็วิ่ง",
+      "audio": "74-s75.mp3",
+      "start": 380.66,
+      "end": 381.54
+    },
+    {
+      "id": "s76",
+      "speaker": "kong",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "ทิ้งเราเหรอ",
+      "audio": "75-s76.mp3",
+      "start": 382.04,
+      "end": 383.08
+    },
+    {
+      "id": "s77",
+      "speaker": "bank",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "[softly] วิ่งไปเอาไม้ถูพื้นอีกอัน\nแล้วกลับมายืนข้างนาย",
+      "audio": "76-s77.mp3",
+      "start": 383.58,
+      "end": 387.1
+    },
+    {
+      "id": "s78",
+      "speaker": "kong",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "[softly] …นายพูดแบบนี้ตอนตีสาม\nเราเชื่อนะ",
+      "audio": "77-s78.mp3",
+      "start": 387.6,
+      "end": 390.72
+    },
+    {
+      "id": "s79",
+      "speaker": "bank",
+      "image": "images/11-stairs-sticky-rice.png",
+      "text": "อย่าเชื่อเยอะ\nพรุ่งนี้ตีสอง ตาเราตำ",
+      "audio": "78-s79.mp3",
+      "start": 391.22,
+      "end": 394.82
+    }
+  ]
+}

@@ -12,10 +12,12 @@
       "time": "22:00",
       "url": "https://www.facebook.com/reel/1153037814252738",
       "video_id": "1153037814252738",
-      "views": 0,
+      "views": 4,
       "likes": 0,
       "saves": 0,
-      "version": "20261126-181951-image"
+      "version": "20261126-181951-image",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     },
     {
       "platform": "tiktok",
@@ -33,11 +35,13 @@
       "date": "2026-12-06",
       "time": "12:00",
       "url": "https://youtube.com/shorts/zWhmTvRNacA?feature=share",
-      "views": 0,
-      "likes": 0,
+      "views": 659,
+      "likes": 10,
       "saves": 0,
       "source": "web",
-      "version": "20261126-181951-image"
+      "version": "20261126-181951-image",
+      "comments": 1,
+      "stats_at": "2026-12-14T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

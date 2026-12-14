@@ -1,0 +1,665 @@
+{
+  "mode": "story",
+  "title": "ไอ้เพื่อนรัก #6: แคมป์ปิ้งตีสอง กับเสียงผีในป่า",
+  "tags": [
+    "bank",
+    "kong",
+    "comedy-ghost",
+    "camping",
+    "tent",
+    "forest",
+    "snoring",
+    "campfire",
+    "camp-dog",
+    "friend-line",
+    "comedy",
+    "season-1",
+    "th-only"
+  ],
+  "posts": [],
+  "languages": {
+    "th": {
+      "title": "ไอ้เพื่อนรัก #6: แคมป์ปิ้งตีสอง กับเสียงผีในป่า",
+      "tts": "elevenlabs",
+      "voice": "gbZNaSxK771GgOTJIKRB",
+      "model": "eleven_v4",
+      "language": "th",
+      "fallback": {
+        "tts": "edge",
+        "voice": "th-TH-PremwadeeNeural",
+        "rate": "-10%"
+      }
+    }
+  },
+  "pause_sec": 0.5,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "characters": [
+    "bank",
+    "kong"
+  ],
+  "image_refs": [
+    "content/my-friend/style-anchor.png"
+  ],
+  "style_anchor": false,
+  "image_rules": "painterly digital caricature illustration, NOT photorealistic, horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no numbers, no logos, no brand names, no watermarks, no real people, keep both characters and key objects well inside the frame with empty space around them, nothing cut off by the edges, calm slightly darker lower third for subtitles, funny and cosy, never scary: no ghosts shown, no creepy faces or shapes in the trees, no gore, no horror imagery",
+  "image_style": "painterly digital caricature illustration in the same style as the attached my-friend style anchor: soft brush rendering, clean readable silhouettes, big heads on small bodies, funny but likeable, wide cinematic 16:9 composition, original characters only, no text; a small campsite in a hill forest at night, a glowing campfire and a warm lantern inside a canvas tent against deep pine-green trees, silvery moonlight, fireflies, starry sky, palette campfire orange #E8833A, pine green #24473A, moonlight silver #C9D3DC, starry indigo #1B2140; both wear their usual outfits plus a light hoodie for the cold night",
+  "parallax": {
+    "margin": 0.04,
+    "zoom": 0.05,
+    "pan": 0.015
+  },
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "เสียงในป่า"
+      },
+      "image": "images/01-tent-awake.png",
+      "image_prompt": "Inside a small canvas tent lit by a warm lantern at 2 a.m.: Kong sitting bolt upright in his sleeping bag clutching it to his chin, eyes enormous, afro brushing the tent roof; Bank fast asleep beside him on his back, mouth slightly open, peaceful; outside the tent fabric only soft dark tree shapes and moonlight. Funny, cosy, not scary. Medium two-shot.",
+      "image_prompt_th": "ในเต็นท์ผ้าใบเล็ก ๆ ที่มีตะเกียงส่องแสงอุ่นตอนตีสอง ก้องลุกนั่งตัวตรงในถุงนอน ดึงถุงนอนขึ้นมาถึงคาง ตาโตมาก ผมแอฟโฟรแตะหลังคาเต็นท์ แบงค์หลับสนิทนอนหงายอยู่ข้าง ๆ อ้าปากนิดหน่อย สงบมาก นอกผ้าเต็นท์มีแค่เงาต้นไม้มืด ๆ นุ่ม ๆ กับแสงจันทร์ ตลก อบอุ่น ไม่น่ากลัว ภาพสองคนระยะกลาง",
+      "text": {
+        "th": "ตีสองตรง ในป่าบนดอย\nฮื้อออออ… ครืดดดด…"
+      }
+    },
+    {
+      "id": "s02",
+      "speaker": "kong",
+      "image": "images/01-tent-awake.png",
+      "text": {
+        "th": "[whispers] ได้ยินไหม\nใครก็ได้ ได้ยินไหม"
+      }
+    },
+    {
+      "id": "s03",
+      "image": "images/01-tent-awake.png",
+      "text": {
+        "th": "ไม่มีใครได้ยิน\nเพราะคนเดียวที่อยู่ในเต็นท์กับก้อง\nกำลังหลับสบายที่สุดในชีวิต"
+      }
+    },
+    {
+      "id": "s04",
+      "image": "images/01-tent-awake.png",
+      "text": {
+        "th": "และนี่คือทริปแคมป์ปิ้งครั้งแรกของสองคนนี้\nทริปที่ก้องเป็นคนชวนเอง"
+      }
+    },
+    {
+      "id": "s05",
+      "chapter": {
+        "th": "กฎข้อเดียวของแบงค์"
+      },
+      "image": "images/02-campfire-evening.png",
+      "image_prompt": "Early evening at a small forest campsite: Kong proudly holding up a long stick with a toasted bread roll over a crackling campfire, grinning; Bank kneeling beside a lopsided half-built canvas tent, holding a tent pole the wrong way, deadpan; pine trees, first stars, warm fire glow against deep green. Wide shot.",
+      "image_prompt_th": "ตอนหัวค่ำที่ลานกางเต็นท์เล็ก ๆ ในป่า ก้องชูไม้ยาวเสียบขนมปังปิ้งเหนือกองไฟที่ปะทุอยู่อย่างภูมิใจ ยิ้มกว้าง แบงค์คุกเข่าข้างเต็นท์ผ้าใบที่กางได้ครึ่งเดียวและเอียง ถือเสาเต็นท์กลับด้าน หน้านิ่ง ต้นสน ดาวดวงแรก แสงไฟอุ่นตัดกับสีเขียวเข้ม ภาพมุมกว้าง",
+      "text": {
+        "th": "หกโมงเย็น\nก้องประกาศว่า ชีวิตคนเมืองต้องได้กลับไปหาธรรมชาติบ้าง"
+      }
+    },
+    {
+      "id": "s06",
+      "speaker": "kong",
+      "image": "images/02-campfire-evening.png",
+      "text": {
+        "th": "ธรรมชาติ แบงค์\nไม่มีแจ้งเตือน ไม่มีหัวหน้า\nมีแต่เรากับดาว"
+      }
+    },
+    {
+      "id": "s07",
+      "speaker": "bank",
+      "image": "images/02-campfire-evening.png",
+      "text": {
+        "th": "มีแต่เรากับยุง\nแล้วก็เต็นท์ที่นายซื้อมา โดยไม่มีคู่มือ"
+      }
+    },
+    {
+      "id": "s08",
+      "image": "images/02-campfire-evening.png",
+      "text": {
+        "th": "แบงค์ใช้เวลากางเต็นท์ชั่วโมงครึ่ง\nก้องใช้เวลาเดียวกันนั้น ปิ้งขนมปังไปสิบสองแผ่น"
+      }
+    },
+    {
+      "id": "s09",
+      "image": "images/03-no-ghost-rule.png",
+      "image_prompt": "By the campfire after dark: Kong leaning forward with wide eyes and wiggling fingers, mouth open, about to tell a story; Bank across the fire holding up one flat palm like a traffic officer, firmly saying stop, deadpan; sparks rising, faces lit orange, dark pine forest behind. Medium two-shot across the fire.",
+      "image_prompt_th": "ข้างกองไฟหลังฟ้ามืด ก้องโน้มตัวมาข้างหน้า ตาโต กระดิกนิ้ว อ้าปากกำลังจะเล่าเรื่อง แบงค์อยู่อีกฝั่งของกองไฟ ยกฝ่ามือขึ้นเหมือนตำรวจจราจร สั่งหยุดอย่างหนักแน่น หน้านิ่ง ประกายไฟลอยขึ้น หน้าโดนแสงส้มจากไฟ ป่าสนมืด ๆ ด้านหลัง ภาพสองคนระยะกลางข้ามกองไฟ",
+      "text": {
+        "th": "สามทุ่ม รอบกองไฟ\nก้องโน้มตัวมาข้างหน้า แล้วเริ่มด้วยเสียงต่ำ"
+      }
+    },
+    {
+      "id": "s10",
+      "speaker": "kong",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "รู้ไหม ป่าแถวนี้ เมื่อสามสิบปีก่อน…"
+      }
+    },
+    {
+      "id": "s11",
+      "speaker": "bank",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "หยุด\nกฎข้อเดียวของทริปนี้\nห้ามเล่าเรื่องผี"
+      }
+    },
+    {
+      "id": "s12",
+      "speaker": "kong",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "นายกลัวเหรอ"
+      }
+    },
+    {
+      "id": "s13",
+      "speaker": "bank",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "เราไม่กลัว\nนายนั่นแหละกลัว\nนายเล่าเอง แล้วนายก็นอนไม่หลับเอง ทุกครั้ง"
+      }
+    },
+    {
+      "id": "s14",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "ก้องอยากเถียง\nแต่ประวัติศาสตร์ไม่เข้าข้างเขา"
+      }
+    },
+    {
+      "id": "s15",
+      "speaker": "bank",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "ค่ายลูกเสือ ม.สอง\nนายเล่าเรื่องผีห้องน้ำ\nแล้วนายก็ไม่ยอมเข้าห้องน้ำสามวัน"
+      }
+    },
+    {
+      "id": "s16",
+      "speaker": "kong",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "[offended] นั่นคือการฝึกความอดทน"
+      }
+    },
+    {
+      "id": "s17",
+      "image": "images/03-no-ghost-rule.png",
+      "text": {
+        "th": "สี่ทุ่ม แบงค์มุดเข้าเต็นท์\nแล้วหลับภายในเวลาสี่สิบวินาที\nเหมือนมีปุ่มปิด"
+      }
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ฮื้ออออ ครืดดด"
+      },
+      "image": "images/04-afro-peek.png",
+      "image_prompt": "Kong's big round afro and wide eyes poking out of the zipped tent flap into the moonlit pine forest, listening hard, one hand cupped behind his ear; silver moonlight, fireflies drifting, the dying campfire glowing softly; the forest is calm and pretty, nothing scary. Medium shot from outside the tent.",
+      "image_prompt_th": "ผมแอฟโฟรกลมโตกับตาโต ๆ ของก้องโผล่ออกมาจากประตูเต็นท์ที่รูดซิปไว้ มองออกไปในป่าสนที่มีแสงจันทร์ ตั้งใจฟังสุด ๆ มือหนึ่งป้องหู แสงจันทร์สีเงิน หิ่งห้อยลอย กองไฟที่ใกล้มอดเรืองแสงเบา ๆ ป่าดูสงบและสวย ไม่มีอะไรน่ากลัว ภาพระยะกลางจากนอกเต็นท์",
+      "text": {
+        "th": "ตีหนึ่งห้าสิบ\nก้องยังไม่หลับ\nเพราะเรื่องผีที่ไม่ได้เล่า มันยังวนอยู่ในหัว"
+      }
+    },
+    {
+      "id": "s19",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "แล้วตีสองตรง เสียงนั้นก็มา"
+      }
+    },
+    {
+      "id": "s20",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "ฮื้อออออ… ครืดดดด…\nยาว ลึก เหมือนอะไรบางอย่างกำลังหายใจ\nอยู่ใกล้มาก"
+      }
+    },
+    {
+      "id": "s21",
+      "speaker": "kong",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "[whispers] ทฤษฎีที่หนึ่ง\nผีเจ้าป่า ไม่พอใจที่เราปิ้งขนมปังไหม้"
+      }
+    },
+    {
+      "id": "s22",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "ก้องโผล่หัวออกไปนอกเต็นท์\nป่าเงียบ หิ่งห้อยลอยช้า ๆ\nสวยจนไม่น่ามีอะไรน่ากลัวอยู่ในนั้น"
+      }
+    },
+    {
+      "id": "s23",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "แต่พอหดหัวกลับเข้ามา\nฮื้อออออ… ครืดดดด…"
+      }
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/04-afro-peek.png",
+      "text": {
+        "th": "[whispers] ทฤษฎีที่สอง\nมันอยู่ในเต็นท์"
+      }
+    },
+    {
+      "id": "s25",
+      "chapter": {
+        "th": "จิ้มแบงค์"
+      },
+      "image": "images/05-poke-bank.png",
+      "image_prompt": "Inside the lantern-lit tent: Kong poking sleeping Bank's round cheek with one long finger from as far away as possible, his body leaning back in fear; Bank waking with one narrow eye open, deeply annoyed, hair messy on one side. Comic medium two-shot, warm lantern light.",
+      "image_prompt_th": "ในเต็นท์ที่มีแสงตะเกียง ก้องยื่นนิ้วยาว ๆ จิ้มแก้มกลม ๆ ของแบงค์ที่กำลังหลับ จากระยะไกลที่สุดเท่าที่ทำได้ ตัวเอนหนีเพราะกลัว แบงค์ตื่นขึ้นลืมตาหยีข้างเดียว หงุดหงิดสุด ๆ ผมยุ่งไปข้างหนึ่ง ภาพสองคนระยะกลางตลก แสงตะเกียงอุ่น",
+      "text": {
+        "th": "ก้องยื่นนิ้วไปจิ้มแก้มแบงค์\nจิ้มที่หนึ่ง"
+      }
+    },
+    {
+      "id": "s26",
+      "speaker": "bank",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "[groans] อะไร"
+      }
+    },
+    {
+      "id": "s27",
+      "speaker": "kong",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "[whispers] มีเสียง\nเสียงเหมือนอะไรหายใจ ฮื้ออออ ครืดดด"
+      }
+    },
+    {
+      "id": "s28",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "สองคนนั่งฟัง\nหนึ่งนาที สองนาที"
+      }
+    },
+    {
+      "id": "s29",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "เงียบ\nมีแต่เสียงจิ้งหรีดกับลมผ่านยอดสน"
+      }
+    },
+    {
+      "id": "s30",
+      "speaker": "bank",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "[flatly] ไม่มีอะไร\nนายฟังเรื่องผีที่ตัวเองไม่ได้เล่า"
+      }
+    },
+    {
+      "id": "s31",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "แบงค์นอนลง หลับภายในสี่สิบวินาทีเท่าเดิม\nแล้วอีกหนึ่งนาทีต่อมา\nฮื้อออออ… ครืดดดด…"
+      }
+    },
+    {
+      "id": "s32",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "จิ้มที่สอง แบงค์ตื่น เสียงหาย\nจิ้มที่สาม แบงค์ตื่น เสียงหาย\nจิ้มที่สี่ ห้า หก…"
+      }
+    },
+    {
+      "id": "s33",
+      "speaker": "kong",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "[gasps] ทฤษฎีที่สาม\nผีกลัวนาย!\nนายตื่นเมื่อไหร่ มันหนีทุกที"
+      }
+    },
+    {
+      "id": "s34",
+      "speaker": "bank",
+      "image": "images/05-poke-bank.png",
+      "text": {
+        "th": "ทฤษฎีที่สี่\nนายจิ้มเราอีกที เราจะกลายเป็นผีเอง"
+      }
+    },
+    {
+      "id": "s35",
+      "chapter": {
+        "th": "ยันต์กันผีชื่อแบงค์"
+      },
+      "image": "images/06-keep-awake.png",
+      "image_prompt": "Inside the tent: Kong cheerfully shuffling a deck of plain playing cards (no symbols or numbers visible), a flask of hot cocoa and snacks spread out like a party; Bank sitting against the tent wall barely awake, head drooping sideways, eyes almost shut, holding a single card upside down. Lantern glow, comic medium shot.",
+      "image_prompt_th": "ในเต็นท์ ก้องสับไพ่สำรับเรียบ ๆ อย่างร่าเริง (ไม่เห็นสัญลักษณ์หรือตัวเลข) มีกระติกโกโก้ร้อนกับขนมวางเต็มเหมือนปาร์ตี้ แบงค์นั่งพิงผนังเต็นท์ แทบไม่ตื่น หัวเอียงตกไปข้างหนึ่ง ตาแทบปิด ถือไพ่ใบเดียวกลับหัว แสงตะเกียง ภาพระยะกลางตลก",
+      "text": {
+        "th": "ตีสองครึ่ง\nก้องได้ข้อสรุปทางวิทยาศาสตร์\nถ้าแบงค์ตื่น ผีไม่มา"
+      }
+    },
+    {
+      "id": "s36",
+      "speaker": "kong",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "แบงค์ คืนนี้นายห้ามหลับ\nนายคือยันต์กันผีของเรา"
+      }
+    },
+    {
+      "id": "s37",
+      "speaker": "bank",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "[sighs] เราจ่ายค่าที่กางเต็นท์\nมาเป็นยันต์ให้นายเหรอ"
+      }
+    },
+    {
+      "id": "s38",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "ก้องเปิดกระติกโกโก้\nแจกขนม สับไพ่\nจัดปาร์ตี้ในเต็นท์ เพื่อให้แบงค์ตาสว่าง"
+      }
+    },
+    {
+      "id": "s39",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "ตาแรก แบงค์ชนะ\nตาที่สอง แบงค์ชนะ\nตาที่สาม แบงค์หลับคาไพ่"
+      }
+    },
+    {
+      "id": "s40",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "ฮื้อออออ… ครืดดดด…"
+      }
+    },
+    {
+      "id": "s41",
+      "speaker": "kong",
+      "image": "images/06-keep-awake.png",
+      "text": {
+        "th": "[whispers] ไม่นะ ยันต์หมดฤทธิ์"
+      }
+    },
+    {
+      "id": "s42",
+      "image": "images/07-phone-record.png",
+      "image_prompt": "Close-up in the dim tent: Kong lying flat and slowly holding his phone out at arm's length toward the sleeping Bank's face like a brave reporter, the screen showing only a red glowing dot and a sound-wave shape (no text); Kong's face determined and terrified at once, Bank peaceful. Lantern turned low, moonlight through the fabric.",
+      "image_prompt_th": "ภาพใกล้ในเต็นท์สลัว ๆ ก้องนอนราบ ค่อย ๆ ยื่นมือถือสุดแขนไปทางหน้าแบงค์ที่กำลังหลับ เหมือนนักข่าวผู้กล้าหาญ บนจอมีแค่จุดสีแดงเรืองแสงกับรูปคลื่นเสียง (ไม่มีตัวหนังสือ) หน้าก้องมุ่งมั่นและกลัวไปพร้อมกัน แบงค์หลับสงบ ตะเกียงหรี่ลง แสงจันทร์ลอดผ้าเต็นท์",
+      "text": {
+        "th": "ก้องตัดสินใจ ทำสิ่งที่คนกล้าหาญทำกัน\nเก็บหลักฐาน"
+      }
+    },
+    {
+      "id": "s43",
+      "image": "images/07-phone-record.png",
+      "text": {
+        "th": "เขากดอัดเสียงในโทรศัพท์\nแล้วค่อย ๆ ยื่นมือออกไปในความมืด\nเพื่อจับเสียงผีให้ชัดที่สุด"
+      }
+    },
+    {
+      "id": "s44",
+      "image": "images/07-phone-record.png",
+      "text": {
+        "th": "ทางซ้าย เสียงเบาลง\nทางขวา เบาลงอีก\nตรงกลาง ใกล้หน้าแบงค์… ดังที่สุด"
+      }
+    },
+    {
+      "id": "s45",
+      "image": "images/07-phone-record.png",
+      "text": {
+        "th": "ก้องหยุดนิ่ง\nมองโทรศัพท์ มองแบงค์\nมองโทรศัพท์อีกที"
+      }
+    },
+    {
+      "id": "s46",
+      "chapter": {
+        "th": "หลักฐาน"
+      },
+      "image": "images/08-playback.png",
+      "image_prompt": "Both boys sitting up in the tent, Kong triumphantly pointing at Bank with one long finger and holding the glowing phone up like evidence in court, huge grin; Bank wide awake now, arms crossed, cheeks flushed, eyes narrowed in total denial. Lantern bright again, comic medium two-shot.",
+      "image_prompt_th": "สองหนุ่มลุกนั่งในเต็นท์ ก้องชี้นิ้วยาว ๆ ไปที่แบงค์อย่างผู้ชนะ ชูมือถือที่เรืองแสงเหมือนหลักฐานในศาล ยิ้มกว้างมาก แบงค์ตาสว่างแล้ว กอดอก แก้มแดง หรี่ตาปฏิเสธเต็มที่ ตะเกียงสว่างอีกครั้ง ภาพสองคนระยะกลางตลก",
+      "text": {
+        "th": "จิ้มที่สิบเจ็ด\nแบงค์ตื่น พร้อมหน้าที่หงุดหงิดที่สุดของปี"
+      }
+    },
+    {
+      "id": "s47",
+      "speaker": "kong",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "ฟังนี่\nฟังให้ดี"
+      }
+    },
+    {
+      "id": "s48",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "เสียงจากโทรศัพท์\nเสียงจิ้งหรีด เสียงลม\nเสียงก้องกระซิบว่า ทางซ้าย… ทางขวา…\nแล้วก็ ฮื้อออออ… ครืดดดด…"
+      }
+    },
+    {
+      "id": "s49",
+      "speaker": "kong",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "ผีเจ้าป่า\nคือนาย\nนายกรน แบงค์"
+      }
+    },
+    {
+      "id": "s50",
+      "speaker": "bank",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "[flatly] เราไม่กรน"
+      }
+    },
+    {
+      "id": "s51",
+      "speaker": "kong",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "มันออกมาจากจมูกนาย\nห่างจากโทรศัพท์สองนิ้ว"
+      }
+    },
+    {
+      "id": "s52",
+      "speaker": "bank",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "นั่นคือการหายใจอย่างมั่นใจ\nไม่ใช่การกรน"
+      }
+    },
+    {
+      "id": "s53",
+      "speaker": "kong",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "สิบปีที่เรารู้จักกัน\nนายไม่เคยบอกเราเลย"
+      }
+    },
+    {
+      "id": "s54",
+      "speaker": "bank",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "สิบปี นายไม่เคยนอนเต็นท์เดียวกับเรา\nแล้วก็ไม่เคยมีใครจิ้มแก้มเราสิบเจ็ดครั้ง"
+      }
+    },
+    {
+      "id": "s55",
+      "chapter": {
+        "th": "เสียงที่สอง"
+      },
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "ก้องหัวเราะจนน้ำตาไหล\nแบงค์ยังกอดอก ไม่ยอมรับ\nแล้วทั้งสองคนก็เงียบไปพร้อมกัน"
+      }
+    },
+    {
+      "id": "s56",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "เพราะทั้งสองคน ตื่นอยู่\nแต่เสียงนั้นยังดังอยู่"
+      }
+    },
+    {
+      "id": "s57",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "ฮื้อออออ… ครืดดดด…\nจากนอกเต็นท์\nข้าง ๆ ประตู"
+      }
+    },
+    {
+      "id": "s58",
+      "speaker": "kong",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "[whispers] แบงค์…\nนายอยู่ตรงนี้"
+      }
+    },
+    {
+      "id": "s59",
+      "speaker": "bank",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "[whispers] เราอยู่ตรงนี้"
+      }
+    },
+    {
+      "id": "s60",
+      "image": "images/08-playback.png",
+      "text": {
+        "th": "แบงค์ยื่นมือไปรูดซิปประตูเต็นท์\nช้าที่สุดเท่าที่ซิปเคยถูกรูดมา"
+      }
+    },
+    {
+      "id": "s61",
+      "image": "images/09-camp-dog.png",
+      "image_prompt": "View from inside the tent through the opened zipper door: a chubby fluffy brown campsite dog curled up asleep right against the tent in the moonlight, snoring with little comic puffs of breath, paws twitching; Bank's and Kong's heads peeking out side by side at the bottom of the frame, Kong's afro filling half the doorway, both faces melting from fear into delight. Moonlight, fireflies, cosy.",
+      "image_prompt_th": "มองจากในเต็นท์ผ่านประตูที่รูดซิปเปิดแล้ว หมาประจำลานกางเต็นท์ตัวอ้วนขนฟูสีน้ำตาลนอนขดหลับชิดเต็นท์อยู่ใต้แสงจันทร์ กรนพร้อมไอลมหายใจเล็ก ๆ แบบการ์ตูน อุ้งเท้ากระตุก หัวของแบงค์กับก้องโผล่ออกมาเคียงกันที่ขอบล่างของภาพ ผมแอฟโฟรของก้องบังประตูไปครึ่งหนึ่ง หน้าทั้งคู่ค่อย ๆ เปลี่ยนจากกลัวเป็นเอ็นดู แสงจันทร์ หิ่งห้อย อบอุ่น",
+      "text": {
+        "th": "หน้าประตูเต็นท์\nหมาสีน้ำตาลตัวอ้วน ขนฟู\nนอนขดชิดผ้าเต็นท์ เพราะตรงนี้อุ่นที่สุด"
+      }
+    },
+    {
+      "id": "s62",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "และกำลังกรน\nฮื้อออออ… ครืดดดด…\nเป็นจังหวะเดียวกับแบงค์ เป๊ะ"
+      }
+    },
+    {
+      "id": "s63",
+      "speaker": "kong",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "[softly] คืนนี้ไม่มีผี\nมีแต่คนกรนสองตัว"
+      }
+    },
+    {
+      "id": "s64",
+      "speaker": "bank",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "ตัวเดียว\nเราไม่กรน"
+      }
+    },
+    {
+      "id": "s65",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "หมาลืมตาขึ้นมาข้างหนึ่ง\nมองสองคน แล้วกระดิกหางสองที\nเหมือนจะบอกว่า ตัวเราเป็นพยานได้"
+      }
+    },
+    {
+      "id": "s66",
+      "speaker": "kong",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "เห็นไหม เขาบอกว่านายกรน"
+      }
+    },
+    {
+      "id": "s67",
+      "speaker": "bank",
+      "image": "images/09-camp-dog.png",
+      "text": {
+        "th": "เขาบอกว่าหิว\nนายปิ้งขนมปังไปสิบสองแผ่น เหลือสักแผ่นไหม"
+      }
+    },
+    {
+      "id": "s68",
+      "chapter": {
+        "th": "เช้าแรกบนดอย"
+      },
+      "image": "images/10-misty-dawn.png",
+      "image_prompt": "Dawn at the forest campsite with soft mist over the hills: Bank and Kong sitting side by side on a log wrapped in their sleeping bags, holding steaming cups, the chubby brown dog asleep between them with its head on Bank's lap; pale pink and silver sky, pine silhouettes, smoke curling from the last embers. Calm, warm wide shot.",
+      "image_prompt_th": "รุ่งเช้าที่ลานกางเต็นท์ในป่า หมอกบาง ๆ คลุมเนินเขา แบงค์กับก้องนั่งเคียงกันบนขอนไม้ ห่มถุงนอน ถือแก้วเครื่องดื่มร้อนที่มีไอลอย หมาสีน้ำตาลตัวอ้วนหลับอยู่ตรงกลาง หัวพาดตักแบงค์ ฟ้าสีชมพูอ่อนกับเงิน เงาต้นสน ควันลอยจากถ่านไฟที่เหลือ ภาพกว้าง สงบและอบอุ่น",
+      "text": {
+        "th": "ตีห้าครึ่ง หมอกลงเต็มเขา\nสองคนนั่งห่มถุงนอนบนขอนไม้\nหมาสีน้ำตาลหลับอยู่ตรงกลาง เพราะได้ขนมปังไปสามแผ่น"
+      }
+    },
+    {
+      "id": "s69",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "ทั้งคืนไม่มีใครได้นอน\nแต่ไม่มีใครบ่นเลยสักคำ"
+      }
+    },
+    {
+      "id": "s70",
+      "speaker": "kong",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "[softly] แบงค์\nขอบใจนะ ที่ยอมตื่นทั้งคืนเป็นเพื่อนเรา"
+      }
+    },
+    {
+      "id": "s71",
+      "speaker": "bank",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "เราไม่ได้ยอม\nนายจิ้มเราสิบเจ็ดครั้ง"
+      }
+    },
+    {
+      "id": "s72",
+      "speaker": "bank",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "[softly] ทริปหน้า ถ้านายกลัว ปลุกได้เลย\nไม่ต้องนับ"
+      }
+    },
+    {
+      "id": "s73",
+      "speaker": "kong",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "งั้นทริปหน้านายก็อย่ากรน"
+      }
+    },
+    {
+      "id": "s74",
+      "speaker": "bank",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "เราไม่กรน"
+      }
+    },
+    {
+      "id": "s75",
+      "image": "images/10-misty-dawn.png",
+      "text": {
+        "th": "หมาบนตักแบงค์ กรนขึ้นมาหนึ่งที\nฮื้อออออ… ครืดดดด…\nเหมือนจะตอบแทน"
+      }
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261213-005556-0wlb",
+    "session": "d3d9d435-77c1-5fb8-b71a-bdf870b595ca"
+  }
+}

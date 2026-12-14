@@ -1,0 +1,243 @@
+{
+  "at": "2026-12-12T23:49+07:00",
+  "video": "003-2026-12-12-fast-reply-theory-image.mp4",
+  "score": 7.5,
+  "summary": "จุดแข็งคือบทกระชับ ทฤษฎีจับแบงค์ได้เองในสามวิแล้วพลิกกลับในประโยคท้าย มุกครบ จริงใจหนึ่งประโยคตรงโทนช่อง และภาพเตียงสองชั้นแสงจอสวย ตัวละครตรงกันทุกภาพ ปัญหาใหญ่สุดคือภาพ countdown ที่แบงค์ยิ้มถือมือถืออยู่แล้วก่อนโดนจับ ทำให้มุกช็อกลดลง และซับใน button ทับหน้าก้อง ส่วนเสียงเบาไปเล็กน้อย (-24.5 LUFS)",
+  "bad": 0,
+  "warn": 7,
+  "verdict": "warn",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "28.8s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "warn",
+      "detail": "images/01-hook.png มืด (ค่าเฉลี่ย 37/255)",
+      "segment": "hook",
+      "fix": "regen ให้สว่างขึ้น: เพิ่มแหล่งแสงที่ตัวละคร/ใบหน้า (rim light, จอมือถือ, โคมไฟ)"
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "warn",
+      "detail": "-24.5 LUFS (ช่องปกติ -21 ถึง -23)",
+      "segment": "",
+      "fix": "เสียงเบากว่าคลิปอื่นของช่อง ลองเพิ่มเสียงพากย์/ลดเพลง"
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 89% · ได้ยิน: คนที่ตอบแชทตอนตี 2 ภายใน 10 วิ คือคนเหงาที่สุด ไร้ฝาระ นอนได้แล้ว งั้น พี่สูตร ทักไปแล้ว 1...2... อ่านแล้ว ตอบแล้ว 3 วิ ใครวะ เน็ตแปรงเฉยๆ เน็ตแรง หรือใจว่าง ก็",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุกใน 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยทฤษฎีทันที หน้าก้องตาโตชูนิ้ว ไม่มีอินโทร แต่ประโยคยาว ~3 วิ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ใน 3 วิ",
+      "status": "ok",
+      "segment": "escalate",
+      "detail": "\"จริงไหม\" ตั้งคำถามตั้งแต่ hook แล้วก้อง \"งั้นพิสูจน์\" ปิด loop ที่ caught",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ทวิสต์/มุกปิด",
+      "status": "ok",
+      "segment": "button",
+      "detail": "แบงค์โดนจับ (ราว 40%) + ประโยคจริงใจ + พลิกทฤษฎีกลับใส่ก้องตอนจบ ตรงโครง Kishōtenketsu ของซีรีส์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนซีรีส์/ภาษา",
+      "status": "ok",
+      "segment": "",
+      "detail": "แซวกันแบบเพื่อน ใช้ เรา/นาย สะอาด จริงใจแค่บรรทัดเดียวแล้วกลับมาแซว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนก่อนหน้า",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซีรีส์มี 2 ตอน สถานที่ใหม่ (โฮสเทล ในร่ม แสงจอ) ต่างจาก 001/002 หัวข้อไม่ซ้ำ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของมุก",
+      "status": "warn",
+      "segment": "countdown",
+      "detail": "แบงค์ยิ้มกวนถือมือถือจอสว่างชะโงกมาเห็นชัด ทั้งที่บทต้องการ \"เงาแบงค์ชะงัก\" ก่อนโดนจับ ทำให้ caught ไม่ช็อกเท่าที่ควร",
+      "fix": "regen เป็นแสงจอลอดช่องไม้ เห็นแค่เงา/มือแบงค์ ไม่เห็นหน้ายิ้ม",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของฉาก",
+      "status": "warn",
+      "segment": "honest",
+      "detail": "แบงค์นอนเตียงเดี่ยวมีหัวเตียงเหล็ก ไม่เหมือนเตียงบนของเตียงสองชั้น ส่วน excuse แบงค์นั่งพื้น/เตียงล่าง ฉากกระโดดเล็กน้อย",
+      "fix": "ยอมรับได้ ถ้า regen ให้ระบุ top bunk with guard rail",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครตรงแบบ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ก้องแอฟโฟร ไฝ นาฬิกาขาว เสื้อลายใบไม้ แบงค์หน้ากลม เสื้อฟ้า กระเป๋าสะพาย สายข้อมือแดง ตรงทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ/กายวิภาค",
+      "status": "ok",
+      "segment": "countdown",
+      "detail": "ไม่เห็นนิ้วเกิน/มือผิดรูปชัดเจน มือก้องนับสองนิ้วปกติ (ควรให้คนดูซ้ำอีกครั้ง)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "จอมือถือว่าง ไม่มีตัวอักษร/โลโก้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่าง",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "ภาพมืด (เฉลี่ย 37/255) แต่หน้าก้องสว่างอ่านง่ายบนมือถือ ครึ่งบนดำจม",
+      "fix": "ยกเงา/exposure ภาพ 01 เล็กน้อย หรือปล่อยไว้ได้",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย/เซฟโซน",
+      "status": "warn",
+      "segment": "button",
+      "detail": "ซับล่างทับปาก/หน้าก้องพอดี ส่วนอื่นอยู่ในเซฟโซนแต่ตัวอักษรค่อนข้างเล็กบนจอโทรศัพท์",
+      "fix": "ใช้ subtitles center เฉพาะ segment นี้ หรือ regen ให้ก้องอยู่สูงขึ้น/ต่ำลงจากแถบซับ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "warn",
+      "segment": "",
+      "detail": "-24.5 LUFS เบากว่าช่อง (-21 ถึง -23)",
+      "fix": "normalize ไป -22 LUFS ก่อนโพสต์",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "segment": "",
+      "detail": "ตรง 89% คำที่เพี้ยนมาจาก STT ไม่ใช่เสียงพากย์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงเนื้อหา",
+      "status": "ok",
+      "segment": "",
+      "detail": "ทฤษฎีถูกทดสอบจริงในคลิป ตอบสามวิจริง ไม่หลอกคลิก แคปชัน FB จบด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบทุกแพลตฟอร์ม (YT Altered content, TikTok AI-generated, FB AI info)",
+      "fix": "อย่าลืมติ๊กป้าย AI ใน Meta หาก publish_fb ทำไม่สำเร็จ",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "สถานที่/แสง/มุมกล้องต่างจากตอนก่อน บทสนทนาสองเสียงไม่ใช่สไลด์โชว์ซ้ำแม่แบบ",
+      "fix": "รักษาการหมุนสถานที่ตาม series.md",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "countdown",
+      "reason": "แบงค์ยิ้มรู้ทันก่อนโดนจับ ทำลายจังหวะช็อกของ caught",
+      "prompt_hint": "Bank is NOT visible except a frozen dark silhouette/one hand on the top bunk; only the sudden cyan phone glow leaking through the slats reveals him; no smile, no face visible"
+    }
+  ]
+}

@@ -9,30 +9,30 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 |---|---|---|---|---|---|---|
 | 001-2026-11-22-grown-up-lonely | โตแล้วเหงาเป็นเรื่องปกติ | loneliness, growing-up | image | posted | 17.0s | 0 views / 0 likes / 0 saves |
 | 002-2026-11-22-friends-drift-apart | เพื่อนที่ค่อย ๆ ห่างกันไป | friendship, growing-up | image | posted | 19.2s | 0 views / 0 likes / 0 saves |
-| 003-2026-11-22-slow-is-okay | ช้ากว่าคนอื่นไม่ได้แปลว่าแพ้ | comparison, self-worth | image | posted | 18.7s | 0 views / 0 likes / 0 saves |
-| 004-2026-11-22-living-alone | อยู่คนเดียวไม่ได้แปลว่าเหงา | living-alone, loneliness | image | posted | 20.8s | 0 views / 0 likes / 0 saves |
+| 003-2026-11-22-slow-is-okay | ช้ากว่าคนอื่นไม่ได้แปลว่าแพ้ | comparison, self-worth | image | posted | 18.7s | 478 views / 18 likes / 0 saves |
+| 004-2026-11-22-living-alone | อยู่คนเดียวไม่ได้แปลว่าเหงา | living-alone, loneliness | image | posted | 20.8s | 1,094 views / 28 likes / 0 saves |
 | 005-2026-11-22-overthinking-2am | คิดมากตอนตีสอง | overthinking, sleep | image | posted | 18.9s | 0 views / 0 likes / 0 saves |
-| 006-2026-11-24-no-need-to-arrive-together | ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร | comparison, friendship, reframe | image | posted | 22.3s | 0 views / 0 likes / 0 saves |
-| 007-2026-11-24-not-good-enough-3-things | 3 เรื่องที่อยากบอกตัวเองในวันที่รู้สึกไม่เก่งพอ | self-doubt, signs-list | image | posted | 23.1s | 0 views / 0 likes / 0 saves |
-| 008-2026-11-24-one-bad-day | อย่ารีบตัดสินชีวิตตัวเองจากวันที่แย่วันเดียว | bad-day, reframe | image | posted | 21.6s | 0 views / 0 likes / 0 saves |
-| 009-2026-11-24-just-holding-on | บางช่วงของชีวิต แค่ประคองตัวเองให้ไหวก็เก่งแล้ว | tired, reframe | image | posted | 17.8s | 0 views / 0 likes / 0 saves |
-| 010-2026-11-24-start-again-small-steps | คิดถึงบ้าน แปลว่าเรายังมีที่ให้กลับไป | homesick, family, reframe | image | posted | 19.0s | 0 views / 0 likes / 0 saves |
+| 006-2026-11-24-no-need-to-arrive-together | ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร | comparison, friendship, reframe | image | posted | 22.3s | 983 views / 15 likes / 0 saves |
+| 007-2026-11-24-not-good-enough-3-things | 3 เรื่องที่อยากบอกตัวเองในวันที่รู้สึกไม่เก่งพอ | self-doubt, signs-list | image | posted | 23.1s | 6 views / 0 likes / 0 saves |
+| 008-2026-11-24-one-bad-day | อย่ารีบตัดสินชีวิตตัวเองจากวันที่แย่วันเดียว | bad-day, reframe | image | posted | 21.6s | 989 views / 18 likes / 0 saves |
+| 009-2026-11-24-just-holding-on | บางช่วงของชีวิต แค่ประคองตัวเองให้ไหวก็เก่งแล้ว | tired, reframe | image | posted | 17.8s | 663 views / 10 likes / 0 saves |
+| 010-2026-11-24-start-again-small-steps | คิดถึงบ้าน แปลว่าเรายังมีที่ให้กลับไป | homesick, family, reframe | image | posted | 19.0s | 959 views / 22 likes / 0 saves |
 | 011-2026-11-26-no-need-to-be-strong-tonight | ไม่ต้องเข้มแข็งทุกวันก็ได้ | tired, self-kindness, reframe | post | rendered | - | - |
-| 012-2026-11-27-nobody-asked | วันนี้เธอเหนื่อยไหม | เหนื่อย, ไม่มีใครถาม, เช็กอินคนดู, ใบเตยพูดกับกล้อง | image | posted | 11.2s | 0 views / 0 likes / 0 saves |
+| 012-2026-11-27-nobody-asked | วันนี้เธอเหนื่อยไหม | เหนื่อย, ไม่มีใครถาม, เช็กอินคนดู, ใบเตยพูดกับกล้อง | image | posted | 11.2s | 500 views / 14 likes / 0 saves |
 | 013-2026-11-28-overthinking-at-night | เรื่องที่คิดตอนตีสอง | overthinking, night, reframe | post | draft | - | - |
 | 014-2026-11-28-slow-money-month | เดือนที่เงินไม่พอ | money, adulting, self-kindness | post | draft | - | - |
 | 015-2026-11-28-tears-not-wasted | น้ำตาที่ไหลไม่ได้สูญเปล่า | crying, letting-go, self-kindness, song-inspired | post | rendered | - | - |
 | 016-2026-11-28-someday-not-today | สักวันที่ยังไม่ใช่วันนี้ | hope, waiting, someday, song-inspired | post | rendered | - | - |
-| 017-2026-12-06-quarter-life-lost | อายุ 25 แล้ว ยังไม่รู้ว่าอยากเป็นอะไร | quarter-life, direction, growing-up, reframe | image | posted | 22.8s | 0 views / 0 likes / 0 saves |
-| 018-2026-12-06-too-tired-to-reply | ไม่มีแรงตอบแชตใคร | social-battery, tired, friendship, reframe | image | posted | 19.4s | 0 views / 0 likes / 0 saves |
-| 019-2026-12-06-parents-getting-older | วันที่เห็นพ่อแม่แก่ลง | family, parents, time, reframe | image | posted | 17.7s | 0 views / 0 likes / 0 saves |
+| 017-2026-12-06-quarter-life-lost | อายุ 25 แล้ว ยังไม่รู้ว่าอยากเป็นอะไร | quarter-life, direction, growing-up, reframe | image | posted | 22.8s | 5 views / 1 likes / 0 saves |
+| 018-2026-12-06-too-tired-to-reply | ไม่มีแรงตอบแชตใคร | social-battery, tired, friendship, reframe | image | posted | 19.4s | 5 views / 1 likes / 0 saves |
+| 019-2026-12-06-parents-getting-older | วันที่เห็นพ่อแม่แก่ลง | family, parents, time, reframe | image | posted | 17.7s | 110 views / 1 likes / 0 saves |
 | 020-2026-12-06-cant-say-no | ปฏิเสธใครไม่เป็น | boundaries, people-pleasing, self-kindness, reframe | image | posted | 22.1s | 0 views / 0 likes / 0 saves |
-| 021-2026-12-09-homesick | คิดถึงบ้าน หรือคิดถึงการเป็นลูก | family, distance, homesick, reframe | image | posted | 25.3s | 0 views / 0 likes / 0 saves |
-| 022-2026-12-09-sunday-scaries | เย็นวันอาทิตย์ที่ใจหวิว | sunday-scaries, anxiety, weekend, reframe | image | rendered | 25.7s | - |
-| 023-2026-12-09-phone-at-3am | ไถมือถือจนตีสาม แล้วใจว่างกว่าเดิม | doomscrolling, phone, sleep, emptiness, reframe | image | rendered | 27.8s | - |
-| 024-2026-12-11-birthday-quiet | วันเกิดที่เงียบกว่าที่คิด | birthday, loneliness, self-kindness, adulting, reframe | image | draft | - | - |
-| 025-2026-12-11-old-photos | เจอรูปเก่า แล้วคิดถึงตัวเองตอนนั้น | nostalgia, old-photos, past-self, self-kindness, reframe | image | draft | - | - |
-| 026-2026-12-11-rest-without-guilt | พักได้ โดยไม่ต้องรู้สึกผิด | rest, guilt, productivity, self-kindness, reframe | image | draft | - | - |
+| 021-2026-12-09-homesick | คิดถึงบ้าน หรือคิดถึงการเป็นลูก | family, distance, homesick, reframe | image | posted | 25.3s | 101 views / 1 likes / 0 saves |
+| 022-2026-12-09-sunday-scaries | เย็นวันอาทิตย์ที่ใจหวิว | sunday-scaries, anxiety, weekend, reframe | image | posted | 25.7s | 82 views / 1 likes / 0 saves |
+| 023-2026-12-09-phone-at-3am | ไถมือถือจนตีสาม แล้วใจว่างกว่าเดิม | doomscrolling, phone, sleep, emptiness, reframe | image | posted | 27.8s | 0 views / 0 likes / 0 saves |
+| 024-2026-12-11-birthday-quiet | วันเกิดที่เงียบกว่าที่คิด | birthday, loneliness, self-kindness, adulting, reframe | image | rendered | 24.9s | - |
+| 025-2026-12-11-old-photos | เจอรูปเก่า แล้วคิดถึงตัวเองตอนนั้น | nostalgia, old-photos, past-self, self-kindness, reframe | image | rendered | 22.7s | - |
+| 026-2026-12-11-rest-without-guilt | พักได้ โดยไม่ต้องรู้สึกผิด | rest, guilt, productivity, self-kindness, reframe | image | rendered | 23.9s | - |
 
 ## Tags
 
@@ -89,16 +89,16 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 ## Best performing (by views)
 
-1. 001-2026-11-22-grown-up-lonely - 0 views / 0 likes / 0 saves
-2. 002-2026-11-22-friends-drift-apart - 0 views / 0 likes / 0 saves
-3. 003-2026-11-22-slow-is-okay - 0 views / 0 likes / 0 saves
-4. 004-2026-11-22-living-alone - 0 views / 0 likes / 0 saves
-5. 005-2026-11-22-overthinking-2am - 0 views / 0 likes / 0 saves
-6. 006-2026-11-24-no-need-to-arrive-together - 0 views / 0 likes / 0 saves
-7. 007-2026-11-24-not-good-enough-3-things - 0 views / 0 likes / 0 saves
-8. 008-2026-11-24-one-bad-day - 0 views / 0 likes / 0 saves
-9. 009-2026-11-24-just-holding-on - 0 views / 0 likes / 0 saves
-10. 010-2026-11-24-start-again-small-steps - 0 views / 0 likes / 0 saves
+1. 004-2026-11-22-living-alone - 1,094 views / 28 likes / 0 saves
+2. 008-2026-11-24-one-bad-day - 989 views / 18 likes / 0 saves
+3. 006-2026-11-24-no-need-to-arrive-together - 983 views / 15 likes / 0 saves
+4. 010-2026-11-24-start-again-small-steps - 959 views / 22 likes / 0 saves
+5. 009-2026-11-24-just-holding-on - 663 views / 10 likes / 0 saves
+6. 012-2026-11-27-nobody-asked - 500 views / 14 likes / 0 saves
+7. 003-2026-11-22-slow-is-okay - 478 views / 18 likes / 0 saves
+8. 019-2026-12-06-parents-getting-older - 110 views / 1 likes / 0 saves
+9. 021-2026-12-09-homesick - 101 views / 1 likes / 0 saves
+10. 022-2026-12-09-sunday-scaries - 82 views / 1 likes / 0 saves
 
 ## Lines already used
 

@@ -1,0 +1,757 @@
+{
+  "total": 372.18,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "สองคำตอนตีสอง"
+      },
+      "image": "images/01-hook-phone.png",
+      "image_prompt": "2 a.m. inside a small 24-hour laundromat under violet and cyan neon: Bank sitting on a bench, frozen, his phone glowing in his hand, narrow eyes suddenly wide open for the first time, a basket of socks tipping off his lap with socks mid-air; Kong asleep leaning on a dryer beside him, mouth open. Medium two-shot.",
+      "image_prompt_th": "ตีสองในร้านซักผ้าหยอดเหรียญ 24 ชั่วโมงเล็ก ๆ ใต้แสงนีออนม่วงกับฟ้า แบงค์นั่งบนม้านั่ง นิ่งค้าง มือถือในมือเรืองแสง ตาที่ปกติหยีเบิกกว้างเป็นครั้งแรก ตะกร้าถุงเท้าบนตักกำลังคว่ำ ถุงเท้าลอยกลางอากาศ ก้องหลับพิงเครื่องอบผ้าอยู่ข้าง ๆ อ้าปาก ภาพสองคนระยะกลาง",
+      "text": "ตีสองตรง\nโทรศัพท์ของแบงค์สั่นหนึ่งที",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 3.9
+    },
+    {
+      "id": "s02",
+      "image": "images/01-hook-phone.png",
+      "text": "ข้อความจากหัวหน้า\nมีแค่สองคำ",
+      "audio": "01-s02.mp3",
+      "start": 4.4,
+      "end": 7.52
+    },
+    {
+      "id": "s03",
+      "speaker": "bank",
+      "image": "images/01-hook-phone.png",
+      "text": "[whispers] ว่าง… ไหม",
+      "audio": "02-s03.mp3",
+      "start": 8.02,
+      "end": 9.86
+    },
+    {
+      "id": "s04",
+      "image": "images/01-hook-phone.png",
+      "text": "แบงค์ คนที่หน้านิ่งที่สุดในโลก\nทำตะกร้าถุงเท้าหล่นทั้งตะกร้า",
+      "audio": "03-s04.mp3",
+      "start": 10.36,
+      "end": 16.2
+    },
+    {
+      "id": "s05",
+      "speaker": "kong",
+      "image": "images/01-hook-phone.png",
+      "text": "[gasps] อะไร ๆ ใครตาย",
+      "audio": "04-s05.mp3",
+      "start": 16.7,
+      "end": 19.34
+    },
+    {
+      "id": "s06",
+      "speaker": "bank",
+      "image": "images/01-hook-phone.png",
+      "text": "ยังไม่มีใครตาย\nแต่อาจจะเป็นเรา ในอีกไม่กี่นาที",
+      "audio": "05-s06.mp3",
+      "start": 19.84,
+      "end": 24.08
+    },
+    {
+      "id": "s07",
+      "image": "images/02-laundromat-wide.png",
+      "image_prompt": "Wide establishing shot of the tiny 24-hour laundromat at night: a row of round machine windows glowing and spinning with colourful clothes, violet and cyan neon tubes, glossy floor reflections, rain-wet empty street visible through the glass front; Bank small on the bench staring at his phone, Kong stretching and yawning, laundry baskets at their feet.",
+      "image_prompt_th": "ภาพกว้างเปิดฉากร้านซักผ้า 24 ชั่วโมงเล็ก ๆ ตอนกลางคืน แถวหน้าต่างกลมของเครื่องซักผ้าเรืองแสงและหมุนเสื้อผ้าหลากสี หลอดนีออนม่วงกับฟ้า พื้นมันสะท้อนแสง มองเห็นถนนว่างเปียกฝนผ่านกระจกหน้าร้าน แบงค์ตัวเล็ก ๆ นั่งบนม้านั่งจ้องมือถือ ก้องบิดขี้เกียจหาว มีตะกร้าผ้าวางที่เท้า",
+      "text": "ร้านซักผ้าหยอดเหรียญ ยี่สิบสี่ชั่วโมง\nเครื่องซักผ้าที่คอนโดแบงค์พัง\nก้องอาสามาด้วย บอกว่าเครื่องที่ห้องตัวเองก็พังเหมือนกัน",
+      "audio": "06-s07.mp3",
+      "start": 24.58,
+      "end": 34.5
+    },
+    {
+      "id": "s08",
+      "image": "images/02-laundromat-wide.png",
+      "text": "เสียงเครื่องหมุน ครืน… ครืน…\nเป็นเสียงเดียวในร้าน\nจนกระทั่งคืนนี้ มีเสียงหัวใจแบงค์เพิ่มมาอีกหนึ่ง",
+      "audio": "07-s08.mp3",
+      "start": 35.0,
+      "end": 44.44
+    },
+    {
+      "id": "s09",
+      "speaker": "kong",
+      "image": "images/02-laundromat-wide.png",
+      "text": "แล้วนายตอบยัง",
+      "audio": "08-s09.mp3",
+      "start": 44.94,
+      "end": 46.14
+    },
+    {
+      "id": "s10",
+      "speaker": "bank",
+      "image": "images/02-laundromat-wide.png",
+      "text": "ยัง\nยังไม่ได้เปิดด้วย\nเห็นแค่ในแจ้งเตือน",
+      "audio": "09-s10.mp3",
+      "start": 46.64,
+      "end": 50.24
+    },
+    {
+      "id": "s11",
+      "image": "images/03-fingertip-phone.png",
+      "image_prompt": "Close-up of Bank holding his glowing phone very carefully by the very edges with only two fingertips, as if it were a bomb, sweat drops on his round face, eyes locked on the notification bubble (abstract shape only, no text); Kong's big afro and bright eyes peeking over his shoulder. Violet and cyan glow.",
+      "image_prompt_th": "ภาพใกล้แบงค์ถือมือถือที่เรืองแสงอย่างระวังสุด ๆ จับแค่ขอบด้วยปลายนิ้วสองนิ้วเหมือนถือระเบิด เหงื่อเม็ดเล็กบนหน้ากลม ตาจ้องฟองแจ้งเตือน (เป็นแค่รูปทรง ไม่มีตัวหนังสือ) ผมแอฟโฟรกับตาเป็นประกายของก้องโผล่มองข้ามไหล่ แสงม่วงกับฟ้า",
+      "text": "แบงค์ถือโทรศัพท์ด้วยปลายนิ้ว\nเหมือนถือระเบิด",
+      "audio": "10-s11.mp3",
+      "start": 50.74,
+      "end": 54.26
+    },
+    {
+      "id": "s12",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": "ถ้าเปิดอ่าน เขาจะเห็นว่าอ่านแล้ว\nถ้าอ่านแล้วไม่ตอบ คือหยิ่ง\nถ้าตอบ คือยอมทำงานตอนตีสอง",
+      "audio": "11-s12.mp3",
+      "start": 54.76,
+      "end": 62.2
+    },
+    {
+      "id": "s13",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": "แล้วถ้าไม่อ่าน",
+      "audio": "12-s13.mp3",
+      "start": 62.7,
+      "end": 63.82
+    },
+    {
+      "id": "s14",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": "พรุ่งนี้เขาจะถามว่าทำไมไม่อ่าน\nแล้วเราต้องโกหกว่าหลับ\nทั้งที่ตอนนี้ตาเราสว่างที่สุดในชีวิต",
+      "audio": "13-s14.mp3",
+      "start": 64.32,
+      "end": 71.44
+    },
+    {
+      "id": "s15",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": "ใจเย็น\nปล่อยให้ผู้เชี่ยวชาญจัดการ",
+      "audio": "14-s15.mp3",
+      "start": 71.94,
+      "end": 74.9
+    },
+    {
+      "id": "s16",
+      "speaker": "bank",
+      "image": "images/03-fingertip-phone.png",
+      "text": "นายเชี่ยวชาญอะไร",
+      "audio": "15-s16.mp3",
+      "start": 75.4,
+      "end": 76.84
+    },
+    {
+      "id": "s17",
+      "speaker": "kong",
+      "image": "images/03-fingertip-phone.png",
+      "text": "เราโดนทิ้งทางแชตมาสี่ครั้ง\nเราอ่านสองคำได้ลึกกว่านักภาษาศาสตร์",
+      "audio": "16-s17.mp3",
+      "start": 77.34,
+      "end": 82.38
+    },
+    {
+      "id": "s18",
+      "chapter": {
+        "th": "ก้องถอดรหัส ว่างไหม"
+      },
+      "image": "images/04-foggy-diagram.png",
+      "image_prompt": "Kong drawing with his finger on the fogged-up round glass door of a dryer like a detective's evidence board: arrows, a crying face, a microphone, a money bag and question marks (no letters), very serious expression; Bank hugging his laundry basket on the bench, watching with dread. Neon violet and cyan glow.",
+      "image_prompt_th": "ก้องใช้นิ้ววาดบนกระจกกลมที่เป็นฝ้าของเครื่องอบผ้า เหมือนกระดานหลักฐานของนักสืบ มีลูกศร หน้าร้องไห้ ไมโครโฟน ถุงเงิน และเครื่องหมายคำถาม (ไม่มีตัวหนังสือ) หน้าจริงจังมาก แบงค์กอดตะกร้าผ้าบนม้านั่งมองอย่างหวาดหวั่น แสงนีออนม่วงกับฟ้า",
+      "text": "ก้องเป่าลมใส่กระจกเครื่องอบผ้า ให้เป็นฝ้า\nแล้วเริ่มวาดลงไปด้วยนิ้ว",
+      "audio": "17-s18.mp3",
+      "start": 82.88,
+      "end": 88.64
+    },
+    {
+      "id": "s19",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "ว่างไหม ตอนตีสอง\nมีความหมายได้สี่แบบ",
+      "audio": "18-s19.mp3",
+      "start": 89.14,
+      "end": 92.9
+    },
+    {
+      "id": "s20",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "แบบที่หนึ่ง\nงานพัง ลูกค้าโวย ต้องแก้ด่วนก่อนเช้า",
+      "audio": "19-s20.mp3",
+      "start": 93.4,
+      "end": 98.04
+    },
+    {
+      "id": "s21",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": "เป็นไปได้",
+      "audio": "20-s21.mp3",
+      "start": 98.54,
+      "end": 99.74
+    },
+    {
+      "id": "s22",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "แบบที่สอง\nเขาจะขอยืมเงิน",
+      "audio": "21-s22.mp3",
+      "start": 100.24,
+      "end": 102.96
+    },
+    {
+      "id": "s23",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": "หัวหน้าเงินเดือนมากกว่าเราสามเท่า",
+      "audio": "22-s23.mp3",
+      "start": 103.46,
+      "end": 105.78
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "คนเงินเดือนเยอะ ก็หมดวันที่ห้าได้\nเราเชื่อในความเท่าเทียม",
+      "audio": "23-s24.mp3",
+      "start": 106.28,
+      "end": 110.84
+    },
+    {
+      "id": "s25",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "แบบที่สาม\nเขาเมาอยู่ร้านคาราโอเกะ\nจะชวนนายไปร้องเพลงคู่",
+      "audio": "24-s25.mp3",
+      "start": 111.34,
+      "end": 116.3
+    },
+    {
+      "id": "s26",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": "ถ้าเป็นแบบนั้น\nเราขอลาออกตอนนี้เลย",
+      "audio": "25-s26.mp3",
+      "start": 116.8,
+      "end": 119.68
+    },
+    {
+      "id": "s27",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "แบบที่สี่\nแบบที่น่ากลัวที่สุด",
+      "audio": "26-s27.mp3",
+      "start": 120.18,
+      "end": 123.14
+    },
+    {
+      "id": "s28",
+      "image": "images/04-foggy-diagram.png",
+      "text": "ก้องวาดหน้าคนร้องไห้ลงบนกระจก\nแล้วหันมาพูดเสียงเบา",
+      "audio": "27-s28.mp3",
+      "start": 123.64,
+      "end": 128.28
+    },
+    {
+      "id": "s29",
+      "speaker": "kong",
+      "image": "images/04-foggy-diagram.png",
+      "text": "[softly] เขาไม่ได้มีอะไรเลย\nแค่เหงา",
+      "audio": "28-s29.mp3",
+      "start": 128.78,
+      "end": 131.66
+    },
+    {
+      "id": "s30",
+      "speaker": "bank",
+      "image": "images/04-foggy-diagram.png",
+      "text": "[sighs] นั่นแหละ น่ากลัวที่สุดจริง\nเพราะเราไม่รู้จะตอบยังไง",
+      "audio": "29-s30.mp3",
+      "start": 132.16,
+      "end": 137.12
+    },
+    {
+      "id": "s31",
+      "chapter": {
+        "th": "จุดสามจุด"
+      },
+      "image": "images/05-typing-dots.png",
+      "image_prompt": "Extreme close-up of the phone screen showing only a chat bubble with three bouncing dots (no letters), glowing; reflected in the dark glass edges are Bank's horrified narrow eyes and Kong's wide eyes pressed cheek to cheek, both holding their breath. Cyan glow, comic tension.",
+      "image_prompt_th": "ภาพใกล้มากที่หน้าจอมือถือ มีแค่ฟองแชตที่มีจุดสามจุดกำลังเด้ง (ไม่มีตัวหนังสือ) เรืองแสง ขอบกระจกมืด ๆ สะท้อนตาหยีที่ตกใจของแบงค์กับตาโตของก้อง เบียดแก้มชิดกัน กลั้นหายใจทั้งคู่ แสงฟ้า ตึงเครียดแบบตลก",
+      "text": "แล้วบนแจ้งเตือน\nก็มีบางอย่างขึ้นมา",
+      "audio": "30-s31.mp3",
+      "start": 137.62,
+      "end": 140.58
+    },
+    {
+      "id": "s32",
+      "image": "images/05-typing-dots.png",
+      "text": "จุดสามจุด\nหัวหน้ากำลังพิมพ์",
+      "audio": "31-s32.mp3",
+      "start": 141.08,
+      "end": 143.96
+    },
+    {
+      "id": "s33",
+      "speaker": "kong",
+      "image": "images/05-typing-dots.png",
+      "text": "[whispers] พิมพ์อยู่ ๆ\nเขากำลังพิมพ์ประโยคยาว",
+      "audio": "32-s33.mp3",
+      "start": 144.46,
+      "end": 147.42
+    },
+    {
+      "id": "s34",
+      "image": "images/05-typing-dots.png",
+      "text": "จุดสามจุดหายไป",
+      "audio": "33-s34.mp3",
+      "start": 147.92,
+      "end": 150.16
+    },
+    {
+      "id": "s35",
+      "speaker": "bank",
+      "image": "images/05-typing-dots.png",
+      "text": "[whispers] หายแล้ว\nเขาลบ",
+      "audio": "34-s35.mp3",
+      "start": 150.66,
+      "end": 152.74
+    },
+    {
+      "id": "s36",
+      "image": "images/05-typing-dots.png",
+      "text": "จุดสามจุดกลับมาอีก",
+      "audio": "35-s36.mp3",
+      "start": 153.24,
+      "end": 155.48
+    },
+    {
+      "id": "s37",
+      "speaker": "kong",
+      "image": "images/05-typing-dots.png",
+      "text": "[whispers] กลับมาแล้ว!\nเขากำลังพิมพ์ใหม่ ให้สุภาพขึ้น\nแปลว่าเรื่องใหญ่",
+      "audio": "36-s37.mp3",
+      "start": 155.98,
+      "end": 161.1
+    },
+    {
+      "id": "s38",
+      "image": "images/05-typing-dots.png",
+      "text": "จุดสามจุดหายไปอีกครั้ง\nแล้วไม่กลับมาอีกเลย",
+      "audio": "37-s38.mp3",
+      "start": 161.6,
+      "end": 165.84
+    },
+    {
+      "id": "s39",
+      "speaker": "bank",
+      "image": "images/05-typing-dots.png",
+      "text": "[flatly] เราขอลาป่วย\nตั้งแต่ตอนนี้ จนถึงวันเกษียณ",
+      "audio": "38-s39.mp3",
+      "start": 166.34,
+      "end": 170.26
+    },
+    {
+      "id": "s40",
+      "chapter": {
+        "th": "ร่างคำตอบ"
+      },
+      "image": "images/06-phone-tugofwar.png",
+      "image_prompt": "Comic tug-of-war on the laundromat bench: Kong holding Bank's phone up high with his long arm, typing with one thumb and grinning; Bank stretching up trying to grab it back, his small body almost lying across Kong; socks and a towel flying in the air; neon glow, energetic medium shot.",
+      "image_prompt_th": "ฉากยื้อแย่งแบบตลกบนม้านั่งร้านซักผ้า ก้องชูมือถือของแบงค์ขึ้นสูงด้วยแขนยาว ๆ พิมพ์ด้วยนิ้วโป้งข้างเดียว ยิ้มกว้าง แบงค์เอื้อมสุดตัวพยายามแย่งคืน ตัวเล็ก ๆ แทบนอนพาดตัวก้อง ถุงเท้ากับผ้าเช็ดตัวลอยกลางอากาศ แสงนีออน ภาพระยะกลางมีพลัง",
+      "text": "ก้องคว้าโทรศัพท์ไป\nด้วยแขนที่ยาวกว่าแบงค์ประมาณหนึ่งไม้บรรทัด",
+      "audio": "39-s40.mp3",
+      "start": 170.76,
+      "end": 175.48
+    },
+    {
+      "id": "s41",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ร่างที่หนึ่ง\nว่างครับหัวหน้า มีอะไรให้ช่วยครับ",
+      "audio": "40-s41.mp3",
+      "start": 175.98,
+      "end": 179.34
+    },
+    {
+      "id": "s42",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ไม่ได้\nตอบว่าว่างตอนตีสอง\nต่อไปเขาจะทักตีสองทุกคืน",
+      "audio": "41-s42.mp3",
+      "start": 179.84,
+      "end": 185.04
+    },
+    {
+      "id": "s43",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ร่างที่สอง\nไม่ว่างครับ",
+      "audio": "42-s43.mp3",
+      "start": 185.54,
+      "end": 187.78
+    },
+    {
+      "id": "s44",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "แล้วเขาจะถามว่า\nตีสอง ไม่ว่าง ทำอะไรอยู่",
+      "audio": "43-s44.mp3",
+      "start": 188.28,
+      "end": 192.44
+    },
+    {
+      "id": "s45",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ก็ตอบตามจริง\nซักผ้าอยู่กับเพื่อนครับ",
+      "audio": "44-s45.mp3",
+      "start": 192.94,
+      "end": 195.82
+    },
+    {
+      "id": "s46",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ประโยคนั้น พรุ่งนี้จะกลายเป็นข่าวลือทั้งแผนก",
+      "audio": "45-s46.mp3",
+      "start": 196.32,
+      "end": 200.16
+    },
+    {
+      "id": "s47",
+      "speaker": "kong",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "ร่างที่สาม\nส่งสติกเกอร์หมีนอนหลับ",
+      "audio": "46-s47.mp3",
+      "start": 200.66,
+      "end": 203.78
+    },
+    {
+      "id": "s48",
+      "speaker": "bank",
+      "image": "images/06-phone-tugofwar.png",
+      "text": "คนหลับ ส่งสติกเกอร์ไม่ได้ ก้อง\nนั่นคือหลักฐานว่าเราตื่น",
+      "audio": "47-s48.mp3",
+      "start": 204.28,
+      "end": 209.56
+    },
+    {
+      "id": "s49",
+      "image": "images/07-work-flashback.png",
+      "image_prompt": "A cloud-shaped daydream bubble above Bank's worried head showing a funny montage of tiny office mishaps: Bank guiltily eating a yogurt cup from a shared office fridge, Bank sending an email with a big paper-plane flying to a crowd of tiny faceless colleagues, Bank asleep in a meeting behind a laptop; soft pastel office tones inside the bubble, neon laundromat around it.",
+      "image_prompt_th": "ฟองความคิดรูปเมฆลอยเหนือหัวแบงค์ที่กังวล ข้างในเป็นภาพตัดต่อความผิดพลาดเล็ก ๆ ในออฟฟิศแบบตลก แบงค์แอบกินโยเกิร์ตจากตู้เย็นกลางของออฟฟิศอย่างรู้สึกผิด แบงค์ส่งอีเมลเป็นเครื่องบินกระดาษลำใหญ่บินไปหาเพื่อนร่วมงานตัวเล็ก ๆ ไม่เห็นหน้าจำนวนมาก แบงค์หลับในห้องประชุมหลังแล็ปท็อป โทนพาสเทลออฟฟิศในฟอง รอบ ๆ เป็นร้านซักผ้านีออน",
+      "text": "ตีสองสิบห้า\nแบงค์เริ่มทบทวนชีวิตการทำงานทั้งหมด",
+      "audio": "48-s49.mp3",
+      "start": 210.06,
+      "end": 214.38
+    },
+    {
+      "id": "s50",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": "เมื่อเดือนที่แล้ว เรากินโยเกิร์ตในตู้เย็นออฟฟิศ\nที่ไม่ได้เขียนชื่อ",
+      "audio": "49-s50.mp3",
+      "start": 214.88,
+      "end": 219.36
+    },
+    {
+      "id": "s51",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": "ของใคร",
+      "audio": "50-s51.mp3",
+      "start": 219.86,
+      "end": 220.74
+    },
+    {
+      "id": "s52",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": "ไม่รู้\nแต่ถ้าเป็นของหัวหน้า\nคืนนี้คือวันพิพากษาโยเกิร์ต",
+      "audio": "51-s52.mp3",
+      "start": 221.24,
+      "end": 226.04
+    },
+    {
+      "id": "s53",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": "แล้วอาทิตย์ก่อน เรากดตอบกลับทุกคน\nในอีเมลที่ควรตอบแค่คนเดียว",
+      "audio": "52-s53.mp3",
+      "start": 226.54,
+      "end": 231.42
+    },
+    {
+      "id": "s54",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": "เขียนว่าอะไร",
+      "audio": "53-s54.mp3",
+      "start": 231.92,
+      "end": 233.12
+    },
+    {
+      "id": "s55",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": "[flatly] ประชุมนี้ ควรเป็นอีเมล",
+      "audio": "54-s55.mp3",
+      "start": 233.62,
+      "end": 235.94
+    },
+    {
+      "id": "s56",
+      "speaker": "kong",
+      "image": "images/07-work-flashback.png",
+      "text": "[gasps] แล้วหัวหน้าอยู่ในนั้นไหม",
+      "audio": "55-s56.mp3",
+      "start": 236.44,
+      "end": 239.08
+    },
+    {
+      "id": "s57",
+      "speaker": "bank",
+      "image": "images/07-work-flashback.png",
+      "text": "หัวหน้าเป็นคนนัดประชุม",
+      "audio": "56-s57.mp3",
+      "start": 239.58,
+      "end": 241.34
+    },
+    {
+      "id": "s58",
+      "image": "images/08-folding-therapy.png",
+      "image_prompt": "Bank lying flat on his back on the laundromat bench staring at the ceiling, arms crossed on his chest, dramatic surrender; Kong sitting at his feet calmly folding Bank's T-shirts into perfect neat squares and stacking them, a gentle caring smile; a dryer window spinning hypnotically behind them. Soft neon, quieter mood, medium wide.",
+      "image_prompt_th": "แบงค์นอนหงายราบบนม้านั่งร้านซักผ้า จ้องเพดาน กอดอก ยอมแพ้แบบดราม่า ก้องนั่งที่ปลายเท้า พับเสื้อยืดของแบงค์เป็นสี่เหลี่ยมเป๊ะ ๆ แล้ววางซ้อนอย่างใจเย็น ยิ้มอ่อนโยน หน้าต่างเครื่องอบผ้าหมุนวนเหมือนสะกดจิตอยู่ด้านหลัง แสงนีออนนุ่ม ๆ อารมณ์เงียบลง ภาพระยะกลางค่อนกว้าง",
+      "text": "แบงค์นอนราบลงบนม้านั่ง\nเหมือนคนที่ยอมแพ้ให้ระบบ",
+      "audio": "57-s58.mp3",
+      "start": 241.84,
+      "end": 246.08
+    },
+    {
+      "id": "s59",
+      "image": "images/08-folding-therapy.png",
+      "text": "ก้องไม่พูดอะไร\nหยิบเสื้อของแบงค์ออกจากเครื่องอบ\nแล้วพับทีละตัว",
+      "audio": "58-s59.mp3",
+      "start": 246.58,
+      "end": 251.78
+    },
+    {
+      "id": "s60",
+      "speaker": "kong",
+      "image": "images/08-folding-therapy.png",
+      "text": "[softly] พรุ่งนี้ถ้าโดนด่า\nอย่างน้อยนายก็ได้ใส่เสื้อที่พับสวยไปโดนด่า",
+      "audio": "59-s60.mp3",
+      "start": 252.28,
+      "end": 257.0
+    },
+    {
+      "id": "s61",
+      "speaker": "bank",
+      "image": "images/08-folding-therapy.png",
+      "text": "[softly] …ขอบใจ\nนายพับเสื้อเป็นด้วยเหรอ",
+      "audio": "60-s61.mp3",
+      "start": 257.5,
+      "end": 260.3
+    },
+    {
+      "id": "s62",
+      "speaker": "kong",
+      "image": "images/08-folding-therapy.png",
+      "text": "ไม่เป็น\nเราดูคลิปสอนตอนนายกำลังสารภาพเรื่องโยเกิร์ต",
+      "audio": "61-s62.mp3",
+      "start": 260.8,
+      "end": 264.8
+    },
+    {
+      "id": "s63",
+      "chapter": {
+        "th": "เครื่องที่สาม"
+      },
+      "image": "images/09-boss-behind.png",
+      "image_prompt": "Bank and Kong on the bench slowly turning around in shock, mouths open, a folded shirt falling from Kong's hands; behind them, seen from behind and slightly to the side, a tired middle-aged fictional man in striped pyjamas and slippers, reading glasses pushed up on his head, holding a laundry basket and his glowing phone, standing next to an empty machine with its round door open. Comic reveal, neon light, medium wide.",
+      "image_prompt_th": "แบงค์กับก้องบนม้านั่งค่อย ๆ หันหลังกลับไปอย่างตกใจ อ้าปากค้าง เสื้อที่พับแล้วหล่นจากมือก้อง ด้านหลังพวกเขา (เห็นจากด้านหลังเฉียงข้างเล็กน้อย) เป็นผู้ชายวัยกลางคนท่าทางเหนื่อย ๆ (ตัวละครสมมติ) ใส่ชุดนอนลายทางกับรองเท้าแตะ แว่นสายตาดันไว้บนหัว ถือตะกร้าผ้ากับมือถือที่เรืองแสง ยืนข้างเครื่องซักผ้าว่างที่ฝากลมเปิดอยู่ เฉลยแบบตลก แสงนีออน ภาพระยะกลางค่อนกว้าง",
+      "text": "ตีสองยี่สิบ\nโทรศัพท์สั่นอีกครั้ง",
+      "audio": "62-s63.mp3",
+      "start": 265.3,
+      "end": 268.42
+    },
+    {
+      "id": "s64",
+      "image": "images/09-boss-behind.png",
+      "text": "ข้อความที่สองจากหัวหน้า",
+      "audio": "63-s64.mp3",
+      "start": 268.92,
+      "end": 271.08
+    },
+    {
+      "id": "s65",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": "[whispers] ว่างไหม…\nเครื่องที่สาม ข้างหลังนายอะ",
+      "audio": "64-s65.mp3",
+      "start": 271.58,
+      "end": 275.34
+    },
+    {
+      "id": "s66",
+      "image": "images/09-boss-behind.png",
+      "text": "สองคนค่อย ๆ หันหลังกลับไป",
+      "audio": "65-s66.mp3",
+      "start": 275.84,
+      "end": 278.4
+    },
+    {
+      "id": "s67",
+      "image": "images/09-boss-behind.png",
+      "text": "หัวหน้าของแบงค์ ในชุดนอนลายทาง\nรองเท้าแตะ แว่นดันไว้บนหัว\nยืนถือตะกร้าผ้าอยู่หน้าเครื่องที่สาม",
+      "audio": "66-s67.mp3",
+      "start": 278.9,
+      "end": 287.46
+    },
+    {
+      "id": "s68",
+      "image": "images/09-boss-behind.png",
+      "text": "หัวหน้าบอกว่า เครื่องที่คอนโดพัง\nมายืนรอตั้งแต่ตีสองแล้ว\nเห็นแบงค์นั่งอยู่ แต่ไม่กล้าทัก เพราะดูเครียดมาก",
+      "audio": "67-s68.mp3",
+      "start": 287.96,
+      "end": 297.4
+    },
+    {
+      "id": "s69",
+      "speaker": "kong",
+      "image": "images/09-boss-behind.png",
+      "text": "[whispers] หัวหน้านาย\nไม่กล้าทักนาย",
+      "audio": "68-s69.mp3",
+      "start": 297.9,
+      "end": 300.54
+    },
+    {
+      "id": "s70",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": "[whispers] เลยพิมพ์มาถามจากข้างหลัง\nห่างไปสามเมตร",
+      "audio": "69-s70.mp3",
+      "start": 301.04,
+      "end": 304.16
+    },
+    {
+      "id": "s71",
+      "speaker": "bank",
+      "image": "images/09-boss-behind.png",
+      "text": "ว่างครับหัวหน้า\nเครื่องที่สาม ว่างครับ",
+      "audio": "70-s71.mp3",
+      "start": 304.66,
+      "end": 308.26
+    },
+    {
+      "id": "s72",
+      "image": "images/10-three-folding.png",
+      "image_prompt": "Cosy scene on the laundromat bench: Bank and Kong and the tired fictional boss in striped pyjamas (shown from the side, face mostly turned away toward his laundry) sitting in a row, all three folding clothes together, Kong talking with big hands, Bank with a tiny relieved smile; machines glowing behind them, softer violet light. Medium wide.",
+      "image_prompt_th": "ฉากอบอุ่นบนม้านั่งร้านซักผ้า แบงค์ ก้อง และหัวหน้าท่าทางเหนื่อย ๆ ในชุดนอนลายทาง (ตัวละครสมมติ เห็นด้านข้าง หน้าส่วนใหญ่หันไปทางกองผ้า) นั่งเรียงกัน พับผ้าด้วยกันทั้งสามคน ก้องพูดพร้อมทำมือใหญ่ ๆ แบงค์ยิ้มนิด ๆ อย่างโล่งใจ เครื่องซักผ้าเรืองแสงอยู่ด้านหลัง แสงม่วงนุ่มลง ภาพระยะกลางค่อนกว้าง",
+      "text": "สิบนาทีต่อมา\nสามคนนั่งพับผ้าอยู่บนม้านั่งตัวเดียวกัน",
+      "audio": "71-s72.mp3",
+      "start": 308.76,
+      "end": 313.56
+    },
+    {
+      "id": "s73",
+      "image": "images/10-three-folding.png",
+      "text": "หัวหน้าเล่าว่านอนไม่หลับมาหลายคืน\nก้องเล่าว่าเคยโดนทิ้งทางแชตสี่ครั้ง\nหัวหน้าหัวเราะจนแว่นตก",
+      "audio": "72-s73.mp3",
+      "start": 314.06,
+      "end": 322.86
+    },
+    {
+      "id": "s74",
+      "image": "images/10-three-folding.png",
+      "text": "ก่อนกลับ หัวหน้าหันมาบอกแบงค์อีกประโยค\nเรื่องอีเมลประชุมเมื่ออาทิตย์ก่อน\nเขาเห็นด้วย ประชุมนั้นควรเป็นอีเมลจริง ๆ",
+      "audio": "73-s74.mp3",
+      "start": 323.36,
+      "end": 332.32
+    },
+    {
+      "id": "s75",
+      "speaker": "kong",
+      "image": "images/10-three-folding.png",
+      "text": "แล้วโยเกิร์ตล่ะ\nถามเลย ถามตอนนี้",
+      "audio": "74-s75.mp3",
+      "start": 332.82,
+      "end": 335.7
+    },
+    {
+      "id": "s76",
+      "speaker": "bank",
+      "image": "images/10-three-folding.png",
+      "text": "[whispers] บางความลับ\nควรซักไปกับผ้า",
+      "audio": "75-s76.mp3",
+      "start": 336.2,
+      "end": 339.08
+    },
+    {
+      "id": "s77",
+      "chapter": {
+        "th": "เดินกลับตอนตีสาม"
+      },
+      "image": "images/11-walk-home.png",
+      "image_prompt": "3 a.m. on an empty wet city street: Bank and Kong walking home side by side carrying bulging laundry bags over their shoulders, seen from a low side angle, a single warm streetlamp and the violet glow of the laundromat behind them, puddle reflections, Kong mid-laugh, Bank with a tiny smile. Calm wide shot.",
+      "image_prompt_th": "ตีสามบนถนนในเมืองที่ว่างเปล่าและเปียก แบงค์กับก้องเดินกลับบ้านเคียงกัน แบกถุงผ้าที่ป่องไว้บนไหล่ มองจากมุมข้างต่ำ ๆ มีไฟถนนสีอุ่นดวงเดียวกับแสงม่วงของร้านซักผ้าด้านหลัง เงาสะท้อนในแอ่งน้ำ ก้องกำลังหัวเราะ แบงค์ยิ้มเล็ก ๆ ภาพกว้าง สงบ",
+      "text": "ตีสาม สองคนแบกถุงผ้าเดินกลับ\nถนนเปียก ไฟถนนสีส้ม\nเสื้อทุกตัวในถุงของแบงค์ พับเป็นสี่เหลี่ยมเป๊ะ",
+      "audio": "76-s77.mp3",
+      "start": 339.58,
+      "end": 349.18
+    },
+    {
+      "id": "s78",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": "เห็นไหม หัวหน้าก็แค่คนธรรมดา\nเครื่องซักผ้าพังได้ นอนไม่หลับได้",
+      "audio": "77-s78.mp3",
+      "start": 349.68,
+      "end": 355.28
+    },
+    {
+      "id": "s79",
+      "speaker": "bank",
+      "image": "images/11-walk-home.png",
+      "text": "[softly] ก้อง\nขอบใจที่มานั่งเป็นเพื่อน ตอนตีสอง",
+      "audio": "78-s79.mp3",
+      "start": 355.78,
+      "end": 358.98
+    },
+    {
+      "id": "s80",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": "ใครมาเป็นเพื่อน\nเครื่องที่ห้องเราก็พัง",
+      "audio": "79-s80.mp3",
+      "start": 359.48,
+      "end": 362.6
+    },
+    {
+      "id": "s81",
+      "speaker": "bank",
+      "image": "images/11-walk-home.png",
+      "text": "ห้องนายไม่มีเครื่องซักผ้า\nนายซักมือมาตลอดชีวิต",
+      "audio": "80-s81.mp3",
+      "start": 363.1,
+      "end": 366.94
+    },
+    {
+      "id": "s82",
+      "speaker": "kong",
+      "image": "images/11-walk-home.png",
+      "text": "[softly] …ก็มือเรามันพังไง",
+      "audio": "81-s82.mp3",
+      "start": 367.44,
+      "end": 369.68
+    }
+  ]
+}

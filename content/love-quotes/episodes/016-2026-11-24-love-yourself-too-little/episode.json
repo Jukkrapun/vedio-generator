@@ -23,13 +23,15 @@
       "time": "20:00",
       "url": "https://www.facebook.com/reel/1472615354366720/",
       "video_id": "1472615354366720",
-      "views": 0,
+      "views": 10,
       "likes": 0,
       "saves": 0,
       "version": "20261125-153133-image",
       "source": "publish_fb",
       "checked_at": "2026-12-12T22:04+07:00",
-      "verified": "live"
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-14T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

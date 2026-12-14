@@ -13,7 +13,22 @@
     "dreams",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-13",
+      "time": "21:00",
+      "url": "https://youtu.be/D_BecW-TsiE",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261205-201409-story-th",
+      "checked_at": "2026-12-13T21:36+07:00",
+      "verified": "live"
+    }
+  ],
   "review": {
     "stage": "done"
   },

@@ -1,0 +1,691 @@
+{
+  "total": 386.92,
+  "segments": [
+    {
+      "id": "s01",
+      "chapter": {
+        "th": "การ์ดสามใบ"
+      },
+      "image": "images/01-three-cards.png",
+      "image_prompt": "2 a.m. in a small apartment lit by one pink-shaded lamp: Kong sitting at a low table fanning three blank wedding invitation cards in his hand like a poker player, eyes narrowed dramatically; Bank opposite, chin on his hand, deadpan; two rented suits hanging on the wardrobe door behind them. Medium two-shot.",
+      "image_prompt_th": "ตีสองในห้องเช่าเล็ก ๆ มีแสงจากโคมไฟโป๊ะสีชมพูดวงเดียว ก้องนั่งที่โต๊ะเตี้ย ถือการ์ดแต่งงานเปล่าสามใบคลี่เป็นพัดเหมือนนักเล่นโป๊กเกอร์ หรี่ตาแบบดราม่า แบงค์นั่งตรงข้าม เท้าคาง หน้านิ่ง ด้านหลังมีสูทเช่าสองชุดแขวนอยู่ที่ประตูตู้เสื้อผ้า ภาพสองคนระยะกลาง",
+      "text": "ตีสองตรง\nก้องถือการ์ดแต่งงานสามใบ คลี่ออกเหมือนไพ่",
+      "audio": "00-s01.mp3",
+      "start": 0.3,
+      "end": 5.18
+    },
+    {
+      "id": "s02",
+      "speaker": "kong",
+      "image": "images/01-three-cards.png",
+      "text": "สามงาน\nเดือนเดียว\nเงินเดือนยังไม่ออก",
+      "audio": "01-s02.mp3",
+      "start": 5.68,
+      "end": 8.96
+    },
+    {
+      "id": "s03",
+      "speaker": "bank",
+      "image": "images/01-three-cards.png",
+      "text": "[flatly] นั่นไม่ใช่การ์ดแต่งงาน\nนั่นคือบิล",
+      "audio": "02-s03.mp3",
+      "start": 9.46,
+      "end": 12.18
+    },
+    {
+      "id": "s04",
+      "image": "images/01-three-cards.png",
+      "text": "พรุ่งนี้คืองานแรก\nและคืนนี้ สองคนนี้มีคำถามใหญ่ที่สุดในชีวิตผู้ใหญ่อยู่สองข้อ",
+      "audio": "03-s04.mp3",
+      "start": 12.68,
+      "end": 20.04
+    },
+    {
+      "id": "s05",
+      "speaker": "kong",
+      "image": "images/01-three-cards.png",
+      "text": "ข้อหนึ่ง ใส่ซองเท่าไหร่ดี\nข้อสอง อยู่ถึงกี่โมง ถึงจะไม่น่าเกลียด",
+      "audio": "04-s05.mp3",
+      "start": 20.54,
+      "end": 26.22
+    },
+    {
+      "id": "s06",
+      "image": "images/01-three-cards.png",
+      "text": "ใบแรก เพื่อนสมัยมัธยมที่ไม่ได้คุยกันมาห้าปี\nใบที่สอง รุ่นพี่ที่ทำงาน\nใบที่สาม ลูกพี่ลูกน้องของแบงค์",
+      "audio": "05-s06.mp3",
+      "start": 26.72,
+      "end": 37.28
+    },
+    {
+      "id": "s07",
+      "speaker": "bank",
+      "image": "images/01-three-cards.png",
+      "text": "ใบที่สามไม่ต้องคิด\nแม่เราจะถามทุกวันจนกว่าเราจะไป",
+      "audio": "06-s07.mp3",
+      "start": 37.78,
+      "end": 42.98
+    },
+    {
+      "id": "s08",
+      "speaker": "kong",
+      "image": "images/01-three-cards.png",
+      "text": "ใบแรกนี่สิ ยากสุด\nห้าปีไม่คุยกัน แต่เขายังจำเราได้\nแปลว่าเขาจำ… ว่าเรามีเงิน",
+      "audio": "07-s08.mp3",
+      "start": 43.48,
+      "end": 51.8
+    },
+    {
+      "id": "s09",
+      "chapter": {
+        "th": "สูตรใส่ซองของก้อง"
+      },
+      "image": "images/02-envelope-formula.png",
+      "image_prompt": "Kong leaning over the low table covered in plain white envelopes, scribbling a big messy diagram of arrows and hearts on a sheet of paper (no letters or numbers), a plain calculator beside him, eyes sparkling like a mad scientist; Bank lying on the floor behind him holding his phone over his face. Medium wide, pink lamp light.",
+      "image_prompt_th": "ก้องโน้มตัวเหนือโต๊ะเตี้ยที่มีซองสีขาวเปล่า ๆ วางเต็ม ขีดเขียนแผนภาพลูกศรกับรูปหัวใจยุ่ง ๆ บนกระดาษ ไม่มีตัวหนังสือหรือตัวเลข มีเครื่องคิดเลขธรรมดาวางข้าง ๆ ตาเป็นประกายเหมือนนักวิทยาศาสตร์บ้า แบงค์นอนบนพื้นด้านหลัง ถือมือถือไว้เหนือหน้า ภาพระยะกลางค่อนกว้าง แสงโคมไฟชมพู",
+      "text": "ก้องหยิบกระดาษขึ้นมาหนึ่งแผ่น\nแล้วเริ่มวาดลูกศร\nแบบที่ทำทุกครั้งที่จะเปลี่ยนเรื่องเล็กให้เป็นเรื่องใหญ่",
+      "audio": "08-s09.mp3",
+      "start": 52.3,
+      "end": 59.98
+    },
+    {
+      "id": "s10",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "เดี๋ยว ๆ ๆ ฟังก่อน\nเรามีสูตร",
+      "audio": "09-s10.mp3",
+      "start": 60.48,
+      "end": 63.36
+    },
+    {
+      "id": "s11",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "ความสนิท คูณ ความหรูของโรงแรม\nหารด้วย จำนวนครั้งที่เขาเคยยืมเงินเรา",
+      "audio": "10-s11.mp3",
+      "start": 63.86,
+      "end": 70.02
+    },
+    {
+      "id": "s12",
+      "speaker": "bank",
+      "image": "images/02-envelope-formula.png",
+      "text": "เพื่อนมัธยมคนนี้ เคยยืมเงินนายไหม",
+      "audio": "11-s12.mp3",
+      "start": 70.52,
+      "end": 73.32
+    },
+    {
+      "id": "s13",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "ไม่เคย",
+      "audio": "12-s13.mp3",
+      "start": 73.82,
+      "end": 74.78
+    },
+    {
+      "id": "s14",
+      "speaker": "bank",
+      "image": "images/02-envelope-formula.png",
+      "text": "หารด้วยศูนย์\nยินดีด้วย นายต้องใส่ซองเป็นอนันต์",
+      "audio": "13-s14.mp3",
+      "start": 75.28,
+      "end": 79.36
+    },
+    {
+      "id": "s15",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "[gasps] สูตรพัง",
+      "audio": "14-s15.mp3",
+      "start": 79.86,
+      "end": 81.7
+    },
+    {
+      "id": "s16",
+      "image": "images/02-envelope-formula.png",
+      "text": "สูตรที่สองของก้อง\nคิดจากเมนูอาหาร",
+      "audio": "15-s16.mp3",
+      "start": 82.2,
+      "end": 85.64
+    },
+    {
+      "id": "s17",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "ถ้ามีกุ้งเผา เราใส่เพิ่ม\nถ้ามีแค่ข้าวผัด เราก็ใส่ใจ",
+      "audio": "16-s17.mp3",
+      "start": 86.14,
+      "end": 91.02
+    },
+    {
+      "id": "s18",
+      "speaker": "bank",
+      "image": "images/02-envelope-formula.png",
+      "text": "นายจะรู้เมนูได้ไง ก่อนใส่ซอง",
+      "audio": "17-s18.mp3",
+      "start": 91.52,
+      "end": 94.56
+    },
+    {
+      "id": "s19",
+      "speaker": "kong",
+      "image": "images/02-envelope-formula.png",
+      "text": "ก็กินก่อน แล้วค่อยใส่ซองตอนกลับ",
+      "audio": "18-s19.mp3",
+      "start": 95.06,
+      "end": 97.62
+    },
+    {
+      "id": "s20",
+      "speaker": "bank",
+      "image": "images/02-envelope-formula.png",
+      "text": "นั่นไม่ใช่งานแต่ง\nนั่นคือบุฟเฟต์จ่ายทีหลัง",
+      "audio": "19-s20.mp3",
+      "start": 98.12,
+      "end": 101.72
+    },
+    {
+      "id": "s21",
+      "image": "images/03-coin-envelope.png",
+      "image_prompt": "Close-up of Kong's long hands proudly holding up a plain white envelope bulging and sagging with coins, one coin escaping from the corner; Bank's face in the background, narrow eyes, one eyebrow down, judging. Pink lamp light, shallow depth of field.",
+      "image_prompt_th": "ภาพใกล้มือยาว ๆ ของก้องชูซองขาวเรียบ ๆ อย่างภูมิใจ ซองบวมและห้อยเพราะเต็มไปด้วยเหรียญ มีเหรียญหนึ่งหลุดออกมาที่มุม ด้านหลังเป็นหน้าแบงค์ ตาหยี คิ้วข้างหนึ่งต่ำ กำลังตัดสิน แสงโคมไฟชมพู ชัดตื้น",
+      "text": "แผนที่สาม\nก้องเทกระปุกออมสินลงในซอง",
+      "audio": "20-s21.mp3",
+      "start": 102.22,
+      "end": 106.14
+    },
+    {
+      "id": "s22",
+      "speaker": "kong",
+      "image": "images/03-coin-envelope.png",
+      "text": "ใส่เหรียญ ซองจะหนัก\nคนถือจะรู้สึกว่าเราใส่เยอะ",
+      "audio": "21-s22.mp3",
+      "start": 106.64,
+      "end": 110.88
+    },
+    {
+      "id": "s23",
+      "speaker": "bank",
+      "image": "images/03-coin-envelope.png",
+      "text": "แล้วตอนเขาเปิด",
+      "audio": "22-s23.mp3",
+      "start": 111.38,
+      "end": 112.74
+    },
+    {
+      "id": "s24",
+      "speaker": "kong",
+      "image": "images/03-coin-envelope.png",
+      "text": "ตอนนั้นเราก็กลับบ้านไปแล้วไง",
+      "audio": "23-s24.mp3",
+      "start": 113.24,
+      "end": 115.32
+    },
+    {
+      "id": "s25",
+      "speaker": "bank",
+      "image": "images/03-coin-envelope.png",
+      "text": "[sighs] นายไม่ได้ใส่ซอง\nนายฝากกระปุกออมสินไว้ให้เขาแตก",
+      "audio": "24-s25.mp3",
+      "start": 115.82,
+      "end": 120.7
+    },
+    {
+      "id": "s26",
+      "image": "images/03-coin-envelope.png",
+      "text": "สุดท้าย ทั้งสองคนก็ตกลงกันได้\nด้วยวิธีที่ผู้ใหญ่ทั่วประเทศใช้กันมานาน",
+      "audio": "25-s26.mp3",
+      "start": 121.2,
+      "end": 127.6
+    },
+    {
+      "id": "s27",
+      "speaker": "bank",
+      "image": "images/03-coin-envelope.png",
+      "text": "ถามแม่",
+      "audio": "26-s27.mp3",
+      "start": 128.1,
+      "end": 129.06
+    },
+    {
+      "id": "s28",
+      "image": "images/03-coin-envelope.png",
+      "text": "แม่แบงค์ตอบไลน์กลับมาตอนตีสองสิบห้า\nเป็นสติกเกอร์ดอกไม้หนึ่งอัน\nกับข้อความว่า ไปนอนได้แล้ว",
+      "audio": "27-s28.mp3",
+      "start": 129.56,
+      "end": 137.24
+    },
+    {
+      "id": "s29",
+      "chapter": {
+        "th": "แผนหนีออกจากงาน"
+      },
+      "image": "images/04-signal-plan.png",
+      "image_prompt": "Bank standing in front of a tall mirror in his slightly too-big rented navy suit, touching his own ear with one finger like a secret agent, deadpan; Kong behind him in a rented beige suit, holding a tiny notebook, copying the gesture wrongly by touching his nose. Pink lamp and warm mirror light.",
+      "image_prompt_th": "แบงค์ยืนหน้ากระจกบานสูงในสูทเช่าสีกรมท่าที่หลวมไปนิด เอานิ้วแตะหูตัวเองเหมือนสายลับ หน้านิ่ง ก้องอยู่ด้านหลังในสูทเช่าสีเบจ ถือสมุดเล่มเล็ก ทำท่าตามแต่ผิด ไปแตะจมูกแทน แสงโคมไฟชมพูและแสงอุ่นรอบกระจก",
+      "text": "คำถามข้อสองยากกว่า\nอยู่ถึงกี่โมง ถึงจะไม่น่าเกลียด",
+      "audio": "28-s29.mp3",
+      "start": 137.74,
+      "end": 142.78
+    },
+    {
+      "id": "s30",
+      "speaker": "bank",
+      "image": "images/04-signal-plan.png",
+      "text": "กฎของเรา\nมาถึง ใส่ซอง ถ่ายรูปกับบ่าวสาว\nกินหนึ่งรอบ แล้วกลับ",
+      "audio": "29-s30.mp3",
+      "start": 143.28,
+      "end": 149.44
+    },
+    {
+      "id": "s31",
+      "speaker": "kong",
+      "image": "images/04-signal-plan.png",
+      "text": "หนึ่งรอบ\nนายพูดเหมือนเราไม่ได้ใส่ซองไปแล้ว",
+      "audio": "30-s31.mp3",
+      "start": 149.94,
+      "end": 153.46
+    },
+    {
+      "id": "s32",
+      "speaker": "bank",
+      "image": "images/04-signal-plan.png",
+      "text": "ถ้าเราแตะหู แปลว่าถึงเวลากลับ\nห้ามถาม ห้ามต่อรอง\nเดินตามมาเลย",
+      "audio": "31-s32.mp3",
+      "start": 153.96,
+      "end": 159.96
+    },
+    {
+      "id": "s33",
+      "image": "images/04-signal-plan.png",
+      "text": "ก้องจดลงสมุด\nแตะหู แปลว่า กลับ\nแล้ววาดรูปหูไว้ข้าง ๆ เผื่อลืม",
+      "audio": "32-s33.mp3",
+      "start": 160.46,
+      "end": 167.26
+    },
+    {
+      "id": "s34",
+      "speaker": "kong",
+      "image": "images/04-signal-plan.png",
+      "text": "แล้วถ้าเราแตะจมูกล่ะ",
+      "audio": "33-s34.mp3",
+      "start": 167.76,
+      "end": 169.36
+    },
+    {
+      "id": "s35",
+      "speaker": "bank",
+      "image": "images/04-signal-plan.png",
+      "text": "แปลว่านายคันจมูก\nไม่มีความหมายอื่น",
+      "audio": "34-s35.mp3",
+      "start": 169.86,
+      "end": 173.14
+    },
+    {
+      "id": "s36",
+      "speaker": "kong",
+      "image": "images/04-signal-plan.png",
+      "text": "งั้นของเราขอเพิ่มหนึ่งสัญญาณ\nแตะจมูก แปลว่า ของหวานมาแล้ว",
+      "audio": "35-s36.mp3",
+      "start": 173.64,
+      "end": 179.4
+    },
+    {
+      "id": "s37",
+      "chapter": {
+        "th": "คืนงานแรก"
+      },
+      "image": "images/05-ballroom-wide.png",
+      "image_prompt": "Wide establishing shot of a grand hotel wedding ballroom at night: crystal chandeliers glowing champagne gold, blush-pink flower arches, round tables, a stage far away with a tiny out-of-focus bride and groom seen from behind; Bank and Kong in rented suits standing small at the entrance, Bank holding a thin envelope, Kong holding his heavy coin envelope with both hands.",
+      "image_prompt_th": "ภาพกว้างเปิดฉากห้องจัดเลี้ยงงานแต่งในโรงแรมหรูตอนกลางคืน โคมระย้าคริสตัลเรืองแสงสีทองแชมเปญ ซุ้มดอกไม้สีชมพูอ่อน โต๊ะกลม ไกลออกไปมีเวทีกับบ่าวสาวตัวเล็ก ๆ เบลอ ๆ หันหลัง แบงค์กับก้องในสูทเช่ายืนตัวเล็ก ๆ ที่ทางเข้า แบงค์ถือซองบาง ๆ ก้องถือซองเหรียญหนัก ๆ ด้วยสองมือ",
+      "text": "คืนวันเสาร์\nห้องจัดเลี้ยงโรงแรม โคมระย้าสามดวง\nกับแขกประมาณสี่ร้อยคน ที่ก้องไม่รู้จักเลยสักคน",
+      "audio": "36-s37.mp3",
+      "start": 179.9,
+      "end": 188.86
+    },
+    {
+      "id": "s38",
+      "image": "images/05-ballroom-wide.png",
+      "text": "ตอนยื่นซอง\nซองของก้องดัง กรุ๊งกริ๊ง\nพนักงานรับซองเงยหน้ามองนานกว่าปกตินิดนึง",
+      "audio": "37-s38.mp3",
+      "start": 189.36,
+      "end": 197.2
+    },
+    {
+      "id": "s39",
+      "speaker": "kong",
+      "image": "images/05-ballroom-wide.png",
+      "text": "[whispers] เห็นไหม เขาประทับใจ",
+      "audio": "38-s39.mp3",
+      "start": 197.7,
+      "end": 199.86
+    },
+    {
+      "id": "s40",
+      "speaker": "bank",
+      "image": "images/05-ballroom-wide.png",
+      "text": "[whispers] เขากำลังคิดว่าจะเอาไปฝากธนาคารยังไง",
+      "audio": "39-s40.mp3",
+      "start": 200.36,
+      "end": 203.32
+    },
+    {
+      "id": "s41",
+      "image": "images/06-buffet-tower.png",
+      "image_prompt": "Kong at a glowing buffet line holding a plate piled impossibly high with food like a tower, balancing it with a huge proud grin; Bank beside him with a tiny neat plate of one spring roll, staring at Kong's plate deadpan. Chandelier bokeh, blush and gold.",
+      "image_prompt_th": "ก้องอยู่ที่ไลน์บุฟเฟต์ที่เปิดไฟสว่าง ถือจานที่ตักอาหารสูงจนเป็นหอคอย พยายามทรงตัวพร้อมยิ้มกว้างภูมิใจ แบงค์ยืนข้าง ๆ ถือจานเล็ก ๆ เรียบร้อย มีปอเปี๊ยะชิ้นเดียว จ้องจานของก้องแบบหน้านิ่ง โบเก้จากโคมระย้า โทนชมพูกับทอง",
+      "text": "กฎข้อกินหนึ่งรอบ\nก้องทำตามได้ครบถ้วน",
+      "audio": "40-s41.mp3",
+      "start": 203.82,
+      "end": 207.5
+    },
+    {
+      "id": "s42",
+      "image": "images/06-buffet-tower.png",
+      "text": "หนึ่งรอบของก้อง\nสูงประมาณเท่าแจกันดอกไม้บนโต๊ะ",
+      "audio": "41-s42.mp3",
+      "start": 208.0,
+      "end": 212.16
+    },
+    {
+      "id": "s43",
+      "speaker": "bank",
+      "image": "images/06-buffet-tower.png",
+      "text": "นั่นไม่ใช่หนึ่งรอบ\nนั่นคือสามรอบ ที่ซ้อนกันอยู่",
+      "audio": "42-s43.mp3",
+      "start": 212.66,
+      "end": 216.74
+    },
+    {
+      "id": "s44",
+      "speaker": "kong",
+      "image": "images/06-buffet-tower.png",
+      "text": "จานเดียว ก็คือรอบเดียว\nนายสอนเราเองว่า กฎต้องตีความตามตัวอักษร",
+      "audio": "43-s44.mp3",
+      "start": 217.24,
+      "end": 223.24
+    },
+    {
+      "id": "s45",
+      "image": "images/07-signal-fail.png",
+      "image_prompt": "Across a busy reception hall: in the foreground Bank, small and serious, touching his ear and staring meaningfully; far across the room Kong happily waving back at him with a dessert plate in each hand, completely misunderstanding. Guests from behind and out of focus, warm gold light.",
+      "image_prompt_th": "ฝั่งหนึ่งของห้องจัดเลี้ยงที่วุ่นวาย ด้านหน้าเป็นแบงค์ตัวเล็ก ๆ หน้าจริงจัง แตะหูแล้วจ้องส่งสัญญาณ ฝั่งไกลอีกด้านของห้อง ก้องโบกมือกลับอย่างร่าเริง ถือจานของหวานมือละจาน เข้าใจผิดสุด ๆ แขกคนอื่นหันหลังและเบลอ แสงสีทองอุ่น",
+      "text": "สามทุ่ม ถ่ายรูปกับบ่าวสาวแล้ว ใส่ซองแล้ว\nแบงค์แตะหู",
+      "audio": "44-s45.mp3",
+      "start": 223.74,
+      "end": 229.34
+    },
+    {
+      "id": "s46",
+      "image": "images/07-signal-fail.png",
+      "text": "อีกฝั่งของห้อง\nก้องโบกมือกลับ\nแล้วชี้ไปที่ถาดบัวลอย",
+      "audio": "45-s46.mp3",
+      "start": 229.84,
+      "end": 234.56
+    },
+    {
+      "id": "s47",
+      "image": "images/07-signal-fail.png",
+      "text": "แบงค์แตะหูอีกครั้ง แรงขึ้น\nก้องพยักหน้า แตะจมูก\nแล้วเดินไปเอาบัวลอยมาให้แบงค์ด้วยถ้วยนึง",
+      "audio": "46-s47.mp3",
+      "start": 235.06,
+      "end": 243.14
+    },
+    {
+      "id": "s48",
+      "speaker": "bank",
+      "image": "images/07-signal-fail.png",
+      "text": "[flatly] เราแตะหูสี่ครั้ง\nนายเอาของหวานมาให้สี่ถ้วย",
+      "audio": "47-s48.mp3",
+      "start": 243.64,
+      "end": 247.64
+    },
+    {
+      "id": "s49",
+      "speaker": "kong",
+      "image": "images/07-signal-fail.png",
+      "text": "ก็เราคิดว่านายหิว\nแตะหูแรงขนาดนั้น",
+      "audio": "48-s49.mp3",
+      "start": 248.14,
+      "end": 251.9
+    },
+    {
+      "id": "s50",
+      "chapter": {
+        "th": "คนสุดท้ายในงาน"
+      },
+      "image": "images/08-last-dance.png",
+      "image_prompt": "Late at the reception, a nearly empty dance floor under purple and gold stage lights, a small band seen as soft silhouettes; Kong dancing alone with wild arms and closed eyes, his afro bouncing; Bank sitting at the edge of the floor holding both their jackets, face in his hand. Wide shot.",
+      "image_prompt_th": "งานเลี้ยงช่วงดึก ฟลอร์เต้นรำเกือบว่างเปล่าใต้ไฟเวทีสีม่วงกับทอง วงดนตรีเล็ก ๆ เป็นเงาเลือน ๆ ก้องเต้นคนเดียว แขนเหวี่ยงไปมา หลับตา ผมแอฟโฟรเด้ง แบงค์นั่งริมฟลอร์ ถือสูทของทั้งสองคนไว้ เอามือกุมหน้า ภาพมุมกว้าง",
+      "text": "สี่ทุ่ม จะกลับแล้ว\nแต่ป้าคนหนึ่งเดินมาถามว่า หนูทำงานอะไร\nสองคนเลยต้องคุยอีกยี่สิบนาที",
+      "audio": "49-s50.mp3",
+      "start": 252.4,
+      "end": 260.96
+    },
+    {
+      "id": "s51",
+      "image": "images/08-last-dance.png",
+      "text": "ห้าทุ่ม จะกลับอีกรอบ\nแต่วงดนตรีเล่นเพลงที่ก้องชอบ",
+      "audio": "50-s51.mp3",
+      "start": 261.46,
+      "end": 266.5
+    },
+    {
+      "id": "s52",
+      "speaker": "kong",
+      "image": "images/08-last-dance.png",
+      "text": "เพลงเดียว!\nเพลงนี้เพลงเดียว แล้วกลับจริง",
+      "audio": "51-s52.mp3",
+      "start": 267.0,
+      "end": 270.2
+    },
+    {
+      "id": "s53",
+      "image": "images/08-last-dance.png",
+      "text": "วงเล่นไปอีกเก้าเพลง\nก้องอยู่บนฟลอร์ครบทั้งเก้าเพลง",
+      "audio": "52-s53.mp3",
+      "start": 270.7,
+      "end": 275.26
+    },
+    {
+      "id": "s54",
+      "image": "images/08-last-dance.png",
+      "text": "เที่ยงคืนครึ่ง\nแขกสี่ร้อยคน เหลือสองคน\nกับพนักงานที่เริ่มพับเก้าอี้รอบตัวพวกเขา",
+      "audio": "53-s54.mp3",
+      "start": 275.76,
+      "end": 283.36
+    },
+    {
+      "id": "s55",
+      "speaker": "bank",
+      "image": "images/08-last-dance.png",
+      "text": "ก้อง\nตอนนี้เราไม่ได้น่าเกลียดเพราะกลับเร็ว\nเราน่าเกลียดเพราะเขาจะปิดไฟแล้ว",
+      "audio": "54-s55.mp3",
+      "start": 283.86,
+      "end": 289.7
+    },
+    {
+      "id": "s56",
+      "speaker": "kong",
+      "image": "images/08-last-dance.png",
+      "text": "ไม่ได้ ๆ ยังไม่ได้ลาเจ้าบ่าวเลย\nกลับไปไม่ลา มันเสียมารยาท",
+      "audio": "55-s56.mp3",
+      "start": 290.2,
+      "end": 295.88
+    },
+    {
+      "id": "s57",
+      "chapter": {
+        "th": "เจ้าบ่าวอยู่ไหน"
+      },
+      "image": "images/09-staff-reveal.png",
+      "image_prompt": "Close-up two-shot of Bank and Kong frozen in shock, mouths open, among stacked chairs; a polite hotel staff member seen only from behind in the foreground, one white-gloved hand gesturing toward the exit door. Work lights on now, gold chandeliers dimmed, comic beat.",
+      "image_prompt_th": "ภาพใกล้สองคน แบงค์กับก้องนิ่งค้างอ้าปากตกใจ อยู่ท่ามกลางเก้าอี้ที่ซ้อนกันแล้ว ด้านหน้ามีพนักงานโรงแรมสุภาพเห็นแค่ด้านหลัง ยกมือใส่ถุงมือสีขาวผายไปทางประตูทางออก ตอนนี้เปิดไฟทำงานแล้ว โคมระย้าสีทองหรี่ลง จังหวะตลก",
+      "text": "สองคนเดินหาเจ้าบ่าวทั่วห้อง\nหลังเวที\nหน้าห้องน้ำ\nโต๊ะญาติผู้ใหญ่",
+      "audio": "56-s57.mp3",
+      "start": 296.38,
+      "end": 302.7
+    },
+    {
+      "id": "s58",
+      "image": "images/09-staff-reveal.png",
+      "text": "จนพนักงานคนหนึ่งเดินมาถามว่า หาใครอยู่คะ",
+      "audio": "57-s58.mp3",
+      "start": 303.2,
+      "end": 307.12
+    },
+    {
+      "id": "s59",
+      "speaker": "kong",
+      "image": "images/09-staff-reveal.png",
+      "text": "เจ้าบ่าวครับ\nจะลากลับ",
+      "audio": "58-s59.mp3",
+      "start": 307.62,
+      "end": 309.54
+    },
+    {
+      "id": "s60",
+      "image": "images/09-staff-reveal.png",
+      "text": "พนักงานยิ้มแบบสุภาพที่สุดในโลก",
+      "audio": "59-s60.mp3",
+      "start": 310.04,
+      "end": 313.16
+    },
+    {
+      "id": "s61",
+      "image": "images/09-staff-reveal.png",
+      "text": "บ่าวสาวกลับห้องไปตั้งแต่สามทุ่มครึ่งแล้วค่ะ\nเขาบอกว่าเหนื่อย",
+      "audio": "60-s61.mp3",
+      "start": 313.66,
+      "end": 318.06
+    },
+    {
+      "id": "s62",
+      "image": "images/09-staff-reveal.png",
+      "text": "ห้องจัดเลี้ยงเงียบ\nเงียบกว่าตอนวงเล่นเก้าเพลงที่ผ่านมารวมกัน",
+      "audio": "61-s62.mp3",
+      "start": 318.56,
+      "end": 323.36
+    },
+    {
+      "id": "s63",
+      "speaker": "bank",
+      "image": "images/09-staff-reveal.png",
+      "text": "[flatly] สามทุ่มครึ่ง\nคือตอนที่เราแตะหูครั้งแรก",
+      "audio": "62-s63.mp3",
+      "start": 323.86,
+      "end": 327.3
+    },
+    {
+      "id": "s64",
+      "image": "images/09-staff-reveal.png",
+      "text": "สองคนนั่งเฝ้างานแต่ง\nที่ไม่มีเจ้าของงานอยู่แล้ว\nนานสามชั่วโมง",
+      "audio": "63-s64.mp3",
+      "start": 327.8,
+      "end": 333.64
+    },
+    {
+      "id": "s65",
+      "speaker": "kong",
+      "image": "images/09-staff-reveal.png",
+      "text": "งั้นที่เราเต้นเก้าเพลง\nเราเต้นให้ใครดู",
+      "audio": "64-s65.mp3",
+      "start": 334.14,
+      "end": 337.34
+    },
+    {
+      "id": "s66",
+      "speaker": "bank",
+      "image": "images/09-staff-reveal.png",
+      "text": "ให้พนักงานพับเก้าอี้ดู\nเขาปรบมือให้นายตอนเพลงที่ห้าด้วย",
+      "audio": "65-s66.mp3",
+      "start": 337.84,
+      "end": 342.32
+    },
+    {
+      "id": "s67",
+      "chapter": {
+        "th": "ตีสองหน้าโรงแรม"
+      },
+      "image": "images/10-hotel-curb.png",
+      "image_prompt": "2 a.m. outside the hotel: Bank and Kong sitting side by side on the stone steps near the empty valet curb, ties loosened, jackets over their knees, Kong holding a small take-home box of dessert, Bank looking up at the night sky with a tiny smile; a single warm lantern above them, cool lilac night around. Calm medium-wide shot.",
+      "image_prompt_th": "ตีสองหน้าโรงแรม แบงค์กับก้องนั่งเคียงกันบนบันไดหินข้างจุดจอดรถที่ว่างเปล่า คลายเนกไท สูทพาดตัก ก้องถือกล่องขนมหวานใบเล็กที่ห่อกลับบ้าน แบงค์เงยหน้ามองฟ้ากลางคืนยิ้มนิด ๆ มีโคมไฟอุ่นดวงเดียวอยู่ด้านบน รอบ ๆ เป็นกลางคืนโทนม่วงอมฟ้าเย็น ๆ ภาพระยะกลางค่อนกว้าง เงียบสงบ",
+      "text": "ตีสอง\nสองคนนั่งรอรถอยู่บนบันไดหน้าโรงแรม\nเนกไทคลายแล้ว รองเท้าผ้าใบยังขาวอยู่",
+      "audio": "66-s67.mp3",
+      "start": 342.82,
+      "end": 350.74
+    },
+    {
+      "id": "s68",
+      "speaker": "kong",
+      "image": "images/10-hotel-curb.png",
+      "text": "งานที่สอง วันเสาร์หน้า\nเราจะกลับตอนสามทุ่มครึ่ง สาบาน",
+      "audio": "67-s68.mp3",
+      "start": 351.24,
+      "end": 356.28
+    },
+    {
+      "id": "s69",
+      "speaker": "bank",
+      "image": "images/10-hotel-curb.png",
+      "text": "เดือนนี้นายสาบานกับเรามาสองรอบแล้ว\nยังไม่เคยรอดสักรอบ",
+      "audio": "68-s69.mp3",
+      "start": 356.78,
+      "end": 361.34
+    },
+    {
+      "id": "s70",
+      "image": "images/10-hotel-curb.png",
+      "text": "ก้องเปิดกล่องขนมที่ห่อกลับมา\nยื่นช้อนให้แบงค์หนึ่งคัน",
+      "audio": "69-s70.mp3",
+      "start": 361.84,
+      "end": 366.32
+    },
+    {
+      "id": "s71",
+      "speaker": "kong",
+      "image": "images/10-hotel-curb.png",
+      "text": "[softly] แบงค์\nถ้าวันนึงเราแต่งงาน นายจะใส่ซองเท่าไหร่",
+      "audio": "70-s71.mp3",
+      "start": 366.82,
+      "end": 370.66
+    },
+    {
+      "id": "s72",
+      "image": "images/10-hotel-curb.png",
+      "text": "แบงค์นิ่งไปนาน\nนานจนก้องนึกว่าหลับ",
+      "audio": "71-s72.mp3",
+      "start": 371.16,
+      "end": 374.6
+    },
+    {
+      "id": "s73",
+      "speaker": "bank",
+      "image": "images/10-hotel-curb.png",
+      "text": "[softly] งานนาย\nเราจะอยู่จนเขาพับเก้าอี้ตัวสุดท้ายเสร็จ",
+      "audio": "72-s73.mp3",
+      "start": 375.1,
+      "end": 378.78
+    },
+    {
+      "id": "s74",
+      "speaker": "kong",
+      "image": "images/10-hotel-curb.png",
+      "text": "[softly] …ซึ้งอะ\nแล้วซองล่ะ",
+      "audio": "73-s74.mp3",
+      "start": 379.28,
+      "end": 381.68
+    },
+    {
+      "id": "s75",
+      "speaker": "bank",
+      "image": "images/10-hotel-curb.png",
+      "text": "ใส่เหรียญ\nซองจะได้หนัก",
+      "audio": "74-s75.mp3",
+      "start": 382.18,
+      "end": 384.42
+    }
+  ]
+}
