@@ -6,7 +6,19 @@
     "self-love",
     "relationship-red-flags"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-15",
+      "time": "19:00",
+      "url": "",
+      "source": "publish_tt",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261206-233013-image"
+    }
+  ],
   "tts": "elevenlabs",
   "voice": "MYZYcGOqrkYQcwDunXl7",
   "model": "eleven_v3",

@@ -31,7 +31,18 @@
       "checked_at": "2026-12-12T22:04+07:00",
       "verified": "live",
       "comments": 0,
-      "stats_at": "2026-12-14T03:00+07:00"
+      "stats_at": "2026-12-15T03:00+07:00"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-15",
+      "time": "12:00",
+      "url": "https://youtube.com/shorts/fQXY_qDnw1w",
+      "source": "publish_yt",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261125-153133-image"
     }
   ],
   "tts": "elevenlabs",

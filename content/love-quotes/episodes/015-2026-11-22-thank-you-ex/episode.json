@@ -28,7 +28,7 @@
       "saves": 0,
       "version": "20261122-210936-image",
       "comments": 0,
-      "stats_at": "2026-12-14T03:00+07:00"
+      "stats_at": "2026-12-15T03:00+07:00"
     },
     {
       "platform": "youtube",
@@ -36,12 +36,14 @@
       "time": "12:00",
       "url": "https://youtube.com/shorts/C1duB27XtHY",
       "source": "publish_yt",
-      "views": 0,
-      "likes": 0,
+      "views": 353,
+      "likes": 10,
       "saves": 0,
       "version": "20261122-210936-image",
       "checked_at": "2026-12-14T12:37+07:00",
-      "verified": "live"
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-15T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

@@ -28,7 +28,9 @@
       "views": 0,
       "likes": 0,
       "saves": 0,
-      "version": "20261207-014209-image"
+      "version": "20261207-014209-image",
+      "comments": 0,
+      "stats_at": "2026-12-15T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

@@ -7,9 +7,9 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 5,619 views / 66 likes / 0 saves |
-| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 1,939 views / 11 likes / 0 saves |
-| 003-2026-12-12-fast-reply-theory | ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด | chat, fast-reply, loneliness, hostel, theory, 2am-phone | image | posted | 28.8s | 431 views / 9 likes / 0 saves |
+| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 5,650 views / 66 likes / 0 saves |
+| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 1,967 views / 12 likes / 0 saves |
+| 003-2026-12-12-fast-reply-theory | ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด | chat, fast-reply, loneliness, hostel, theory, 2am-phone | image | posted | 28.8s | 653 views / 13 likes / 0 saves |
 
 ## Tags
 
@@ -32,9 +32,9 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 ## Best performing (by views)
 
-1. 001-2026-12-09-seven-eleven-2am - 5,619 views / 66 likes / 0 saves
-2. 002-2026-12-09-road-trip-gps - 1,939 views / 11 likes / 0 saves
-3. 003-2026-12-12-fast-reply-theory - 431 views / 9 likes / 0 saves
+1. 001-2026-12-09-seven-eleven-2am - 5,650 views / 66 likes / 0 saves
+2. 002-2026-12-09-road-trip-gps - 1,967 views / 12 likes / 0 saves
+3. 003-2026-12-12-fast-reply-theory - 653 views / 13 likes / 0 saves
 
 ## Lines already used
 
