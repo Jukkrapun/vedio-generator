@@ -64,8 +64,13 @@ TILE_WAIT_MIN = 15  # a freshly scheduled Reel can take a few minutes to show up
 
 def date_texts(when: dt.datetime) -> list[str]:
     hour12 = when.hour % 12 or 12
-    return [f"{when.day} {TH_MONTHS[when.month - 1]} เวลา {when:%H:%M}",
-            f"{when:%B} {when.day} at {hour12}:{when:%M} {'AM' if when.hour < 12 else 'PM'}"]
+    en_time = f"{hour12}:{when:%M} {'AM' if when.hour < 12 else 'PM'}"
+    out = [f"{when.day} {TH_MONTHS[when.month - 1]} เวลา {when:%H:%M}", f"{when:%B} {when.day} at {en_time}"]
+    # a post due today/tomorrow shows "วันนี้ เวลา 22:00" instead of the date (2026-12-16, same-day 06:00 run)
+    days = (when.date() - dt.date.today()).days
+    if days in (0, 1):
+        out += [f"{('วันนี้', 'พรุ่งนี้')[days]} เวลา {when:%H:%M}", f"{('Today', 'Tomorrow')[days]} at {en_time}"]
+    return out
 
 
 def open_post(page: Page, when: dt.datetime, caption_start: str):

@@ -70,6 +70,16 @@ def long_playlist(episode_dir: Path, episode: dict) -> str:
     publish.md lines like 'ตอนตีสอง · เรื่องเล่าก่อนนอน + "นิทานพื้นบ้านไทย"' are notes, not real names (2026-12-13)."""
     if episode.get("youtube_playlist"):
         return episode["youtube_playlist"]
+    # a numbered line ("ไอ้เพื่อนรัก #2: ...") inherits from the newest earlier episode of the same line that sets it
+    # (2026-12-16: 023 failed - slugs of this line share no prefix)
+    line = re.match(r"^(.+?)\s*#\d+", str(episode.get("title", "")))
+    if line:
+        for ep in sorted(episode_dir.parent.glob("*/episode.json"), reverse=True):
+            if ep.parent.name >= episode_dir.name:
+                continue
+            data = json.loads(ep.read_text(encoding="utf-8"))
+            if data.get("youtube_playlist") and str(data.get("title", "")).startswith(line.group(1)):
+                return data["youtube_playlist"]
     import os
     import urllib.request
     try:
