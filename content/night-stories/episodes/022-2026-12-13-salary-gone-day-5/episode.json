@@ -15,7 +15,19 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-15",
+      "time": "21:00",
+      "url": "https://youtu.be/E8igyZa3KTI",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0
+    }
+  ],
   "youtube_playlist": "ตอนตีสอง · ไอ้เพื่อนรัก เอาตัวรอดตอนตีสอง",
   "languages": {
     "th": {

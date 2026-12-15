@@ -171,19 +171,28 @@ def tick(page: Page, item) -> None:
 def create_playlist(page: Page, name: str) -> None:
     """New playlist -> title = name, visibility stays Public (YouTube's default) -> Create."""
     dialog = page.locator("ytcp-playlist-dialog")
-    human.click(page, dialog.get_by_role("button", name=re.compile(r"^New playlist$")))
+    # 2026-12-15: "New playlist" is disabled while the search box (filled by find_playlist) has text
+    dialog.locator("input#search-input").fill("")
+    new_btn = dialog.get_by_role("button", name=re.compile(r"^New playlist$"))
+    for _ in range(20):
+        if new_btn.is_enabled():
+            break
+        page.wait_for_timeout(500)
+    human.click(page, new_btn)
     menu_item = page.get_by_role("menuitem", name=re.compile(r"^New playlist$"))
     if menu_item.count():
         human.click(page, menu_item)
     create = page.locator("ytcp-playlist-creation-dialog")
-    create.locator("#title-textarea #textbox").wait_for()
+    # 2026-12-15 Studio dropped #title-textarea; the title box is found by its label ("Add title")
+    title = create.get_by_role("textbox", name=re.compile(r"^Add title")).first
+    title.wait_for()
     human.read_page(1.0, 2.0)
-    human.fill(page, create.locator("#title-textarea #textbox"), name)
-    check_text(create.locator("#title-textarea #textbox"), name, "new playlist title")
+    human.fill(page, title, name)
+    check_text(title, name, "new playlist title")
     if "Public" not in create.locator("#visibility-selector").inner_text():
         raise RuntimeError("new playlist visibility is not Public")
     human.click(page, create.get_by_role("button", name=re.compile(r"^Create$")))
-    create.locator("#dialog").wait_for(state="hidden", timeout=30_000)
+    title.wait_for(state="hidden", timeout=30_000)
     human.read_page(1.5, 3.0)
 
 
