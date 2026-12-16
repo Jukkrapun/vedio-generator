@@ -40,6 +40,8 @@ Meta Business Suite; Facebook upload uses the Graph API). Some publish jobs of t
 For each one, find out WHY. Read the log tail below, and if useful the screenshot (Read tool on the png), the
 code (tools/publish_yt.py, tools/publish_tt.py, tools/publish_fb.py, tools/fb_suite.py, tools/human.py) and the
 episode files. Do NOT change any file except the output below.
+Past incidents with their fixes are at the end of this file (docs/incidents/): if a failure matches one, say so and
+reuse its cause/fix.
 
 "temporary" = likely to pass if simply run again (network/timeout, page slow, upload stuck, a popup/toast that
 covered a button once, Chrome crash). "bug" = will fail again until code or data is fixed (selector/text changed,
@@ -47,7 +49,8 @@ missing file/playlist/caption, wrong data in episode.json/publish.md, login expi
 
 Write ONLY this JSON (UTF-8) with the Write tool to {out}:
 {{"items": [{{"job": "<job id>", "kind": "temporary|bug|login", "cause": "<1-2 Thai sentences, plain words>",
-             "fix": "<Thai: what the owner/Claude Code should change, or empty if temporary>"}}]}}
+             "fix": "<Thai: what the owner/Claude Code should change, or empty if temporary>",
+             "known": "<docs/incidents/<file>.md if it matches a past incident, else empty>"}}]}}
 
 Failed jobs:
 {items}
@@ -114,7 +117,9 @@ def ask_claude(items: list[dict], date: str) -> dict[str, dict]:
     text = "\n\n".join(f"## job {i['id']} · {i['name']} {i['when']} · {i['episode']}\nscreenshot: {i['shot'] or 'none'}\n"
                        f"```\n{i['log']}\n```" for i in items)
     prompt_file = OUT / f"{date}-prompt.md"
-    prompt_file.write_text(PROMPT.format(out=out.relative_to(ROOT).as_posix(), items=text), encoding="utf-8")
+    incidents = "".join(f"\n\n## {f.name}\n{f.read_text(encoding='utf-8')}" for f in sorted((ROOT / "docs" / "incidents").glob("2*.md")))
+    prompt_file.write_text(PROMPT.format(out=out.relative_to(ROOT).as_posix(), items=text)
+                           + "\n\n# PAST INCIDENTS" + incidents, encoding="utf-8")
     subprocess.run([exe, "-p", f"Read {prompt_file.relative_to(ROOT).as_posix()} and do exactly what it says.",
                     "--session-id", str(uuid.uuid4()), "--permission-mode", "acceptEdits",
                     "--allowedTools", "Read", "Glob", "Grep", "Write", "--disallowedTools", "WebFetch", "WebSearch"],
@@ -169,6 +174,7 @@ def main() -> int:
         v = verdicts.get(row["id"], {})
         row["cause"] = v.get("cause") or "วิเคราะห์ไม่ได้ (ดู log)"
         row["fix"] = v.get("fix", "")
+        row["known"] = v.get("known", "")
         kind = v.get("kind", "bug" if verdicts else "temporary")
         if kind == "temporary" and far_enough(row["job"]):
             new_id = queue_retry(row["job"], args.dry_run)
@@ -183,7 +189,10 @@ def main() -> int:
     lines = [f"🩺 ตรวจรอบ 06:00 · {args.date}", f"ช่องที่ล้ม {len(report)} ช่อง", ""]
     for r in report:
         lines += [f"• {r['name']} {r['when'][11:]} · {r['episode'].split('/')[-1][:40]}",
-                  f"  สาเหตุ: {r['cause']}", f"  ทำแล้ว: {r['action']}"] + ([f"  แก้: {r['fix']}"] if r.get("fix") else []) + [""]
+                  f"  สาเหตุ: {r['cause']}", f"  ทำแล้ว: {r['action']}"] + ([f"  แก้: {r['fix']}"] if r.get("fix") else []) \
+            + ([f"  เคยเจอแล้ว: {r['known']}"] if r.get("known") else []) + [""]
+    if any(r["action"].startswith("ต้องแก้") for r in report):
+        lines.append("แก้เสร็จแล้วให้บันทึกลง docs/incidents/ (ใช้ _template.md)")
     text = "\n".join(lines).strip()
     print(text)
     OUT.mkdir(parents=True, exist_ok=True)
