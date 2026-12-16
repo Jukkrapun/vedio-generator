@@ -82,6 +82,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/verify_posts.py"]
     if t == "qa":
         return [PY, "tools/qa_clip.py", episode_path(a["episode"])]
+    if t == "doctor":
+        return [PY, "tools/doctor.py", "--date", a.get("date", dt.datetime.now(THAI).date().isoformat())]
     if t == "scout":
         return [PY, "tools/scout.py", "--mode", "weekly" if a.get("mode") == "weekly" else "daily"]
     if t == "catalog":
@@ -514,6 +516,28 @@ SCOUT_STATE = OPS / "scout" / "schedule.json"
 SCOUT_AT = "03:00"  # after the night's last post slot, before the 06:00 auto-post run
 
 
+DOCTOR_FILE = OPS / "doctor" / "schedule.json"
+DOCTOR_AT = "07:00"
+
+
+def queue_doctor() -> None:
+    """Morning check (user, 2026-12-16): from 07:00, once today's 06:00 summary went out, queue tools/doctor.py
+    if any of the run's publish jobs failed (diagnose with Claude, retry temporary failures once, Telegram report)."""
+    local = dt.datetime.now(THAI)
+    today = local.date().isoformat()
+    if local.strftime("%H:%M") < DOCTOR_AT or (read(DOCTOR_FILE) or {}).get("date") == today:
+        return
+    if (read(SUMMARY_FILE) or {}).get("date") != today:
+        return
+    failed = any((j := read(f)) and j.get("type") in PUBLISH_NAMES and j.get("status") == "failed"
+                 and j.get("args", {}).get("source") == "autopost" and str(j["args"].get("when", "")).startswith(today)
+                 for f in JOBS.glob("*.json"))
+    DOCTOR_FILE.parent.mkdir(parents=True, exist_ok=True)
+    write(DOCTOR_FILE, {"date": today, "queued": failed})
+    if failed:
+        queue_job("doctor", {"date": today})
+
+
 def queue_job(job_type: str, args: dict) -> None:
     stamp = dt.datetime.now(THAI).strftime("%Y%m%d-%H%M%S")
     job_id = f"{stamp}-{uuid.uuid4().hex[:4]}"
@@ -933,6 +957,7 @@ def lane_loop(lane: str) -> None:
                 queue_verify()
             if lane == "misc":
                 queue_scout()
+                queue_doctor()
                 autoprod_tick()
         except Exception as error:  # never let a lane die; the job is marked failed
             print(f"[{lane}] lane error: {error!r}", flush=True)

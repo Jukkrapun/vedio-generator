@@ -24,7 +24,7 @@ export type Schedule = { timezone: "Asia/Bangkok"; slots: Record<Platform, strin
 export type Slot = { platform: Platform; time: string; state: "posted" | "due" | "upcoming" | "empty"; episode: Episode | null; post?: Post };
 export type Summary = { platform: Platform; posted: number; total: number; left: number; days: number };
 export type Today = { date: string; time: string; slots: Slot[]; summary: Summary[] };
-export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "publish_yt" | "publish_tt" | "verify_posts" | "scout" | "qa" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
+export type JobType = "new_episode" | "produce" | "catalog" | "publish_fb" | "publish_yt" | "publish_tt" | "verify_posts" | "doctor" | "scout" | "qa" | "poster" | "claude" | "revise" | "images" | "regen_image" | "voice" | "regen_voice" | "render" | "voice_samples";
 export type ClaudeAccount = { dir: string; email: string; plan: string };
 export type WorkerInfo = { kind: "host" | "docker"; claude: boolean; codex: boolean; online: boolean; accounts: ClaudeAccount[]; account: string | null } | null;
 /** mode "post": single quote image output/<series>/<slug>-post.png (tools/render_post.py) */
