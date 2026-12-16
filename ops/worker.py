@@ -82,6 +82,8 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/verify_posts.py"]
     if t == "qa":
         return [PY, "tools/qa_clip.py", episode_path(a["episode"])]
+    if t == "precheck":
+        return [PY, "tools/precheck.py", episode_path(a["episode"]), "--stage", a.get("stage", "script")]
     if t == "doctor":
         return [PY, "tools/doctor.py", "--date", a.get("date", dt.datetime.now(THAI).date().isoformat())]
     if t == "scout":
@@ -155,7 +157,13 @@ SKILLS = ("The project skills story-hook-framework (story/script), vertical-edit
           "and art-director (the look and every image_prompt: pick the look from the content, avoid repeating recent "
           "episodes, follow shared/brand/style-bible.md, reuse characters from shared/characters/ via the "
           "\"characters\"/\"narrator\"/\"style_anchor\" keys) are already in your system prompt - follow them, "
-          "no need to load them again. The series' series.md and the channel tone win over the skills.")
+          "no need to load them again. The series' series.md and the channel tone win over the skills. "
+          "Also read the series' qa-lessons.md (content/<series>/qa-lessons.md, if it exists): problems the automatic "
+          "QA found in earlier clips of this series - do not repeat them. Every image_prompt must keep faces, "
+          "reactions and key props inside the 9:16 safe zone (central 70% width, above the lower 30% subtitle area) "
+          "and keep faces lit. When a segment shows the same place/props/clothes as an earlier segment, add "
+          "\"same_as\": [\"<that segment id>\"] to it (its image is attached as a continuity reference) and describe the "
+          "recurring props identically in every prompt.")
 
 
 def skills_prompt() -> Path:
@@ -343,6 +351,8 @@ def prepare(job: dict, log) -> None:
         ep_dir = ROOT / episode_path(a["episode"])
         episode = read(ep_dir / "episode.json") or {}
         seg = next(s for s in episode["segments"] if s.get("id") == a["segment"])
+        if a.get("fix_th"):  # early check "แก้ตามนี้": keep the current Thai prompt, add the fix
+            a = {**a, "prompt_th": f"{seg.get('image_prompt_th') or seg.get('image_prompt', '')}\nแก้: {a['fix_th']}"}
         if a.get("prompt_th") and a["prompt_th"].strip() != seg.get("image_prompt_th", "").strip():
             seg["image_prompt_th"] = a["prompt_th"].strip()
             seg["image_prompt"] = translate_prompt(a["prompt_th"], episode.get("image_style", ""))
@@ -391,6 +401,8 @@ def after_claude(job: dict, before: set[str]) -> None:
         order = read(order_file) or {}
         order["episodes"] = sorted(set(order.get("episodes", [])) | set(new))
         write(order_file, order)
+    for ep in new:
+        queue_job("precheck", {"episode": ep, "stage": "script"})
     if new:
         autoprod_after_claude(order_id, new)
 
@@ -769,6 +781,21 @@ def autoprod_after_claude(order_id: str, new: list[str]) -> None:
         queue_job("produce", {"episode": ep})
 
 
+def queue_precheck(job: dict, code: int) -> None:
+    """Early checks (tools/precheck.py, user 2026-12-16): after a script is written/revised -> length etc.;
+    after images -> brightness/crop/continuity with Claude. Advice on the review page, before voice/render."""
+    if code != 0:
+        return
+    stage = {"revise": "script", "images": "images", "regen_image": "images"}.get(job["type"])
+    ep = job.get("args", {}).get("episode")
+    # more work already queued for this episode (e.g. "fix all" = several regen_image + render + qa): skip, the
+    # final QA covers it and a Claude image check here would only delay the render
+    if ep and any((read(p) or {}).get("args", {}).get("episode") == ep for p in queued()):
+        return
+    if stage and ep:  # new scripts ("claude" jobs) are queued in after_claude
+        queue_job("precheck", {"episode": ep, "stage": stage})
+
+
 def autoprod_notify(job: dict, code: int) -> None:
     """Auto episodes: produce done -> QA job (tools/qa_clip.py); QA done -> Telegram with the score (phase B)."""
     if job["type"] not in ("produce", "render", "qa"):
@@ -887,6 +914,7 @@ def run(path: Path) -> None:
     after(job, code)
     notify_failure(job, code, started)
     autoprod_notify(job, code)
+    queue_precheck(job, code)
     if job["type"] == "revise" and code == 0:
         # a resumed session keeps its id; a fresh one (old episode, or session gone) becomes the episode's session
         record_session(job["args"]["episode"], episode_session(job["args"]["episode"]) or job_session(job))
@@ -905,7 +933,7 @@ def queued() -> list[Path]:
 LANES = {
     "codex": {"images", "regen_image"},
     "claude": {"claude", "revise"},
-    "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples", "qa"},
+    "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples", "qa", "precheck"},
 }  # anything else (publish_fb, catalog, new_episode, ...) -> "misc"
 PICK_LOCK = threading.Lock()
 LANE_BUSY: dict[str, str] = {}  # lane -> running job id

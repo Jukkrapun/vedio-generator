@@ -229,6 +229,11 @@ def main() -> None:
               "verdict": "bad" if bad else "warn" if warn else "ok", "rows": all_rows, "regen": ai.get("regen", []),
               **({"error": ai["error"]} if ai.get("error") else {})}
     (ep_dir / "qa.json").write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")
+    try:  # recurring problems -> content/<series>/qa-lessons.md, read before the next script/images
+        from qa_lessons import build
+        build(ep_dir.parent.parent)
+    except Exception as exc:
+        print(f"qa_lessons failed: {exc!r}")
     icon = {"ok": "✅", "warn": "⚠️", "bad": "❌"}
     print(f"QA {ep_dir.name}: score {result['score']} · ❌ {bad} · ⚠️ {warn}")
     for r in all_rows:

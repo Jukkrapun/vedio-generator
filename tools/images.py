@@ -8,7 +8,9 @@ vertical image (all missing images in a single Codex run) and copies the results
 Optional episode-level "image_style" is appended to every prompt so the clip looks consistent.
 Optional "image_rules" replaces the default photorealistic rules (e.g. for a cartoon series) and
 "image_refs" (paths from the repo root, e.g. a character sheet) are attached to the Codex run so a
-recurring character keeps the same look.
+recurring character keeps the same look. A segment's "same_as": ["<segment id>"] attaches those segments'
+images so a place/prop stays consistent across shots. Every vertical image also gets COMPOSITION (9:16 safe zone,
+lit faces).
 Existing images are never regenerated — delete a file to redo it.
 """
 import json
@@ -27,7 +29,13 @@ CODEX_GENERATED = Path.home() / ".codex" / "generated_images"
 CODEX_TIMEOUT_SEC = 1200  # per batch
 BATCH = 1  # images per Codex run: 1 = exact file mapping (batches of 8 kept returning extra takes, 2026-11-26)
 BASE_RULES = ("photorealistic, vertical portrait 1024x1536, no text, no letters, no logos, no watermarks, "
-              "no recognizable real people or celebrities, calm empty area in the middle for subtitles")
+              "no recognizable real people or celebrities")
+# Added to every vertical image, also to a series' own "image_rules" (user, 2026-12-16): QA kept finding faces and
+# reactions cut by the 9:16 crop, subtitles over faces and near-black night shots.
+COMPOSITION = ("COMPOSITION: the clip is cropped to 9:16 and the lower 30% is covered by subtitles - keep every face, "
+               "head, hand gesture and key prop fully inside the central 70% of the width and between 10% and 65% of "
+               "the height, nothing important at the edges or the bottom; even at night the faces and the key subject "
+               "are clearly lit (lamp, phone screen, window light), never a near-black frame")
 
 
 STORY_RULES = ("photorealistic, horizontal landscape 1536x1024 (16:9 framing), no text, no letters, no logos, "
@@ -61,6 +69,8 @@ def generate_images(episode_dir: Path) -> list[Path]:
     seen: set[str] = set()
     todo = [s for s in todo if not (s["image"] in seen or seen.add(s["image"]))]
     rules = episode.get("image_rules") or (STORY_RULES if episode.get("mode") == "story" else BASE_RULES)
+    if episode.get("mode") != "story":
+        rules = f"{rules}. {COMPOSITION}"
     refs = [str(ROOT / r) for r in episode.get("image_refs", [])]
     roles = ["character reference sheet"] * len(refs)
     extra_style, extra_refs = image_context(episode, episode_dir)
@@ -113,15 +123,24 @@ def codex_session_id(output: str, marker: str, started: float) -> str:
 
 
 def codex_batch(codex: str, todo: list[dict], episode: dict, episode_dir: Path, rules: str, refs: list[str]) -> list[Path]:
+    # "same_as": ["02"] on a segment = it shows the same place/props/clothes as segment 02: attach that image
+    # (QA kept finding props and rooms that changed between shots, 2026-12-16)
+    by_id = {s.get("id"): s for s in episode["segments"]}
+    same = [str(episode_dir / by_id[i]["image"]) for s in todo for i in s.get("same_as", [])
+            if i in by_id and by_id[i].get("image") and (episode_dir / by_id[i]["image"]).exists()]
+    same = [p for p in dict.fromkeys(same) if p not in refs]
+    same_note = (f"\nThe last {len(same)} attached image(s) are earlier shots of this same scene: keep the same place, "
+                 "props (shape, colour, labels), clothes and lighting, but use a NEW camera angle/framing."
+                 if same else "")
     started = time.time()
     marker = f"[images.py job {uuid.uuid4().hex}]"  # lets us find this run's session if the id isn't printed
     # Prompt goes through stdin ("-"): on Windows codex is a .cmd shim and cmd.exe cuts
     # command-line arguments at the first newline.
     result = subprocess.run(
         # --image takes several values: it must come AFTER "-" or it swallows the prompt argument.
-        [codex, "exec", "--skip-git-repo-check", "-"] + (["--image", *refs] if refs else []),
+        [codex, "exec", "--skip-git-repo-check", "-"] + (["--image", *refs, *same] if refs or same else []),
         input=codex_prompt(todo, episode.get("image_style", ""), rules, bool(refs), episode.get("_ref_roles"))
-              + f"\n{marker} (ignore this tag)",
+              + same_note + f"\n{marker} (ignore this tag)",
         capture_output=True, text=True, encoding="utf-8", timeout=CODEX_TIMEOUT_SEC,
     )
     if result.returncode != 0:

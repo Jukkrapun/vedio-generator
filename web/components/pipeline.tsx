@@ -7,7 +7,7 @@ import { ArrowLeft, ArrowRight, Ban, Check, CircleAlert, FastForward, ImageIcon,
 import Markdown from "react-markdown";
 import { toast } from "sonner";
 import { duration } from "@/lib/time";
-import { stages, type QaResult, type QaRow, type SubtitlePosition, type Episode, type EpisodeDetail, type Job, type Order, type Stage, type WorkerInfo } from "@/lib/types";
+import { stages, type Precheck, type QaResult, type QaRow, type SubtitlePosition, type Episode, type EpisodeDetail, type Job, type Order, type Stage, type WorkerInfo } from "@/lib/types";
 import { Empty, JobBadge, SeriesChip, episodeHref, jobLabels, seriesNames } from "./common";
 import { api, fail, useJob, useOps } from "./ops-provider";
 import { AsyncForm, Button } from "./ui/button";
@@ -331,6 +331,7 @@ export function ReviewScreen({ id, initial }: { id: string; initial: EpisodeDeta
     {!episode.review && <Card className="stage-status"><ScrollText size={18} /><div><strong>ตอนนี้สร้างนอกเว็บ ยังไม่อยู่ในขั้นตรวจ</strong><p className="small muted">กด "เริ่มตรวจ" ระบบจะดูไฟล์ที่มี (บท ภาพ เสียง คลิป) แล้วพาไปขั้นที่ต้องตรวจต่อ</p></div><Button onClick={() => act("adopt")}><Check size={15} /> เริ่มตรวจ</Button></Card>}
     {episode.review && stage === "done" && <Card className="stage-status done"><Check size={18} /><div><strong>ผ่านครบทุกขั้นแล้ว อยู่ในคิวลงคลิป</strong><p className="small muted">เลือกรอบที่จะลงได้ในแท็บประวัติของหน้าคลิป</p></div></Card>}
 
+    {(step === "script" || step === "images") && <PrecheckPanel id={id} stage={step} check={detail.precheck?.[step] ?? null} busy={state === "busy"} />}
     {step === "script" && <ScriptReview id={id} detail={detail} reload={reload} busy={state === "busy"} asset={asset} />}
     {step === "images" && <ImagesReview id={id} detail={detail} asset={asset} busy={state === "busy"} />}
     {step === "voice" && <VoiceReview id={id} detail={detail} asset={asset} busy={state === "busy"} />}
@@ -592,6 +593,36 @@ function RenderReview({ episode, busy }: { episode: Episode; busy: boolean }) {
       await enqueue("render", note.trim() ? { episode: episode.id, note: note.trim() } : { episode: episode.id });
       toast.success(note.trim() ? "ส่งให้ Claude ปรับแล้วเรนเดอร์ใหม่" : "เรนเดอร์ใหม่แล้ว"); setNote("");
     }}><RefreshCw size={15} /> {note.trim() ? "ปรับแล้วเรนเดอร์ใหม่" : "เรนเดอร์ใหม่"}</Button>
+  </Card>;
+}
+
+/** Early checks (tools/precheck.py): script length etc. / images crop, light, continuity - before voice and render.
+ *  "แก้ตามนี้" = script: Claude revise note; images: regen that image with the fix added to its Thai prompt. */
+function PrecheckPanel({ id, stage, check, busy }: { id: string; stage: "script" | "images"; check: Precheck | null; busy: boolean }) {
+  const { enqueue } = useOps();
+  const [sent, setSent] = useState<Set<number>>(new Set());
+  const icon = { ok: "✅", warn: "⚠️", bad: "❌" } as const;
+  const rows = (check?.rows ?? []).map((r, n) => ({ r, n }));
+  const todo = rows.filter(({ r, n }) => r.status !== "ok" && !sent.has(n));
+  const apply = async (picked: { r: QaRow; n: number }[]) => {
+    const notes: string[] = [];
+    for (const { r } of picked) {
+      if (stage === "images" && r.segment) await enqueue("regen_image", { episode: id, segment: r.segment, fix_th: r.fix || r.detail });
+      else notes.push(`- ${r.rule}${r.segment ? " · " + r.segment : ""}: ${r.detail}${r.fix ? " → แก้: " + r.fix : ""}`);
+    }
+    if (notes.length) await enqueue("revise", { episode: id, note: "แก้ตามผลตรวจเบื้องต้น:\n" + notes.join("\n") });
+    setSent(prev => new Set([...prev, ...picked.map(p => p.n)]));
+    toast.success("สั่งแก้แล้ว ระบบจะตรวจซ้ำให้เอง");
+  };
+  return <Card className="qa-panel">
+    <div className="section-heading"><div><h2><Sparkles size={18} /> ตรวจเบื้องต้น{stage === "images" ? " (ภาพ)" : " (บท)"}</h2>
+      <p className="small muted">{check ? `ตรวจเมื่อ ${check.at.slice(0, 16).replace("T", " ")} · ❌ ${check.bad} · ⚠️ ${check.warn} · แก้ตรงนี้ถูกกว่าแก้หลัง render` : "ยังไม่ได้ตรวจ"}</p></div>
+      <Button variant="outline" disabled={busy} onClick={async () => { await enqueue("precheck", { episode: id, stage }); toast.success("สั่งตรวจแล้ว"); }}><RefreshCw size={15} /> {check ? "ตรวจใหม่" : "ตรวจ"}</Button>
+      {todo.length > 0 && <Button disabled={busy} onClick={() => apply(todo)}><Sparkles size={15} /> แก้ทุกข้อที่ ❌/⚠️ ({todo.length})</Button>}</div>
+    {rows.length > 0 && <table className="qa-table"><tbody>{rows.map(({ r, n }) => <tr key={n} className={"qa-" + r.status}>
+      <td>{icon[r.status]}</td><td><strong>{r.rule}</strong>{r.segment ? <span className="small muted"> · {r.segment}</span> : null}<div className="small">{r.detail}</div>
+        {r.fix && <div className="small qa-fix">แก้: {r.fix}</div>}</td>
+      <td>{r.status !== "ok" && <Button variant="outline" disabled={busy || sent.has(n)} onClick={() => apply([{ r, n }])}>{sent.has(n) ? "สั่งแล้ว" : "แก้ตามนี้"}</Button>}</td></tr>)}</tbody></table>}
   </Card>;
 }
 

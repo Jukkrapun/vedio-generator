@@ -216,6 +216,7 @@ export async function getEpisodeDetail(series: string, slug: string): Promise<Ep
     script: await readText(path.join(dir, "script.md")),
     publish: await readText(path.join(dir, "publish.md")),
     qa: await readJson(path.join(dir, "qa.json"), null),
+    precheck: { script: await readJson(path.join(dir, "precheck-script.json"), null), images: await readJson(path.join(dir, "precheck-images.json"), null) },
   };
 }
 
@@ -289,7 +290,7 @@ export async function getJob(id: string, tail = 400): Promise<Job | null> {
   return { ...job, log: log.slice(-tail) };
 }
 
-const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "publish_tt", "scout", "qa", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
+const JOB_TYPES: JobType[] = ["new_episode", "produce", "catalog", "publish_fb", "publish_yt", "publish_tt", "scout", "qa", "precheck", "poster", "claude", "revise", "images", "regen_image", "voice", "regen_voice", "render", "voice_samples"];
 export async function createJob(type: JobType, args: Record<string, string | boolean>): Promise<Job> {
   if (!JOB_TYPES.includes(type)) throw new Error("unknown job type");
   let episodeId: string | undefined;
