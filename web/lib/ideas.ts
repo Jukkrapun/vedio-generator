@@ -10,7 +10,7 @@ export type IdeaStatus = "new" | "approved" | "rejected" | "used";
 export type Idea = {
   id: string; series: string; kind: "new" | "remake"; title: string; angle: string; hooks: string[]; why: string;
   sources: { label: string; url: string }[]; scores: { fit: number; trend: number; fresh: number }; score: number;
-  expires: string | null; status: IdeaStatus; created: string; mode: "daily" | "weekly"; note?: string; decided?: string;
+  expires: string | null; status: IdeaStatus; created: string; mode: "daily" | "weekly" | "study"; note?: string; decided?: string;
 };
 export type SeriesProposal = { id: string; name: string; slug: string; concept: string; why: string; sample_episode: string; status: IdeaStatus; created: string; note?: string };
 export type IdeasStore = { ideas: Idea[]; series_proposals: SeriesProposal[]; runs: { at: string; mode: string; added: number; summary: string }[] };

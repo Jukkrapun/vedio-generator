@@ -20,6 +20,7 @@ We study patterns only: never copy scripts, images or audio of other channels.
 from __future__ import annotations
 
 import argparse
+import html
 import datetime as dt
 import json
 import os
@@ -155,7 +156,10 @@ def find(series: str | None, extra: list[str], days: int, top: int) -> list[dict
 
 # ---- download + break down ----------------------------------------------------------------------------------
 def video_id(url: str) -> str:
-    m = re.search(r"(?:shorts/|v=|youtu\.be/|/video/)([\w-]{6,})", url)
+    """Folder name under videos/ - web/lib/study.ts has the same rules (keep in sync)."""
+    if m := re.search(r"pantip\.com/topic/(\d+)", url):
+        return f"pantip-{m.group(1)}"
+    m = re.search(r"(?:shorts/|v=|youtu\.be/|/video/|/reel/|/reels/)([\w-]{6,})", url)
     if m:
         return m.group(1)
     if re.fullmatch(r"[\w-]{11}", url):
@@ -163,8 +167,49 @@ def video_id(url: str) -> str:
     return re.sub(r"\W+", "-", url)[-40:]
 
 
+def is_pantip(url: str) -> bool:
+    return "pantip.com/topic/" in url
+
+
 def is_youtube(url: str) -> bool:
-    return "tiktok.com" not in url
+    return "youtube.com" in url or "youtu.be" in url or bool(re.fullmatch(r"[\w-]{11}", url))
+
+
+def fetch(url: str, headers: dict | None = None) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) Chrome/131.0 Safari/537.36",
+                                               "Accept-Language": "th,en;q=0.8", **(headers or {})})
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        return resp.read().decode("utf-8", "replace")
+
+
+def text_of(fragment: str) -> str:
+    fragment = re.sub(r"<br\s*/?>", "\n", fragment)
+    return re.sub(r"[ \t]+", " ", html.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
+
+
+def prepare_pantip(url: str, args) -> Path:
+    """Pantip thread = a topic source, not a format: title, story and the most-liked comments."""
+    folder = VIDEOS / video_id(url)
+    folder.mkdir(parents=True, exist_ok=True)
+    if (folder / "meta.json").exists() and not args.force:
+        return folder
+    tid = re.search(r"pantip\.com/topic/(\d+)", url).group(1)
+    page = fetch(f"https://pantip.com/topic/{tid}")
+    title = re.search(r'<meta property="og:title" content="([^"]+)', page)
+    story = re.search(r'class="display-post-story"[^>]*>(.*?)</div>', page, re.S)
+    comments = []
+    try:
+        data = json.loads(fetch(f"https://pantip.com/forum/topic/render_comments?tid={tid}&param=&type=3",
+                                {"X-Requested-With": "XMLHttpRequest", "Referer": url}))
+        rows = sorted(data.get("comments", []), key=lambda c: -int(c.get("point") or 0))
+        comments = [{"points": int(c.get("point") or 0), "text": text_of(c.get("message", ""))[:600]} for c in rows[:20]]
+    except (urllib.error.URLError, json.JSONDecodeError, ValueError) as e:
+        print(f"  pantip comments: {e}")
+    meta = {"id": folder.name, "url": url, "kind": "pantip", "title": html.unescape(title.group(1)) if title else "",
+            "story": text_of(story.group(1))[:6000] if story else "", "top_comments": comments,
+            "prepared_at": dt.datetime.now(THAI_TZ).isoformat(timespec="minutes")}
+    (folder / "meta.json").write_text(json.dumps(meta, ensure_ascii=False, indent=2), encoding="utf-8")
+    return folder
 
 
 def download(url: str, folder: Path) -> tuple[Path, dict]:
@@ -307,9 +352,15 @@ def block(folder: Path, label: str) -> str:
             f"### Frames (file name = second in the clip; t000.00-t002.75 = every 0.25 s)\n{frame_list}\n")
 
 
+IDEA_SCHEMA = """{"series": "<one of our series>", "kind": "new", "title": "<Thai working title>",
+   "angle": "<1-2 sentences: situation + twist, OUR version>", "hooks": ["<hook line 1>", "<hook line 2>"],
+   "why": "<which pattern of this clip it uses>", "scores": {"fit": 0-10, "trend": 0-10, "fresh": 0-10}, "expires": null}"""
+
+OWNER_NOTE = "\n\n# The owner sent this link himself. His note (why he liked it / what to look at):\n{note}\n"
+
 ANALYZE_PROMPT = """You are a short-form video analyst for the Thai faceless channel "ตอนตีสอง" (quiet, late-night, honest;
 AI images + voice; series: love-quotes, living-life, my-friend comedy duo, work-talk). Explain WHY the TARGET
-Short below got so many views, precisely enough that we can apply the lessons to our own clips.
+Short below got so many views (or why the owner liked it), precisely enough that we can apply the lessons.
 
 Steps:
 1. Read EVERY frame file of the TARGET (Read tool, one by one, in time order). Look closely at the first 3 s.
@@ -319,6 +370,7 @@ Steps:
    9:16 framing, subtitles, packaging) as your checklist. Use the top comments as evidence of what viewers felt.
 4. Separate what is about the CONTENT (transferable) from luck/channel size/trend timing (not transferable).
 5. We only learn patterns: never suggest copying their script, jokes, characters, images or audio.
+6. Our channel is AI images + voice (no filming): translate every lesson into what we can do in that format.
 
 Write two files:
 - {md}: a Thai report for the owner (markdown): one-line verdict; timeline table of the first 3 s (time /
@@ -326,16 +378,39 @@ Write two files:
   subtitle style, sound); why it works (ranked, each with evidence: a frame, a line or a comment); TARGET vs
   CONTROL; what to take for our channel (per series, concrete: hook text, first shot, structure) and what NOT to copy.
 - {js}: JSON, English keys, Thai values:
-{{"id": "...", "verdict": "...", "format": "<short label e.g. 'POV skit', 'text-on-screen story', 'duo bet'>",
+{{"id": "...", "kind": "video", "title": "<their title>", "verdict": "...",
+  "format": "<short label e.g. 'POV skit', 'text-on-screen story', 'duo bet'>",
   "hook": {{"first_frame": "...", "on_screen_text": "...", "first_line": "...", "seconds_to_open_loop": 0.0, "why": "..."}},
   "structure": ["beat 1", "..."], "cuts_per_10s": 0.0, "length_s": 0, "loop_ending": true,
   "why_it_works": [{{"reason": "...", "evidence": "...", "transferable": true}}],
-  "vs_control": ["..."], "for_us": [{{"series": "my-friend", "idea": "...", "how": "..."}}], "do_not_copy": ["..."]}}
+  "vs_control": ["..."], "for_us": [{{"series": "my-friend", "idea": "...", "how": "..."}}], "do_not_copy": ["..."],
+  "ideas": [1-3 ORIGINAL episode ideas for our series that use the pattern, each {idea}]}}
+"""
+
+PANTIP_PROMPT = """You are the content researcher of the Thai faceless channel "ตอนตีสอง" (quiet, late-night, honest;
+series: love-quotes, living-life, my-friend comedy duo of two best friends, work-talk). Below is a Pantip thread.
+Pantip is a TOPIC source, not a video format: find the real feeling, situation or argument that made people reply,
+the lines commenters agreed with most (points), and turn it into ORIGINAL episode ideas for our series. Never copy
+a poster's personal story as-is or name them; keep only the universal situation.
+
+Write two files:
+- {md}: Thai markdown for the owner: one-line verdict (why this thread got attention); the core situation/feeling;
+  the 3-5 most agreed comments and what they reveal; which series fits and why; the ideas below with hook lines.
+- {js}: JSON, English keys, Thai values:
+{{"id": "...", "kind": "pantip", "title": "<thread title>", "verdict": "...", "format": "Pantip: <topic label>",
+  "core": "...", "audience_lines": ["<what people agreed with>"],
+  "for_us": [{{"series": "...", "idea": "...", "how": "..."}}], "do_not_copy": ["..."],
+  "ideas": [1-4 ORIGINAL episode ideas, each {idea}]}}
+
+# Thread
+```json
+{thread}
+```
 """
 
 SUMMARY_PROMPT = """You are the content strategist of the Thai faceless channel "ตอนตีสอง". Below are analyses of other
-channels' viral Thai Shorts (report.json files). Read each listed file plus every content/<series>/series.md
-(their "First 2 seconds" sections) and content/<series>/qa-lessons.md if present.
+channels' viral Thai Shorts and Pantip threads (report.json files). Read each listed file plus every
+content/<series>/series.md (their "First 2 seconds" sections) and content/<series>/qa-lessons.md if present.
 
 Find PATTERNS that repeat across clips (with counts, e.g. "7/10 open with ..."), not single-clip trivia. Then say
 what we should change, per series, ranked by expected impact, and which ideas to test first (2-week tests: what
@@ -347,7 +422,7 @@ Write:
   first 3 tests.
 - {js}: {{"patterns": [{{"pattern": "...", "count": "7/10", "examples": ["id"]}}],
   "changes": [{{"series": "...", "change": "...", "series_md_line": "...", "new_wording": "..."}}],
-  "ideas": [{{"series": "...", "title": "...", "hook": "...", "why": "..."}}], "tests": ["..."]}}
+  "ideas": [0-5 ideas that combine several patterns, each {idea}], "tests": ["..."]}}
 
 Reports:
 {reports}
@@ -363,16 +438,69 @@ def skills_text() -> str:
     return "".join(parts)
 
 
-def analyze(url: str, args) -> Path | None:
+def add_ideas(ideas: list[dict], label: str, url: str) -> int:
+    """Put Claude's ideas into the Content Scout backlog (.ops/scout/ideas.json) -> web page "ไอเดีย" (👍/👎)."""
+    from scout import IDEAS, load_ideas, norm, series_list
+    store = load_ideas()
+    known = {norm(i["title"]) for i in store["ideas"]}
+    stamp = dt.datetime.now(THAI_TZ).isoformat(timespec="minutes")
+    added = 0
+    for idea in ideas or []:
+        if not isinstance(idea, dict) or not idea.get("title") or norm(idea["title"]) in known \
+                or idea.get("series") not in series_list():
+            continue
+        s = idea.get("scores") or {}
+        idea.setdefault("kind", "new")
+        idea.setdefault("hooks", [])
+        idea.setdefault("expires", None)
+        idea["sources"] = [{"label": label, "url": url}] + list(idea.get("sources") or [])
+        idea.update(id=uuid.uuid4().hex[:8], status="new", created=stamp, mode="study",
+                    score=round(s.get("fit", 0) * 0.5 + s.get("trend", 0) * 0.2 + s.get("fresh", 0) * 0.3, 1))
+        store["ideas"].append(idea)
+        known.add(norm(idea["title"]))
+        added += 1
+    if added:
+        IDEAS.parent.mkdir(parents=True, exist_ok=True)
+        IDEAS.write_text(json.dumps(store, ensure_ascii=False, indent=2), encoding="utf-8")
+    return added
+
+
+def finish(folder: Path, js: Path, md: Path, label: str, url: str, note: str) -> Path | None:
+    if not js.exists():
+        print(f"  !! Claude wrote no report for {folder.name}")
+        return None
+    report = json.loads(js.read_text(encoding="utf-8"))
+    report.update(url=url, note=note or report.get("note", ""), analyzed_at=dt.datetime.now(THAI_TZ).isoformat(timespec="minutes"))
+    report["ideas_added"] = add_ideas(report.get("ideas", []), label, url)
+    js.write_text(json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"  -> {rel(md)} · {report['ideas_added']} idea(s) -> ไอเดีย")
+    return folder
+
+
+def analyze(url: str, args, source: str = "") -> Path | None:
     print(f"analyze {url}")
+    note = getattr(args, "note", "") or ""
+    if is_pantip(url):
+        folder = prepare_pantip(url, args)
+        md, js = folder / "report.md", folder / "report.json"
+        js.unlink(missing_ok=True)
+        thread = (folder / "meta.json").read_text(encoding="utf-8")
+        prompt = PANTIP_PROMPT.format(md=rel(md), js=rel(js), idea=IDEA_SCHEMA, thread=thread)
+        if note:
+            prompt += OWNER_NOTE.format(note=note)
+        print(f"  {folder.name}: Claude ...")
+        run_claude(prompt, folder / "prompt.md")
+        return finish(folder, js, md, source or "Pantip ที่คุณส่ง", url, note)
     folder = prepare(url, args, "target")
     control = None if args.no_control else pick_control(url)
     cfolder = prepare(control, args, "control") if control else None
     md, js = folder / "report.md", folder / "report.json"
     js.unlink(missing_ok=True)
-    prompt = ANALYZE_PROMPT.format(md=rel(md), js=rel(js)) + block(folder, "TARGET")
+    prompt = ANALYZE_PROMPT.format(md=rel(md), js=rel(js), idea=IDEA_SCHEMA) + block(folder, "TARGET")
     if cfolder:
         prompt += block(cfolder, "CONTROL (quiet clip of the same channel)")
+    if note:
+        prompt += OWNER_NOTE.format(note=note)
     if args.series:
         sm = ROOT / "content" / args.series / "series.md"
         if sm.exists():
@@ -380,31 +508,79 @@ def analyze(url: str, args) -> Path | None:
     prompt += skills_text()
     print(f"  {folder.name}: Claude ...")
     run_claude(prompt, folder / "prompt.md")
-    if not js.exists():
-        print(f"  !! Claude wrote no report for {folder.name}")
-        return None
-    print(f"  -> {rel(md)}")
-    return folder
+    return finish(folder, js, md, source or "คลิปที่คุณส่ง", url, note)
 
 
-def summary(last: int) -> None:
-    reports = sorted(VIDEOS.glob("*/report.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:last]
+def summary(reports: list[Path] | None = None, last: int = 20) -> Path | None:
+    reports = reports or sorted(VIDEOS.glob("*/report.json"), key=lambda p: p.stat().st_mtime, reverse=True)[:last]
     if not reports:
         sys.exit("no reports yet - run analyze first")
     stamp = dt.datetime.now(THAI_TZ).strftime("%Y-%m-%d")
     md, js = OUT / f"patterns-{stamp}.md", OUT / f"patterns-{stamp}.json"
-    prompt = SUMMARY_PROMPT.format(md=rel(md), js=rel(js), reports="\n".join(f"- {rel(p)}" for p in reports))
+    prompt = SUMMARY_PROMPT.format(md=rel(md), js=rel(js), idea=IDEA_SCHEMA, reports="\n".join(f"- {rel(p)}" for p in reports))
     run_claude(prompt, OUT / f"patterns-{stamp}.prompt.md")
-    print(f"-> {rel(md)}" if md.exists() else "!! Claude wrote no summary")
+    if not md.exists():
+        print("!! Claude wrote no summary")
+        return None
+    if js.exists():
+        data = json.loads(js.read_text(encoding="utf-8"))
+        n = add_ideas(data.get("ideas", []), f"สรุปรูปแบบคลิปไวรัล {stamp}", "")
+        print(f"   {n} idea(s) -> ไอเดีย")
+    print(f"-> {rel(md)}")
+    return md
+
+
+# ---- auto mode (worker job "competitor" {mode: auto}, scheduled by ops/worker.py queue_competitor) ------------
+AUTO_FILE = OUT / "auto.json"
+AUTO_DEFAULT = {"enabled": True, "weekday": 6, "at": "02:00", "days": 14, "min_outlier": 3.0,
+                "series": {"my-friend": 3, "love-quotes": 1, "living-life": 1, "work-talk": 0}}
+
+
+def auto_config() -> dict:
+    cfg = json.loads(AUTO_FILE.read_text(encoding="utf-8")) if AUTO_FILE.exists() else {}
+    return {**AUTO_DEFAULT, **cfg, "series": {**AUTO_DEFAULT["series"], **(cfg.get("series") or {})}}
+
+
+def auto(args) -> None:
+    """Weekly: per series, find this window's viral Shorts and analyze the top N not studied yet, then summarise."""
+    cfg = auto_config()
+    done_ids = {p.parent.name for p in VIDEOS.glob("*/report.json")}
+    reports, log = [], {"at": dt.datetime.now(THAI_TZ).isoformat(timespec="minutes"), "analyzed": [], "errors": []}
+    for series, n in cfg["series"].items():
+        if n <= 0 or series not in KEYWORDS:
+            continue
+        try:
+            found = find(series, [], int(cfg["days"]), 15)
+        except SystemExit as e:
+            log["errors"].append(f"{series}: {e}")
+            continue
+        fresh = [v for v in found if v["id"] not in done_ids]
+        picks = [v for v in fresh if v["outlier"] >= cfg["min_outlier"]][:n] or fresh[:n]
+        args.series = series
+        for v in picks:
+            try:
+                if folder := analyze(v["url"], args, source=f"คลิปไวรัล ({v['outlier']}x ของช่อง {v['channel']})"):
+                    reports.append(folder / "report.json")
+                    log["analyzed"].append({"series": series, "id": v["id"], "title": v["title"], "outlier": v["outlier"]})
+            except Exception as e:  # one broken download must not stop the run
+                log["errors"].append(f"{v['id']}: {e.__class__.__name__}: {str(e)[:200]}")
+    if len(reports) >= 2:
+        if md := summary(reports):
+            log["summary"] = rel(md)
+    state = OUT / "auto-state.json"
+    old = json.loads(state.read_text(encoding="utf-8")) if state.exists() else {}
+    state.write_text(json.dumps({**old, "last": log}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print(f"auto: analyzed {len(log['analyzed'])}, errors {len(log['errors'])}")
 
 
 def main() -> None:
     sys.stdout.reconfigure(encoding="utf-8")
     load_dotenv(ROOT / ".env")
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("command", choices=["find", "analyze", "run", "summary"])
+    ap.add_argument("command", choices=["find", "analyze", "run", "summary", "auto"])
     ap.add_argument("urls", nargs="*")
     ap.add_argument("--series", choices=sorted(KEYWORDS))
+    ap.add_argument("--note", default="", help="analyze: the owner's note (why he liked the clip)")
     ap.add_argument("--q", action="append", default=[], help="extra search keyword (repeatable)")
     ap.add_argument("--days", type=int, default=30)
     ap.add_argument("--top", type=int, default=None)
@@ -421,16 +597,19 @@ def main() -> None:
     elif args.command == "analyze":
         if not args.urls:
             sys.exit("analyze needs at least one URL or video id")
-        for url in args.urls:
-            analyze(url if "/" in url else f"https://www.youtube.com/shorts/{url}", args)
+        ok = [analyze(url if "/" in url else f"https://www.youtube.com/shorts/{url}", args) for url in args.urls]
+        if not all(ok):
+            sys.exit(1)
     elif args.command == "run":
         found = find(args.series, args.q, args.days, 15)
         picks = [v for v in found if v["outlier"] >= args.min_outlier][:args.top or 5] or found[:args.top or 5]
-        done = [f for v in picks if (f := analyze(v["url"], args))]
+        done = [f / "report.json" for v in picks if (f := analyze(v["url"], args))]
         if len(done) >= 2:
-            summary(len(done))
+            summary(done)
+    elif args.command == "auto":
+        auto(args)
     else:
-        summary(args.last)
+        summary(last=args.last)
 
 
 if __name__ == "__main__":

@@ -88,6 +88,11 @@ def command(job: dict) -> list[str]:
         return [PY, "tools/doctor.py", "--date", a.get("date", dt.datetime.now(THAI).date().isoformat())]
     if t == "scout":
         return [PY, "tools/scout.py", "--mode", "weekly" if a.get("mode") == "weekly" else "daily"]
+    if t == "competitor":  # web "ศึกษาคลิป": a link the owner sent, the weekly auto run, or a pattern summary
+        if a.get("mode") in ("auto", "summary"):
+            return [PY, "tools/competitor.py", a["mode"]]
+        cmd = [PY, "tools/competitor.py", "analyze", a["url"]]
+        return cmd + (["--note", a["note"]] if a.get("note") else []) + (["--series", a["series"]] if a.get("series") else [])
     if t == "catalog":
         return [PY, "tools/catalog.py", series_path(a["series"])]
     if t in ("publish_fb", "publish_yt", "publish_tt"):
@@ -568,6 +573,25 @@ def queue_scout() -> None:
     queue_job("scout", {"mode": "weekly" if local.weekday() == 0 else "daily"})
 
 
+COMPETITOR_AUTO = OPS / "competitors" / "auto.json"
+COMPETITOR_STATE = OPS / "competitors" / "auto-state.json"
+
+
+def queue_competitor() -> None:
+    """Competitor study auto run (user, 2026-12-18): once a week on `weekday` (0 = Monday) from `at`, defaults in
+    tools/competitor.py AUTO_DEFAULT (Sunday 02:00, before Monday's weekly scout)."""
+    cfg = {"enabled": True, "weekday": 6, "at": "02:00", **(read(COMPETITOR_AUTO) or {})}
+    local = dt.datetime.now(THAI)
+    today = local.date().isoformat()
+    state = read(COMPETITOR_STATE) or {}
+    if not cfg["enabled"] or local.weekday() != int(cfg["weekday"]) or local.strftime("%H:%M") < cfg["at"] \
+            or state.get("date") == today:
+        return
+    COMPETITOR_STATE.parent.mkdir(parents=True, exist_ok=True)
+    write(COMPETITOR_STATE, {**state, "date": today})
+    queue_job("competitor", {"mode": "auto"})
+
+
 # ---- auto production (phase A, user 2026-12-12) ----------------------------------------------------------------
 # Keep >= target_days of TikTok slots (the fastest platform) in clips that are rendered + approved and not on TikTok
 # yet. Once a day from `at`, order the missing clips (max per_day): one Claude script job per clip, topic from the
@@ -932,7 +956,7 @@ def queued() -> list[Path]:
 # no longer blocks a script or a render. Jobs of the same episode still run strictly in queue order.
 LANES = {
     "codex": {"images", "regen_image"},
-    "claude": {"claude", "revise"},
+    "claude": {"claude", "revise", "competitor"},
     "cpu": {"render", "produce", "voice", "regen_voice", "poster", "voice_samples", "qa", "precheck"},
 }  # anything else (publish_fb, catalog, new_episode, ...) -> "misc"
 PICK_LOCK = threading.Lock()
@@ -985,6 +1009,7 @@ def lane_loop(lane: str) -> None:
                 queue_verify()
             if lane == "misc":
                 queue_scout()
+                queue_competitor()
                 queue_doctor()
                 autoprod_tick()
         except Exception as error:  # never let a lane die; the job is marked failed

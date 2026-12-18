@@ -1,14 +1,14 @@
 "use client";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { CalendarDays, Clapperboard, FlaskConical, ImageIcon, Lightbulb, MessageCircle, PlugZap, Settings2, Workflow, UsersRound } from "lucide-react";
+import { CalendarDays, Clapperboard, Flame, FlaskConical, ImageIcon, Lightbulb, MessageCircle, PlugZap, Settings2, Workflow, UsersRound } from "lucide-react";
 import { Brand } from "./common";
 import { useOps } from "./ops-provider";
 import { reviewQueue } from "./pipeline";
 import { ThemeToggle } from "./theme";
 import { Button } from "./ui/button";
 
-const links = [{ href: "/", text: "วันนี้", icon: CalendarDays }, { href: "/episodes", text: "คลิป", icon: Clapperboard }, { href: "/posts", text: "โพสต์", icon: ImageIcon }, { href: "/ideas", text: "ไอเดีย", icon: Lightbulb }, { href: "/jobs", text: "งาน", icon: Workflow }, { href: "/characters", text: "ตัวละคร", icon: UsersRound }, { href: "/poc", text: "ทดสอบ", icon: FlaskConical }, { href: "/chat", text: "แชท", icon: MessageCircle }];
+const links = [{ href: "/", text: "วันนี้", icon: CalendarDays }, { href: "/episodes", text: "คลิป", icon: Clapperboard }, { href: "/posts", text: "โพสต์", icon: ImageIcon }, { href: "/ideas", text: "ไอเดีย", icon: Lightbulb }, { href: "/study", text: "คลิปปัง", icon: Flame }, { href: "/jobs", text: "งาน", icon: Workflow }, { href: "/characters", text: "ตัวละคร", icon: UsersRound }, { href: "/poc", text: "ทดสอบ", icon: FlaskConical }, { href: "/chat", text: "แชท", icon: MessageCircle }];
 
 function Nav({ className }: { className: string }) {
   const pathname = usePathname();

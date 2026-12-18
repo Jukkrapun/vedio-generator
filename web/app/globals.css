@@ -577,3 +577,15 @@ form[aria-busy="true"] input, form[aria-busy="true"] textarea, form[aria-busy="t
 .auto-sub { font-size: .85rem; font-weight: 600; margin: 4px 0 0; padding-top: 10px; border-top: 1px solid var(--border); }
 .auto-card .autoprod-long { display: grid; gap: 8px; }
 .auto-card .autopost-last { margin-top: 0; padding-top: 10px; border-top: 1px solid var(--border); }
+/* คลิปปัง (study) */
+.study-form { display: grid; gap: 10px; }
+.study-form h2 { display: flex; align-items: center; gap: 6px; }
+.study-url { display: inline-flex; align-items: center; gap: 3px; color: var(--muted); overflow-wrap: anywhere; }
+.study-url:hover, .text-link { color: var(--gold-text); }
+.study-for-us { display: grid; gap: 4px; }
+.study-md { margin-top: 10px; overflow-x: auto; }
+.study-md table { border-collapse: collapse; font-size: .85rem; margin-block: 8px; }
+.study-md th, .study-md td { border: 1px solid var(--border); padding: 4px 8px; vertical-align: top; }
+.study-md h2, .study-md h3 { margin-top: 14px; }
+.study-md ul, .study-md ol { padding-left: 20px; }
+details > summary { cursor: pointer; display: flex; align-items: center; gap: 5px; min-height: 32px; }
