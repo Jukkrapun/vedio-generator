@@ -13,3 +13,4 @@ transformers
 faster-whisper  # tools/transcribe.py (local speech-to-text)
 playwright
 truststore
+yt-dlp  # tools/competitor.py (download other channels' Shorts for analysis only)
