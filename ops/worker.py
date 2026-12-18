@@ -72,6 +72,16 @@ def episode_path(episode_id: str) -> str:
     return f"content/{series_path(series)}/episodes/{slug}"
 
 
+def missing_images(episode_id: str, episode: dict) -> list[str]:
+    """Segment images the render needs that are not on disk (video mode: only segments cut to an image)."""
+    if episode.get("mode") == "post":  # quote posts: render job picks render_post.py / produce.py itself
+        return []
+    ep_dir = ROOT / episode_path(episode_id)
+    need = {s["image"] for s in episode.get("segments", []) if s.get("image") and not s.get("skip")
+            and (episode.get("mode", "image") != "video" or s.get("visual") == "image")}
+    return sorted(f for f in need if not (ep_dir / f).is_file())
+
+
 def command(job: dict) -> list[str]:
     t, a = job["type"], job.get("args", {})
     if t == "new_episode":
@@ -121,6 +131,10 @@ def command(job: dict) -> list[str]:
     if t == "render":
         # long-form story mode builds its voice per language inside render_story.py
         episode = read(ROOT / episode_path(a["episode"]) / "episode.json") or {}
+        if episode.get("mode") != "post" and missing_images(a["episode"], episode):
+            # images missing (e.g. Codex quota ran out mid-way, 2026-12-18): a bare render can only fail, so make the
+            # missing images (+ voice) first - produce.py renders at the end; every step is cached
+            return [PY, "tools/produce.py", episode_path(a["episode"])]
         if episode.get("mode") == "post":
             # season background = no Codex image; an own background goes through produce.py (images.py first)
             if episode.get("background", "season") == "season":
@@ -915,10 +929,15 @@ def run(path: Path) -> None:
         log.write("$ " + (shown[:300] + " ..." if len(shown) > 300 else shown) + "\n")
         try:
             prepare(job, log)
+            if job["type"] == "render":  # a render note may have changed the segments/images: decide again
+                cmd = command(job)
         except (OSError, KeyError, StopIteration, ValueError) as error:
             log.write(f"prepare failed: {error!r}\n")
             update(path, status="failed", exit_code=2, finished_at=now())
             return
+        if job["type"] == "render" and (gone := missing_images(job["args"]["episode"], read(ROOT / episode_path(job["args"]["episode"]) / "episode.json") or {})):
+            log.write(f"images missing ({', '.join(gone)}) - running produce.py: missing images + voice, then render\n")
+            log.write("$ " + " ".join(cmd[1:]) + "\n")
         before = episode_dirs() if job["type"] == "claude" else set()
         started = time.time()
         log.flush()

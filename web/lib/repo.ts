@@ -326,6 +326,11 @@ export async function createJob(type: JobType, args: Record<string, string | boo
     if (type === "publish_fb" || type === "publish_yt" || type === "publish_tt") args = { ...args, version: (await selectedVersionOf(series, slug)) ?? "" };
     if (type === "poster" && args.version && !VERSION_RE.test(String(args.version))) throw new Error("bad version");
     if (type === "revise" && !String(args.note ?? "").trim()) throw new Error("empty note");
+    if (type === "render" || type === "produce") {
+      // one render at a time per episode (a render with missing images runs produce.py in the worker and takes a while)
+      const pending = (await listJobs(300)).find(j => (j.episodeId ?? j.args?.episode) === episodeId && (j.type === "render" || j.type === "produce") && (j.status === "queued" || j.status === "running"));
+      if (pending) throw new Error("ตอนนี้มีงานเรนเดอร์/ทำคลิปอยู่ในคิวแล้ว (" + pending.id + ") — รอให้เสร็จก่อน");
+    }
     if (type === "regen_image" || type === "regen_voice") {
       const raw = await readJson<RawEpisode>(path.join(episodeDir(series, slug), "episode.json"), {});
       if (!raw.segments?.some(seg => seg.id === args.segment)) throw new Error("segment not found");
