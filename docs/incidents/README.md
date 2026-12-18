@@ -6,6 +6,7 @@ folder to Claude so a known problem is matched to its past fix.
 
 | Date | Incident | Area | Status |
 |---|---|---|---|
+| 2026-12-18 | [TikTok views stuck at 0 / frozen](2026-12-18-tiktok-stats-only-newest.md) | scout tiktok stats | fixed |
 | 2026-12-16 | [FB AI label not found for same-day posts](2026-12-16-fb-ai-label-same-day.md) | fb_suite | fixed |
 | 2026-12-16 | [Long-form playlist not found](2026-12-16-long-playlist-not-found.md) | publish_yt --long | fixed |
 | 2026-12-13 | [YouTube "#shorts" autocompleted](2026-12-13-yt-hashtag-autocomplete.md) | publish_yt | fixed |
