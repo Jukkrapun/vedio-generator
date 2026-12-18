@@ -239,6 +239,13 @@ def youtube(today: dt.date, updates: list) -> dict:
                              "views": int(it.get("statistics", {}).get("viewCount", 0))} for it in trending.get("items", [])]}
 
 
+def studio(updates: list) -> list[dict]:
+    from studio_stats import collect
+    found = collect(14)
+    updates += found
+    return [{"episode": f"{p.parts[-4]}/{p.parts[-2]}", **stats} for p, _, stats in found]
+
+
 def write_stats(updates: list) -> int:
     by_path: dict[Path, dict] = {}
     stamp = dt.datetime.now(THAI_TZ).isoformat(timespec="minutes")
@@ -272,7 +279,9 @@ def main() -> None:
             "calendar": lambda: raw.__setitem__("calendar", calendar(today)),
             "facebook": lambda: raw.setdefault("audience", {}).__setitem__("facebook", facebook(today, updates)),
             "tiktok": lambda: raw.setdefault("audience", {}).__setitem__("tiktok", tiktok(today, updates)),
-            "youtube": lambda: raw.setdefault("audience", {}).__setitem__("youtube", youtube(today, updates))}
+            "youtube": lambda: raw.setdefault("audience", {}).__setitem__("youtube", youtube(today, updates)),
+            # retention from the Studio pages (user, 2026-12-18): stayed % / avg + full watch
+            "studio": lambda: raw.setdefault("audience", {}).__setitem__("retention", studio(updates))}
     for name, run in jobs.items():
         if wanted and name not in wanted:
             continue

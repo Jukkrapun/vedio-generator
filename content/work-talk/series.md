@@ -3,6 +3,9 @@
 Part of the channel **ตอนตีสอง**: things about work you think about at 2 a.m. — burnout, bosses,
 coworkers, salary, quitting, career doubts. Short podcast-style clips for Reels / TikTok / Shorts.
 
+> **PAUSED 2026-12-18 (user):** Shorts stayed-to-watch 13–24% (lowest of the channel), auto production
+> weight 0. Ready clips still get posted. Work topics now go to my-friend as bets (e.g. salary day 5).
+
 ## Format spec
 
 | Item | Value |

@@ -37,6 +37,16 @@ Created 2026-12-07.
 - The channel's late-night honesty stays in ONE line: the ending may turn briefly sincere, then
   a last troll beat. Comedy first.
 
+## First 2 seconds (data 2026-12-18 — binding)
+
+Viewers leave at 0:01–0:02 (TikTok full-watch 1–8%). What held them: 7-Eleven 68% stayed on Shorts,
+countdown-300 23% full-watch on TikTok — both a **bet/rule with a loser who pays**, said in line 1.
+- **Main format = the bet** ("ใคร…สุด คนนั้นจ่าย/เลี้ยง/ต้อง…"). Line 1 = the whole rule, ≤ 10 words.
+- `title` = the rule too: it is burned big on frame 0 (`render_reel.py` hook title; `"hook_text"` overrides).
+- Image 1: close-up, big face, clear action + the object of the bet in frame, bright — never dark or wide.
+- Image 2 by ~1.5 s (reaction close-up of แบงค์).
+- Weak opens to avoid: a list ("เป้าหมาย 20 ข้อ" → 1.7%), a theory without stakes (fast-reply 35%).
+
 ## Clip structure (Kishōtenketsu-style twist, see `story-hook-framework`)
 
 1. **Hook (0–2 s)** — ก้อง drops an absurd claim/question ("เดี๋ยว ๆ ฟังก่อน…").

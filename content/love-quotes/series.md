@@ -26,9 +26,17 @@ Short podcast-style love quote clips for Reels / TikTok / Shorts.
 - `ideas.md` — topic backlog. Take ideas from here, remove them once an episode exists.
 - In `episode.json`: `"tags"` (kebab-case English, reuse existing tags) and `"posts"` — append `{"platform","date","url","views","likes","saves"}` when the user reports a post/results, then re-run the catalog. Status: draft → rendered → posted.
 
+## First 2 seconds (data 2026-12-18 — binding)
+
+Shorts stayed-to-watch is 24–39%, TikTok full-watch 0–9%: most leave at 0:01–0:02.
+- Line 1 = the sharpest line of the clip (the verdict/sting), not a soft intro. ≤ 10 words.
+- `title` = that line; it is burned big on frame 0 (`"hook_text"` overrides).
+- Image 1: a person or a telling object close up, lit — no empty landscapes/boats as the opener.
+- Change the image by ~1.5 s.
+
 ## Clip structure
 
-1. **Hook** (0–3s) — a line that stops the scroll
+1. **Hook** (0–2s) — a line that stops the scroll
 2. **Quote / story** — the main love quote, voiced podcast-style
 3. **Closing** (last 3–5s) — takeaway line + call to action (follow/save)
 

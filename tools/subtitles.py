@@ -37,6 +37,7 @@ WrapStyle: 2
 {STYLE_FORMAT}
 Style: Body,{font_name},68,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,4,2,{align},90,90,{margin_v},222
 Style: Hook,{font_name},84,&H00D9F2FF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,3,{align},90,90,{margin_v},222
+Style: Title,{font_name},104,&H0000E1FF,&H00FFFFFF,&H00000000,&H96000000,1,0,0,0,100,100,0,0,1,8,4,8,80,80,300,222
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -149,8 +150,18 @@ def segment_events(seg: dict, audio_dir: Path) -> list[str]:
     return events
 
 
-def build_subtitles(timeline: list[dict], position: str, font_name: str, audio_dir: Path) -> str:
+def hook_title_event(text: str, timeline: list[dict]) -> str:
+    """Big yellow hook text at the top from frame 0 (user, 2026-12-18: viewers swiped at 0:01-0:02).
+    Shown until the hook segment ends, 2.5-4 s."""
+    end = min(max(timeline[0]["end"] if timeline else 3.0, 2.5), 4.0)
+    return f"Dialogue: 2,{ass_time(0)},{ass_time(end)},Title,,0,0,0,,{{\\q0\\fad(0,200)}}{text}"
+
+
+def build_subtitles(timeline: list[dict], position: str, font_name: str, audio_dir: Path,
+                    hook_title: str | None = None) -> str:
     lines = [ass_header(position, font_name)]
+    if hook_title:
+        lines.append(hook_title_event(hook_title, timeline))
     for seg in timeline:
         lines += segment_events(seg, audio_dir)
     return "\n".join(lines) + "\n"

@@ -28,7 +28,8 @@ output/<series>/            rendered videos (git-ignored)
 - Concept: thoughts you have at 2 a.m. when you can't sleep — the channel covers many topics (love, work, horoscope, friends, trends), each as its own series. Host ใบเตย across all series.
 - Tone for every series: quiet, late-night, honest; night/dim-light visuals fit the brand.
 - Posting schedule (user's decision 2026-11-22, replaces 1 clip/day at 22:00; 2-week test until ~2026-12-06), Thai time, same clips reused across platforms (2–3 new clips/day):
-  - TikTok: 2–3/day at **12:00 · 19:00 · 22:00**
+  - TikTok: 2/day at **19:00 · 22:00** (12:00 dropped 2026-12-18, user: full-watch 1–8%, fewer better clips)
+  - **Channel review 2026-12-18 (user approved):** viewers leave at 0:01–0:02. Every reel now burns the `title` (or `"hook_text"`; `"hook_title": false` opts out) big at the top from frame 0 (`subtitles.hook_title_event`). Auto production: my-friend 0.7 · love-quotes 0.2 · living-life 0.1 · work-talk 0 (paused), 2/day; long-form auto production off (21 videos, median 4 views). my-friend main format = the bet ("ใคร…สุด คนนั้นจ่าย"). Each series.md has a binding "First 2 seconds" section. Retention: `tools/studio_stats.py` (also scout source `studio`) writes `stayed` (YT Shorts %), `avg_watch`/`full_watch`/`shares`/`saves` (TikTok) into posts. Decide 2027-01-01: Shorts stayed ≥50% keep / <35% drop; TikTok full-watch ≥15% after 10 new-hook clips, else pause TikTok effort.
   - YouTube Shorts: 2/day at **12:00 · 20:00**
   - Facebook Reels: 1–2/day at **20:00 · 22:00** (`publish_fb.py --at` takes any time)
   - YouTube long-form (night-stories, mode `story`, TH upload): 1/day at **21:00** (added 2026-11-24). Web platform key `youtube_long`; the planner only gives it story episodes and keeps them out of the short-form slots.

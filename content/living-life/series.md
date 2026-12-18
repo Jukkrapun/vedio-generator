@@ -23,9 +23,17 @@ apart, comparing yourself, living alone, overthinking. Short clips for Reels / T
 - Name the feeling, reframe gently, give ONE small doable takeaway, close warm.
 - Never: medical/mental-health diagnosis, money advice, mocking real people.
 
+## First 2 seconds (data 2026-12-18 — binding)
+
+Shorts stayed-to-watch is 23–36%, TikTok full-watch 0–8%: most leave at 0:01–0:02.
+Lower priority since 2026-12-18 (10% of auto production).
+- Line 1 = a concrete, specific moment ("เงียบจนได้ยินเสียงตู้เย็น"), not a general feeling. ≤ 10 words.
+- `title` = that line; it is burned big on frame 0 (`"hook_text"` overrides).
+- Image 1: a person close up, lit — no wide empty fields as the opener. Change the image by ~1.5 s.
+
 ## Clip structure
 
-1. **Hook** (0–3s) 2. **Insight** 3. **Takeaway** 4. **Closing** (warm line)
+1. **Hook** (0–2s) 2. **Insight** 3. **Takeaway** 4. **Closing** (warm line)
 
 ## Visuals (image mode)
 

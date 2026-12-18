@@ -205,7 +205,9 @@ def render(episode_dir: Path, host_video: Path | None = None, out: Path | None =
     shutil.copy(font_file, work / "fonts")
     # default "lower" for every reel since 2026-11-26 (user); "subtitles": "center" in episode.json opts out
     position = episode.get("subtitles", "lower")
-    subs = build_subtitles(kept, position, font_family(font_file), episode_dir / "audio")
+    # hook title on frame 0 for every reel (user, 2026-12-18); "hook_title": false opts out
+    title = None if episode.get("hook_title") is False else (episode.get("hook_text") or episode.get("title"))
+    subs = build_subtitles(kept, position, font_family(font_file), episode_dir / "audio", hook_title=title)
     (work / "subs.ass").write_text(subs, encoding="utf-8")
 
     clips = render_backgrounds(episode, episode_dir, kept, work, host_video)
