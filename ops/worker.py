@@ -901,7 +901,7 @@ def autopost_summary() -> None:
 def run(path: Path) -> None:
     job = read(path) or {}
     if job.get("status") != "running":  # --once mode picks jobs without the lane lock
-        job = update(path, status="running", started_at=now())
+        job = update(path, status="running", started_at=now(), worker=ME)
     log_path = LOGS / f"{job['id']}.log"
     env = claude_env(PYTHONUNBUFFERED="1", PYTHONIOENCODING="utf-8")
     with log_path.open("a", encoding="utf-8") as log:
@@ -982,7 +982,7 @@ def next_job(lane: str) -> Path | None:
             if status != "queued":
                 continue
             if lane_of(job) == lane and episode not in blocked:
-                update(p, status="running", started_at=now())
+                update(p, status="running", started_at=now(), worker=ME)
                 return p
             if episode:
                 blocked.add(episode)
@@ -1019,10 +1019,39 @@ def lane_loop(lane: str) -> None:
         time.sleep(POLL_SEC)
 
 
+def pid_alive(pid: int) -> bool:
+    if os.name == "nt":  # os.kill(pid, 0) would TERMINATE the process on Windows
+        import ctypes
+        k32 = ctypes.windll.kernel32
+        handle = k32.OpenProcess(0x1000, False, pid)  # PROCESS_QUERY_LIMITED_INFORMATION
+        if not handle:
+            return False
+        code = ctypes.c_ulong()
+        ok = k32.GetExitCodeProcess(handle, ctypes.byref(code))
+        k32.CloseHandle(handle)
+        return bool(ok) and code.value == 259  # STILL_ACTIVE
+    try:
+        os.kill(pid, 0)
+    except ProcessLookupError:
+        return False
+    except PermissionError:
+        pass
+    return True
+
+
+def owner_alive(job: dict) -> bool:
+    """The worker that started the job is still running on this machine (e.g. it went standby mid-job)."""
+    host, _, pid = str(job.get("worker") or "").rpartition(":")
+    return host == socket.gethostname() and pid.isdigit() and int(pid) != os.getpid() and pid_alive(int(pid))
+
+
 def recover() -> None:
-    """Jobs left 'running' by a crashed/restarted worker can't be resumed: mark them failed."""
+    """Jobs left 'running' by a crashed/restarted worker can't be resumed: mark them failed.
+    A job whose worker is still alive is left alone - it finishes and writes its own status (2026-12-18: the
+    active worker marked a running competitor job failed while the standby worker that ran it kept going)."""
     for p in JOBS.glob("*.json"):
-        if (read(p) or {}).get("status") == "running":
+        job = read(p) or {}
+        if job.get("status") == "running" and not owner_alive(job):
             update(p, status="failed", exit_code=-1, finished_at=now())
             with (LOGS / f"{p.stem}.log").open("a", encoding="utf-8") as log:
                 log.write("\n[worker restarted - job aborted]\n")
@@ -1223,11 +1252,35 @@ RELOADING = threading.Event()  # code changed: lanes take no new jobs, main exit
 
 
 RELOAD_EXIT = 3  # start-worker.ps1 relaunches the worker on this exit code
+LOCK_FILE = OPS / "worker-host.lock"
+_lock_handle = None  # kept open for the whole process; the OS drops the lock when the process ends
+
+
+def single_instance() -> bool:
+    """One worker per machine. The heartbeat alone let a Task Scheduler worker and a hand-started window run side
+    by side (2026-12-18): they swapped the active slot after sleep/reload and one aborted the other's job."""
+    global _lock_handle
+    _lock_handle = LOCK_FILE.open("a+")
+    try:
+        if os.name == "nt":
+            import msvcrt
+            _lock_handle.seek(0)
+            msvcrt.locking(_lock_handle.fileno(), msvcrt.LK_NBLCK, 1)
+        else:
+            import fcntl
+            fcntl.flock(_lock_handle.fileno(), fcntl.LOCK_EX | fcntl.LOCK_NB)
+    except OSError:
+        return False
+    return True
 
 
 def main() -> None:
     for d in (JOBS, LOGS, POSTERS, OPS / "orders"):
         d.mkdir(parents=True, exist_ok=True)
+    if not single_instance():
+        # exit 0 = start-worker.ps1 stops its relaunch loop, so the extra launcher ends instead of retrying
+        print(f"another worker already runs on this machine - {ME} exits (keep only one start-worker)", flush=True)
+        sys.exit(0)
     once = "--once" in sys.argv
     print(f"worker {ME} ready (root={ROOT})", flush=True)
     last_scan, active = 0.0, False
