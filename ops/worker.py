@@ -578,13 +578,13 @@ COMPETITOR_STATE = OPS / "competitors" / "auto-state.json"
 
 
 def queue_competitor() -> None:
-    """Competitor study auto run (user, 2026-12-18): once a week on `weekday` (0 = Monday) from `at`, defaults in
-    tools/competitor.py AUTO_DEFAULT (Sunday 02:00, before Monday's weekly scout)."""
-    cfg = {"enabled": True, "weekday": 6, "at": "02:00", **(read(COMPETITOR_AUTO) or {})}
+    """Competitor study auto run (user, 2026-12-18): every day from `at` when `every_day` (overnight hits; user),
+    else once a week on `weekday` (0 = Monday). Defaults mirror tools/competitor.py AUTO_DEFAULT."""
+    cfg = {"enabled": True, "every_day": True, "weekday": 6, "at": "02:00", **(read(COMPETITOR_AUTO) or {})}
     local = dt.datetime.now(THAI)
     today = local.date().isoformat()
     state = read(COMPETITOR_STATE) or {}
-    if not cfg["enabled"] or local.weekday() != int(cfg["weekday"]) or local.strftime("%H:%M") < cfg["at"] \
+    if not cfg["enabled"] or (not cfg["every_day"] and local.weekday() != int(cfg["weekday"])) or local.strftime("%H:%M") < cfg["at"] \
             or state.get("date") == today:
         return
     COMPETITOR_STATE.parent.mkdir(parents=True, exist_ok=True)

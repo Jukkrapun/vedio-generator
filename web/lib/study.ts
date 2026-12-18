@@ -14,7 +14,7 @@ const AUTO = path.join(DIR, "auto.json");
 const STATE = path.join(DIR, "auto-state.json");
 
 export type StudyLink = { id: string; url: string; note: string; series: string; added: string; job: string };
-export type StudyAuto = { enabled: boolean; weekday: number; at: string; days: number; min_outlier: number; series: Record<string, number> };
+export type StudyAuto = { enabled: boolean; every_day: boolean; max_per_run: number; weekday: number; at: string; days: number; min_outlier: number; series: Record<string, number> };
 export type StudyReport = {
   vid: string; url: string; kind: "video" | "pantip"; title: string; verdict: string; format: string; note: string;
   hook?: { first_frame?: string; on_screen_text?: string; first_line?: string; why?: string };
@@ -24,13 +24,13 @@ export type StudyReport = {
 };
 export type StudyItem = StudyLink & { status: "queued" | "running" | "done" | "failed"; vid: string; report: StudyReport | null };
 export type StudyState = {
-  links: StudyItem[]; reports: StudyReport[]; auto: StudyAuto; autoLast?: { at: string; analyzed: { series: string; id: string; title: string; outlier: number }[]; errors: string[]; summary?: string };
+  links: StudyItem[]; reports: StudyReport[]; auto: StudyAuto; autoLast?: { at: string; analyzed: { series: string; id: string; title: string; outlier: number; per_hour?: number }[]; errors: string[]; scanned?: number; summary?: string };
   autoJob?: { id: string; status: string } | null;
   patterns?: { date: string; markdown: string } | null;
 };
 
 // keep in sync with tools/competitor.py AUTO_DEFAULT
-const AUTO_DEFAULT: StudyAuto = { enabled: true, weekday: 6, at: "02:00", days: 14, min_outlier: 3, series: { "my-friend": 3, "love-quotes": 1, "living-life": 1, "work-talk": 0 } };
+const AUTO_DEFAULT: StudyAuto = { enabled: true, every_day: true, max_per_run: 3, weekday: 6, at: "02:00", days: 7, min_outlier: 3, series: { "my-friend": 3, "love-quotes": 1, "living-life": 1, "work-talk": 0 } };
 
 /** Same rules as tools/competitor.py video_id(). */
 export function studyId(url: string): string {
@@ -130,9 +130,11 @@ export async function saveAuto(change: Partial<StudyAuto>) {
   return withLock(AUTO, async () => {
     const cfg = await getAuto();
     if (typeof change.enabled === "boolean") cfg.enabled = change.enabled;
+    if (typeof change.every_day === "boolean") cfg.every_day = change.every_day;
+    if (Number.isInteger(change.max_per_run) && change.max_per_run! >= 1 && change.max_per_run! <= 10) cfg.max_per_run = change.max_per_run!;
     if (Number.isInteger(change.weekday) && change.weekday! >= 0 && change.weekday! <= 6) cfg.weekday = change.weekday!;
     if (typeof change.at === "string" && /^\d{2}:\d{2}$/.test(change.at)) cfg.at = change.at;
-    if (Number.isInteger(change.days) && change.days! >= 3 && change.days! <= 60) cfg.days = change.days!;
+    if (Number.isInteger(change.days) && change.days! >= 2 && change.days! <= 60) cfg.days = change.days!;
     if (change.series && typeof change.series === "object")
       for (const [name, n] of Object.entries(change.series)) if (name in cfg.series && Number.isInteger(n) && n >= 0 && n <= 5) cfg.series[name] = n;
     await writeJson(AUTO, cfg);

@@ -139,6 +139,8 @@ def find(series: str | None, extra: list[str], days: int, top: int) -> list[dict
         v["outlier"] = round(v["views"] / max(v["channel_median"], 1), 1)
         v["views_per_sub"] = round(v["views"] / v["subs"], 2) if v["subs"] else None
         v["engagement"] = round((v["likes"] + v["comments"]) / max(v["views"], 1) * 100, 2)
+        age_h = (dt.datetime.now(dt.timezone.utc) - dt.datetime.fromisoformat(v["published"].replace("Z", "+00:00"))).total_seconds() / 3600
+        v["per_hour"] = round(v["views"] / max(age_h, 6))  # velocity: an overnight hit beats an old slow climber
     found.sort(key=lambda v: (-min(v["outlier"], 50), -v["views"]))
     found = found[:top]
     stamp = dt.datetime.now(THAI_TZ).strftime("%Y-%m-%d")
@@ -532,8 +534,10 @@ def summary(reports: list[Path] | None = None, last: int = 20) -> Path | None:
 
 # ---- auto mode (worker job "competitor" {mode: auto}, scheduled by ops/worker.py queue_competitor) ------------
 AUTO_FILE = OUT / "auto.json"
-AUTO_DEFAULT = {"enabled": True, "weekday": 6, "at": "02:00", "days": 14, "min_outlier": 3.0,
-                "series": {"my-friend": 3, "love-quotes": 1, "living-life": 1, "work-talk": 0}}
+AUTO_DEFAULT = {"enabled": True, "every_day": True, "weekday": 6, "at": "02:00", "days": 7, "min_outlier": 3.0,
+                "max_per_run": 3, "series": {"my-friend": 3, "love-quotes": 1, "living-life": 1, "work-talk": 0}}
+# YouTube Data API quota (10,000 units/day): one series ~ 5 searches x 100 + ~60 for videos/channels = ~560,
+# so a daily scan of 3 series is ~1,700 units. The real cost is Claude: max_per_run caps the analyses per run.
 
 
 def auto_config() -> dict:
@@ -542,10 +546,13 @@ def auto_config() -> dict:
 
 
 def auto(args) -> None:
-    """Weekly: per series, find this window's viral Shorts and analyze the top N not studied yet, then summarise."""
+    """Scan every series' keywords (daily or weekly), analyze the strongest NEW outliers (fastest views per hour
+    first, at most `series[x]` per series and `max_per_run` in total), then the weekly pattern summary on `weekday`."""
     cfg = auto_config()
+    now = dt.datetime.now(THAI_TZ)
     done_ids = {p.parent.name for p in VIDEOS.glob("*/report.json")}
-    reports, log = [], {"at": dt.datetime.now(THAI_TZ).isoformat(timespec="minutes"), "analyzed": [], "errors": []}
+    log = {"at": now.isoformat(timespec="minutes"), "analyzed": [], "errors": [], "scanned": 0}
+    candidates = []
     for series, n in cfg["series"].items():
         if n <= 0 or series not in KEYWORDS:
             continue
@@ -554,23 +561,31 @@ def auto(args) -> None:
         except SystemExit as e:
             log["errors"].append(f"{series}: {e}")
             continue
-        fresh = [v for v in found if v["id"] not in done_ids]
-        picks = [v for v in fresh if v["outlier"] >= cfg["min_outlier"]][:n] or fresh[:n]
+        log["scanned"] += len(found)
+        hits = [v for v in found if v["id"] not in done_ids and v["outlier"] >= cfg["min_outlier"]]
+        hits.sort(key=lambda v: -v["per_hour"])
+        candidates += [(series, v) for v in hits[:n]]
+    candidates.sort(key=lambda sv: -sv[1]["per_hour"])
+    for series, v in candidates[:int(cfg["max_per_run"])]:
         args.series = series
-        for v in picks:
-            try:
-                if folder := analyze(v["url"], args, source=f"คลิปไวรัล ({v['outlier']}x ของช่อง {v['channel']})"):
-                    reports.append(folder / "report.json")
-                    log["analyzed"].append({"series": series, "id": v["id"], "title": v["title"], "outlier": v["outlier"]})
-            except Exception as e:  # one broken download must not stop the run
-                log["errors"].append(f"{v['id']}: {e.__class__.__name__}: {str(e)[:200]}")
-    if len(reports) >= 2:
-        if md := summary(reports):
+        done_ids.add(v["id"])
+        try:
+            label = f"คลิปไวรัล ({v['outlier']}x ของช่อง {v['channel']}, {v['per_hour']:,} วิว/ชม.)"
+            if analyze(v["url"], args, source=label):
+                log["analyzed"].append({"series": series, "id": v["id"], "title": v["title"], "outlier": v["outlier"], "per_hour": v["per_hour"]})
+        except Exception as e:  # one broken download must not stop the run
+            log["errors"].append(f"{v['id']}: {e.__class__.__name__}: {str(e)[:200]}")
+    # pattern summary once a week (needs several reports to see a pattern)
+    if not cfg["every_day"] or now.weekday() == int(cfg["weekday"]):
+        week_ago = (now - dt.timedelta(days=7)).isoformat()
+        recent = [p for p in VIDEOS.glob("*/report.json")
+                  if json.loads(p.read_text(encoding="utf-8")).get("analyzed_at", "") >= week_ago]
+        if len(recent) >= 2 and (md := summary(recent)):
             log["summary"] = rel(md)
     state = OUT / "auto-state.json"
     old = json.loads(state.read_text(encoding="utf-8")) if state.exists() else {}
     state.write_text(json.dumps({**old, "last": log}, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"auto: analyzed {len(log['analyzed'])}, errors {len(log['errors'])}")
+    print(f"auto: scanned {log['scanned']}, analyzed {len(log['analyzed'])}, errors {len(log['errors'])}")
 
 
 def main() -> None:

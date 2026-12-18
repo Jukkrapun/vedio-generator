@@ -129,26 +129,31 @@ function AutoCard({ s, reload, run }: { s: StudyState; reload: () => Promise<voi
     await reload();
     toast.success(msg);
   };
-  const total = Object.values(a.series).reduce((x, y) => x + y, 0);
+  const active = Object.entries(a.series).filter(([, n]) => n > 0);
+  const quota = active.length * 560;  // ~5 searches x 100 units + videos/channels per series (YouTube API: 10,000/day)
   const running = s.autoJob?.status === "queued" || s.autoJob?.status === "running";
+  const when = a.every_day ? `ทุกวัน ${a.at} น.` : `ทุกวัน${DAYS[a.weekday]} ${a.at} น.`;
   return <Card className="autopost-card auto-card">
     <div className="auto-head"><h2><CalendarClock size={18} /> หาคลิปไวรัลอัตโนมัติ</h2>
-      <span className={"auto-status" + (a.enabled ? " on" : "")}>{a.enabled ? `เปิดอยู่ · ทุกวัน${DAYS[a.weekday]} ${a.at} น.` : "ปิดอยู่"}</span></div>
-    <p className="small muted">สัปดาห์ละครั้ง ระบบค้น Shorts ไทยของ {a.days} วันล่าสุดตามคีย์เวิร์ดของแต่ละซีรีส์ เลือกคลิปที่ปังเกินช่องตัวเอง (≥ {a.min_outlier} เท่าของยอดปกติ) แล้ววิเคราะห์เทียบกับคลิปเงียบของช่องเดียวกัน → สรุปรูปแบบรวม → ไอเดียเข้าเมนูไอเดีย ก่อน Scout รอบใหญ่วันจันทร์</p>
+      <span className={"auto-status" + (a.enabled ? " on" : "")}>{a.enabled ? "เปิดอยู่ · " + when : "ปิดอยู่"}</span></div>
+    <p className="small muted">{a.every_day ? "ทุกวัน" : "สัปดาห์ละครั้ง"} ระบบค้น Shorts ไทยของ {a.days} วันล่าสุดตามคีย์เวิร์ดของแต่ละซีรีส์ เลือกคลิปใหม่ที่ปังเกินช่องตัวเอง (≥ {a.min_outlier} เท่าของยอดปกติ) โดยเอาคลิปที่ยอดวิวต่อชั่วโมงพุ่งที่สุดก่อน (จับกระแสข้ามคืน) วิเคราะห์ไม่เกิน {a.max_per_run} คลิปต่อรอบ เทียบกับคลิปเงียบของช่องเดียวกัน → ไอเดียเข้าเมนูไอเดีย · สรุปรูปแบบรวมทุกวัน{DAYS[a.weekday]}</p>
     <div className="auto-fields">
       <label className="auto-field"><span>สถานะ</span><span className="checkbox"><input type="checkbox" checked={a.enabled} onChange={e => void save({ enabled: e.target.checked }, e.target.checked ? "เปิดอัตโนมัติแล้ว" : "ปิดอัตโนมัติแล้ว")} /> เปิดใช้งาน</span></label>
-      <label className="auto-field"><span>วัน</span><select value={a.weekday} onChange={e => void save({ weekday: Number(e.target.value) })}>{DAYS.map((d, i) => <option key={d} value={i}>{d}</option>)}</select></label>
+      <label className="auto-field"><span>ความถี่</span><select value={a.every_day ? "daily" : "weekly"} onChange={e => void save({ every_day: e.target.value === "daily" })}><option value="daily">ทุกวัน</option><option value="weekly">สัปดาห์ละครั้ง</option></select></label>
+      <label className="auto-field"><span>{a.every_day ? "วันสรุปรูปแบบ" : "วัน"}</span><select value={a.weekday} onChange={e => void save({ weekday: Number(e.target.value) })}>{DAYS.map((d, i) => <option key={d} value={i}>{d}</option>)}</select></label>
       <label className="auto-field"><span>เวลา</span><select value={a.at} onChange={e => void save({ at: e.target.value })}>{TIMES.map(t => <option key={t} value={t}>{t} น.</option>)}</select></label>
-      <label className="auto-field"><span>ย้อนหลัง</span><select value={a.days} onChange={e => void save({ days: Number(e.target.value) })}>{[7, 14, 30].map(n => <option key={n} value={n}>{n} วัน</option>)}</select></label>
+      <label className="auto-field"><span>ย้อนหลัง</span><select value={a.days} onChange={e => void save({ days: Number(e.target.value) })}>{[2, 3, 7, 14, 30].map(n => <option key={n} value={n}>{n} วัน</option>)}</select></label>
+      <label className="auto-field"><span>วิเคราะห์สูงสุด</span><select value={a.max_per_run} onChange={e => void save({ max_per_run: Number(e.target.value) })}>{[1, 2, 3, 4, 5, 6, 8, 10].map(n => <option key={n} value={n}>{n} คลิป/รอบ</option>)}</select></label>
     </div>
-    <h3 className="auto-sub">จำนวนคลิปต่อรอบ (รวม {total} คลิป ≈ {total * 5} นาที)</h3>
+    <h3 className="auto-sub">สูงสุดต่อซีรีส์ (0 = ไม่ค้น)</h3>
     <div className="autoprod-weights">{Object.entries(a.series).map(([name, n]) => <label key={name} className="autoprod-weight"><span>{seriesLabel(name)}</span>
       <select value={n} onChange={e => void save({ series: { [name]: Number(e.target.value) } })}>{[0, 1, 2, 3, 4, 5].map(v => <option key={v} value={v}>{v} คลิป</option>)}</select></label>)}</div>
+    <p className="small muted">ต่อรอบ: ค้น {active.length} ซีรีส์ ≈ {quota.toLocaleString()} หน่วย YouTube API (โควตา 10,000/วัน) · วิเคราะห์ ≤ {a.max_per_run} คลิป ≈ {a.max_per_run * 5} นาที (ใช้โควตา Claude)</p>
     <div className="autopost-row">
       <Button variant="outline" pending={running} disabled={running} onClick={() => run("auto")}><Flame size={15} /> หาคลิปไวรัลตอนนี้</Button>
       <Button variant="ghost" disabled={running} onClick={() => run("summary")}><Sparkles size={15} /> สรุปรูปแบบใหม่</Button>
       {running && <span className="small muted">กำลังทำงาน…</span>}
     </div>
-    {s.autoLast && <p className="small muted">รอบล่าสุด {thaiShortDate(s.autoLast.at.slice(0, 10))} {s.autoLast.at.slice(11, 16)}: วิเคราะห์ {s.autoLast.analyzed.length} คลิป{s.autoLast.errors.length ? ` · ผิดพลาด ${s.autoLast.errors.length}` : ""}</p>}
+    {s.autoLast && <p className="small muted">รอบล่าสุด {thaiShortDate(s.autoLast.at.slice(0, 10))} {s.autoLast.at.slice(11, 16)}: {s.autoLast.scanned != null ? `ค้นเจอ ${s.autoLast.scanned} คลิป · ` : ""}วิเคราะห์ {s.autoLast.analyzed.length} คลิป{s.autoLast.errors.length ? ` · ผิดพลาด ${s.autoLast.errors.length}` : ""}</p>}
   </Card>;
 }
