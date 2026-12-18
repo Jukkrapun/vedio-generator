@@ -83,8 +83,9 @@ def facebook_live(post: dict) -> bool:
     return bool(data.get("published"))
 
 
-def tiktok_rows() -> list[tuple[str, str]]:
-    """(video link, row text) for the newest posts in TikTok Studio -> Content."""
+def tiktok_rows(max_rows: int = 0) -> list[tuple[str, str]]:
+    """(video link, row text) for the newest posts in TikTok Studio -> Content.
+    max_rows > 0 scrolls the list (it lazy-loads ~10 rows at a time) until that many rows or the end."""
     from playwright.sync_api import sync_playwright
     import human
     from publish_tt import PROFILE
@@ -94,9 +95,26 @@ def tiktok_rows() -> list[tuple[str, str]]:
             page.goto("https://www.tiktok.com/tiktokstudio/content?lang=en")
             page.locator("a[href*='/video/']").first.wait_for(timeout=60_000)
             human.read_page(2.0, 4.0)
-            return page.evaluate(r"""() => [...document.querySelectorAll('a[href*="/video/"]')].map(a => {
+            grab = lambda: page.evaluate(r"""() => [...document.querySelectorAll('a[href*="/video/"]')].map(a => {
                 let row = a; for (let i = 0; i < 8 && row.parentElement; i++) row = row.parentElement;
                 return [a.href, (row.innerText || '').replace(/\s+/g, ' ')]; })""")
+            rows: dict[str, str] = {}
+            for link, text in grab():
+                rows.setdefault(link, text)
+            still = 0
+            # the list is virtualised (rows leave the DOM when scrolled past): scroll in small steps and keep
+            # every row seen on the way
+            while max_rows and len(rows) < max_rows and still < 5:
+                page.evaluate("""() => { for (const el of document.querySelectorAll('*'))
+                        if (el.scrollHeight > el.clientHeight + 50 && /(auto|scroll)/.test(getComputedStyle(el).overflowY))
+                            el.scrollTop += 700; }""")
+                page.mouse.wheel(0, 700)
+                human.read_page(1.0, 2.0)
+                before = len(rows)
+                for link, text in grab():
+                    rows.setdefault(link, text)
+                still = still + 1 if len(rows) == before else 0
+            return list(rows.items())
         finally:
             ctx.close()
 

@@ -188,7 +188,8 @@ def facebook(today: dt.date, updates: list) -> list[dict]:
 def tiktok(today: dt.date, updates: list) -> list[dict]:
     """Stats from TikTok Studio -> Content (views, likes, comments per row), matched to posts by their link."""
     from verify_posts import tiktok_rows
-    rows = tiktok_rows()
+    # scroll far enough to cover every post of the stats window (~3 posts/day), not just the first ~10 rows
+    rows = tiktok_rows(max_rows=STATS_DAYS * 4)
     by_id = {}
     for link, text in rows:
         m = re.search(r"/video/(\d+)", link)
