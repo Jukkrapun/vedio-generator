@@ -217,7 +217,7 @@ def prepare_pantip(url: str, args) -> Path:
 def download(url: str, folder: Path) -> tuple[Path, dict]:
     import yt_dlp
     opts = {"format": "bv*[height<=720]+ba/b[height<=720]/b", "merge_output_format": "mp4",
-            "outtmpl": str(folder / "video.%(ext)s"), "quiet": True, "no_warnings": True, "noplaylist": True}
+            "outtmpl": str(folder / "video.%(ext)s"), "quiet": True, "no_warnings": True, "noprogress": True, "noplaylist": True}
     try:
         with yt_dlp.YoutubeDL(opts) as ydl:
             info = ydl.extract_info(url, download=True)
