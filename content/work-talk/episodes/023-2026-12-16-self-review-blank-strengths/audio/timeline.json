@@ -1,0 +1,129 @@
+{
+  "total": 40.65,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-improve-box-full.png",
+      "image_prompt": "Extreme close-up of a self-assessment form on a desk: one large box completely filled to the edges with dense, cramped pencil scribble handwriting, pressed so hard the paper dents, a worn-down pencil lying across it, tiny eraser crumbs; dense, heavy, overwhelming feeling; box centered in the frame",
+      "image_prompt_th": "ภาพระยะใกล้มากของใบประเมินตนเองบนโต๊ะ: ช่องใหญ่ช่องหนึ่งเต็มไปด้วยลายมือดินสอขยุกขยิกแน่นจนชนขอบ กดแรงจนกระดาษยุบ มีดินสอที่ใช้จนสั้นวางพาดอยู่ เศษยางลบเล็ก ๆ ความรู้สึกแน่น หนัก ท่วมท้น ช่องอยู่กลางเฟรม",
+      "text": "ช่อง สิ่งที่ต้องพัฒนา... เขียนได้ทั้งหน้า",
+      "cards": [
+        "ช่อง \"สิ่งที่ต้องพัฒนา\"",
+        "เขียนได้ทั้งหน้า"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.14,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "loop",
+      "image": "images/02-strengths-box-empty.png",
+      "image_prompt": "Same form, camera moved up to the box above it: a completely empty box with clean blank ruled lines, only a tiny pencil dot where the writer hesitated, large white space; empty, stuck feeling; the empty box centered in the frame",
+      "image_prompt_th": "ใบประเมินใบเดิม กล้องเลื่อนขึ้นไปที่ช่องด้านบน: ช่องว่างเปล่าทั้งช่อง มีแต่เส้นบรรทัดสะอาด มีจุดดินสอเล็ก ๆ จุดเดียวตรงที่คนเขียนลังเล พื้นที่ขาวกว้าง ความรู้สึกว่างและติดอยู่ ช่องว่างอยู่กลางเฟรม",
+      "text": "แต่ช่องจุดแข็ง... ยังว่างอยู่เลย ทั้งที่ต้องส่งวันจันทร์",
+      "cards": [
+        "แต่ช่องจุดแข็ง",
+        "ยังว่างอยู่เลย"
+      ],
+      "audio": "01-loop.mp3",
+      "start": 4.59,
+      "end": 8.67,
+      "align": "01-loop.align.json"
+    },
+    {
+      "id": "setup",
+      "image": "images/03-desk-1am-wide.png",
+      "image_prompt": "Wide establishing shot drawn in pencil: a small bedroom at night, the young worker in a grey hoodie seen from behind sitting at a small desk with a laptop and one sheet of paper, a wall clock with hands at one o'clock (no numbers, just tick marks), a crescent moon drawn through the window; small lonely figure in the middle of the frame",
+      "image_prompt_th": "ภาพมุมกว้างเปิดฉาก วาดด้วยดินสอ: ห้องนอนเล็ก ๆ ตอนกลางคืน คนทำงานสาวใส่ฮู้ดสีเทานั่งหันหลังที่โต๊ะเล็ก มีแล็ปท็อปกับกระดาษหนึ่งแผ่น นาฬิกาแขวนผนังเข็มชี้ตีหนึ่ง (ไม่มีตัวเลข มีแค่ขีดบอกเวลา) พระจันทร์เสี้ยวนอกหน้าต่าง ร่างเล็ก ๆ เหงา ๆ อยู่กลางเฟรม",
+      "text": "ตีหนึ่งแล้ว... นั่งนึกว่าปีนี้ เราทำอะไรดีบ้าง",
+      "cards": [
+        "ตีหนึ่งแล้ว",
+        "ปีนี้เราทำอะไรดีบ้าง"
+      ],
+      "audio": "02-setup.mp3",
+      "start": 9.12,
+      "end": 13.2,
+      "align": "02-setup.align.json"
+    },
+    {
+      "id": "flaws",
+      "image": "images/04-hand-writing-fast.png",
+      "image_prompt": "Close-up of her hand gripping a pencil, writing fast in the crowded box, motion lines from the pencil, the line list growing longer and spilling past the box border, eraser crumbs scattered; anxious, quick energy; hand and pencil centered",
+      "image_prompt_th": "ภาพระยะใกล้มือของเธอกำดินสอแน่น เขียนเร็วในช่องที่แน่นอยู่แล้ว มีเส้นแสดงการเคลื่อนไหวของดินสอ รายการยาวขึ้นเรื่อย ๆ จนล้นออกนอกขอบช่อง เศษยางลบกระจาย พลังกระวนกระวาย รีบเร่ง มือและดินสออยู่กลางเฟรม",
+      "text": "ส่งงานช้า พูดในห้องประชุมไม่เก่ง ปฏิเสธใครไม่เป็น... นึกออกทันที",
+      "cards": [
+        "ส่งงานช้า · พูดไม่เก่ง",
+        "ปฏิเสธใครไม่เป็น",
+        "นึกออกทันที"
+      ],
+      "audio": "03-flaws.mp3",
+      "start": 13.65,
+      "end": 19.73,
+      "align": "03-flaws.align.json"
+    },
+    {
+      "id": "beat",
+      "image": "images/05-profile-pause.png",
+      "image_prompt": "Close-up profile of the young worker, pencil stopped mid-air, eyes resting on the paper below the frame, short black bob hair half covering her face, still and quiet moment of realisation; face in the middle third of the frame",
+      "image_prompt_th": "ภาพระยะใกล้ด้านข้างของคนทำงานสาว ดินสอหยุดค้างกลางอากาศ สายตาจ้องกระดาษที่อยู่นอกเฟรมด้านล่าง ผมบ็อบสีดำปิดหน้าไปครึ่งหนึ่ง ช่วงเวลานิ่งเงียบตอนเริ่มรู้ตัว ใบหน้าอยู่ช่วงกลางของเฟรม",
+      "text": "แล้วเราก็เข้าใจ...",
+      "cards": [
+        "แล้วเราก็เข้าใจ..."
+      ],
+      "audio": "04-beat.mp3",
+      "start": 20.18,
+      "end": 21.46,
+      "align": "04-beat.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-magnifier-on-self.png",
+      "image_prompt": "Medium shot drawn in pencil: the young worker holding a large magnifying glass turned toward her own sleeve, every tiny wrinkle and loose thread inside the lens drawn huge and sharp, while beside her a small pile of crumpled sticky notes and a mug lie softly blurred and ignored; metaphor of seeing only your own flaws; figure and lens centered",
+      "image_prompt_th": "ภาพระยะกลางวาดด้วยดินสอ: คนทำงานสาวถือแว่นขยายอันใหญ่ส่องเข้าหาแขนเสื้อตัวเอง รอยยับและเส้นด้ายหลุดเล็ก ๆ ในเลนส์ถูกวาดใหญ่และคมชัด ส่วนข้าง ๆ เธอมีกองโพสต์อิทยับ ๆ กับแก้วน้ำที่เบลอจางและถูกมองข้าม เป็นภาพเปรียบเทียบการเห็นแต่ข้อเสียของตัวเอง ตัวคนและเลนส์อยู่กลางเฟรม",
+      "text": "[softly] ไม่ใช่เพราะเราไม่มีดี... แต่ทั้งปี เราเห็นข้อเสียตัวเอง ชัดกว่าที่ใครเคยมองเรา",
+      "cards": [
+        "ไม่ใช่เพราะเราไม่มีดี",
+        "แต่เราเห็นข้อเสียตัวเอง",
+        "ชัดกว่าที่ใครเคยมอง"
+      ],
+      "audio": "05-twist.mp3",
+      "start": 21.91,
+      "end": 28.47,
+      "align": "05-twist.align.json"
+    },
+    {
+      "id": "takeaway",
+      "image": "images/07-three-yellow-lines.png",
+      "image_prompt": "Top-down close-up of the empty strengths box, her hand writing just three short scribble lines, each line glowing with a fresh stroke of fluorescent yellow highlighter (the only colour in the image), a yellow highlighter pen beside the hand; gentle, hopeful feeling; box centered",
+      "image_prompt_th": "ภาพมุมบนระยะใกล้ของช่องจุดแข็งที่ว่างอยู่ มือของเธอเขียนบรรทัดขยุกขยิกสั้น ๆ แค่สามบรรทัด แต่ละบรรทัดถูกป้ายด้วยปากกาไฮไลต์สีเหลืองสะท้อนแสงใหม่ ๆ (สีเดียวในภาพ) มีปากกาไฮไลต์สีเหลืองวางข้างมือ ความรู้สึกอ่อนโยน มีหวัง ช่องอยู่กลางเฟรม",
+      "text": "คืนนี้ก่อนนอน... ลองเขียนสิ่งที่ทำได้ดีปีนี้ สักสามข้อ",
+      "cards": [
+        "คืนนี้ก่อนนอน",
+        "เขียนสิ่งที่ทำได้ดี\nสักสามข้อ"
+      ],
+      "audio": "06-takeaway.mp3",
+      "start": 28.92,
+      "end": 33.96,
+      "align": "06-takeaway.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/08-form-on-pillow-side.png",
+      "image_prompt": "Wide shot drawn in pencil: the dark bedroom, the young worker curled up asleep under a blanket seen from behind, on the bedside table the form lies face up with three small yellow highlighter marks in the top box (the only colour), pencil set down neatly; calm, settled ending; bed and form in the centre of the frame",
+      "image_prompt_th": "ภาพมุมกว้างวาดด้วยดินสอ: ห้องนอนมืด คนทำงานสาวนอนขดหลับใต้ผ้าห่ม เห็นจากด้านหลัง บนโต๊ะข้างเตียงมีใบประเมินวางหงายอยู่ ในช่องบนมีรอยไฮไลต์สีเหลืองเล็ก ๆ สามขีด (สีเดียวในภาพ) ดินสอถูกวางเก็บเรียบร้อย ตอนจบที่สงบ ลงตัว เตียงและใบประเมินอยู่กลางเฟรม",
+      "text": "[warmly] เรื่องเล็กแค่ไหนก็นับนะ... เซฟไว้ เผื่อคืนก่อนส่งใบประเมิน",
+      "cards": [
+        "เรื่องเล็กแค่ไหนก็นับนะ",
+        "เซฟไว้\nคืนก่อนส่งใบประเมิน"
+      ],
+      "audio": "07-closing.mp3",
+      "start": 34.41,
+      "end": 39.45,
+      "align": "07-closing.align.json"
+    }
+  ]
+}

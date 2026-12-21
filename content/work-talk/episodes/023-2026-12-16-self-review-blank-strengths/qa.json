@@ -1,0 +1,267 @@
+{
+  "at": "2026-12-16T02:41+07:00",
+  "video": "023-2026-12-16-self-review-blank-strengths-image.mp4",
+  "score": 6.5,
+  "summary": "จุดแข็งคือ hook ช่องข้อเสียแน่นเทียบช่องจุดแข็งว่าง เข้าใจทันทีและเปิด loop ได้ภายใน 3 วินาที ลุคดินสอขาวดำต่างจากตอนก่อน ๆ ชัดเจน ปัญหาใหญ่คือคลิปยาว 40.7 วินาที (เป้า 20–30) และสีเหลืองที่ควรโผล่ครั้งแรกตอน takeaway กลับโผล่ก่อนแล้วในภาพ setup, flaws และ twist ทำให้สัญลักษณ์ 'จุดแข็งที่เพิ่งมองเห็น' ใช้ไม่ได้",
+  "bad": 1,
+  "warn": 9,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "40.7s (เป้า 20-30s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-15.2 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 95% · ได้ยิน: ช่องสิ่งที่ต้องพัฒนา เขียนได้ทางหน้า แต่ช่องจุดแข็ง ยังว่างอยู่เลยทางที่ต้องส่งวันจรร ตีหนึ่งแล้ว นั่งนึกว่าปีนี้เราทำอะไรดีบ้าง ส่งงานช้า พูดในห้องประชุงไม่เก่",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ใน 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยช่องที่เขียนแน่นจนล้น + 'ช่องสิ่งที่ต้องพัฒนา เขียนได้ทั้งหน้า' ไม่มีอินโทร อ่านภาพออกทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "loop",
+      "detail": "'แต่ช่องจุดแข็ง ยังว่างอยู่เลย' ตัดมาที่ช่องว่าง คนดูอยากรู้ว่าทำไม และปิด loop ใน twist",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / Ten",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "'ไม่ใช่เพราะเราไม่มีดี แต่เราเห็นข้อเสียตัวเองชัดกว่าที่ใครเคยมอง' เป็น reframe ที่ดี มี beat แยกก่อนหน้า",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาวตามซีรีส์",
+      "status": "warn",
+      "segment": "",
+      "detail": "40.7 วินาที เกินเป้า 20–30 วินาที (เฉลี่ย ~5 วินาที/ช่วง ชนเพดาน pattern interrupt)",
+      "fix": "ตัด 'ทั้งที่ต้องส่งวันจันทร์' (loop), ตัด 'นึกออกทันที' (flaws), ย่อ twist เป็น 'ไม่ใช่เราไม่มีดี... แค่เราเห็นข้อเสียตัวเองชัดเกินไป' และ closing เหลือ 'เรื่องเล็กแค่ไหนก็นับนะ'",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "พูดแบบเพื่อนร่วมงาน เงียบ ซื่อตรง มี takeaway เดียวที่ทำได้จริง (เขียน 3 ข้อ) + CTA เซฟไว้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "ok",
+      "segment": "",
+      "detail": "มุมใหม่ (มองตัวเองเอียงข้างข้อเสีย) ต่างจาก 022 ที่รอคนอื่นชม; ลุคดินสอยังไม่เคยใช้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สีเหลืองต้องโผล่ครั้งแรกตอน takeaway",
+      "status": "bad",
+      "segment": "flaws",
+      "detail": "มีแถบไฮไลต์เหลืองใต้รายการข้อเสีย ขัดกับเรื่อง (เหลือง = จุดแข็ง) และขัดกับ script.md",
+      "fix": "regen โดยห้ามสีเหลือง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สีเหลืองต้องโผล่ครั้งแรกตอน takeaway",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "แถบเหลืองบนเส้นด้ายหลุดในเลนส์ = ไฮไลต์ข้อเสีย ทำให้สัญลักษณ์สับสน",
+      "fix": "regen ให้ไม่มีสีเหลืองเลย หรือยอมรับถ้าตีความว่า 'ขยายข้อเสีย'",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สีเหลืองต้องโผล่ครั้งแรกตอน takeaway",
+      "status": "warn",
+      "segment": "setup",
+      "detail": "กระดาษบนโต๊ะมีขีดเหลืองเล็ก ๆ ตั้งแต่ต้น (เล็ก เห็นไม่ชัดบนมือถือ)",
+      "fix": "ถ้า regen ให้ห้ามสีเหลือง; ไม่ใช่ blocker",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องตัวละคร/ฉาก",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "ฉากเป็นออฟฟิศ (ชั้นแฟ้ม บอร์ดโพสต์อิท) มีสายคล้องบัตร ขณะที่เรื่องเกิดในห้องนอนตีหนึ่ง; ผมบ็อบ+ฮู้ดเทาตรงกับ beat",
+      "fix": "regen เป็นโต๊ะในห้องนอนเดียวกับ setup ไม่มีสายคล้องบัตร",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "หน้าตา/กฎ 'หน้าซ่อนบางส่วน'",
+      "status": "warn",
+      "segment": "beat",
+      "detail": "เห็นหน้าเต็มเกือบตรง ๆ ไม่ใช่โปรไฟล์ตามพรอมต์ แต่สีหน้านิ่งเหมาะกับจังหวะ ไม่มีรอยยิ้มแบบ stock; ใส่ปกเสื้อเชิ้ตใต้ฮู้ด",
+      "fix": "ใช้ได้; ถ้าต้องการตามกฎ regen เป็นโปรไฟล์ผมบังหน้า",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ/กายวิภาค",
+      "status": "warn",
+      "segment": "flaws",
+      "detail": "มือจับดินสอหนาและนิ้วดูใหญ่/แปลกเล็กน้อย; takeaway มือปกติ; twist มือซ้ายบนโต๊ะปกติ — ให้คนตรวจซ้ำ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ลายมือทุกภาพเป็นเส้นขยุกขยิกอ่านไม่ออก ไม่มีโลโก้; นาฬิกาไม่มีตัวเลข",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "องค์ประกอบฉากจบ",
+      "status": "warn",
+      "segment": "closing",
+      "detail": "โต๊ะข้างเตียงวางอยู่หน้าเตียงแทนข้างหัวเตียง ดูแปลกเชิงพื้นที่ แต่อ่านเรื่องออก (ใบประเมินมีเหลือง 3 ขีด)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอปพาราแลกซ์/safe zone",
+      "status": "warn",
+      "segment": "loop",
+      "detail": "ช่องว่างถูกครอปจนขอบซ้าย-ขวาชนขอบเฟรม; takeaway ปากกาไฮไลต์และขอบกล่องหลุดขอบซ้าย",
+      "fix": "ลด parallax zoom ของสองช่วงนี้ หรือ regen ให้กล่องแคบลง (กลาง 60%)",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับไตเติลอ่านง่าย",
+      "status": "ok",
+      "segment": "",
+      "detail": "ตัวขาวขอบดำไฮไลต์ทองอ่านได้บนพื้นเทาอ่อน อยู่ช่วงล่างกลางไม่ชน UI; บน flaws ทับมือแต่ยังอ่านได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียง",
+      "status": "ok",
+      "segment": "",
+      "detail": "-15.2 LUFS ใกล้เป้า, ไม่มีเพลงตามแผน, Whisper ตรงบท 95%",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันซื่อตรง",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'ช่องจุดแข็ง ยังว่างอยู่เลย' และแคปชันทุกแพลตฟอร์มตรงกับเนื้อคลิป, FB จบด้วยคำถาม, playlist ถูก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ Altered content = Yes (YT), AI-generated (TikTok), AI info (FB) ครบ — FB ต้องติดใน Business Suite",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยงคอนเทนต์ซ้ำ (YouTube)",
+      "status": "ok",
+      "segment": "",
+      "detail": "ลุค/มุมเรื่อง/โครงต่างจาก 019–022 ชัดเจน; โครงเสียง+การ์ด+CTA เซฟไว้ คล้ายตอนอื่นบ้างแต่ไม่ถึง 3 แกน",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "flaws",
+      "reason": "มีแถบไฮไลต์เหลืองใต้รายการข้อเสีย ทำลายสัญลักษณ์สีเหลือง = จุดแข็ง",
+      "prompt_hint": "strictly monochrome graphite only, absolutely NO yellow or any highlighter colour anywhere in this image; the hand drawn with natural slim proportions"
+    },
+    {
+      "segment": "twist",
+      "reason": "ฉากเป็นออฟฟิศไม่ใช่ห้องนอนตีหนึ่ง และมีแถบเหลืองบนข้อเสีย",
+      "prompt_hint": "same small bedroom desk at night as the establishing shot (no office, no lanyard, no ID badge), strictly monochrome graphite with NO yellow anywhere"
+    }
+  ]
+}

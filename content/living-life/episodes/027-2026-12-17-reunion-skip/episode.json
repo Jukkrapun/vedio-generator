@@ -1,0 +1,121 @@
+{
+  "mode": "image",
+  "title": "ไม่อยากไปงานรวมรุ่น ไม่ได้แปลว่าเราแปลก",
+  "tags": [
+    "reunion",
+    "introvert",
+    "friends",
+    "year-end",
+    "social-battery",
+    "reframe"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-18",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7720413605623074056",
+      "source": "publish_tt",
+      "views": 312,
+      "likes": 3,
+      "saves": 0,
+      "version": "20261217-011436-image",
+      "checked_at": "2026-12-18T19:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 3.36,
+      "full_watch": 2.4,
+      "shares": 0
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "two-colour risograph print on off-white recycled paper, flat shapes with visible halftone dots, slight ink misregistration and grainy riso texture, palette of deep indigo #3B4A8C and soft coral #F08A6C on paper white #F3EEE4, overlaps of the two inks make a muted plum, light shown as coral ink areas, simple faceless figures with clean silhouettes, calm honest late-night mood, no photographic realism",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: extreme close-up risograph print of a hand holding a smartphone in a dark room, thumb hovering over the keyboard, the screen shown as a plain glowing coral rectangle with blank chat bubbles (no letters), one bubble shape half-erased into dots, the coral screen glow lighting the fingers. Hand and phone centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground hand / midground phone / dark indigo background layers for depth parallax. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพพิมพ์ริโซกราฟระยะใกล้มาก มือถือสมาร์ตโฟนในห้องมืด นิ้วโป้งลอยอยู่เหนือคีย์บอร์ด จอเป็นสี่เหลี่ยมสีคอรัลเรืองแสงเรียบ ๆ มีกรอบแชตเปล่า (ไม่มีตัวอักษร) กรอบหนึ่งถูกลบจนเหลือเป็นจุด ๆ แสงคอรัลจากจอส่องนิ้วมือ มือและโทรศัพท์อยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นมือด้านหน้า/โทรศัพท์ตรงกลาง/พื้นหลังสีครามมืดชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] การ์ดงานรวมรุ่นเด้งมาในกลุ่ม… พิมพ์ว่าไม่ไป แล้วก็ลบอีกแล้ว",
+      "cards": [
+        "การ์ดงานรวมรุ่นเด้งมา",
+        "พิมพ์ว่าไม่ไป\nแล้วก็ลบอีกแล้ว"
+      ]
+    },
+    {
+      "id": "fear",
+      "image": "images/02-fear.png",
+      "image_prompt": "Shot: medium shot risograph print, a faceless young adult sitting cross-legged on a bed in a small dark bedroom at 2 a.m., hugging a pillow, phone glowing coral on the blanket in front of them; above their head a loose ring of small simple coral silhouettes of a group of classmates laughing, like a thought, slightly faded into halftone. Same bedroom: single bed with indigo blanket, round coral bedside lamp switched off, small window with blinds. Figure centered, head in the middle third, face area lit by the phone glow. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground blanket / midground figure / background wall layers. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพพิมพ์ริโซกราฟระยะกลาง คนหนุ่มสาวไม่มีหน้านั่งขัดสมาธิบนเตียงในห้องนอนเล็ก ๆ มืด ๆ ตอนตีสอง กอดหมอนไว้ โทรศัพท์เรืองแสงสีคอรัลวางบนผ้าห่มตรงหน้า เหนือหัวมีวงกลมหลวม ๆ ของเงาคนกลุ่มเพื่อนร่วมรุ่นสีคอรัลตัวเล็ก ๆ กำลังหัวเราะ เหมือนความคิด จางเป็นเม็ดฮาล์ฟโทนเล็กน้อย ห้องเดิม: เตียงเดี่ยวผ้าห่มสีคราม โคมไฟหัวเตียงกลมสีคอรัลที่ปิดอยู่ หน้าต่างเล็กมีมู่ลี่ ตัวคนอยู่กลางเฟรม ศีรษะอยู่ช่วงกลาง บริเวณหน้าได้แสงจากจอ แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นผ้าห่มด้านหน้า/ตัวคนตรงกลาง/ผนังด้านหลังชัดเจน ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "กลัวเพื่อนว่าเราหยิ่ง… กลัวเป็นคนแปลก ที่หายไปจากกลุ่ม",
+      "cards": [
+        "กลัวเพื่อนว่าเราหยิ่ง",
+        "กลัวเป็นคนแปลก\nที่หายไปจากกลุ่ม"
+      ]
+    },
+    {
+      "id": "insight",
+      "image": "images/03-insight.png",
+      "image_prompt": "Shot: wide establishing risograph print, split composition stacked top and bottom: top half a crowded bright coral party room of tiny faceless silhouettes with balloons and string lights; bottom half the same small dark bedroom (single bed with indigo blanket, round coral bedside lamp, small window with blinds) where one figure sits alone, the bedside lamp now switched on, a soft coral circle of light around them like a battery recharging. The lone figure centered slightly above the lower third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพพิมพ์ริโซกราฟมุมกว้าง แบ่งเฟรมบน-ล่าง: ครึ่งบนเป็นห้องปาร์ตี้สีคอรัลสว่าง แน่นไปด้วยเงาคนตัวเล็กไม่มีหน้า มีลูกโป่งและไฟประดับ ครึ่งล่างเป็นห้องนอนเล็กมืดห้องเดิม (เตียงเดี่ยวผ้าห่มสีคราม โคมไฟหัวเตียงกลมสีคอรัล หน้าต่างเล็กมีมู่ลี่) มีคนหนึ่งนั่งอยู่คนเดียว ตอนนี้เปิดโคมหัวเตียงแล้ว มีวงแสงสีคอรัลนุ่ม ๆ รอบตัวเหมือนแบตเตอรี่กำลังชาร์จ คนที่นั่งคนเดียวอยู่กลางเฟรม สูงกว่าช่วงล่างเล็กน้อย แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "fear"
+      ],
+      "text": "แต่บางคนไม่ได้ชาร์จใจด้วยเสียงหัวเราะเยอะ ๆ… เราชาร์จด้วยความเงียบ",
+      "cards": [
+        "บางคนไม่ได้ชาร์จใจ\nด้วยเสียงหัวเราะเยอะ ๆ",
+        "เราชาร์จ\nด้วยความเงียบ"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: close-up risograph print, the same faceless figure from the bedroom (indigo blanket around shoulders) now smiling softly, face lit warm by the coral phone glow and the round coral bedside lamp, phone held close to the chest after sending a message; on the phone screen a single small coral chat bubble with a tiny heart shape, no letters. Face centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground phone / midground face / background wall layers. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพพิมพ์ริโซกราฟระยะใกล้ คนไม่มีหน้าคนเดิมจากห้องนอน (ผ้าห่มสีครามคลุมไหล่) ตอนนี้ยิ้มบาง ๆ ใบหน้าสว่างอุ่นจากแสงคอรัลของจอและโคมไฟหัวเตียงกลมสีคอรัล ถือโทรศัพท์แนบอกหลังส่งข้อความ บนจอมีกรอบแชตสีคอรัลเล็ก ๆ อันเดียวมีรูปหัวใจเล็ก ๆ ไม่มีตัวอักษร ใบหน้าอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นโทรศัพท์ด้านหน้า/ใบหน้าตรงกลาง/ผนังด้านหลังชัดเจน ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "fear"
+      ],
+      "text": "คืนนั้นเราไม่ได้ตอบในกลุ่ม… แต่ทักไปหาเพื่อนสนิทคนเดียว ว่าคิดถึงนะ",
+      "cards": [
+        "คืนนั้นไม่ได้ตอบในกลุ่ม",
+        "แต่ทักเพื่อนสนิทคนเดียว\nว่าคิดถึงนะ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: medium-wide risograph print from behind, the figure lying on the bed under the indigo blanket in the same small bedroom (round coral bedside lamp on, small window with blinds), phone placed face-down on the nightstand; outside the window, far across the city, one other small window glows coral among indigo buildings, as if a friend is awake too. Figure and the far window both within the center. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground nightstand / midground bed / background window and city layers. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพพิมพ์ริโซกราฟระยะกลางค่อนกว้างจากด้านหลัง คนเดิมนอนบนเตียงใต้ผ้าห่มสีครามในห้องนอนเล็กห้องเดิม (โคมไฟหัวเตียงกลมสีคอรัลเปิดอยู่ หน้าต่างเล็กมีมู่ลี่) โทรศัพท์คว่ำไว้บนโต๊ะข้างเตียง นอกหน้าต่างไกลออกไปในเมือง มีหน้าต่างอีกบานเล็ก ๆ เรืองแสงสีคอรัลท่ามกลางตึกสีคราม เหมือนเพื่อนก็ยังตื่นอยู่ ตัวคนและหน้าต่างไกลอยู่บริเวณกลางเฟรม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นโต๊ะข้างเตียงด้านหน้า/เตียงตรงกลาง/หน้าต่างและเมืองด้านหลังชัดเจน ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "fear",
+        "insight"
+      ],
+      "text": "[warmly] ไม่ไปงานก็ได้นะ… แค่อย่าลืมคนที่ยังอยากเจอเรา",
+      "cards": [
+        "ไม่ไปงานก็ได้นะ",
+        "แค่อย่าลืม\nคนที่ยังอยากเจอเรา"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261217-010000-9f9c",
+    "session": "20d1dce4-a05d-581e-9f81-69e50091e504",
+    "auto": true
+  }
+}

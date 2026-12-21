@@ -15,7 +15,11 @@
       "likes": 0,
       "saves": 0,
       "source": "web",
-      "version": "20261125-153133-image"
+      "version": "20261125-153133-image",
+      "avg_watch": 0.0,
+      "full_watch": 0.0,
+      "retention_at": "2026-12-18T15:50+07:00",
+      "stats_at": "2026-12-20T03:09+07:00"
     },
     {
       "platform": "facebook",
@@ -31,7 +35,7 @@
       "checked_at": "2026-12-12T22:04+07:00",
       "verified": "live",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00"
     },
     {
       "platform": "youtube",
@@ -39,10 +43,16 @@
       "time": "12:00",
       "url": "https://youtube.com/shorts/fQXY_qDnw1w",
       "source": "publish_yt",
-      "views": 0,
-      "likes": 0,
+      "views": 2,
+      "likes": 2,
       "saves": 0,
-      "version": "20261125-153133-image"
+      "version": "20261125-153133-image",
+      "checked_at": "2026-12-15T12:47+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 100.0,
+      "retention_at": "2026-12-18T15:50+07:00"
     }
   ],
   "tts": "elevenlabs",

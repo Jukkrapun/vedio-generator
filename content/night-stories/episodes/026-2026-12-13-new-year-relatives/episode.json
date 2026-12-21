@@ -17,7 +17,22 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-19",
+      "time": "21:00",
+      "url": "https://youtu.be/jeS-v2uroYg",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-101956-story-th",
+      "checked_at": "2026-12-19T21:28+07:00",
+      "verified": "live"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #5: วงข้าวปีใหม่ กับสามคำถามจากญาติ",

@@ -1,0 +1,210 @@
+{
+  "total": 26.5,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-room-key.png",
+      "image_prompt": "Bright close-up of Kong leaning toward the camera on the hotel balcony, big face filling the middle of the frame, huge mischievous toothy grin, eyebrows high, dangling a brass hotel room key on a chunky plain coral-pink wooden fob right beside his cheek with one hand, like announcing a bet. White balcony wall with rippling aqua pool reflections behind him, creamy-white wall lamp lighting his whole face. Only Kong in frame. Face and key close together in the centre, some empty wall above his hair.",
+      "image_prompt_th": "ภาพระยะใกล้สว่าง ๆ ก้องโน้มเข้าหากล้องบนระเบียงโรงแรม หน้าใหญ่เต็มกลางเฟรม ยิ้มเห็นฟันกว้างแบบเจ้าเล่ห์ เลิกคิ้วสูง มือหนึ่งห้อยกุญแจห้องโรงแรมทองเหลืองที่มีพวงไม้หนาสีชมพูคอรัลเรียบ ๆ ไว้ข้างแก้ม เหมือนประกาศเดิมพัน ด้านหลังเป็นผนังระเบียงสีขาวมีแสงสะท้อนสระน้ำสีฟ้าอมเขียวเป็นริ้ว โคมผนังสีขาวครีมส่องทั้งใบหน้า มีก้องคนเดียวในเฟรม หน้ากับกุญแจอยู่ใกล้กันตรงกลาง เหลือผนังว่างเหนือผมเล็กน้อย",
+      "text": "ใครหลับก่อน",
+      "cards": [
+        "ใครหลับก่อน"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 1.34,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-hears-rule",
+      "speaker": "kong",
+      "image": "images/02-bank-reaction.png",
+      "same_as": [
+        "hook"
+      ],
+      "image_prompt": "Reaction close-up of Bank sitting upright on a white rattan lounge chair on the same balcony, completely deadpan, very narrow sleepy eyes looking sideways at the brass room key on its plain coral-pink wooden fob that Kong's thin hand holds out near Bank's cheek, one eyebrow slightly raised. Creamy-white wall lamp lights his face, rippling aqua pool reflections on the white wall behind. Only Kong's hand is visible. Bank's big face and the key in the centre of the frame.",
+      "image_prompt_th": "ภาพรีแอคชันระยะใกล้ของแบงค์ นั่งหลังตรงบนเก้าอี้หวายขาวบนระเบียงเดียวกัน หน้านิ่งสนิท ตาง่วงแคบมากเหลือบมองกุญแจห้องทองเหลืองพวงไม้สีชมพูคอรัลเรียบ ๆ ที่มือผอม ๆ ของก้องยื่นมาใกล้แก้ม เลิกคิ้วข้างหนึ่งนิดเดียว โคมผนังสีขาวครีมส่องหน้า แสงสะท้อนสระน้ำสีฟ้าอมเขียวเป็นริ้วบนผนังขาวด้านหลัง เห็นแค่มือของก้อง หน้าใหญ่ของแบงค์กับกุญแจอยู่กลางเฟรม",
+      "text": "คนนั้นจ่ายค่าโรงแรม!",
+      "cards": [
+        "คนนั้นจ่ายค่าโรงแรม!"
+      ],
+      "audio": "01-bank-hears-rule.mp3",
+      "start": 1.64,
+      "end": 3.48,
+      "align": "01-bank-hears-rule.align.json"
+    },
+    {
+      "id": "bank-deal",
+      "speaker": "bank",
+      "image": "images/03-bank-deal.png",
+      "same_as": [
+        "hook",
+        "bank-hears-rule"
+      ],
+      "image_prompt": "Tight two-shot across the low round white table: Bank on the left lounge chair and Kong on the right lounge chair shaking hands on the bet, heads close together. Bank smug and calm with very narrow sleepy eyes, Kong with a fierce competitive grin. The brass room key on its plain coral-pink wooden fob lies on the table between them. Creamy-white wall lamp, aqua pool ripples on the white wall. Both faces fully inside the central 70% of the width, above the middle of the frame.",
+      "image_prompt_th": "ภาพสองคนระยะใกล้ข้ามโต๊ะกลมเตี้ยสีขาว แบงค์นั่งเก้าอี้ตัวซ้าย ก้องนั่งเก้าอี้ตัวขวา จับมือรับเดิมพัน หัวอยู่ใกล้กัน แบงค์หน้ากวนนิ่ง ๆ ตาง่วงแคบมาก ก้องยิ้มแบบอยากเอาชนะสุด ๆ กุญแจห้องทองเหลืองพวงไม้สีชมพูคอรัลเรียบ ๆ วางบนโต๊ะระหว่างทั้งคู่ โคมผนังสีขาวครีม แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาว หน้าทั้งสองอยู่ใน 70% กลางความกว้าง และอยู่เหนือกึ่งกลางเฟรม",
+      "text": "ตกลง เราไม่ง่วงเลย",
+      "cards": [
+        "ตกลง เราไม่ง่วงเลย"
+      ],
+      "audio": "02-bank-deal.mp3",
+      "start": 3.78,
+      "end": 5.86,
+      "align": "02-bank-deal.align.json"
+    },
+    {
+      "id": "kong-lullaby",
+      "speaker": "kong",
+      "image": "images/04-kong-lullaby.png",
+      "same_as": [
+        "bank-deal"
+      ],
+      "image_prompt": "Close-up of Kong on the right lounge chair with a scheming grin, holding a small round plain white portable speaker up beside his face like a secret weapon, his other hand gently conducting in the air as if to a lullaby. Creamy-white wall lamp lights his face, aqua pool ripples on the white wall behind. Face, speaker and conducting hand all close together in the centre.",
+      "image_prompt_th": "ภาพระยะใกล้ของก้องบนเก้าอี้ตัวขวา ยิ้มวางแผนร้าย ชูลำโพงพกพาทรงกลมเล็กสีขาวเรียบไว้ข้างหน้าเหมือนอาวุธลับ อีกมือโบกเบา ๆ ในอากาศเหมือนกำกับเพลงกล่อมเด็ก โคมผนังสีขาวครีมส่องหน้า แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาวด้านหลัง หน้า ลำโพง และมือที่โบกอยู่ใกล้กันตรงกลางเฟรม",
+      "text": "เปิดเพลงกล่อมเด็กละ ฟังด้วยกัน",
+      "cards": [
+        "เปิดเพลงกล่อมเด็กละ",
+        "ฟังด้วยกัน"
+      ],
+      "audio": "03-kong-lullaby.mp3",
+      "start": 6.16,
+      "end": 8.48,
+      "align": "03-kong-lullaby.align.json"
+    },
+    {
+      "id": "bank-backfire",
+      "speaker": "bank",
+      "image": "images/05-bank-backfire.png",
+      "same_as": [
+        "bank-deal",
+        "kong-lullaby"
+      ],
+      "image_prompt": "Medium close two-shot: Kong in front hugging the small round plain white speaker, his own head drooping, eyelids half closed, mouth open in a giant yawn; Bank right beside him, upright and unimpressed, flat deadpan stare at Kong. Creamy-white wall lamp on both faces, aqua pool ripples on the white wall. Heads close together, both faces fully inside the central 70% of the width.",
+      "image_prompt_th": "ภาพสองคนระยะกลางค่อนใกล้ ก้องอยู่ด้านหน้ากอดลำโพงกลมเล็กสีขาวเรียบ หัวตัวเองเริ่มตก เปลือกตาปิดครึ่งหนึ่ง อ้าปากหาวกว้างมาก แบงค์อยู่ข้าง ๆ นั่งหลังตรง มองก้องหน้านิ่งแบบไม่ประทับใจ โคมผนังสีขาวครีมส่องทั้งสองหน้า แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาว หัวอยู่ใกล้กัน หน้าทั้งสองอยู่ใน 70% กลางความกว้าง",
+      "text": "นายเปิดให้ตัวเองฟังมากกว่า",
+      "cards": [
+        "นายเปิดให้ตัวเองฟังมากกว่า"
+      ],
+      "audio": "04-bank-backfire.mp3",
+      "start": 8.78,
+      "end": 10.86,
+      "align": "04-bank-backfire.align.json"
+    },
+    {
+      "id": "kong-snail",
+      "speaker": "kong",
+      "image": "images/06-kong-snail.png",
+      "same_as": [
+        "kong-lullaby"
+      ],
+      "image_prompt": "Close-up of Kong with droopy red tired eyes but a determined crazy grin, holding a smartphone beside his cheek with its bright screen facing the camera; the screen shows only one big brown snail on a green leaf, filling the whole screen, no interface, no text. Creamy-white wall lamp lights his face, aqua pool ripples on the white wall. Face and phone screen side by side in the centre, the snail easy to read at a glance.",
+      "image_prompt_th": "ภาพระยะใกล้ของก้อง ตาปรือแดงเพราะง่วงแต่ยิ้มมุ่งมั่นแบบบ้า ๆ ถือมือถือไว้ข้างแก้ม หันจอสว่างมาทางกล้อง บนจอมีแค่หอยทากสีน้ำตาลตัวใหญ่บนใบไม้สีเขียวเต็มจอ ไม่มีปุ่มหรือตัวหนังสือ โคมผนังสีขาวครีมส่องหน้า แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาว หน้ากับจอมือถืออยู่คู่กันตรงกลาง มองแวบเดียวรู้ว่าเป็นหอยทาก",
+      "text": "เปิดสารคดีหอยทากต่อ… สามชั่วโมง",
+      "cards": [
+        "เปิดสารคดีหอยทากต่อ…",
+        "สามชั่วโมง"
+      ],
+      "audio": "05-kong-snail.mp3",
+      "start": 11.16,
+      "end": 14.36,
+      "align": "05-kong-snail.align.json"
+    },
+    {
+      "id": "silent-lump",
+      "speaker": "kong",
+      "image": "images/07-silent-lump.png",
+      "same_as": [
+        "bank-deal"
+      ],
+      "image_prompt": "Over-the-shoulder medium close shot: Kong, seen in three-quarter view with droopy half-closed eyes, leans in and whispers with one hand beside his mouth to a still, rounded shape completely covered by the coral-pink blanket on the left lounge chair. No face, hair, hand or pillow is visible, only a smooth blanket lump. Bank is not visible anywhere. Creamy-white wall lamp lights Kong's face and the blanket, aqua pool ripples on the white wall. Kong's face and the lump together in the centre.",
+      "image_prompt_th": "ภาพข้ามไหล่ระยะกลางค่อนใกล้ ก้องหันสามส่วนสี่ ตาปรือปิดครึ่งหนึ่ง โน้มตัวป้องปากกระซิบกับก้อนกลม ๆ นิ่ง ๆ ที่คลุมด้วยผ้าห่มสีชมพูคอรัลมิดชิดบนเก้าอี้ตัวซ้าย ไม่เห็นหน้า ผม มือ หรือหมอน เห็นแค่ก้อนผ้าห่มเรียบ ๆ ไม่เห็นแบงค์อยู่ในภาพเลย โคมผนังสีขาวครีมส่องหน้าก้องกับผ้าห่ม แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาว หน้าก้องกับก้อนผ้าห่มอยู่ด้วยกันกลางเฟรม",
+      "text": "[whispers] แบงค์… แบงค์…",
+      "cards": [
+        "แบงค์… แบงค์…"
+      ],
+      "audio": "06-silent-lump.mp3",
+      "start": 14.66,
+      "end": 16.74,
+      "align": "06-silent-lump.align.json"
+    },
+    {
+      "id": "kong-victory",
+      "speaker": "kong",
+      "image": "images/08-kong-victory.png",
+      "same_as": [
+        "silent-lump",
+        "hook"
+      ],
+      "image_prompt": "Low-angle close-up of Kong celebrating, both fists raised close beside his afro, the brass room key on its plain coral-pink wooden fob swinging from one fist, eyes wide and mouth open in a huge victory shout. The top of the still coral-pink blanket lump is visible just in front of his chest. Creamy-white wall lamp lights his face, aqua pool ripples on the white ceiling above. Face, both fists and key fully inside the central 70% of the width. Only Kong in frame.",
+      "image_prompt_th": "ภาพมุมต่ำระยะใกล้ ก้องฉลองชัยชนะ ชูกำปั้นสองข้างชิดผมแอฟโฟร กุญแจห้องทองเหลืองพวงไม้สีชมพูคอรัลเรียบ ๆ แกว่งอยู่ที่กำปั้นข้างหนึ่ง ตาโต อ้าปากตะโกนดีใจสุด ๆ เห็นยอดก้อนผ้าห่มสีชมพูคอรัลนิ่ง ๆ อยู่หน้าอกพอดี โคมผนังสีขาวครีมส่องหน้า แสงสะท้อนสระสีฟ้าอมเขียวบนเพดานขาวด้านบน หน้า กำปั้นสองข้าง และกุญแจอยู่ใน 70% กลางความกว้าง มีก้องคนเดียวในเฟรม",
+      "text": "เย้! แบงค์หลับ!",
+      "cards": [
+        "เย้! แบงค์หลับ!"
+      ],
+      "audio": "07-kong-victory.mp3",
+      "start": 17.04,
+      "end": 18.8,
+      "align": "07-kong-victory.align.json"
+    },
+    {
+      "id": "twist-awake",
+      "speaker": "bank",
+      "image": "images/09-bank-awake.png",
+      "same_as": [
+        "bank-hears-rule"
+      ],
+      "image_prompt": "Extreme close-up of Bank, wide awake and perfectly deadpan, staring straight into the camera; his eyes are open but as very narrow as always, one finger pointing at his own eye, a plain white coffee mug held near his chin. Creamy-white wall lamp lights his full face evenly, soft aqua pool ripples on the white wall behind. Only Bank in frame, face centred.",
+      "image_prompt_th": "ภาพระยะใกล้มากของแบงค์ ตื่นเต็มที่ หน้านิ่งสนิท จ้องตรงมาที่กล้อง ตาลืมอยู่แต่แคบมากเหมือนทุกที ใช้นิ้วหนึ่งชี้ตาตัวเอง ถือแก้วกาแฟสีขาวเรียบใกล้คาง โคมผนังสีขาวครีมส่องทั้งหน้าเสมอกัน แสงสะท้อนสระสีฟ้าอมเขียวนุ่ม ๆ บนผนังขาวด้านหลัง มีแบงค์คนเดียวในเฟรม หน้าอยู่ตรงกลาง",
+      "text": "ลืมตาอยู่",
+      "cards": [
+        "ลืมตาอยู่"
+      ],
+      "audio": "08-twist-awake.mp3",
+      "start": 19.1,
+      "end": 20.46,
+      "align": "08-twist-awake.align.json"
+    },
+    {
+      "id": "pillow-reveal",
+      "speaker": "bank",
+      "image": "images/10-pillow-reveal.png",
+      "same_as": [
+        "silent-lump",
+        "twist-awake"
+      ],
+      "image_prompt": "Medium close two-shot reveal at the left lounge chair: Bank stands behind it, deadpan, lifting the coral-pink blanket with one hand to show a plump plain white pillow propped upright where a person should be, his plain white coffee mug in the other hand. Kong kneels beside the chair with one arm around the pillow, frozen in shock, jaw dropped, staring at it. Creamy-white wall lamp on both faces, aqua pool ripples on the white wall. Both faces and the pillow grouped tightly inside the central 70% of the width.",
+      "image_prompt_th": "ภาพเฉลยสองคนระยะกลางค่อนใกล้ที่เก้าอี้ตัวซ้าย แบงค์ยืนอยู่ด้านหลังเก้าอี้ หน้านิ่ง มือหนึ่งยกผ้าห่มสีชมพูคอรัลขึ้น เผยหมอนขาวเรียบใบอวบตั้งอยู่แทนที่คน อีกมือถือแก้วกาแฟสีขาวเรียบ ก้องคุกเข่าข้างเก้าอี้ แขนหนึ่งโอบหมอนอยู่ ค้างตกใจ อ้าปากค้างจ้องหมอน โคมผนังสีขาวครีมส่องทั้งสองหน้า แสงสะท้อนสระสีฟ้าอมเขียวบนผนังขาว หน้าทั้งสองกับหมอนอยู่ชิดกันใน 70% กลางความกว้าง",
+      "text": "นายพูดกับหมอนมาสิบนาทีแล้ว",
+      "cards": [
+        "นายพูดกับหมอน",
+        "มาสิบนาทีแล้ว"
+      ],
+      "audio": "09-pillow-reveal.mp3",
+      "start": 20.76,
+      "end": 23.08,
+      "align": "09-pillow-reveal.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/11-new-rule.png",
+      "same_as": [
+        "pillow-reveal",
+        "bank-deal"
+      ],
+      "image_prompt": "High-angle close two-shot of Kong and Bank lying back side by side with heads almost touching, sharing the coral-pink blanket pulled up to their chins, the plump plain white pillow squeezed between their shoulders. Kong pretends to sleep very badly: one eye squeezed shut, the other peeking sideways at Bank, guilty grin. Bank has both eyes fully closed, perfectly calm, with a tiny smug half-smile. The brass room key on its plain coral-pink wooden fob rests on the blanket just below their chins. Creamy-white lamp light on both faces, soft aqua ripples across the blanket. Both faces in the upper half, fully inside the central 70% of the width.",
+      "image_prompt_th": "ภาพสองคนมุมสูงระยะใกล้ ก้องกับแบงค์นอนหงายข้างกัน หัวเกือบชนกัน ห่มผ้าห่มสีชมพูคอรัลผืนเดียวกันดึงถึงคาง มีหมอนขาวเรียบใบอวบเบียดอยู่ระหว่างไหล่ ก้องแกล้งหลับแบบไม่เนียน หลับตาปี๋ข้างหนึ่ง อีกข้างแอบเหลือบมองแบงค์ ยิ้มแบบมีพิรุธ แบงค์หลับตาสนิททั้งสองข้าง สงบนิ่ง ยิ้มมุมปากกวน ๆ นิดเดียว กุญแจห้องทองเหลืองพวงไม้สีชมพูคอรัลเรียบ ๆ วางบนผ้าห่มใต้คางทั้งคู่ แสงโคมสีขาวครีมส่องทั้งสองหน้า แสงสระสีฟ้าอมเขียวเป็นริ้วนุ่ม ๆ บนผ้าห่ม หน้าทั้งสองอยู่ครึ่งบนของภาพ และอยู่ใน 70% กลางความกว้าง",
+      "text": "…งั้นใครตื่นก่อน จ่าย!",
+      "cards": [
+        "…งั้นใครตื่นก่อน จ่าย!"
+      ],
+      "audio": "10-button.mp3",
+      "start": 23.38,
+      "end": 25.3,
+      "align": "10-button.align.json"
+    }
+  ]
+}

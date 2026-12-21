@@ -1,0 +1,262 @@
+{
+  "at": "2026-12-16T02:43+07:00",
+  "video": "006-2026-12-16-life-report-2026-image.mp4",
+  "score": 7,
+  "summary": "จุดแข็งคือมุก 'ประชุมผู้ถือหุ้นตอนตีสอง' ชัดตั้งแต่วินาทีแรก มีการแกงกลับที่ลงล็อกสองชั้น (คนโทรตีสองคือคนเดียวกับกำไรข้อเดียว) และตัวละครตรงชีทครบทุกภาพ ปัญหาใหญ่สุดคือการครอปเป็น 9:16 ตัดสไลด์ที่เป็นตัวมุกออกไป (กราฟดิ่งเหวใน slide-savings และแท่งเป้าหมายใน slide-sleep มองไม่เห็นในเฟรมจริง) และภาพปุ่มจบตัวก้องดูลอยตัวขาดจากขาเพราะหมอกม่วง",
+  "bad": 3,
+  "warn": 4,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "35.0s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.5 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 93% · ได้ยิน: ผลประกอบการชีวิตแบ้งปีนี้ขาดทุนยับ ใครให้นายเปิดประชุมตอนตี 2 สไลด์ 1 เงินเก็บ ดิ่งเหวตั้งแต่มีนา มีนาเปลี่ยนมือถือ นั่นคือการลงทุน สไลด์ 2K PI การนอน เพ้า 8 ชั",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุก 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยก้องผูกเนคไท ถือเลเซอร์ อ้าปากประกาศ + ลูกศรแดงชี้ลง ประโยค 'ผลประกอบการชีวิตแบงค์ปีนี้… ขาดทุนยับ!' สั้น เข้าเรื่องทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "'ขาดทุนยับ' + รูปแบบสไลด์ทำให้คนอยากรู้ว่าขาดทุนเรื่องอะไรบ้าง และมีช่องกำไรไหม ปิดลูปที่ twist-profit",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม/พันช์ไลน์",
+      "status": "ok",
+      "segment": "twist-profit",
+      "detail": "ช่องกำไร 'มีเพื่อนนั่งฟังจนตีสอง' ลงล็อกกับ bank-who-calls (ก้องคือคนทำ KPI การนอนพัง) จริงใจบรรทัดเดียวแล้วจบด้วย troll 'ความลับบริษัท' ตรงสูตร series",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรง series",
+      "status": "ok",
+      "segment": "",
+      "detail": "ภาษาสะอาด เรา/นาย ไม่มีคำหยาบ กวนแบบเพื่อนสนิท ไม่ใจร้าย มี beat จริงใจเดียว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว/จังหวะ",
+      "status": "warn",
+      "segment": "",
+      "detail": "35.0 วิ ชนเพดานเป้า 20–35 วิพอดี เฉลี่ย 3.5 วิ/ภาพ ยังโอเค แต่ไม่มีที่ว่างเผื่อ",
+      "fix": "ถ้าจะตัด ลด 'เป้าแปดชั่วโมง ทำได้สี่' เป็น 'เป้าแปด ทำได้สี่' ให้ตรงการ์ด",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องตัวละคร",
+      "status": "ok",
+      "segment": "",
+      "detail": "ก้อง (แอฟโฟร ไฝแก้ม เสื้อลายใบไม้ นาฬิกาขาว แว่นกันแดดห้อย) และแบงค์ (หน้ากลม เสื้อเชิ้ตฟ้า กระเป๋าคาด ข้อมือเชือกแดง) ตรงกันทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "เนคไทของก้องหาย",
+      "status": "warn",
+      "segment": "kong-dodge",
+      "detail": "เนคไทมีใน hook และ slide-sleep แต่หายใน kong-dodge, twist-profit, button และไม่มีใน slide-savings — ทั้งที่เป็นพร็อพของมุก 'ซีอีโอ'",
+      "fix": "ยอมรับได้ถ้าไม่ regen; ถ้า regen ภาพไหนให้เติม loose necktie",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "อนาโตมี/มือ/ร่างกาย",
+      "status": "bad",
+      "segment": "button",
+      "detail": "หมอกแสงม่วงกลืนเอวก้อง ทำให้ลำตัวดูลอยแยกจากขาที่นั่งขัดสมาธิ (ตัวยาวผิดสัดส่วน) เห็นชัดในเฟรมจริง; มือแบงค์ที่ยื่นเข้ามาโอเค",
+      "fix": "regen: ตัดเหลือครึ่งตัวบน ไม่มีหมอกที่เอว",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "สไลด์ทุกอันเป็นรูปทรงล้วน ไม่มีตัวอักษร/ตัวเลข; ภาพ bank-why, bank-invest, kong-dodge มีกราฟวงกลม/แท่งทั่วไปเป็นฉากหลัง ไม่รบกวน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของฉาก",
+      "status": "warn",
+      "segment": "slide-savings",
+      "detail": "ห้องเปลี่ยนรูปทรงทุกภาพ (บางภาพเป็นระเบียงเปิดโล่งริมน้ำ บางภาพเป็นห้องไม้ปิด) และก้องนั่งเก้าอี้หวายใน slide-savings แต่ยืนใน hook — ในคลิปตัดเร็วคนดูส่วนใหญ่ไม่ทันสังเกต",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป 9:16 ตัดตัวมุก",
+      "status": "bad",
+      "segment": "slide-savings",
+      "detail": "เฟรมจริงตัดด้านขวาออก เหลือแค่เส้นกราฟไต่ขึ้น ไม่เห็นเส้นดิ่งเหวและจุดเลเซอร์ปลายทาง ขัดกับเสียง 'ดิ่งเหว'",
+      "fix": "regen ให้กราฟดิ่งอยู่กลางภาพ หรือขยับจุดครอปไปทางขวา",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป 9:16 ตัดตัวมุก",
+      "status": "bad",
+      "segment": "slide-sleep",
+      "detail": "เฟรมจริงตัดแท่งเป้าหมายสูงเกือบหมดเหลือขอบซ้าย เห็นแค่แท่งเตี้ย การเทียบ 'เป้าแปด ทำได้สี่' หายไป",
+      "fix": "regen ให้กราฟแท่งทั้งสองอยู่ในกรอบกลางด้านซ้าย ห่างขอบ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป ฮุก",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "ลูกศรแดงถูกตัดครึ่งที่ขอบขวา ยังอ่านว่าชี้ลงได้ แต่หัวลูกศรชิดโซนปุ่มแอป",
+      "fix": "ถ้ามี regen ให้ลูกศรอยู่ใกล้ศูนย์กลางมากขึ้น",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับไตเติล อ่านง่าย/safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับ lower third อยู่ประมาณ 73% ของความสูง ไม่ชนโซน UI ด้านล่าง ไม่ทับหน้า ไฮไลต์ทองอ่านได้; ใน twist-profit ซับลอยบนพื้นมืดใต้จอ อ่านชัด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "หน้าอยู่ในกรอบหลังพารัลแลกซ์",
+      "status": "ok",
+      "segment": "twist-profit",
+      "detail": "ทุกเฟรมหน้าชัดในกรอบ; twist-profit หน้าก้องชิดขอบขวาแต่ยังครบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันซื่อตรง",
+      "status": "ok",
+      "segment": "",
+      "detail": "'ผลประกอบการชีวิตปีนี้ของเพื่อน… ขาดทุนยับ' ตรงกับเนื้อคลิป ไม่หลอก; FB จบด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ YouTube Altered content = Yes, TikTok AI-generated ON, Facebook AI info (ต้องเติมใน Business Suite)",
+      "fix": "อย่าลืมติดป้าย AI ของ Meta หลังตั้งเวลาโพสต์ FB",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "สถานที่ (แพริมน้ำ) แสง (โปรเจคเตอร์ม่วง) พร็อพ และรูปแบบมุก (พรีเซนต์สไลด์) ต่างจาก 001–005; โครงสร้าง 10 บรรทัดสลับคนพูดเหมือนเดิมตามสูตร series แต่แกนอื่นต่าง",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "slide-savings",
+      "reason": "ครอป 9:16 ตัดเส้นกราฟที่ดิ่งเหวออก เหลือแต่เส้นขึ้น",
+      "prompt_hint": "the whole chart including the vertical plunge must sit in the central 55% of the frame width, plunge line near the horizontal center, laser dot on the bottom of the plunge clearly inside the center area"
+    },
+    {
+      "segment": "slide-sleep",
+      "reason": "ครอป 9:16 ตัดแท่งเป้าหมายสูงออก เทียบแท่งไม่ได้",
+      "prompt_hint": "both bars (tall grey target bar and tiny short bar) fully inside the central 60% of the frame width, close together, Kong on the other side also near center; nothing important near the left or right edge"
+    },
+    {
+      "segment": "button",
+      "reason": "หมอกม่วงทำให้ลำตัวก้องลอยแยกจากขา สัดส่วนผิด",
+      "prompt_hint": "medium close-up from the chest up only, no legs in frame, no fog or haze around the body, the projector clutched at chest level with its beam lighting his chin, wearing the loose necktie"
+    }
+  ]
+}

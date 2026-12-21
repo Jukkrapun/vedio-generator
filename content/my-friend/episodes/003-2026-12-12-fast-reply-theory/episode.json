@@ -23,7 +23,11 @@
       "checked_at": "2026-12-13T22:36+07:00",
       "verified": "live",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 6.86,
+      "full_watch": 7.4,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
     },
     {
       "platform": "youtube",
@@ -31,14 +35,32 @@
       "time": "12:00",
       "url": "https://youtube.com/shorts/P3FWy1S0kHE",
       "source": "publish_yt",
-      "views": 563,
-      "likes": 12,
+      "views": 615,
+      "likes": 13,
       "saves": 0,
       "version": "20261212-233401-image",
       "checked_at": "2026-12-13T12:24+07:00",
       "verified": "live",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 34.7,
+      "retention_at": "2026-12-18T15:50+07:00"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-17",
+      "time": "22:00",
+      "url": "https://www.facebook.com/reel/2345835122871035/",
+      "video_id": "2345835122871035",
+      "source": "publish_fb",
+      "views": 268,
+      "likes": 1,
+      "saves": 0,
+      "version": "20261212-233401-image",
+      "checked_at": "2026-12-17T22:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00"
     }
   ],
   "characters": [

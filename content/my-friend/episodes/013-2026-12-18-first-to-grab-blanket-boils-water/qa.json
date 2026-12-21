@@ -1,0 +1,344 @@
+{
+  "at": "2026-12-19T08:30+07:00",
+  "video": "013-2026-12-18-first-to-grab-blanket-boils-water-image.mp4",
+  "score": 6,
+  "summary": "จุดแข็งคือกติกาชัดตั้งแต่เฟรมแรก มุกกระติกกับถุงเท้าสามชั้นเข้าใจง่าย และหน้าตัวละครสว่างแสดงอารมณ์ดี ปัญหาใหญ่สุดคือผ้าห่มเขียวคลี่คลุมอยู่หน้าแบงค์ใน bank-not-cold, kong-hears-teeth และ twist-socks จนดูเหมือนแบงค์ห่มผ้าไปแล้ว ซึ่งขัดกับกติกาและทำให้มุกจบพัง",
+  "bad": 3,
+  "warn": 8,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "27.7s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.1 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 98% · ได้ยิน: ใครห่มผ้าก่อน ลุกไปต้มน้ำ สิบองศาเอง ไม่หนาวเลย ฟันนายกระทบกัน เป็นจะหว่าเพลงเลยนะ นายก็ตัวสั่น จนเตียงสั่น นี่คือการเต้น แล้วที่กอดอยู่ใต้เสื้อ คืออะไร กระติกน",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุกใน 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "พูด \"ใครห่มผ้าก่อน\" จบที่ราว 1.7 วิ และ title บอกกติกาครบตั้งแต่เฟรมแรก ท่าไขว้แขนกับผ้าห่มและกาต้มน้ำเข้าใจได้ทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ปมค้างภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "bank-hears-rule",
+      "detail": "กติกากับบทลงโทษจบที่ราว 3.2 วิ คนดูรู้ว่ากำลังรอดูว่าใครทนไม่ไหวก่อน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "จุดหักมุม",
+      "status": "ok",
+      "segment": "twist-socks",
+      "detail": "จับโกงก้องได้ก่อน แล้วแบงค์เผยว่าซ่อนถุงเท้าสามชั้นที่ราว 23 วิ (84% ของคลิป) ตัวบทหักมุมชัดและปิดปมได้ แต่ภาพประกอบทำให้มุกเสีย (ดูข้อภาพ)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "บรรทัดปิด",
+      "status": "ok",
+      "segment": "button",
+      "detail": "\"…แบ่งกระติกกันไหม\" อบอุ่นสั้น ๆ เปลี่ยนจากแข่งเป็นแบ่งกัน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "แซวกันแบบเพื่อน ใช้ เรา/นาย ไม่มีคำหยาบ มีช่วงจริงใจท้ายคลิปตาม series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "จังหวะเปลี่ยนภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "12 ภาพใน 27.7 วิ เฉลี่ยราว 2.3 วิต่อภาพ สลับใกล้ กลาง และสองคน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผ้าห่มต้องยังไม่มีใครแตะ",
+      "status": "bad",
+      "segment": "twist-socks",
+      "detail": "ผ้าห่มเขียวคลี่คลุมตั้งแต่เอวแบงค์ลงไปทั้งล่างเฟรม ดูเหมือนแบงค์ห่มผ้าอยู่ในจังหวะที่พูดว่าไม่แพ้ คนดูจะเห็นว่าแบงค์แพ้แล้ว",
+      "fix": "สร้างภาพใหม่ ให้แบงค์นั่งบนผ้าปูที่นอนขาวโล่ง ไม่มีผ้าห่มในเฟรม หรือเห็นแบบพับไว้ไกลตัวเท่านั้น",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผ้าห่มต้องยังไม่มีใครแตะ",
+      "status": "bad",
+      "segment": "bank-not-cold",
+      "detail": "ผ้าห่มเขียวคลี่เต็ม 30% ล่างของภาพ ตรงหน้าตัวแบงค์ ดูเหมือนคลุมขาอยู่ ขณะพูดว่าไม่หนาวเลย",
+      "fix": "สร้างภาพใหม่ ให้ส่วนล่างเป็นผ้าปูที่นอนขาวเรียบ ไม่มีผ้าห่มคลี่",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผ้าห่มต้องยังไม่มีใครแตะ",
+      "status": "bad",
+      "segment": "kong-hears-teeth",
+      "detail": "ผ้าห่มเขียวคลี่อยู่หน้าทั้งคู่ ดูเหมือนห่มด้วยกันแล้วทั้งสองคน แต่ภาพถัดไปผ้ากลับพับเป็นก้อน",
+      "fix": "สร้างภาพใหม่ตามภาพ bank-not-cold ที่แก้แล้ว ไม่มีผ้าห่มคลี่",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผ้าห่มไม่ต่อเนื่อง",
+      "status": "warn",
+      "segment": "bank-hears-rule",
+      "detail": "มีผ้าเขียวเบลอขวางล่างเฟรม ทั้งที่ภาพก่อนหน้าผ้ายังพับอยู่บนชั้น และชั้นในภาพนี้ว่าง อ่านเป็นของใกล้กล้องได้ แต่ชวนสับสน",
+      "fix": "ควรแก้พร้อมกัน ให้ล่างเฟรมเป็นผ้าปูขาว และผ้าห่มพับอยู่บนชั้น",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "เศษผ้าลายเขียวใต้เสื้อ",
+      "status": "warn",
+      "segment": "bank-spots-bulge",
+      "detail": "มีชายผ้าตารางเขียว-ขาวโผล่ใต้ชายเสื้อก้อง เห็นในเฟรมจริงด้วย ชวนคิดว่าซ่อนผ้าห่มไว้ในเสื้อ ขัดกับเฉลยว่าเป็นกระติก",
+      "fix": "สร้างหรือแก้ภาพ เอาเศษผ้าเขียวออก และย่อก้อนนูนให้ใกล้ขนาดกระติก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ขนาดก้อนใต้เสื้อกับกระติก",
+      "status": "warn",
+      "segment": "kong-caught",
+      "detail": "ท้องพองใหญ่กว่าตัวก้องมาก แต่ภาพถัดไปกระติกเล็กถือมือเดียวได้ พอเป็นมุกการ์ตูนเกินจริงได้ แต่ก้อนกับของไม่ตรงกัน",
+      "fix": "ถ้าสร้างใหม่ ให้ก้อนนูนเล็กลงเท่ากระติกทรงกลม",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผ้าขาวดูเหมือนห่มอยู่",
+      "status": "warn",
+      "segment": "button",
+      "detail": "ผ้าขาวสูงถึงระดับอกทั้งคู่ อาจดูเหมือนห่มผ้าผืนขาว แม้ผ้าห่มเขียวยังพับบนชั้นถูกต้องและภาพอบอุ่นดี",
+      "fix": "ไม่บังคับ ถ้าสร้างใหม่ให้เห็นเป็นผ้าปูตึงใต้ตัว ไม่ใช่ผ้านวมพองหน้าอก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพแรกใกล้และหน้าใหญ่",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "สั่งภาพใกล้ แต่ได้ก้องนั่งขัดสมาธิเต็มตัว หน้ากว้างแค่ราวหนึ่งในหกของเฟรม และผ้าปูขาวว่างกินล่างภาพ ยังอ่านออกแต่แรงน้อยกว่าที่ series.md กำหนด",
+      "fix": "ถ้าสร้างใหม่ ให้ครอปตั้งแต่อกขึ้นไป หน้าใหญ่กลางเฟรม ผ้าห่มกับกาชิดแก้ม",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครคงที่",
+      "status": "ok",
+      "segment": "",
+      "detail": "หน้า ผม ไฝ เสื้อ แว่นกันแดด และนาฬิกาของทั้งคู่จำได้ทุกภาพ มีจุดเล็กคือนาฬิกาแบงค์ย้ายข้อมือใน button และหัวเตียงใน twist-socks เป็นสีน้ำตาลเข้มต่างจากภาพอื่น",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สรีระ มือ และใบหน้า",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่เห็นนิ้วเกินหรือหน้าบิดชัดเจน จุดที่ควรให้คนดูซ้ำคือมือคู่ใน kong-caught และ button กับขาที่ยกพาดอกใน twist-socks",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ถุงเท้าสามชั้นอ่านออก",
+      "status": "ok",
+      "segment": "twist-socks",
+      "detail": "ขอบเหลือง ขาว ม่วง แยกชัดและอยู่ข้างหน้าแบงค์ เท้าไม่พองมากอย่างที่สั่ง แต่เข้าใจได้ทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือหรือขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่มีตัวหนังสือที่อ่านได้หรือลายน้ำ รองเท้าใน kong-dancing มีลายข้างคล้ายแบรนด์จาง ๆ แต่ในเฟรมจริงแทบไม่เห็น",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ฉากสมจริงกับดอยไทย",
+      "status": "warn",
+      "segment": "",
+      "detail": "หน้าต่างหลายภาพเห็นหิมะกับต้นสน ใน twist-socks และ button มีบ้านกลางหิมะ ไม่เข้ากับดอยไทยสิบองศา คนดูอาจทัก",
+      "fix": "ภาพที่สร้างใหม่ให้นอกหน้าต่างเป็นทะเลหมอกกับเขาสีเข้ม ไม่มีหิมะ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่ายและอยู่ในเขตปลอดภัย",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับอยู่ราว 73% ของความสูง พ้นแถบปุ่มล่าง ขาวขอบดำ คำที่พูดเป็นสีทอง สระและวรรณยุกต์ครบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับทับลายผ้า",
+      "status": "warn",
+      "segment": "kong-loophole",
+      "detail": "\"แต่ไม่ใช่ผ้าห่ม\" ทับลายตารางเขียว-ขาวพอดี ตัวอักษรเล็ก ยังอ่านได้เพราะขอบดำแต่สะดุดตา",
+      "fix": "ไม่บังคับ ถ้าสร้างภาพใหม่ให้ขยับผ้าห่มขึ้นเหนือแนวซับ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ข้อความฮุกบนจอ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "title สีเหลืองขอบดำอ่านชัด อยู่บรรทัดเดียว แตะยอดผมก้องเล็กน้อยแต่ไม่บังหน้า",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอปตอนซูม",
+      "status": "ok",
+      "segment": "",
+      "detail": "หน้าตัวละครอยู่ในเฟรมครบ bank-not-lost ซูมใกล้จนผมและหูถูกตัด แต่ตาและปากอยู่ครบ เหมาะกับจังหวะก่อนหักมุม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อและแคปชันตรงคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อคือกติกาในคลิปจริง แคปชันไม่สปอยล์ว่าซ่อนอะไร และ Facebook มีคำถามชวนคอมเมนต์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุป้าย AI ครบทั้ง YouTube, TikTok และ Facebook",
+      "fix": "ตอนโพสต์ตรวจว่าเปิดป้ายจริงทุกแพลตฟอร์ม โดยเฉพาะ AI info ของ Facebook",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "warn",
+      "segment": "",
+      "detail": "ตอน 008-013 เป็นเดิมพันทั้งหมด และ 008-013 เปิดด้วยโครง \"ใคร…ก่อน/สุด\" แล้วตามด้วยบทลงโทษเหมือนกัน มุกช่องโหว่กติกาก็ใกล้ตอน 009 แต่ฉาก สี ของประกอบ และตอนจบต่างกัน ความเสี่ยงเนื้อหาซ้ำอยู่ระดับกลาง",
+      "fix": "อย่าลงติดกับ 009 และให้ตอนถัดไปเปลี่ยนโครงเปิดหรือวิธีจบ",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "bank-not-cold",
+      "reason": "ผ้าห่มเขียวคลี่อยู่หน้าแบงค์ ดูเหมือนห่มผ้าแล้ว ขัดกับกติกา",
+      "prompt_hint": "The lower part of the frame is only a flat plain white bed sheet under him. No green checked quilt anywhere in the frame, no blanket or duvet on or in front of his body, nothing covering his lap. Outside the window: dark misty hills, no snow."
+    },
+    {
+      "segment": "kong-hears-teeth",
+      "reason": "ผ้าห่มเขียวคลี่อยู่หน้าทั้งคู่ ดูเหมือนห่มด้วยกันแล้ว",
+      "prompt_hint": "The lower part of the frame is only a flat plain white bed sheet. No green checked quilt anywhere in the frame, no blanket covering or lying in front of either man. Outside the window: dark misty hills, no snow."
+    },
+    {
+      "segment": "twist-socks",
+      "reason": "ผ้าห่มคลุมช่วงล่างของแบงค์ในจังหวะเฉลย ทำให้มุก \"ไม่แพ้\" พัง",
+      "prompt_hint": "Bank sits on top of a flat plain white bed sheet with nothing covering him: no quilt, no blanket, no duvet in the frame. Keep the mustard, white and plum stacked sock cuffs clearly visible, the foot extra puffy. Same light grey-brown wooden headboard as the other shots. Outside the window: dark misty hills, no snow and no house."
+    },
+    {
+      "segment": "bank-spots-bulge",
+      "reason": "มีชายผ้าตารางเขียวโผล่ใต้เสื้อก้อง ดูเหมือนซ่อนผ้าห่ม และก้อนใหญ่เกินกระติก",
+      "prompt_hint": "The bulge is one compact round shape about the size of a melon, matching a round hot-water flask. No green checked fabric anywhere, nothing sticking out below the shirt hem, only his beige shorts."
+    },
+    {
+      "segment": "bank-hears-rule",
+      "reason": "ผ้าเขียวเบลอขวางล่างเฟรม ไม่ต่อเนื่องกับผ้าที่พับอยู่ในภาพแรก",
+      "prompt_hint": "No blurred foreground fabric. The lower part of the frame is only a plain white bed sheet; the green checked quilt stays neatly folded on the wall shelf below the kettle. Outside the window: dark misty hills, no snow."
+    }
+  ]
+}

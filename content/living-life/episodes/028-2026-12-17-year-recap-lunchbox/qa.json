@@ -1,0 +1,257 @@
+{
+  "at": "2026-12-17T01:59+07:00",
+  "video": "028-2026-12-17-year-recap-lunchbox-image.mp4",
+  "score": 7.5,
+  "summary": "จุดแข็งคือ hook ภาพตารางข้าวกะเพราไข่ดาวซ้ำ ๆ บนจออ่านออกทันทีและ twist 'ทุกรูปคือหลักฐานว่าเราผ่านมาได้' อบอุ่นตรงโทนช่อง ภาพดินสอสีสวยและต่างจากตอนก่อน ๆ ชัดเจน ปัญหาใหญ่สุดคือความยาว 28s เกินเป้า ~20s และข้าวกล่องในซีน twist/closing ไม่ใช่กล่องเดิม ทำให้ความต่อเนื่องของ motif หลักหลุด",
+  "bad": 0,
+  "warn": 6,
+  "verdict": "warn",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "28.0s (เป้า 20-20s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.7 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 92% · ได้ยิน: ทุกคนโปสสรุปปี ของเรามีแต่รูปเข้ากร่อง สฝีดเต็มไปด้วย Trip งานใหม่คนรัก ส่วนอัลแบ้มเราไม่มีรูปหน่อยน่าโปสเลย ข้าวกะพ่าเดิม ๆ ท้องฟ้าจากหน้าต่างเดิมๆวนอยู่ทั้งปี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · เรื่องชีวิต",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยภาพจอเต็มไปด้วยข้าวกล่องเหมือนกันทุกช่อง + ประโยค 'ทุกคนโพสต์สรุปปี' สั้น ตรง ไม่มีอินโทร",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "'ของเรามีแต่รูปข้าวกล่อง' สร้างคำถามว่าปีเราว่างเปล่าจริงไหม และถูกปิดใน twist",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / punchline (Kishōtenketsu)",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "พลิกมุมจากรูปน่าเบื่อเป็นหลักฐานว่าผ่านมาครบทุกวัน มี '…' เว้นจังหวะก่อน ลงที่ราว 60-80% ของคลิป",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาวตาม series.md",
+      "status": "warn",
+      "segment": "",
+      "detail": "28.0s เทียบเป้า ~20s (series.md เป้า 4 segments) คลิปนี้ 5 segments เฉลี่ย ~5.6s/segment เกินกฎเปลี่ยนภาพทุก 3-5s เล็กน้อย",
+      "fix": "ตัดคำใน feed ให้สั้นลง เช่น 'ฟีดมีแต่ทริป คนรัก… อัลบั้มเราไม่มีรูปไหนน่าโพสต์' และ closing เหลือ 'พรุ่งนี้ถ่ายข้าวกล่องอีกรูปนะ' หรือยอมรับ 28s ได้ (ไม่เกิน 90s)",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงซีรีส์",
+      "status": "ok",
+      "segment": "closing",
+      "detail": "พูดแบบเพื่อน ไม่สอน มี takeaway เดียวที่ทำได้จริง (ถ่ายข้าวกล่องอีกรูป) ปิดอบอุ่นตอนรุ่งสาง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนล่าสุดไหม",
+      "status": "ok",
+      "segment": "",
+      "detail": "มุมสรุปปีของตัวเองต่างจาก 003 (ไถดูชีวิตคนอื่น) และ 025 (รูปเก่า) แต่ธีมเปรียบเทียบ/รูปในมือถือใกล้กันอยู่ เว้นระยะการโพสต์จาก 025",
+      "fix": "อย่าโพสต์ติดกับ 025 old-photos ในวันเดียวกัน",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของข้าวกล่อง (motif หลัก)",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "hook/album เป็นกล่องสเตนเลส ข้าวกะเพราไข่ดาวเหมือนกัน แต่ใน twist ฟองซ้ายเป็นกล่องสีชมพูแบ่งช่อง มีผักบร็อคโคลี่ มะเขือเทศ ไม่ใช่กะเพรา",
+      "fix": "regen twist ให้ฟองเป็นกล่องสเตนเลสข้าวกะเพราไข่ดาวแบบเดียวกับ hook",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของข้าวกล่อง (ปิดท้าย)",
+      "status": "warn",
+      "segment": "closing",
+      "detail": "กล่องเปล่าบนขอบหน้าต่างเป็นกล่องพลาสติกสีชมพูฝาเปิด ไม่ใช่กล่องสเตนเลสที่เห็นตลอดคลิป และเล็กมากมองแทบไม่เห็นบนมือถือ",
+      "fix": "regen หรือยอมรับได้; ถ้า regen ให้เป็นกล่องสเตนเลสเปล่าขนาดใหญ่ขึ้น",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครคนเดิม",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "feed/twist/closing เป็นผู้หญิงมวยผมยุ่ง ฮู้ดเทาคนเดียวกันดี แต่ hook แขนเสื้อเป็นไหมพรมสีฟ้า ไม่ใช่ฮู้ดเทา",
+      "fix": "เล็กน้อย ผู้ชมแทบไม่สังเกต; ถ้า regen hook ให้ใส่แขนฮู้ดสีเทา",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "กายวิภาค/มือ/หน้า",
+      "status": "ok",
+      "segment": "",
+      "detail": "มือใน hook/album/twist ดูปกติ 5 นิ้ว หน้าไร้รายละเอียดตามตั้งใจ ยิ้มเส้นโค้งใน twist ออกมาดี (ควรให้คนดูซ้ำเรื่องนิ้วใน twist อีกที)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวอักษร/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่พบตัวอักษร โลโก้ หรือลายน้ำในทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ทิศทางภาพ/ไม่ซ้ำตอนก่อน",
+      "status": "ok",
+      "segment": "",
+      "detail": "ดินสอสีบนกระดาษครีม เหลืองเนย/ฟ้า/เทา คงที่ทั้งชุด ต่างจาก 024-027 ชัด arc ห้องมืด→โคมโต๊ะ→รุ่งสางได้ผล ไฮไลต์คนอื่นสีสดตัดกับชีวิตเรา",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย/อยู่ใน safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับ lower third ขาวขอบดำ อ่านง่ายทุกเฟรม ไม่ทับ UI ด้านล่าง; ใน feed ซับทับตัวคน/เข่าแต่ยังอ่านชัด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอปภาพ 2:3 → 9:16",
+      "status": "warn",
+      "segment": "feed",
+      "detail": "ภาพต้นฉบับ 2:3 ถูกครอปข้าง: feed ฟองทะเลซ้ายและฟองปาร์ตี้ขวาโดนตัดขอบ, twist ฟองข้าวกล่อง/ฟ้าโดนตัดครึ่ง, hook หน้าโคมไฟหายไปเกือบหมด",
+      "fix": "regen feed/twist ให้ฟองอยู่ในกลาง 70% ของความกว้าง หรือใช้ภาพ 9:16",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมแรกเป็นปก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เฟรมแรกสว่าง ชัด อ่านออกทันทีบนจอเล็ก ใช้เป็นปกได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "หัวข้อ/แคปชันซื่อตรง",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'สรุปปีของเรา มีแต่รูปข้าวกล่อง' และแคปชันตรงกับเนื้อหาจริง FB จบด้วยคำถาม hashtag 2 ตัว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบ YouTube Altered content = Yes, TikTok AI-generated ON, FB 'AI info' (ต้องเพิ่มใน Meta Business Suite/fb_suite)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยง YouTube repetitive",
+      "status": "ok",
+      "segment": "",
+      "detail": "ใช้เสียงเดิมและโครงสร้าง hook→twist→takeaway เหมือนตอนอื่น แต่ภาพ/สไตล์/มุมหัวข้อใหม่ จึงไม่ถึงขั้นเสี่ยง",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "twist",
+      "reason": "ฟองข้าวกล่องผิดเมนู (กล่องชมพู ผักสลัด) และฟองโดนครอปขอบเมื่อเป็น 9:16",
+      "prompt_hint": "The left glowing bubble shows the exact same stainless-steel lunch tin with white rice, basil stir-fry and a fried egg as in the hook image; place both small bubbles close to the face, well inside the central 60% width so they survive a 9:16 crop."
+    },
+    {
+      "segment": "feed",
+      "reason": "ฟองไฮไลต์ซ้าย/ขวาโดนตัดขอบหลังครอป 9:16",
+      "prompt_hint": "Keep all four highlight bubbles clustered tightly above the head inside the central 60% width, none near the left or right edges."
+    }
+  ]
+}

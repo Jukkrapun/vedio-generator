@@ -1,0 +1,85 @@
+{
+  "at": "2026-12-18T17:16+07:00",
+  "video": "008-2026-12-18-who-sleeps-first-pays-image.mp4",
+  "score": null,
+  "summary": "",
+  "bad": 0,
+  "warn": 0,
+  "verdict": "ok",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "26.5s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.2 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 88% · ได้ยิน: ใครหลับก่อน คนนั้นจ่ายค่าโรงแรม ตกลง เราไม่ง่วงเลย เปิดเพลงกว่ามเด็กแล้ว ฟังด้วยกัน นายเปิดให้ตัวเองฟังมากกว่า เปิดสารคดีขออีธาคต่อ 3 ชั่วโมง แบง เย้ แบงหลับ เร",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    }
+  ],
+  "regen": [],
+  "error": "Claude did not write its review"
+}

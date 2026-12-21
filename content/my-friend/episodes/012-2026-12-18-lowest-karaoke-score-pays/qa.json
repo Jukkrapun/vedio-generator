@@ -1,0 +1,279 @@
+{
+  "at": "2026-12-19T02:09+07:00",
+  "video": "012-2026-12-18-lowest-karaoke-score-pays-image.mp4",
+  "score": 8,
+  "summary": "จุดแข็งคือกติกาชัดตั้งแต่เฟรมแรก และมุกหักมุม 52 → 100 เพราะเสียงหัวเราะของก้องอ่านออกด้วยภาพหลอดคะแนนครึ่ง/เต็ม. จุดอ่อนหลักคือภาพปิด (button) ถ่ายกว้างจนหน้าเล็ก ช้อนชนไมค์ และโครงเปิด-ปิดคล้ายตอนเดิมพัน 008–011 มาก",
+  "bad": 0,
+  "warn": 7,
+  "verdict": "warn",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "30.5s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.1 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 79% · ได้ยิน: ใครแค่แนงต่ำสุด เลี้ยงเขาต้มตี 2 ไม่ร้อง กลัวแพ้ใช่มั้ย ฟังเสียคอนเซิร์ร์ตก่อน โอ้โฮโฮโฮโฮ 52 แค่แนน เครื่องเสีย ตาแบ้ง ลา ลา ลา นานิ่งมาก 100 แค่แนน เครื่องนับ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุก 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เสียงเริ่ม 0.3s จบ 1.58s หน้าก้องใหญ่ ยิ้มท้าทาย มีไมค์กับชามข้าวต้มครบ และ title เต็มกติกาขึ้นบนภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "bank-hears-rule",
+      "detail": "กติกาครบที่ 3.6s แต่ title บอกครบตั้งแต่เฟรมแรก คนดูรู้ทันทีว่าต้องรอดูว่าใครแพ้ และรีแอคชันแบงค์มาราว 1.6–1.9s",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "จังหวะเปลี่ยนภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "12 ภาพใน 30.5s เฉลี่ยราว 2.5s/ภาพ ยาวสุดคือ kong-concert ราว 4s ซึ่งเป็นช่วงร้องเพลง ยังรับได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม/มุกปิด",
+      "status": "ok",
+      "segment": "twist-hundred",
+      "detail": "ร้อยคะแนนมาที่ 23.4s (ราว 77%) เฉลยต่อทันทีว่าเครื่องนับเสียงหัวเราะ ภาพก้องหัวเราะจ่อไมค์ปูไว้แล้วจึงสมเหตุผล และก้องโยนบิลให้เครื่องเป็นมุกปิดที่เข้ากับนิสัย",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนเข้ากับซีรีส์",
+      "status": "ok",
+      "segment": "bank-explains",
+      "detail": "แกล้งกันแบบเพื่อนสนิท ภาษาสุภาพ ไม่มีบรรทัดซึ้งตามบทที่อนุมัติ แต่รอยยิ้มเอ็นดูของแบงค์ทำหน้าที่แทนได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนล่าสุด",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "008–012 ใช้โครงเดียวกันติดกัน 5 ตอน: ก้องพูด \"ใคร…\" ตัดไปแบงค์หน้านิ่ง แล้วก้องปิดด้วยการเลี่ยงแพ้ ประโยคปิด \"งั้น…\" ใกล้กับ 008 และ 010. ส่วนที่ต่างคือสถานที่ มุกคะแนน และการร้องเพลง",
+      "fix": "ไม่ต้องแก้ตอนนี้ แต่อย่าโพสต์ติดกับ 008 หรือ 010 และตอนถัดไปให้แบงค์เป็นคนตั้งกติกา หรือปิดด้วยแบงค์",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครตรงกัน",
+      "status": "ok",
+      "segment": "",
+      "detail": "หน้า ผม ไฝ เสื้อเขียว/ฟ้า นาฬิกา และแว่นคงที่ทุกภาพ. ไฟล์ 02 แบงค์ใส่ยีนส์เข้มแทนกางเกงขาสั้นสีกากี แต่เฟรมที่ตรวจครอปออกแล้ว มองไม่เห็น",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "พร็อพต่อเนื่อง",
+      "status": "warn",
+      "segment": "kong-taunts",
+      "detail": "ไมค์มีสายใน hook, kong-taunts, kong-concert แต่ไร้สายใน bank-refuses, kong-machine-broken และทุกภาพที่แบงค์ถือ แล้วกลายเป็นไมค์บนขาตั้งใน button",
+      "fix": "คนดูส่วนใหญ่ไม่สังเกต ไม่จำเป็นต้องทำใหม่ทั้งชุด ให้แก้เฉพาะ button เป็นไมค์มือถือไร้สายหรือไม่มีไมค์",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "หลอดคะแนนตรงเรื่อง",
+      "status": "warn",
+      "segment": "bank-hears-rule",
+      "detail": "หลอดเต็มเกือบครึ่งอยู่แล้วตั้งแต่ก่อนใครร้อง เห็นชัดในเฟรมนี้ ทำให้ภาพ 52 คะแนนมีแรงน้อยลงเล็กน้อย",
+      "fix": "ถ้าจะสร้างภาพนี้ใหม่ ให้หลอดว่างเปล่าหรือเอาหลอดออก แต่ปล่อยผ่านได้",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพปิดมุก",
+      "status": "warn",
+      "segment": "button",
+      "detail": "ต้องการ two-shot ใกล้ แต่ได้ภาพเต็มตัวเห็นรองเท้า หน้าเล็กกว่าทุกภาพ ช้อนของแบงค์ชนหัวไมค์เหมือนป้อนไมค์ มีขาตั้งไมค์โผล่กลางภาพ และหลอดดูเหมือนก้องถือไว้ ไม่ได้ติดผนัง",
+      "fix": "สร้างภาพใหม่เป็นครึ่งตัวใกล้ ไม่มีไมค์/ขาตั้ง ช้อนแยกชัด หลอดติดผนัง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ/กายวิภาค/ใบหน้า",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่พบนิ้วเกินหรือแขนผิดที่ชัดเจน. จุดที่ควรให้คนดูซ้ำคือมือถือชามใน hook มือจับหลอดและจุดเล็กบนจมูกก้องใน button",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่มีตัวเลข เนื้อเพลง หรือโลโก้ที่อ่านได้ในภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย/safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับขาว-ทองขอบดำ อยู่ราว 74% ของความสูง พ้นแถบล่าง วรรณยุกต์ไม่ขาด มีทับนาฬิกาใน kong-taunts และ bank-fifty-two แต่ยังอ่านออก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ข้อความ title บนเฟรมแรก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "ตัวเหลืองอยู่บนผมสีเข้ม อ่านชัด ไม่บังหน้า ปลายขวาเข้าใกล้ขอบแต่ไม่ถูกตัด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอปและแถบปุ่มขวา",
+      "status": "warn",
+      "segment": "twist-hundred",
+      "detail": "หลอดคะแนนซึ่งเป็นหัวใจของมุกอยู่ชิดขอบขวาในโซน 150px ของปุ่มแอป ทั้งใน bank-fifty-two, kong-machine-broken และ twist-hundred แม้เห็นเต็มหลอด. ใน bank-refuses หูซ้ายของแบงค์ถูกตัดที่ขอบ",
+      "fix": "ลดการซูม parallax ของตอนนี้เพื่อให้หลอดและหูถอยจากขอบ แล้วเช็กบนมือถือ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ความสว่าง",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "หน้าสว่างชัดและผ่านค่าที่วัด แต่ผนังในเรนเดอร์มืดกว่าภาพต้นฉบับจนเกือบดำใน hook และ kong-taunts",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียงร้อง/หัวเราะ",
+      "status": "warn",
+      "segment": "kong-laughs-into-mic",
+      "detail": "ตรวจจากข้อความถอดเสียงเท่านั้น ไม่ได้ฟังเอง: \"หน้านิ่งมาก\" ถูกได้ยินเป็น \"นานิ่งมาก\" และข้อความที่ได้มาจบแค่ \"เครื่องนับ\" จึงยืนยันท้าย bank-explains และ button ไม่ได้",
+      "fix": "ฟัง kong-concert, bank-sings-deadpan, kong-laughs-into-mic, bank-explains และ button ก่อนอนุมัติ ถ้าเพี้ยนให้ทำเสียงใหม่เฉพาะ segment",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงกับคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "title คือกติกาที่คลิปเล่นจริง ไม่หลอกคลิก แคปชัน Facebook บอกคะแนน 52 ของก้องแต่ไม่เฉลยเหตุผล และจบด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบทั้ง YouTube Altered content = Yes, TikTok AI-generated และ Facebook AI info",
+      "fix": "ตอนโพสต์ตรวจว่าป้ายขึ้นจริงทุกแพลตฟอร์ม โดยเฉพาะ Facebook ที่ API ตั้งให้ไม่ได้",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "YouTube เนื้อหาซ้ำ (inauthentic)",
+      "status": "warn",
+      "segment": "",
+      "detail": "เทียบ 008–011 จากบทใน catalog: ชนิดฮุก โครงเรื่อง เสียงคู่เดิม และความยาวคล้ายกัน แต่สถานที่ สี และกลไกมุกต่างชัด ความเสี่ยงปานกลางเมื่อดูทั้งชุด",
+      "fix": "สลับโพสต์กับตอนที่ไม่ใช่เดิมพันหรือซีรีส์อื่น และเปลี่ยนโครงเปิดในตอนใหม่",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ลิขสิทธิ์เพลง/บุคคลจริง",
+      "status": "ok",
+      "segment": "kong-concert",
+      "detail": "บทร้องมีแค่ \"โอ้ โฮ\" และ \"ลา ลา\" ไม่มีเนื้อเพลงจริง ไม่มีแบรนด์หรือคนจริง",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "button",
+      "reason": "ภาพกว้างเกิน หน้าเล็ก ช้อนชนไมค์ มีขาตั้งไมค์โผล่ และหลอดดูไม่ติดผนัง ทำให้มุกปิดอ่อนลง",
+      "prompt_hint": "Tight waist-up two-shot, both faces large and filling the middle of the frame, no legs, no shoes, no full sofa visible. No microphone and no microphone stand anywhere. Bank holds the soup spoon upright beside his own cheek, clearly separated from every other object. The score tube is firmly mounted on the velvet wall, fully visible and away from the right edge, with Kong's arm wrapped around it and the empty bowl held just below it."
+    }
+  ]
+}

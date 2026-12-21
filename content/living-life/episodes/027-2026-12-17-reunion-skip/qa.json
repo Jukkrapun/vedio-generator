@@ -1,0 +1,234 @@
+{
+  "at": "2026-12-17T01:55+07:00",
+  "video": "027-2026-12-17-reunion-skip-image.mp4",
+  "score": 7.5,
+  "summary": "จุดแข็งคือลุคริโซกราฟครามและคอรัลที่สดใหม่ ตัวละครคุมให้เหมือนเดิมได้ทุกฉาก และ twist 'ทักเพื่อนสนิทคนเดียว' มาปิดลูปของ hook ที่พิมพ์แล้วลบได้พอดี อุ่นและตรงกับโทนช่อง ปัญหาใหญ่สุดคือความยาว 27.5 วินาที (เป้า ~20 วิ) ราวช็อตละ 5.5 วิ และภาพ insight มีบล็อกสีครามว่าง ๆ ด้านล่างพร้อมห้องที่ถูกตัดขอบ ดูเหมือนเฟรมไม่จบ",
+  "bad": 0,
+  "warn": 4,
+  "verdict": "warn",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "27.5s (เป้า 20-20s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.5 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 96% · ได้ยิน: การตรงานรวมรุ่นเด้งมาในกลุ่ม พิมพ์ว่าไม่ไปแล้วก็โลบอีกแล้ว กลัวเพื่อนว่าเราหยิง กลัวเป็นคนแปลกที่หายไปจากกลุ่ม แต่บางคนไม่ได้ชาร์จใจด้วยเสียงหัวรอเยอะเยอะ เราชา",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · เรื่องชีวิต",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ใน 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดเรื่องด้วยมือถือโทรศัพท์กลางเฟรมเลย ประโยคแรก 'การ์ดงานรวมรุ่นเด้งมาในกลุ่ม' เจาะจงและคนดูเข้าใจทันที ไม่มีคำทักทาย",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "'พิมพ์ว่าไม่ไป แล้วก็ลบอีกแล้ว' ทิ้งคำถามไว้ว่าสุดท้ายจะส่งอะไรไป แล้วไปปิดลูปที่ twist",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / Kishōtenketsu",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "ไม่ตอบในกลุ่ม แต่ทักเพื่อนสนิทคนเดียวว่าคิดถึง เป็นการพลิกมุมที่อบอุ่นและได้ข้อคิดเล็ก ๆ ที่ทำได้จริงตาม series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว / จังหวะ",
+      "status": "warn",
+      "segment": "",
+      "detail": "27.5 วิ เทียบกับเป้า ~20 วิ ใน series.md มี 5 ช็อต เฉลี่ย ~5.5 วิต่อช็อต เกินกฎ 3–5 วิ",
+      "fix": "ตัดประโยคให้สั้นลง เช่น fear → 'กลัวเพื่อนว่าเราหยิ่ง… กลัวเป็นคนแปลก' และ insight → 'บางคนชาร์จใจด้วยเสียงหัวเราะ… เราชาร์จด้วยความเงียบ' หรือแยก insight เป็น 2 ช็อต",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงกับซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "เล่าเหมือนเพื่อนคุยกันเบา ๆ ตอนดึก ไม่สั่งสอนและไม่วินิจฉัย ปิดท้ายอบอุ่น",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "ok",
+      "segment": "",
+      "detail": "ลุคริโซกราฟ 2 สี (คราม/คอรัล) ยังไม่เคยใช้ใน 023–026 แต่ฉากห้องนอนตอนดึกกับมือถือเป็นมุมที่ซีรีส์นี้ใช้บ่อย ส่วนลุคเปลี่ยนพอแล้ว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครต่อเนื่อง",
+      "status": "ok",
+      "segment": "",
+      "detail": "fear/insight/twist/closing เป็นผู้หญิงมวยผม เสื้อสเวตเตอร์คราม ห้องเดิม (มู่ลี่ โคมกลม โต๊ะข้างเตียง) ตรงกันทุกฉาก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของพร็อพ",
+      "status": "warn",
+      "segment": "closing",
+      "detail": "บทบอกว่าคว่ำมือถือไว้ แต่ในภาพจอหงายขึ้นและมีแสง ส่วน fear โคมไฟควรปิดแต่ดูเหมือนเปิดอยู่เล็กน้อย (เป็นจุดเล็ก)",
+      "fix": "ถ้าจะทำภาพ closing ใหม่ ให้เป็นมือถือคว่ำหน้าจอลง ไม่งั้นก็ยอมรับได้",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "องค์ประกอบ / safe zone",
+      "status": "warn",
+      "segment": "insight",
+      "detail": "ภาพนี้มีบล็อกสีครามทึบว่างเปล่าเต็มประมาณ 1/4 ด้านล่าง และผนังกับเตียงของห้องโดนตัดเฉียงที่ขอบ พอครอปแล้วดูเหมือนภาพยังไม่เสร็จ ซับไตเติลไปทับขอบเตียง",
+      "fix": "ทำภาพ insight ใหม่ให้ห้องนอนเต็มครึ่งล่างจนถึงขอบเฟรม ไม่มีพื้นว่าง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "อนาโตมี/มือ/หน้า",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "มือสองข้างถือมือถือ นิ้วครบและดูเป็นธรรมชาติ ใบหน้าไม่มีหน้าแต่มีรอยยิ้มบาง ๆ อ่านอารมณ์ได้ ส่วน hook มือดูโอเค ควรให้คนตรวจซ้ำอีกรอบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวอักษร/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "บับเบิลแชตว่างทั้งหมด ไม่มีตัวอักษร โลโก้ หรือลายน้ำ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับไตเติลอ่านง่าย/safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับวางช่วงล่างที่ประมาณ 70% ของความสูง เหนือ UI ของแอป ขาวขอบดำ อ่านได้บนพื้นหลังทุกช็อต ส่วน fear คำซ้อนบนแสงจอมือถือแต่ยังอ่านออก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมแรกใช้เป็นปก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "มือ+จอคอรัลบนพื้นคราม คอนทราสต์ชัด อ่านได้ทันทีที่ขนาดเล็ก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "แพ็กเกจจิงตรงเนื้อหา",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อเรื่อง 'เราแปลกไหม' ได้คำตอบในคลิปจริง ปกคือ hook แคปชัน FB ปิดด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ YouTube Altered content = Yes, TikTok AI-generated, FB AI info ครบ (FB ต้องติดป้ายผ่าน fb_suite/Meta Business Suite)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยงเนื้อหาซ้ำ (YouTube)",
+      "status": "ok",
+      "segment": "",
+      "detail": "เสียงและโครงสร้างเป็นแบบเดียวกับตอนอื่น แต่หัวข้อ ลุค และพาเลตต์ใหม่ ซ้ำไม่เกิน 2 แกน",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "insight",
+      "reason": "บล็อกสีครามว่างด้านล่างประมาณ 1/4 ของภาพ และห้องโดนตัดเฉียง พอครอปแนวตั้งแล้วดูไม่จบ",
+      "prompt_hint": "Full-bleed composition: the cutaway bedroom fills the entire lower half down to the bottom edge of the frame, no empty solid-colour floor block, no cut-off walls; party room fills the upper half edge to edge."
+    }
+  ]
+}

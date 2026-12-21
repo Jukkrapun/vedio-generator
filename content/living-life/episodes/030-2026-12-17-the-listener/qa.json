@@ -1,0 +1,270 @@
+{
+  "at": "2026-12-17T02:06+07:00",
+  "video": "030-2026-12-17-the-listener-image.mp4",
+  "score": 7,
+  "summary": "จุดแข็งคือฮุกแรงและตรงจุดตั้งแต่ประโยคแรก ภาพหมึกจีนโทนเดียวกับแสงทองดูใหม่และคุมโทนตอนตีสองได้ดี ตัวละครหน้าตาเหมือนกันทุกช็อต ปัญหาหลักคือช็อต twist มีขีดทองสั้นที่ปากดูเหมือนบุหรี่ และคนในภาพเป็นผู้ชายแต่เสียงผู้เล่าเป็นใบเตย (ผู้หญิง) ซึ่งคนดูอาจรู้สึกว่าไม่เข้ากัน",
+  "bad": 1,
+  "warn": 7,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "26.0s (เป้า 20-20s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.0 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 87% · ได้ยิน: เพื่อนโทรมารบายชั่วโมงmake0 esté 182 แต่ไม่มีใครถามเราเลย ตี 1 วันทุกครั้งเราฟัง เราปรอบ จนเขาบอก:\"ขอบใจนะ ไปนอนละ วางสายแล้ว ห้องเงียบกับตอนก่อนเขาโทรมาอี เป็น",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · เรื่องชีวิต",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุกใน 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยประโยค 'เพื่อนโทรมาระบายชั่วโมงนึง' คู่กับภาพหน้าคนแนบโทรศัพท์ที่ได้แสงทอง อ่านเข้าใจในแวบเดียว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "open loop ใน 3 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "'แต่ไม่มีใครถามเราเลย' ทำให้คนดูอยากรู้ต่อว่าแล้วเรื่องของเราล่ะ และมาปิดคำถามนี้ใน twist",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "twist / ข้อคิด",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "'เป็นคนฟังที่ดี ไม่ได้แปลว่าเราต้องไม่มีเรื่องเล่า' เปลี่ยนมุมมองได้นุ่มนวล ช่วง closing ให้สิ่งที่ลองทำได้จริงหนึ่งอย่างและจบแบบอบอุ่น ตรงตาม series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว / จังหวะ",
+      "status": "warn",
+      "segment": "listening",
+      "detail": "คลิปยาว 26 วิ ส่วนเป้าอยู่ที่ ~20 วิ และมี 5 ช่วง เฉลี่ยช่วงละ ~5.2 วิ ช่วง listening พูดยาวที่สุด",
+      "fix": "ตัดคำว่า 'เหมือนทุกครั้ง' ออกเหลือ 'ตีหนึ่ง… เราฟัง เราปลอบ จนเขาบอก ขอบใจนะ ไปนอนละ' หรือแยกเป็นสองภาพ",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนของซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "เงียบ จริงใจ ไม่ตำหนิเพื่อน และไม่เห็นหน้าเพื่อนในภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "warn",
+      "segment": "",
+      "detail": "ความรู้สึกใกล้กับตอน 012 nobody-asked และฉากห้องนอนตอนกลางคืนที่มีโทรศัพท์ก็คล้ายตอน 023 phone-at-3am แต่สถานการณ์ ลายภาพ และข้อคิดต่างกัน",
+      "fix": "ใช้ hook B 'เป็นคนฟังมาตลอด แล้วเรื่องของเราล่ะ' บนปกเพื่อให้มุมเรื่องต่างจาก 012",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครหน้าเหมือนกันทุกช็อต",
+      "status": "ok",
+      "segment": "",
+      "detail": "ผมสั้นยุ่งสีเข้ม เสื้อยืดสีเทาอ่อน และหน้าตาตรงกันทั้ง 5 ภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "เพศตัวละครตรงกับเสียง",
+      "status": "warn",
+      "segment": "",
+      "detail": "ทุกภาพเป็นชายหนุ่ม แต่เสียงผู้เล่าคือ Hammy ซึ่งเป็นเสียงใบเตย (ผู้หญิง) ภาพกับเสียงจึงไม่ไปด้วยกัน",
+      "fix": "ตอนต่อไปให้ระบุใน prompt ว่าเป็น young woman (ใบเตย) หรือใช้ characters: baitoey ส่วนตอนนี้ถ้าเจ้าของรับได้ก็ปล่อยไว้",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพแปลก / สื่อผิด",
+      "status": "bad",
+      "segment": "twist",
+      "detail": "ที่ริมฝีปากมีขีดทองสั้นตรง ๆ ส่วนระลอกเป็นวงโค้งแยกอยู่ด้านข้าง เมื่อดูในจอมือถือ ขีดนี้คล้ายบุหรี่หรือไม้จิ้มฟันมากกว่าจะเป็นเสียงที่ออกมาจากปาก",
+      "fix": "สร้างภาพ twist ใหม่ ลบขีดที่ปาก ให้ระลอกหมึกนุ่มลอยออกมาจากริมฝีปากแบบเดียวกับระลอกจากโทรศัพท์ในช็อต hook หรือใช้ภาพสำรองที่ไม่มีระลอก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ / กายวิภาค",
+      "status": "ok",
+      "segment": "closing",
+      "detail": "มือที่ถือโทรศัพท์และนิ้วโป้งเหนือจอดูปกติ ในช็อต hook และ listening มือก็ดูโอเค ควรให้คนตรวจซ้ำอีกครั้ง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวอักษร / ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่มีตัวอักษร นาฬิกาไม่มีตัวเลข จอโทรศัพท์ว่าง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "อารมณ์ตรงกับบท",
+      "status": "warn",
+      "segment": "listening",
+      "detail": "ตัวละครยิ้มกว้างดูมีความสุข ซึ่งขัดกับความเหนื่อยแบบฟังฝ่ายเดียว แต่ก็พออ่านได้ว่าเป็นการฝืนยิ้มใจดี",
+      "fix": "ถ้าจะสร้างใหม่ ให้เป็นยิ้มบาง ๆ ที่ตาดูเหนื่อย",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สัดส่วนภาพ",
+      "status": "warn",
+      "segment": "",
+      "detail": "ภาพต้นฉบับเป็น 2:3 ไม่ใช่ 9:16 ตอน render ด้านข้างจึงถูกครอป ในช็อต hook ผมด้านซ้ายถูกตัดชิดขอบ แต่หน้ายังอยู่ครบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย / safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับอยู่ช่วงล่างกลางเฟรม ตัวขาวมีขอบชัด ไม่ชนขอบจอ และสระกับวรรณยุกต์ไม่ถูกตัด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับทับหน้า",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "ช็อต ECU เต็มหน้า ทำให้ซับ 'ไม่ได้' วางอยู่ที่คาง/คอใกล้ปาก ซึ่งเป็นจุดสำคัญของภาพ",
+      "fix": "ภาพ twist ที่สร้างใหม่ให้หน้าอยู่สูงขึ้น (ปากอยู่ราว 35% จากบน)",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมแรกใช้เป็นปกได้",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เฟรมแรกได้แสงทองชัดและหน้าอ่านง่าย",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "segment": "",
+      "detail": "ตรงกับบท 87% ส่วนคำแปลก ๆ ในผลถอดเสียงเป็นความผิดของ Whisper",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ / แคปชันตรงกับคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อและแคปชันตรงกับเนื้อหา แคปชัน FB ปิดด้วยคำถาม และ playlist ถูกต้อง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบ: YT Altered = Yes, TikTok AI-generated, FB AI info",
+      "fix": "อย่าลืมเพิ่มป้าย AI ใน Meta Business Suite",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "สื่อภาพ (หมึกจีน) ต่างจากตอน 026–029 และโครงเรื่องต่างจากตอนก่อน ๆ ตัวเสียงกับรูปแบบซ้ำกับตอนก่อน แต่ยังไม่ถึง 3 ด้าน",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "twist",
+      "reason": "ขีดทองที่ปากดูเหมือนบุหรี่ ระลอกแยกออกจากปาก และซับทับบริเวณปาก",
+      "prompt_hint": "No straight line or stick at the lips; the soft loose mustard gold ink ripples must flow outward directly from the parted lips like breath/voice, same wavy ribbon style as the ripples from the phone in the hook. Place the face higher so the lips sit about 35% from the top of the frame."
+    }
+  ]
+}

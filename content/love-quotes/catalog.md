@@ -7,32 +7,32 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-11-19-missing-without-returning | คิดถึงได้ โดยไม่ต้องกลับไป | missing, moving-on | image | posted | 26.6s | 0 views / 0 likes / 0 saves |
-| 003-2026-11-19-got-myself-back | ฉันไม่ได้เสียเขาไป ฉันได้ตัวเองคืนมา | self-love, moving-on | video | posted | 25.4s | 0 views / 0 likes / 0 saves |
-| 004-2026-11-19-be-yourself | สิ่งที่เหนื่อยที่สุดในความรัก | self-love, self-worth | video | posted | 18.3s | 0 views / 0 likes / 0 saves |
+| 001-2026-11-19-missing-without-returning | คิดถึงได้ โดยไม่ต้องกลับไป | missing, moving-on | image | posted | 26.6s | 103 views / 4 likes / 0 saves |
+| 003-2026-11-19-got-myself-back | ฉันไม่ได้เสียเขาไป ฉันได้ตัวเองคืนมา | self-love, moving-on | video | posted | 25.4s | 104 views / 1 likes / 0 saves |
+| 004-2026-11-19-be-yourself | สิ่งที่เหนื่อยที่สุดในความรัก | self-love, self-worth | video | posted | 18.3s | 110 views / 2 likes / 0 saves |
 | 005-2026-11-20-dont-beg-for-attention | ถ้าต้องขอให้เขาสนใจ | self-worth, relationship-red-flags | image | posted | 16.2s | 0 views / 0 likes / 0 saves |
-| 006-2026-11-20-small-things | ความรักอยู่ในเรื่องเล็ก ๆ | true-love, small-gestures | image | posted | 19.5s | 15 views / 1 likes / 0 saves |
-| 007-2026-11-20-right-person-wrong-time | คนที่ใช่ในเวลาที่ไม่ใช่ | timing, letting-go | image | posted | 14.6s | 256 views / 9 likes / 0 saves |
-| 008-2026-11-20-love-yourself-first | รักตัวเองให้เป็นก่อน | self-love | image | posted | 19.3s | 1,002 views / 18 likes / 0 saves |
-| 009-2026-11-20-stop-waiting | เลิกรอคนที่ไม่กลับมา | letting-go, self-worth | image | posted | 15.7s | 1,034 views / 29 likes / 0 saves |
-| 010-2026-11-20-ordinary-days | อยากมีคนอยู่ด้วยในวันธรรมดา | true-love, partnership | image | posted | 15.3s | 920 views / 21 likes / 0 saves |
-| 011-2026-11-22-move-on-quietly | มูฟออนแบบเงียบ ๆ | moving-on, self-love | image | posted | 14.7s | 607 views / 12 likes / 0 saves |
-| 012-2026-11-22-kind-to-myself | ใจดีกับตัวเองตอนตีสอง | self-love | image | posted | 16.7s | 1,051 views / 6 likes / 0 saves |
-| 013-2026-11-22-loved-alone | รักอยู่คนเดียว | unrequited | image | posted | 16.8s | 847 views / 12 likes / 0 saves |
-| 014-2026-11-22-if-we-met-later | ถ้าเราเจอกันตอนนี้ | timing, missing | image | posted | 17.4s | 1,024 views / 12 likes / 0 saves |
-| 015-2026-11-22-thank-you-ex | ขอบคุณคนที่เคยรัก | letting-go, gratitude | image | posted | 15.5s | 364 views / 10 likes / 0 saves |
-| 016-2026-11-24-love-yourself-too-little | 3 สัญญาณว่าคุณกำลังรักตัวเองน้อยเกินไป | self-love, signs-list | image | posted | 27.5s | 10 views / 0 likes / 0 saves |
-| 017-2026-11-24-dont-force-being-the-one | อย่าฝืนเป็นคนที่ใช่ ให้กับคนที่ไม่เลือกเรา | letting-go, self-worth | image | posted | 20.5s | 10 views / 1 likes / 0 saves |
-| 018-2026-11-24-talking-every-day-no-label | คุยกันทุกวัน แต่ยังไม่รู้ว่าเรียกว่าอะไร | situationship, humor | image | posted | 26.3s | 6 views / 0 likes / 0 saves |
-| 019-2026-11-24-eat-light-full-table | วันนี้กินเบา ๆ 3 ขวด... ตีสามหมดไป 3 ลัง | friendship, humor | image | posted | 20.2s | 34 views / 3 likes / 0 saves |
-| 020-2026-11-24-good-night-20-more-minutes | คนคลั่งรักกับคำว่า ฝันดี ที่ต้องมีต่ออีก 20 นาที | couple-life, humor | image | posted | 23.5s | 5 views / 1 likes / 0 saves |
+| 006-2026-11-20-small-things | ความรักอยู่ในเรื่องเล็ก ๆ | true-love, small-gestures | image | posted | 19.5s | 18 views / 3 likes / 0 saves |
+| 007-2026-11-20-right-person-wrong-time | คนที่ใช่ในเวลาที่ไม่ใช่ | timing, letting-go | image | posted | 14.6s | 1,181 views / 32 likes / 0 saves |
+| 008-2026-11-20-love-yourself-first | รักตัวเองให้เป็นก่อน | self-love | image | posted | 19.3s | 1,125 views / 21 likes / 0 saves |
+| 009-2026-11-20-stop-waiting | เลิกรอคนที่ไม่กลับมา | letting-go, self-worth | image | posted | 15.7s | 1,039 views / 30 likes / 0 saves |
+| 010-2026-11-20-ordinary-days | อยากมีคนอยู่ด้วยในวันธรรมดา | true-love, partnership | image | posted | 15.3s | 1,020 views / 21 likes / 0 saves |
+| 011-2026-11-22-move-on-quietly | มูฟออนแบบเงียบ ๆ | moving-on, self-love | image | posted | 14.7s | 713 views / 19 likes / 0 saves |
+| 012-2026-11-22-kind-to-myself | ใจดีกับตัวเองตอนตีสอง | self-love | image | posted | 16.7s | 1,164 views / 12 likes / 0 saves |
+| 013-2026-11-22-loved-alone | รักอยู่คนเดียว | unrequited | image | posted | 16.8s | 962 views / 17 likes / 0 saves |
+| 014-2026-11-22-if-we-met-later | ถ้าเราเจอกันตอนนี้ | timing, missing | image | posted | 17.4s | 1,136 views / 14 likes / 1 saves |
+| 015-2026-11-22-thank-you-ex | ขอบคุณคนที่เคยรัก | letting-go, gratitude | image | posted | 15.5s | 497 views / 17 likes / 0 saves |
+| 016-2026-11-24-love-yourself-too-little | 3 สัญญาณว่าคุณกำลังรักตัวเองน้อยเกินไป | self-love, signs-list | image | posted | 27.5s | 12 views / 2 likes / 0 saves |
+| 017-2026-11-24-dont-force-being-the-one | อย่าฝืนเป็นคนที่ใช่ ให้กับคนที่ไม่เลือกเรา | letting-go, self-worth | image | posted | 20.5s | 496 views / 16 likes / 0 saves |
+| 018-2026-11-24-talking-every-day-no-label | คุยกันทุกวัน แต่ยังไม่รู้ว่าเรียกว่าอะไร | situationship, humor | image | posted | 26.3s | 137 views / 5 likes / 0 saves |
+| 019-2026-11-24-eat-light-full-table | วันนี้กินเบา ๆ 3 ขวด... ตีสามหมดไป 3 ลัง | friendship, humor | image | posted | 20.2s | 154 views / 5 likes / 0 saves |
+| 020-2026-11-24-good-night-20-more-minutes | คนคลั่งรักกับคำว่า ฝันดี ที่ต้องมีต่ออีก 20 นาที | couple-life, humor | image | posted | 23.5s | 119 views / 3 likes / 0 saves |
 | 021-2026-11-26-no-reply-is-an-answer | การไม่ตอบ ก็คือคำตอบ | waiting, letting-go, texting | post | rendered | - | - |
 | 022-2026-11-26-habit-takes-time | ลบเบอร์ได้ แต่ลบความเคยชินต้องใช้เวลา | moving-on, missing, habit | post | rendered | - | - |
-| 023-2026-12-06-distance-is-not-silence | ระยะทางไม่ได้ทำให้รักหาย ความเงียบต่างหาก | partnership, texting, missing | image | posted | 21.4s | 123 views / 6 likes / 0 saves |
-| 024-2026-12-06-same-effort | เรือที่พายอยู่คนเดียว ไม่เคยไปถึงฝั่ง | partnership, true-love, self-worth | image | posted | 23.5s | 0 views / 0 likes / 0 saves |
-| 025-2026-12-06-choose-peace | ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ | letting-go, self-love, relationship-red-flags | image | posted | 22.1s | 0 views / 0 likes / 0 saves |
-| 026-2026-12-09-kept-the-screenshot | เลิกกันนานแล้ว แต่แคปแชตนั้นยังไม่กล้าลบ | moving-on, memories, self-love | image | rendered | 23.0s | - |
-| 027-2026-12-09-love-in-small-chores | เขาไม่เคยพูดว่ารัก แต่จานในซิงก์ไม่เคยค้างถึงเช้า | small-things, healthy-love, love-language | image | rendered | 20.9s | - |
+| 023-2026-12-06-distance-is-not-silence | ระยะทางไม่ได้ทำให้รักหาย ความเงียบต่างหาก | partnership, texting, missing | image | posted | 21.4s | 159 views / 9 likes / 0 saves |
+| 024-2026-12-06-same-effort | เรือที่พายอยู่คนเดียว ไม่เคยไปถึงฝั่ง | partnership, true-love, self-worth | image | posted | 23.5s | 106 views / 4 likes / 0 saves |
+| 025-2026-12-06-choose-peace | ใจเต้นแรง อาจไม่ใช่ความรัก แต่คือใจไม่สงบ | letting-go, self-love, relationship-red-flags | image | posted | 22.1s | 100 views / 5 likes / 0 saves |
+| 026-2026-12-09-kept-the-screenshot | เลิกกันนานแล้ว แต่แคปแชตนั้นยังไม่กล้าลบ | moving-on, memories, self-love | image | posted | 23.0s | 139 views / 4 likes / 0 saves |
+| 027-2026-12-09-love-in-small-chores | เขาไม่เคยพูดว่ารัก แต่จานในซิงก์ไม่เคยค้างถึงเช้า | small-things, healthy-love, love-language | image | posted | 20.9s | 354 views / 8 likes / 1 saves |
 | 028-2026-12-11-almost-relationship | ไม่เคยเป็นแฟนกัน แต่ทำไมเจ็บเหมือนเลิก | situationship, moving-on, unrequited-love | image | rendered | 27.9s | - |
 | 029-2026-12-11-loving-yourself-first | ดอกไม้ในแจกันนี้ ไม่มีใครซื้อให้ฉัน | self-love, self-worth, healing | image | rendered | 28.2s | - |
 
@@ -67,16 +67,16 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 ## Best performing (by views)
 
-1. 012-2026-11-22-kind-to-myself - 1,051 views / 6 likes / 0 saves
-2. 009-2026-11-20-stop-waiting - 1,034 views / 29 likes / 0 saves
-3. 014-2026-11-22-if-we-met-later - 1,024 views / 12 likes / 0 saves
-4. 008-2026-11-20-love-yourself-first - 1,002 views / 18 likes / 0 saves
-5. 010-2026-11-20-ordinary-days - 920 views / 21 likes / 0 saves
-6. 013-2026-11-22-loved-alone - 847 views / 12 likes / 0 saves
-7. 011-2026-11-22-move-on-quietly - 607 views / 12 likes / 0 saves
-8. 015-2026-11-22-thank-you-ex - 364 views / 10 likes / 0 saves
-9. 007-2026-11-20-right-person-wrong-time - 256 views / 9 likes / 0 saves
-10. 023-2026-12-06-distance-is-not-silence - 123 views / 6 likes / 0 saves
+1. 007-2026-11-20-right-person-wrong-time - 1,181 views / 32 likes / 0 saves
+2. 012-2026-11-22-kind-to-myself - 1,164 views / 12 likes / 0 saves
+3. 014-2026-11-22-if-we-met-later - 1,136 views / 14 likes / 1 saves
+4. 008-2026-11-20-love-yourself-first - 1,125 views / 21 likes / 0 saves
+5. 009-2026-11-20-stop-waiting - 1,039 views / 30 likes / 0 saves
+6. 010-2026-11-20-ordinary-days - 1,020 views / 21 likes / 0 saves
+7. 013-2026-11-22-loved-alone - 962 views / 17 likes / 0 saves
+8. 011-2026-11-22-move-on-quietly - 713 views / 19 likes / 0 saves
+9. 015-2026-11-22-thank-you-ex - 497 views / 17 likes / 0 saves
+10. 017-2026-11-24-dont-force-being-the-one - 496 views / 16 likes / 0 saves
 
 ## Lines already used
 

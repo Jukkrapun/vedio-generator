@@ -20,20 +20,41 @@
       "source": "web",
       "version": "20261210-005604-image",
       "comments": 0,
-      "stats_at": "2026-12-13T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 4.79,
+      "full_watch": 13.6,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
     },
     {
       "platform": "youtube",
       "date": "2026-12-12",
       "time": "12:00",
       "url": "https://youtube.com/shorts/siOXwNwDp24?feature=share",
-      "views": 1902,
+      "views": 1934,
       "likes": 12,
       "saves": 0,
       "source": "web",
       "version": "20261210-005604-image",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 50.9,
+      "retention_at": "2026-12-18T15:50+07:00"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-16",
+      "time": "20:00",
+      "url": "https://www.facebook.com/reel/2391999578390201/",
+      "video_id": "2391999578390201",
+      "source": "publish_fb",
+      "views": 2534,
+      "likes": 33,
+      "saves": 0,
+      "checked_at": "2026-12-16T20:39+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00"
     }
   ],
   "characters": [

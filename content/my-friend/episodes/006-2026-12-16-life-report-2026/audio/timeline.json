@@ -1,0 +1,166 @@
+{
+  "total": 35.0,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-report.png",
+      "image_prompt": "Close-up of Kong standing beside a bedsheet projector screen, wearing a necktie loosely knotted over his T-shirt, holding a laser pointer like a CEO, eyebrows raised in mock-grave seriousness, mouth open announcing bad news; the projected slide behind him shows only a big red downward arrow shape (no text). Lilac projector light on his face, warm peach rim light. Kong's face centered in the middle third, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะใกล้ ยืนข้างจอผ้าปูที่นอนที่ใช้ฉายโปรเจคเตอร์ ผูกเนคไทหลวม ๆ ทับเสื้อยืด ถือเลเซอร์พอยเตอร์เหมือนซีอีโอ เลิกคิ้วทำหน้าเคร่งเครียดแบบแกล้ง อ้าปากประกาศข่าวร้าย สไลด์ด้านหลังมีแค่รูปลูกศรสีแดงชี้ลงขนาดใหญ่ (ไม่มีตัวหนังสือ) แสงโปรเจคเตอร์สีม่วงอ่อนบนหน้า ขอบแสงสีพีชอุ่น หน้าก้องอยู่ช่วงกลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "ผลประกอบการชีวิตแบงค์ปีนี้… ขาดทุนยับ!",
+      "cards": [
+        "ผลประกอบการชีวิตแบงค์",
+        "ปีนี้… ขาดทุนยับ!"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 3.98,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-why",
+      "speaker": "bank",
+      "image": "images/02-bank-sheet.png",
+      "image_prompt": "Close-up reaction of Bank sitting cross-legged on a thin mattress on the wooden floor, wrapped in a bedsheet, hair messy from sleep, completely deadpan with half-closed eyes, lilac projector light washing over his face; a smoking mosquito coil in the foreground corner. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ (ช็อตรีแอคชัน) นั่งขัดสมาธิบนฟูกบาง ๆ บนพื้นไม้ ห่มผ้าปูที่นอน ผมยุ่งเหมือนเพิ่งตื่น หน้านิ่งสนิท ตาครึ่งปิด แสงโปรเจคเตอร์สีม่วงอ่อนอาบหน้า มุมหน้าภาพมียาจุดกันยุงกำลังมีควัน หน้าอยู่กลางภาพ",
+      "text": "ใครให้นายเปิดประชุมตอนตีสอง",
+      "cards": [
+        "ใครให้นายเปิดประชุม",
+        "ตอนตีสอง"
+      ],
+      "audio": "01-bank-why.mp3",
+      "start": 4.28,
+      "end": 6.52,
+      "align": "01-bank-why.align.json"
+    },
+    {
+      "id": "slide-savings",
+      "speaker": "kong",
+      "image": "images/03-slide-savings.png",
+      "image_prompt": "Over-the-shoulder shot from behind Kong: the bedsheet screen shows a simple line chart shape that rises a little then plunges straight off a cliff to the bottom edge (no numbers, no text), Kong tracing the plunge dramatically with the red laser dot, one hand over his heart in fake sorrow. Lilac glow, indigo river through the window at the side. Chart in the middle third.",
+      "image_prompt_th": "ช็อตข้ามไหล่จากด้านหลังก้อง จอผ้าปูที่นอนฉายกราฟเส้นแบบง่าย ๆ ขึ้นนิดเดียวแล้วดิ่งลงเหวถึงขอบล่าง (ไม่มีตัวเลข ไม่มีตัวหนังสือ) ก้องลากจุดเลเซอร์สีแดงตามเส้นที่ดิ่งอย่างอลังการ อีกมือทาบอกทำเป็นเศร้า แสงม่วงอ่อน เห็นแม่น้ำสีคราม ทางหน้าต่างด้านข้าง กราฟอยู่ช่วงกลางภาพ",
+      "text": "สไลด์หนึ่ง เงินเก็บ ดิ่งเหวตั้งแต่มีนา",
+      "cards": [
+        "สไลด์หนึ่ง เงินเก็บ",
+        "ดิ่งเหวตั้งแต่มีนา"
+      ],
+      "audio": "02-slide-savings.mp3",
+      "start": 6.82,
+      "end": 10.66,
+      "align": "02-slide-savings.align.json"
+    },
+    {
+      "id": "bank-invest",
+      "speaker": "bank",
+      "image": "images/04-bank-invest.png",
+      "image_prompt": "Medium close-up of Bank raising a finger to object like a shareholder in a meeting, calm smug face, the other hand holding up a shiny new smartphone as evidence (blank dark screen, no logo); lilac light, peach rim from the lamp. Face centered.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ ยกนิ้วขึ้นค้านเหมือนผู้ถือหุ้นในที่ประชุม หน้าเรียบ ๆ แบบมั่นใจ อีกมือชูสมาร์ตโฟนเครื่องใหม่เงาวับเป็นหลักฐาน (จอดำ ไม่มีโลโก้) แสงม่วงอ่อน ขอบแสงพีชจากโคมไฟ หน้าอยู่กลางภาพ",
+      "text": "มีนาเปลี่ยนมือถือ นั่นคือการลงทุน",
+      "cards": [
+        "มีนาเปลี่ยนมือถือ",
+        "นั่นคือการลงทุน"
+      ],
+      "audio": "03-bank-invest.mp3",
+      "start": 10.96,
+      "end": 14.0,
+      "align": "03-bank-invest.align.json"
+    },
+    {
+      "id": "slide-sleep",
+      "speaker": "kong",
+      "image": "images/05-slide-sleep.png",
+      "image_prompt": "Close-up of Kong pointing the laser at the screen beside him, which now shows a simple bar chart shape: one tall grey target bar and one tiny short bar next to it (no text, no numbers); Kong shaking his head slowly with an exaggerated disappointed-boss face, lips pressed, tie askew. Lilac projector glow. Face in the middle third, chart at the side.",
+      "image_prompt_th": "ก้องระยะใกล้ ชี้เลเซอร์ไปที่จอข้าง ๆ ซึ่งตอนนี้ฉายกราฟแท่งแบบง่าย ๆ มีแท่งเป้าหมายสีเทาสูงหนึ่งแท่ง กับแท่งเตี้ยจิ๋วข้าง ๆ (ไม่มีตัวหนังสือ ไม่มีตัวเลข) ก้องส่ายหัวช้า ๆ ทำหน้าหัวหน้าผิดหวังแบบเว่อร์ เม้มปาก เนคไทเบี้ยว แสงโปรเจคเตอร์สีม่วงอ่อน หน้าอยู่ช่วงกลางภาพ กราฟอยู่ด้านข้าง",
+      "text": "สไลด์สอง KPI การนอน เป้าแปดชั่วโมง ทำได้สี่",
+      "cards": [
+        "สไลด์สอง KPI การนอน",
+        "เป้าแปด ทำได้สี่"
+      ],
+      "audio": "04-slide-sleep.mp3",
+      "start": 14.3,
+      "end": 19.74,
+      "align": "04-slide-sleep.align.json"
+    },
+    {
+      "id": "bank-who-calls",
+      "speaker": "bank",
+      "image": "images/06-bank-who-calls.png",
+      "image_prompt": "Close-up of Bank, deadpan, slowly turning his head to stare straight at Kong off-screen with flat accusing eyes, one eyebrow barely raised; bedsheet slipping off one shoulder, lilac light on one side of the face, warm peach on the other. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ หน้านิ่ง ค่อย ๆ หันหน้าไปจ้องก้องที่อยู่นอกเฟรมด้วยสายตาเรียบ ๆ แบบกล่าวหา เลิกคิ้วข้างเดียวนิดเดียว ผ้าปูที่นอนเลื่อนหลุดไหล่ข้างหนึ่ง แสงม่วงอ่อนที่หน้าซีกหนึ่ง แสงพีชอุ่นอีกซีก หน้าอยู่กลางภาพ",
+      "text": "แล้วใครโทรมาตอนตีสองทุกคืนล่ะ",
+      "cards": [
+        "แล้วใครโทรมา",
+        "ตอนตีสองทุกคืนล่ะ"
+      ],
+      "audio": "05-bank-who-calls.mp3",
+      "start": 20.04,
+      "end": 22.44,
+      "align": "05-bank-who-calls.align.json"
+    },
+    {
+      "id": "kong-dodge",
+      "speaker": "kong",
+      "image": "images/07-kong-dodge.png",
+      "image_prompt": "Close-up of Kong caught out: eyes darting sideways, a nervous sweat drop, quickly clicking the presentation remote with his thumb to escape the topic, a forced professional smile. Lilac projector glow, peach rim. Face centered.",
+      "image_prompt_th": "ก้องระยะใกล้ โดนจับได้ ตาหลุกหลิกหลบไปด้านข้าง มีเหงื่อตกหนึ่งหยด รีบกดรีโมตเปลี่ยนสไลด์ด้วยนิ้วโป้งเพื่อหนีเรื่อง ยิ้มแบบมืออาชีพฝืน ๆ แสงโปรเจคเตอร์ม่วงอ่อน ขอบแสงพีช หน้าอยู่กลางภาพ",
+      "text": "…ไม่ใช่ประเด็น สไลด์สุดท้าย ช่องกำไร",
+      "cards": [
+        "…ไม่ใช่ประเด็น",
+        "สไลด์สุดท้าย ช่องกำไร"
+      ],
+      "audio": "06-kong-dodge.mp3",
+      "start": 22.74,
+      "end": 26.26,
+      "align": "06-kong-dodge.align.json"
+    },
+    {
+      "id": "twist-profit",
+      "speaker": "kong",
+      "image": "images/08-twist-profit.png",
+      "image_prompt": "Wide-ish two-shot from the side of the raft-house room: the bedsheet screen now glows with a single simple drawing of two small round figures sitting side by side (no text), Kong standing beside it, laser pointer lowered, giving a small shy sincere smile; Bank on the mattress looking up at the screen, deadpan cracked into surprise. Mosquito coil smoke drifting through the lilac beam, indigo river through the window. Both faces in the middle third.",
+      "image_prompt_th": "ภาพสองคนค่อนกว้างจากด้านข้างของห้องในแพ จอผ้าปูที่นอนตอนนี้ฉายรูปวาดง่าย ๆ รูปเดียว เป็นตัวกลม ๆ สองตัวนั่งข้างกัน (ไม่มีตัวหนังสือ) ก้องยืนข้างจอ ลดเลเซอร์ลง ยิ้มเขิน ๆ แบบจริงใจ แบงค์บนฟูกเงยหน้ามองจอ หน้านิ่งแตกเป็นแปลกใจ ควันยากันยุงลอยผ่านลำแสงสีม่วงอ่อน เห็นแม่น้ำสีครามทางหน้าต่าง หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "…มีเพื่อนนั่งฟังจนตีสอง",
+      "cards": [
+        "…มีเพื่อนนั่งฟัง",
+        "จนตีสอง"
+      ],
+      "audio": "07-twist-profit.mp3",
+      "start": 26.56,
+      "end": 28.56,
+      "align": "07-twist-profit.align.json"
+    },
+    {
+      "id": "bank-counter",
+      "speaker": "bank",
+      "image": "images/09-bank-counter.png",
+      "image_prompt": "Close-up of Bank back to deadpan with the tiniest hidden smile at one corner of the mouth, holding out an open palm toward Kong as if asking for the remote; lilac light, warm peach rim. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ กลับมาหน้านิ่งแต่แอบยิ้มมุมปากนิดเดียว แบมือยื่นไปทางก้องเหมือนขอรีโมต แสงม่วงอ่อน ขอบแสงพีชอุ่น หน้าอยู่กลางภาพ",
+      "text": "…งั้นขอดูสไลด์ของนายบ้าง",
+      "cards": [
+        "…งั้นขอดูสไลด์",
+        "ของนายบ้าง"
+      ],
+      "audio": "08-bank-counter.mp3",
+      "start": 28.86,
+      "end": 30.94,
+      "align": "08-bank-counter.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "kong",
+      "image": "images/10-kong-button.png",
+      "image_prompt": "Close-up of Kong hugging the projector to his chest to hide it, eyes wide in panic, the projector beam now shining up onto his own chin like a flashlight horror face, Bank's hand reaching in from the edge of frame. Lilac underlight, indigo night behind. Face centered.",
+      "image_prompt_th": "ก้องระยะใกล้ กอดโปรเจคเตอร์แนบอกเพื่อซ่อน ตาโตตื่นตกใจ ลำแสงโปรเจคเตอร์ส่องขึ้นใต้คางตัวเองเหมือนส่องไฟฉายหน้าผี มือแบงค์ยื่นเข้ามาจากขอบภาพ แสงม่วงอ่อนจากด้านล่าง กลางคืนสีครามด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "ของเรา… เป็นความลับบริษัท!",
+      "cards": [
+        "ของเรา…",
+        "เป็นความลับบริษัท!"
+      ],
+      "audio": "09-button.mp3",
+      "start": 31.24,
+      "end": 33.8,
+      "align": "09-button.align.json"
+    }
+  ]
+}

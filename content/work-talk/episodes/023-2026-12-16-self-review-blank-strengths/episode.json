@@ -1,0 +1,125 @@
+{
+  "mode": "image",
+  "title": "ช่องจุดแข็ง ยังว่างอยู่เลย",
+  "tags": [
+    "self-review",
+    "performance-review",
+    "self-worth",
+    "year-end",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "hand-drawn graphite pencil illustration on off-white ruled form paper, soft grey pencil shading and cross-hatching, visible paper grain and faint eraser smudges, monochrome grey with ONE accent colour only: bright fluorescent yellow highlighter strokes, flat even paper light with no glow, quiet and honest mood",
+  "image_rules": "hand-drawn graphite pencil drawing on paper (NOT photo, NOT 3D, NOT digital painting, NOT webtoon cel colour), vertical portrait 1024x1536, everything in grey pencil tones except the single fluorescent yellow highlighter accent where the prompt asks for it (no other colours, no warm lamp glow, no blue night tones); the person is the same young Thai office worker in every shot: short black bob hair, oversized grey hoodie, drawn simply and naturally, mostly seen from behind, in profile or with face partly hidden, no stock smile; all handwriting on paper is illegible pencil scribble lines (no readable letters, words or numbers in any language), no logos, no watermarks. Composition: every important subject sits fully inside the CENTRAL 60% of the width, nothing important touching any edge or in the top 15%; keep the bottom 25% calm and simple for subtitles; clear foreground / midground / background depth for parallax.",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-improve-box-full.png",
+      "image_prompt": "Extreme close-up of a self-assessment form on a desk: one large box completely filled to the edges with dense, cramped pencil scribble handwriting, pressed so hard the paper dents, a worn-down pencil lying across it, tiny eraser crumbs; dense, heavy, overwhelming feeling; box centered in the frame",
+      "image_prompt_th": "ภาพระยะใกล้มากของใบประเมินตนเองบนโต๊ะ: ช่องใหญ่ช่องหนึ่งเต็มไปด้วยลายมือดินสอขยุกขยิกแน่นจนชนขอบ กดแรงจนกระดาษยุบ มีดินสอที่ใช้จนสั้นวางพาดอยู่ เศษยางลบเล็ก ๆ ความรู้สึกแน่น หนัก ท่วมท้น ช่องอยู่กลางเฟรม",
+      "text": "ช่อง สิ่งที่ต้องพัฒนา... เขียนได้ทั้งหน้า",
+      "cards": [
+        "ช่อง \"สิ่งที่ต้องพัฒนา\"",
+        "เขียนได้ทั้งหน้า"
+      ]
+    },
+    {
+      "id": "loop",
+      "image": "images/02-strengths-box-empty.png",
+      "image_prompt": "Same form, camera moved up to the box above it: a completely empty box with clean blank ruled lines, only a tiny pencil dot where the writer hesitated, large white space; empty, stuck feeling; the empty box centered in the frame",
+      "image_prompt_th": "ใบประเมินใบเดิม กล้องเลื่อนขึ้นไปที่ช่องด้านบน: ช่องว่างเปล่าทั้งช่อง มีแต่เส้นบรรทัดสะอาด มีจุดดินสอเล็ก ๆ จุดเดียวตรงที่คนเขียนลังเล พื้นที่ขาวกว้าง ความรู้สึกว่างและติดอยู่ ช่องว่างอยู่กลางเฟรม",
+      "text": "แต่ช่องจุดแข็ง... ยังว่างอยู่เลย ทั้งที่ต้องส่งวันจันทร์",
+      "cards": [
+        "แต่ช่องจุดแข็ง",
+        "ยังว่างอยู่เลย"
+      ]
+    },
+    {
+      "id": "setup",
+      "image": "images/03-desk-1am-wide.png",
+      "image_prompt": "Wide establishing shot drawn in pencil: a small bedroom at night, the young worker in a grey hoodie seen from behind sitting at a small desk with a laptop and one sheet of paper, a wall clock with hands at one o'clock (no numbers, just tick marks), a crescent moon drawn through the window; small lonely figure in the middle of the frame",
+      "image_prompt_th": "ภาพมุมกว้างเปิดฉาก วาดด้วยดินสอ: ห้องนอนเล็ก ๆ ตอนกลางคืน คนทำงานสาวใส่ฮู้ดสีเทานั่งหันหลังที่โต๊ะเล็ก มีแล็ปท็อปกับกระดาษหนึ่งแผ่น นาฬิกาแขวนผนังเข็มชี้ตีหนึ่ง (ไม่มีตัวเลข มีแค่ขีดบอกเวลา) พระจันทร์เสี้ยวนอกหน้าต่าง ร่างเล็ก ๆ เหงา ๆ อยู่กลางเฟรม",
+      "text": "ตีหนึ่งแล้ว... นั่งนึกว่าปีนี้ เราทำอะไรดีบ้าง",
+      "cards": [
+        "ตีหนึ่งแล้ว",
+        "ปีนี้เราทำอะไรดีบ้าง"
+      ]
+    },
+    {
+      "id": "flaws",
+      "image": "images/04-hand-writing-fast.png",
+      "image_prompt": "Close-up of her hand gripping a pencil, writing fast in the crowded box, motion lines from the pencil, the line list growing longer and spilling past the box border, eraser crumbs scattered; anxious, quick energy; hand and pencil centered",
+      "image_prompt_th": "ภาพระยะใกล้มือของเธอกำดินสอแน่น เขียนเร็วในช่องที่แน่นอยู่แล้ว มีเส้นแสดงการเคลื่อนไหวของดินสอ รายการยาวขึ้นเรื่อย ๆ จนล้นออกนอกขอบช่อง เศษยางลบกระจาย พลังกระวนกระวาย รีบเร่ง มือและดินสออยู่กลางเฟรม",
+      "text": "ส่งงานช้า พูดในห้องประชุมไม่เก่ง ปฏิเสธใครไม่เป็น... นึกออกทันที",
+      "cards": [
+        "ส่งงานช้า · พูดไม่เก่ง",
+        "ปฏิเสธใครไม่เป็น",
+        "นึกออกทันที"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/05-profile-pause.png",
+      "image_prompt": "Close-up profile of the young worker, pencil stopped mid-air, eyes resting on the paper below the frame, short black bob hair half covering her face, still and quiet moment of realisation; face in the middle third of the frame",
+      "image_prompt_th": "ภาพระยะใกล้ด้านข้างของคนทำงานสาว ดินสอหยุดค้างกลางอากาศ สายตาจ้องกระดาษที่อยู่นอกเฟรมด้านล่าง ผมบ็อบสีดำปิดหน้าไปครึ่งหนึ่ง ช่วงเวลานิ่งเงียบตอนเริ่มรู้ตัว ใบหน้าอยู่ช่วงกลางของเฟรม",
+      "text": "แล้วเราก็เข้าใจ...",
+      "cards": [
+        "แล้วเราก็เข้าใจ..."
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/06-magnifier-on-self.png",
+      "image_prompt": "Medium shot drawn in pencil: the young worker holding a large magnifying glass turned toward her own sleeve, every tiny wrinkle and loose thread inside the lens drawn huge and sharp, while beside her a small pile of crumpled sticky notes and a mug lie softly blurred and ignored; metaphor of seeing only your own flaws; figure and lens centered",
+      "image_prompt_th": "ภาพระยะกลางวาดด้วยดินสอ: คนทำงานสาวถือแว่นขยายอันใหญ่ส่องเข้าหาแขนเสื้อตัวเอง รอยยับและเส้นด้ายหลุดเล็ก ๆ ในเลนส์ถูกวาดใหญ่และคมชัด ส่วนข้าง ๆ เธอมีกองโพสต์อิทยับ ๆ กับแก้วน้ำที่เบลอจางและถูกมองข้าม เป็นภาพเปรียบเทียบการเห็นแต่ข้อเสียของตัวเอง ตัวคนและเลนส์อยู่กลางเฟรม",
+      "text": "[softly] ไม่ใช่เพราะเราไม่มีดี... แต่ทั้งปี เราเห็นข้อเสียตัวเอง ชัดกว่าที่ใครเคยมองเรา",
+      "cards": [
+        "ไม่ใช่เพราะเราไม่มีดี",
+        "แต่เราเห็นข้อเสียตัวเอง",
+        "ชัดกว่าที่ใครเคยมอง"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "image": "images/07-three-yellow-lines.png",
+      "image_prompt": "Top-down close-up of the empty strengths box, her hand writing just three short scribble lines, each line glowing with a fresh stroke of fluorescent yellow highlighter (the only colour in the image), a yellow highlighter pen beside the hand; gentle, hopeful feeling; box centered",
+      "image_prompt_th": "ภาพมุมบนระยะใกล้ของช่องจุดแข็งที่ว่างอยู่ มือของเธอเขียนบรรทัดขยุกขยิกสั้น ๆ แค่สามบรรทัด แต่ละบรรทัดถูกป้ายด้วยปากกาไฮไลต์สีเหลืองสะท้อนแสงใหม่ ๆ (สีเดียวในภาพ) มีปากกาไฮไลต์สีเหลืองวางข้างมือ ความรู้สึกอ่อนโยน มีหวัง ช่องอยู่กลางเฟรม",
+      "text": "คืนนี้ก่อนนอน... ลองเขียนสิ่งที่ทำได้ดีปีนี้ สักสามข้อ",
+      "cards": [
+        "คืนนี้ก่อนนอน",
+        "เขียนสิ่งที่ทำได้ดี\nสักสามข้อ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/08-form-on-pillow-side.png",
+      "image_prompt": "Wide shot drawn in pencil: the dark bedroom, the young worker curled up asleep under a blanket seen from behind, on the bedside table the form lies face up with three small yellow highlighter marks in the top box (the only colour), pencil set down neatly; calm, settled ending; bed and form in the centre of the frame",
+      "image_prompt_th": "ภาพมุมกว้างวาดด้วยดินสอ: ห้องนอนมืด คนทำงานสาวนอนขดหลับใต้ผ้าห่ม เห็นจากด้านหลัง บนโต๊ะข้างเตียงมีใบประเมินวางหงายอยู่ ในช่องบนมีรอยไฮไลต์สีเหลืองเล็ก ๆ สามขีด (สีเดียวในภาพ) ดินสอถูกวางเก็บเรียบร้อย ตอนจบที่สงบ ลงตัว เตียงและใบประเมินอยู่กลางเฟรม",
+      "text": "[warmly] เรื่องเล็กแค่ไหนก็นับนะ... เซฟไว้ เผื่อคืนก่อนส่งใบประเมิน",
+      "cards": [
+        "เรื่องเล็กแค่ไหนก็นับนะ",
+        "เซฟไว้\nคืนก่อนส่งใบประเมิน"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "dropped",
+    "order": "20261216-010003-75cb",
+    "session": "dc7f6547-5308-5109-b86b-9c22bc1fbb3d",
+    "auto": true
+  }
+}

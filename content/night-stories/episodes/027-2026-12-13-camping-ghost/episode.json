@@ -16,7 +16,22 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-20",
+      "time": "21:00",
+      "url": "https://youtu.be/dl4FIlTkCrU",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-104904-story-th",
+      "checked_at": "2026-12-20T21:29+07:00",
+      "verified": "live"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #6: แคมป์ปิ้งตีสอง กับเสียงผีในป่า",

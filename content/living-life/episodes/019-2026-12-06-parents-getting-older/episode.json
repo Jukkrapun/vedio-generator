@@ -19,7 +19,11 @@
       "source": "web",
       "version": "20261206-234203-image",
       "comments": 0,
-      "stats_at": "2026-12-13T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 5.47,
+      "full_watch": 6.0,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
     },
     {
       "platform": "facebook",
@@ -27,12 +31,12 @@
       "time": "22:00",
       "url": "https://www.facebook.com/reel/3357676584619814/",
       "video_id": "3357676584619814",
-      "views": 9,
-      "likes": 0,
+      "views": 15,
+      "likes": 1,
       "saves": 0,
       "version": "20261206-234203-image",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00",
+      "stats_at": "2026-12-21T03:09+07:00",
       "source": "publish_fb",
       "checked_at": "2026-12-14T22:37+07:00",
       "verified": "live"

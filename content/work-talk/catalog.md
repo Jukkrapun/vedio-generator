@@ -7,28 +7,30 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-11-20-sunday-night-dread | คืนวันอาทิตย์ที่ใจหวิว | monday, anxiety | image | posted | 20.9s | 0 views / 0 likes / 0 saves |
-| 002-2026-11-20-tired-not-lazy | ไม่ได้ขี้เกียจ แค่เหนื่อยมานาน | burnout, rest | image | posted | 19.3s | 0 views / 0 likes / 0 saves |
-| 003-2026-11-20-boss-line-at-night | หัวหน้าทักไลน์ตอนห้าทุ่ม | boundaries, boss | image | posted | 20.4s | 0 views / 0 likes / 0 saves |
-| 004-2026-11-20-comparing-careers | เพื่อนไปไกลแล้ว แต่เรายังอยู่ที่เดิม | career-doubt, comparison | image | posted | 18.4s | 293 views / 5 likes / 0 saves |
-| 005-2026-11-20-rest-is-work | การพักก็เป็นส่วนหนึ่งของการทำงาน | burnout, rest | video | posted | 20.0s | 0 views / 0 likes / 0 saves |
-| 006-2026-11-23-think-for-me | เพื่อนร่วมงานที่ชอบพูดว่า คิดให้หน่อย | coworkers, office-life, humor | image | posted | 19.2s | 11 views / 1 likes / 0 saves |
-| 007-2026-11-24-right-job-not-perfect | งานที่ใช่ อาจไม่ใช่งานที่สมบูรณ์แบบ | career-doubt, reframe | image | posted | 22.9s | 1,022 views / 13 likes / 0 saves |
-| 008-2026-11-24-salary-gone-instantly | เงินเดือนเข้าปุ๊บ มีนัดออกจากบัญชีทันที | salary, humor | image | posted | 21.5s | 9 views / 0 likes / 0 saves |
-| 009-2026-11-24-one-hour-meeting | ประชุมหนึ่งชั่วโมง เพื่อสรุปว่า เดี๋ยวค่อยคุยกันอีกที | meetings, humor | image | posted | 18.2s | 187 views / 3 likes / 0 saves |
-| 010-2026-11-24-monday-face | ไม่อยากนอน เพราะตื่นมาเป็นวันจันทร์ | monday, sunday-night, revenge-bedtime | image | posted | 25.7s | 315 views / 5 likes / 0 saves |
-| 011-2026-11-24-where-is-the-file | ทำงานแบบมืออาชีพ แม้ในใจจะถามว่า ไฟล์อยู่ไหนนะ | office-life, humor, chibi | image | posted | 29.4s | 97 views / 1 likes / 0 saves |
-| 012-2026-11-24-smile-accept-work | ความสามารถพิเศษของมนุษย์เงินเดือน: ยิ้มรับงาน ทั้งที่ยังไม่รู้จะเริ่มตรงไหน | office-life, humor | image | posted | 21.9s | 158 views / 4 likes / 0 saves |
+| 001-2026-11-20-sunday-night-dread | คืนวันอาทิตย์ที่ใจหวิว | monday, anxiety | image | posted | 20.9s | 5 views / 2 likes / 0 saves |
+| 002-2026-11-20-tired-not-lazy | ไม่ได้ขี้เกียจ แค่เหนื่อยมานาน | burnout, rest | image | posted | 19.3s | 4 views / 2 likes / 0 saves |
+| 003-2026-11-20-boss-line-at-night | หัวหน้าทักไลน์ตอนห้าทุ่ม | boundaries, boss | image | posted | 20.4s | 4 views / 2 likes / 0 saves |
+| 004-2026-11-20-comparing-careers | เพื่อนไปไกลแล้ว แต่เรายังอยู่ที่เดิม | career-doubt, comparison | image | posted | 18.4s | 393 views / 8 likes / 0 saves |
+| 005-2026-11-20-rest-is-work | การพักก็เป็นส่วนหนึ่งของการทำงาน | burnout, rest | video | posted | 20.0s | 3 views / 2 likes / 0 saves |
+| 006-2026-11-23-think-for-me | เพื่อนร่วมงานที่ชอบพูดว่า คิดให้หน่อย | coworkers, office-life, humor | image | posted | 19.2s | 113 views / 2 likes / 0 saves |
+| 007-2026-11-24-right-job-not-perfect | งานที่ใช่ อาจไม่ใช่งานที่สมบูรณ์แบบ | career-doubt, reframe | image | posted | 22.9s | 1,117 views / 13 likes / 0 saves |
+| 008-2026-11-24-salary-gone-instantly | เงินเดือนเข้าปุ๊บ มีนัดออกจากบัญชีทันที | salary, humor | image | posted | 21.5s | 112 views / 3 likes / 0 saves |
+| 009-2026-11-24-one-hour-meeting | ประชุมหนึ่งชั่วโมง เพื่อสรุปว่า เดี๋ยวค่อยคุยกันอีกที | meetings, humor | image | posted | 18.2s | 296 views / 5 likes / 0 saves |
+| 010-2026-11-24-monday-face | ไม่อยากนอน เพราะตื่นมาเป็นวันจันทร์ | monday, sunday-night, revenge-bedtime | image | posted | 25.7s | 423 views / 6 likes / 0 saves |
+| 011-2026-11-24-where-is-the-file | ทำงานแบบมืออาชีพ แม้ในใจจะถามว่า ไฟล์อยู่ไหนนะ | office-life, humor, chibi | image | posted | 29.4s | 190 views / 2 likes / 0 saves |
+| 012-2026-11-24-smile-accept-work | ความสามารถพิเศษของมนุษย์เงินเดือน: ยิ้มรับงาน ทั้งที่ยังไม่รู้จะเริ่มตรงไหน | office-life, humor | image | posted | 21.9s | 277 views / 5 likes / 0 saves |
 | 013-2026-11-27-saying-no-is-okay | ปฏิเสธงานได้ ไม่ได้แปลว่าไม่ทุ่มเท | boundaries, saying-no, self-worth | post | rendered | - | - |
-| 014-2026-12-06-quiet-achievers | คนทำงานเงียบ ๆ ไม่ได้แปลว่าไม่เก่ง | self-worth, office-life, quiet-achievers | image | posted | 26.5s | 385 views / 6 likes / 0 saves |
-| 015-2026-12-06-work-friends | เหตุผลที่ยังไม่ลาออก ไม่ใช่เงินเดือน | coworkers, friendship, office-life | image | posted | 27.3s | 152 views / 2 likes / 0 saves |
-| 016-2026-12-06-first-job | งานแรก ไม่ต้องเป็นงานในฝันก็ได้ | career-doubt, first-jobber, reframe | image | posted | 25.7s | 5 views / 0 likes / 0 saves |
-| 017-2026-12-09-when-to-quit | สามสัญญาณว่าถึงเวลาลาออก ข้อสุดท้ายคนมองข้ามที่สุด | quitting, career-doubt, burnout, list, reframe | image | posted | 34.9s | 118 views / 4 likes / 0 saves |
-| 018-2026-12-09-lunch-alone-is-fine | กินข้าวเที่ยงคนเดียวก็ได้ มันคือชั่วโมงเดียวที่เป็นของเรา | lunch-alone, coworkers, me-time, reframe | image | posted | 32.0s | 115 views / 4 likes / 0 saves |
-| 019-2026-12-09-sunday-night-dread-work | คืนก่อนวันจันทร์ ที่เราเผลอเปิดไลน์งาน | sunday-night, work-boundaries, boss-line, anxiety, reframe | image | posted | 37.9s | 111 views / 5 likes / 0 saves |
-| 020-2026-12-11-salary-gone-day-5 | เงินเดือนออกวันที่ 25 หมดวันที่ 5 | salary, money, humor, survival, reframe | image | posted | 42.1s | 259 views / 8 likes / 0 saves |
-| 021-2026-12-11-meeting-could-be-email | ประชุมที่ส่งอีเมลก็ได้ | meeting, office-life, decision, humor, reframe | image | posted | 36.0s | 44 views / 0 likes / 0 saves |
+| 014-2026-12-06-quiet-achievers | คนทำงานเงียบ ๆ ไม่ได้แปลว่าไม่เก่ง | self-worth, office-life, quiet-achievers | image | posted | 26.5s | 511 views / 15 likes / 2 saves |
+| 015-2026-12-06-work-friends | เหตุผลที่ยังไม่ลาออก ไม่ใช่เงินเดือน | coworkers, friendship, office-life | image | posted | 27.3s | 548 views / 14 likes / 0 saves |
+| 016-2026-12-06-first-job | งานแรก ไม่ต้องเป็นงานในฝันก็ได้ | career-doubt, first-jobber, reframe | image | posted | 25.7s | 282 views / 6 likes / 0 saves |
+| 017-2026-12-09-when-to-quit | สามสัญญาณว่าถึงเวลาลาออก ข้อสุดท้ายคนมองข้ามที่สุด | quitting, career-doubt, burnout, list, reframe | image | posted | 34.9s | 335 views / 6 likes / 0 saves |
+| 018-2026-12-09-lunch-alone-is-fine | กินข้าวเที่ยงคนเดียวก็ได้ มันคือชั่วโมงเดียวที่เป็นของเรา | lunch-alone, coworkers, me-time, reframe | image | posted | 32.0s | 751 views / 14 likes / 0 saves |
+| 019-2026-12-09-sunday-night-dread-work | คืนก่อนวันจันทร์ ที่เราเผลอเปิดไลน์งาน | sunday-night, work-boundaries, boss-line, anxiety, reframe | image | posted | 37.9s | 112 views / 5 likes / 0 saves |
+| 020-2026-12-11-salary-gone-day-5 | เงินเดือนออกวันที่ 25 หมดวันที่ 5 | salary, money, humor, survival, reframe | image | posted | 42.1s | 261 views / 8 likes / 0 saves |
+| 021-2026-12-11-meeting-could-be-email | ประชุมที่ส่งอีเมลก็ได้ | meeting, office-life, decision, humor, reframe | image | posted | 36.0s | 107 views / 0 likes / 0 saves |
 | 022-2026-12-11-praise-yourself | ไม่มีใครชม ก็ชมตัวเองได้ | self-worth, recognition, after-work, self-kindness, reframe | image | posted | 30.8s | 84 views / 3 likes / 0 saves |
+| 023-2026-12-16-self-review-blank-strengths | ช่องจุดแข็ง ยังว่างอยู่เลย | self-review, performance-review, self-worth, year-end, reframe | image | rendered | 40.7s | - |
+| 024-2026-12-16-no-one-to-sit-with | ทำงานมาปีนึง ยังไม่สนิทกับใครเลย | coworkers, loneliness-at-work, new-year-party, year-end, small-step | image | posted | 43.3s | 329 views / 6 likes / 2 saves |
 
 ## Tags
 
@@ -41,45 +43,51 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - **career-doubt** (4): 004, 007, 016, 017
 - **chibi** (1): 011
 - **comparison** (1): 004
-- **coworkers** (3): 006, 015, 018
+- **coworkers** (4): 006, 015, 018, 024
 - **decision** (1): 021
 - **first-jobber** (1): 016
 - **friendship** (1): 015
 - **humor** (7): 006, 008, 009, 011, 012, 020, 021
 - **list** (1): 017
+- **loneliness-at-work** (1): 024
 - **lunch-alone** (1): 018
 - **me-time** (1): 018
 - **meeting** (1): 021
 - **meetings** (1): 009
 - **monday** (2): 001, 010
 - **money** (1): 020
+- **new-year-party** (1): 024
 - **office-life** (6): 006, 011, 012, 014, 015, 021
+- **performance-review** (1): 023
 - **quiet-achievers** (1): 014
 - **quitting** (1): 017
 - **recognition** (1): 022
-- **reframe** (8): 007, 016, 017, 018, 019, 020, 021, 022
+- **reframe** (9): 007, 016, 017, 018, 019, 020, 021, 022, 023
 - **rest** (2): 002, 005
 - **revenge-bedtime** (1): 010
 - **salary** (2): 008, 020
 - **saying-no** (1): 013
 - **self-kindness** (1): 022
-- **self-worth** (3): 013, 014, 022
+- **self-review** (1): 023
+- **self-worth** (4): 013, 014, 022, 023
+- **small-step** (1): 024
 - **sunday-night** (2): 010, 019
 - **survival** (1): 020
 - **work-boundaries** (1): 019
+- **year-end** (2): 023, 024
 
 ## Best performing (by views)
 
-1. 007-2026-11-24-right-job-not-perfect - 1,022 views / 13 likes / 0 saves
-2. 014-2026-12-06-quiet-achievers - 385 views / 6 likes / 0 saves
-3. 010-2026-11-24-monday-face - 315 views / 5 likes / 0 saves
-4. 004-2026-11-20-comparing-careers - 293 views / 5 likes / 0 saves
-5. 020-2026-12-11-salary-gone-day-5 - 259 views / 8 likes / 0 saves
-6. 009-2026-11-24-one-hour-meeting - 187 views / 3 likes / 0 saves
-7. 012-2026-11-24-smile-accept-work - 158 views / 4 likes / 0 saves
-8. 015-2026-12-06-work-friends - 152 views / 2 likes / 0 saves
-9. 017-2026-12-09-when-to-quit - 118 views / 4 likes / 0 saves
-10. 018-2026-12-09-lunch-alone-is-fine - 115 views / 4 likes / 0 saves
+1. 007-2026-11-24-right-job-not-perfect - 1,117 views / 13 likes / 0 saves
+2. 018-2026-12-09-lunch-alone-is-fine - 751 views / 14 likes / 0 saves
+3. 015-2026-12-06-work-friends - 548 views / 14 likes / 0 saves
+4. 014-2026-12-06-quiet-achievers - 511 views / 15 likes / 2 saves
+5. 010-2026-11-24-monday-face - 423 views / 6 likes / 0 saves
+6. 004-2026-11-20-comparing-careers - 393 views / 8 likes / 0 saves
+7. 017-2026-12-09-when-to-quit - 335 views / 6 likes / 0 saves
+8. 024-2026-12-16-no-one-to-sit-with - 329 views / 6 likes / 2 saves
+9. 009-2026-11-24-one-hour-meeting - 296 views / 5 likes / 0 saves
+10. 016-2026-12-06-first-job - 282 views / 6 likes / 0 saves
 
 ## Lines already used
 
@@ -242,3 +250,24 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - แล้วเราก็นึกได้...
 - คนเดียวที่เห็นทุกนาทีที่เราเหนื่อย... คือตัวเราเอง
 - เย็นนี้ก่อนลงลิฟต์... ลองพูดกับตัวเองเบา ๆ ว่า วันนี้เก่งมากนะ
+
+### 023-2026-12-16-self-review-blank-strengths - ช่องจุดแข็ง ยังว่างอยู่เลย
+- ช่อง สิ่งที่ต้องพัฒนา... เขียนได้ทั้งหน้า
+- แต่ช่องจุดแข็ง... ยังว่างอยู่เลย ทั้งที่ต้องส่งวันจันทร์
+- ตีหนึ่งแล้ว... นั่งนึกว่าปีนี้ เราทำอะไรดีบ้าง
+- ส่งงานช้า พูดในห้องประชุมไม่เก่ง ปฏิเสธใครไม่เป็น... นึกออกทันที
+- แล้วเราก็เข้าใจ...
+- ไม่ใช่เพราะเราไม่มีดี... แต่ทั้งปี เราเห็นข้อเสียตัวเอง ชัดกว่าที่ใครเคยมองเรา
+- คืนนี้ก่อนนอน... ลองเขียนสิ่งที่ทำได้ดีปีนี้ สักสามข้อ
+- เรื่องเล็กแค่ไหนก็นับนะ... เซฟไว้ เผื่อคืนก่อนส่งใบประเมิน
+
+### 024-2026-12-16-no-one-to-sit-with - ทำงานมาปีนึง ยังไม่สนิทกับใครเลย
+- ทำงานมาปีนึงแล้ว... ยังไม่สนิทกับใครสักคน
+- แล้วงานเลี้ยงปีใหม่ก็มาถึง... เราจะไปนั่งตรงไหนดี
+- ทุกโต๊ะ เหมือนมีกลุ่มของมันอยู่แล้ว
+- เราเลยคิดไปเองว่า... เราคงเป็นคนแปลกของออฟฟิศ
+- เราเองก็เคยคิดแบบนั้น... แต่เงียบในที่ทำงาน ไม่ได้แปลว่าแปลก แค่ยังไม่มีใครเริ่มก่อน
+- แต่ลองนึกดี ๆ...
+- คนที่ทักเราว่า อรุณสวัสดิ์ ทุกเช้า... เขาก็อยู่ตรงนั้นมาทั้งปีแล้วนะ
+- พรุ่งนี้... ลองชวนคนนั้นกินข้าวสักมื้อ ก่อนถึงงานเลี้ยง
+- บางทีที่นั่งของเรา... อาจมีคนเก็บไว้ให้นานแล้ว เซฟไว้นะ

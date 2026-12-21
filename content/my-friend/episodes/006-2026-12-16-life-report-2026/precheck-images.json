@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-16T07:33+07:00",
+  "stage": "images",
+  "rows": [
+    {
+      "area": "images",
+      "rule": "ภาพครบ/สว่างพอ",
+      "status": "ok",
+      "detail": "10 ภาพ",
+      "segment": "",
+      "fix": ""
+    }
+  ],
+  "bad": 0,
+  "warn": 0
+}

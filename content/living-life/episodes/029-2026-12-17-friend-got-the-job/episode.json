@@ -1,0 +1,103 @@
+{
+  "mode": "image",
+  "title": "เพื่อนได้งาน เราไม่ได้",
+  "tags": [
+    "friends",
+    "job-hunting",
+    "comparison",
+    "mixed-feelings",
+    "self-compassion",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "layered cut-paper diorama illustration, hand-cut matte paper shapes stacked in visible layers with soft drop shadows between them, slight paper fibre texture and imperfect scissor edges, palette of deep teal #1F4E5A, apricot #F0A868 and warm off-white #EDE6D6 with a little ink navy #1B2233, light from one small warm apricot lamp or window glow that falls across the paper layers, simple faceless paper figures with gentle features, quiet honest late-night mood, no photographic realism",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: close-up cut-paper diorama of two paper hands side by side at night, each holding a paper smartphone: the left phone glows bright apricot with small paper confetti bursting out of the screen, the right phone stays dark deep teal and silent, no letters on either screen. A thin apricot glow lights both hands. Both phones centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground hands / midground phones / dark ink-navy paper background layers for depth parallax. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพไดโอรามากระดาษตัดระยะใกล้ มือกระดาษสองมือวางข้างกันตอนกลางคืน แต่ละมือถือสมาร์ตโฟนกระดาษ: โทรศัพท์ทางซ้ายเรืองแสงสีแอปริคอตสว่าง มีกระดาษโปรยชิ้นเล็ก ๆ พุ่งออกจากจอ ส่วนโทรศัพท์ทางขวามืดเป็นสีเขียวหัวเป็ดเข้มและเงียบ ไม่มีตัวอักษรบนจอทั้งสอง แสงสีแอปริคอตบาง ๆ ส่องมือทั้งสอง โทรศัพท์ทั้งสองอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นมือด้านหน้า/โทรศัพท์ตรงกลาง/พื้นหลังกระดาษสีกรมท่าเข้มชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] สมัครงานที่เดียวกัน… เพื่อนได้ เราไม่ได้",
+      "cards": [
+        "สมัครงานที่เดียวกัน",
+        "เพื่อนได้\nเราไม่ได้"
+      ]
+    },
+    {
+      "id": "hug",
+      "image": "images/02-hug.png",
+      "image_prompt": "Shot: two-shot cut-paper diorama at dusk in front of a tall paper office building with rows of lit apricot windows, two faceless young adult paper figures hugging tightly and laughing: friend A in an apricot cardigan, the narrator in a deep teal oversized shirt with a canvas tote bag, small paper confetti around them. Both figures centered, heads in the middle third, faces lit warm by the building windows. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground street / midground hugging figures / background building layers. No text, letters, signs, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพไดโอรามากระดาษตัดสองคนตอนพลบค่ำ หน้าตึกสำนักงานกระดาษสูงที่มีหน้าต่างเปิดไฟสีแอปริคอตเรียงเป็นแถว คนหนุ่มสาวกระดาษไม่มีหน้าสองคนกอดกันแน่นและหัวเราะ: เพื่อนใส่คาร์ดิแกนสีแอปริคอต ผู้เล่าใส่เสื้อเชิ้ตตัวใหญ่สีเขียวหัวเป็ดเข้มสะพายถุงผ้าแคนวาส มีกระดาษโปรยชิ้นเล็ก ๆ รอบตัว ทั้งสองอยู่กลางเฟรม ศีรษะอยู่ช่วงกลาง หน้าได้แสงอุ่นจากหน้าต่างตึก แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นถนนด้านหน้า/คนที่กอดกันตรงกลาง/ตึกด้านหลังชัดเจน ไม่มีตัวอักษร ป้าย โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "เราดีใจกับเพื่อนจริง ๆ นะ… กอดกันหน้าบริษัทเลย",
+      "cards": [
+        "เราดีใจกับเพื่อนจริง ๆ นะ",
+        "กอดกันหน้าบริษัทเลย"
+      ]
+    },
+    {
+      "id": "room",
+      "image": "images/03-room.png",
+      "image_prompt": "Shot: medium-wide cut-paper diorama of a small dark studio room at 2 a.m., the narrator paper figure in the same deep teal oversized shirt sitting on the floor with back against a single bed with an off-white blanket, knees hugged, the canvas tote bag dropped beside them, one small round apricot desk lamp on a low table giving the only light, a window with a thin curtain and a paper crescent moon outside. Figure centered, head in the middle third, face softly lit by the lamp, a single small paper tear on the cheek. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground floor / midground figure and bed / background window layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพไดโอรามากระดาษตัดระยะกลางค่อนกว้าง ห้องสตูดิโอเล็ก ๆ มืด ๆ ตอนตีสอง ผู้เล่าตัวกระดาษใส่เสื้อเชิ้ตตัวใหญ่สีเขียวหัวเป็ดเข้มตัวเดิม นั่งบนพื้นพิงเตียงเดี่ยวผ้าห่มสีขาวนวล กอดเข่า ถุงผ้าแคนวาสวางทิ้งไว้ข้างตัว โคมไฟตั้งโต๊ะกลมเล็กสีแอปริคอตบนโต๊ะเตี้ยเป็นแสงเดียวในห้อง หน้าต่างมีผ้าม่านบางและพระจันทร์เสี้ยวกระดาษข้างนอก ตัวคนอยู่กลางเฟรม ศีรษะอยู่ช่วงกลาง หน้าได้แสงนุ่มจากโคมไฟ มีหยดน้ำตากระดาษเล็ก ๆ หนึ่งหยดบนแก้ม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นพื้นด้านหน้า/ตัวคนและเตียงตรงกลาง/หน้าต่างด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "hug"
+      ],
+      "text": "แต่พอกลับถึงห้อง… ตีสองแล้ว ยังนั่งเงียบอยู่ตรงนี้",
+      "cards": [
+        "แต่พอกลับถึงห้อง",
+        "ตีสองแล้ว\nยังนั่งเงียบอยู่ตรงนี้"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: close-up cut-paper diorama of the same narrator paper figure in the deep teal oversized shirt, face lit warm by the apricot desk lamp, the face built from two overlapping paper layers: one half warm apricot with a small gentle smile line, the other half cool deep teal with a single small paper tear, the two halves fitting together into one calm face. Face centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground shoulder / midground face / background dark wall layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพไดโอรามากระดาษตัดระยะใกล้ ผู้เล่าตัวกระดาษคนเดิมใส่เสื้อเชิ้ตตัวใหญ่สีเขียวหัวเป็ดเข้ม หน้าได้แสงอุ่นจากโคมไฟตั้งโต๊ะสีแอปริคอต ใบหน้าทำจากกระดาษสองชั้นซ้อนกัน: ครึ่งหนึ่งสีแอปริคอตอุ่นมีเส้นยิ้มบาง ๆ อ่อนโยน อีกครึ่งสีเขียวหัวเป็ดเข้มเย็นมีหยดน้ำตากระดาษเล็ก ๆ หนึ่งหยด สองครึ่งประกอบกันเป็นใบหน้าเดียวที่สงบ ใบหน้าอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นไหล่ด้านหน้า/ใบหน้าตรงกลาง/ผนังมืดด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "room"
+      ],
+      "text": "ดีใจกับเพื่อน… กับเสียใจกับตัวเอง มันเกิดพร้อมกันได้ ไม่ได้แปลว่าเราใจแคบ",
+      "cards": [
+        "ดีใจกับเพื่อน\nกับเสียใจกับตัวเอง",
+        "มันเกิดพร้อมกันได้",
+        "ไม่ได้แปลว่าเราใจแคบ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: medium shot cut-paper diorama from behind, the same narrator paper figure in the deep teal oversized shirt in the same small studio room (single bed with off-white blanket, small round apricot desk lamp on the low table, window with thin curtain), now sitting at the low table with an open paper laptop whose screen glows soft apricot with no letters, the canvas tote bag hung neatly on the chair, outside the window the paper sky turning from ink navy to the first pale apricot of dawn. Figure and window centered. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground table / midground figure / background window and dawn sky layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพไดโอรามากระดาษตัดระยะกลางจากด้านหลัง ผู้เล่าตัวกระดาษคนเดิมใส่เสื้อเชิ้ตตัวใหญ่สีเขียวหัวเป็ดเข้ม ในห้องสตูดิโอเล็กห้องเดิม (เตียงเดี่ยวผ้าห่มสีขาวนวล โคมไฟตั้งโต๊ะกลมเล็กสีแอปริคอตบนโต๊ะเตี้ย หน้าต่างมีผ้าม่านบาง) ตอนนี้นั่งที่โต๊ะเตี้ยหน้าแล็ปท็อปกระดาษที่เปิดอยู่ จอเรืองแสงสีแอปริคอตนุ่ม ๆ ไม่มีตัวอักษร ถุงผ้าแคนวาสแขวนไว้เรียบร้อยบนเก้าอี้ นอกหน้าต่างท้องฟ้ากระดาษเปลี่ยนจากสีกรมท่าเข้มเป็นสีแอปริคอตอ่อนแรกของรุ่งเช้า ตัวคนและหน้าต่างอยู่กลางเฟรม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นโต๊ะด้านหน้า/ตัวคนตรงกลาง/หน้าต่างและฟ้ารุ่งเช้าด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "room",
+        "twist"
+      ],
+      "text": "[warmly] คืนนี้เสียใจให้สุด… พรุ่งนี้ค่อยส่งใบสมัครใบต่อไปนะ",
+      "cards": [
+        "คืนนี้เสียใจให้สุด",
+        "พรุ่งนี้ค่อยส่ง\nใบสมัครใบต่อไปนะ"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261217-010001-f7c6",
+    "session": "9002cb1e-370c-599c-a607-10adbfa2454d",
+    "auto": true
+  }
+}

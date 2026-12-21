@@ -11,11 +11,17 @@
       "date": "2026-12-07",
       "time": "12:00",
       "url": "https://www.tiktok.com/@tonteesong/video/7716052920545987861",
-      "views": 0,
-      "likes": 0,
+      "views": 119,
+      "likes": 5,
       "saves": 0,
       "source": "web",
-      "version": "20261125-163125-image"
+      "version": "20261125-163125-image",
+      "avg_watch": 6.33,
+      "full_watch": 7.0,
+      "shares": 2,
+      "retention_at": "2026-12-18T15:50+07:00",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00"
     },
     {
       "platform": "facebook",
@@ -23,7 +29,7 @@
       "time": "20:00",
       "url": "https://www.facebook.com/reel/1716631999865006/",
       "video_id": "1716631999865006",
-      "views": 6,
+      "views": 8,
       "likes": 0,
       "saves": 0,
       "version": "20261125-163125-image",
@@ -31,7 +37,23 @@
       "checked_at": "2026-12-12T22:04+07:00",
       "verified": "live",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-18",
+      "time": "20:00",
+      "url": "https://youtube.com/shorts/x6BlKd6Mcx8",
+      "source": "publish_yt",
+      "views": 10,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261125-163125-image",
+      "checked_at": "2026-12-18T20:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 18.2
     }
   ],
   "tts": "elevenlabs",

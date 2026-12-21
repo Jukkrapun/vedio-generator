@@ -20,7 +20,28 @@
       "source": "web",
       "version": "20261210-012311-image",
       "comments": 0,
-      "stats_at": "2026-12-14T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 2.92,
+      "full_watch": 1.6,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
+    },
+    {
+      "platform": "youtube",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "url": "https://youtube.com/shorts/3a88AG5LA-s",
+      "source": "publish_yt",
+      "views": 217,
+      "likes": 2,
+      "saves": 0,
+      "version": "20261210-012311-image",
+      "checked_at": "2026-12-17T20:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 15.1,
+      "retention_at": "2026-12-18T15:50+07:00"
     }
   ],
   "tts": "elevenlabs",

@@ -16,7 +16,22 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-17",
+      "time": "21:00",
+      "url": "https://youtu.be/qGzkWi9YYo8",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-092229-story-th",
+      "checked_at": "2026-12-17T21:23+07:00",
+      "verified": "live"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #3: ห้องเช่าถูกผิดปกติ กับเสียงเคาะตอนตีสอง",

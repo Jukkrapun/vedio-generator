@@ -1,0 +1,155 @@
+{
+  "mode": "image",
+  "title": "ทำงานมาปีนึง ยังไม่สนิทกับใครเลย",
+  "tags": [
+    "coworkers",
+    "loneliness-at-work",
+    "new-year-party",
+    "year-end",
+    "small-step"
+  ],
+  "posts": [
+    {
+      "platform": "tiktok",
+      "date": "2026-12-17",
+      "time": "19:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7720043791922613511",
+      "source": "publish_tt",
+      "views": 329,
+      "likes": 6,
+      "saves": 2,
+      "version": "20261216-023303-image",
+      "checked_at": "2026-12-17T19:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 5.87,
+      "full_watch": 3.7,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
+    }
+  ],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "handmade layered paper-cut shadow-box diorama, 4-6 stacked layers of matte cut paper with visible soft cast shadows between layers, palette of deep indigo and muted teal paper with ONE warm accent: small warm-gold glow (paper fairy lights, a gold paper mug), soft backlight from behind the layers, visible paper fibre texture and slightly uneven hand-cut edges, quiet and tender mood",
+  "image_rules": "layered cut-paper shadow-box craft photographed straight on (NOT a photo of real people, NOT 3D render, NOT anime, NOT pencil drawing), vertical portrait 1024x1536; colours only deep indigo, muted teal, off-white paper and the warm-gold accent where the prompt asks for it; people are simple flat paper-cut figures with no facial details beyond a tiny cut-out eye or none; the main character is the same young Thai office worker in every shot: paper-cut silhouette with a low ponytail and a teal cardigan; the morning-greeter coworker is always a paper-cut figure with round glasses holding a small gold paper mug; no readable text, letters or numbers anywhere, no logos, no watermarks. Composition: every important subject inside the CENTRAL 60% of the width, nothing important touching any edge or in the top 15%; keep the bottom 25% calm and simple for subtitles; clear foreground / midground / background paper layers for parallax.",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-alone-at-desk-row.png",
+      "image_prompt": "Close-up paper-cut scene: the young worker figure with a low ponytail sitting alone at her desk, in the background layers a row of other paper-cut coworkers leaning toward each other in small groups, a clear empty gap of paper space around her; quiet, isolated feeling; her figure centered",
+      "image_prompt_th": "ฉากกระดาษตัดระยะใกล้: ตัวละครคนทำงานสาวมัดผมหางม้าต่ำนั่งคนเดียวที่โต๊ะ ชั้นกระดาษด้านหลังเป็นแถวเพื่อนร่วมงานกระดาษตัดที่เอนเข้าหากันเป็นกลุ่มเล็ก ๆ มีช่องว่างกระดาษเปล่าล้อมรอบตัวเธอชัดเจน ความรู้สึกเงียบ โดดเดี่ยว ตัวเธออยู่กลางเฟรม",
+      "text": "ทำงานมาปีนึงแล้ว... ยังไม่สนิทกับใครสักคน",
+      "cards": [
+        "ทำงานมาปีนึงแล้ว",
+        "ยังไม่สนิทกับใครสักคน"
+      ]
+    },
+    {
+      "id": "loop",
+      "image": "images/02-party-invite-on-desk.png",
+      "image_prompt": "Top-down close-up of a desk made of indigo paper: a folded paper party invitation card cut with tiny star shapes and a small strip of warm-gold paper fairy lights across it (no text), her paper hand hesitating just above it; anxious, undecided feeling; card centered",
+      "image_prompt_th": "ภาพมุมบนระยะใกล้ของโต๊ะที่ทำจากกระดาษสีคราม: การ์ดเชิญงานเลี้ยงกระดาษพับ ฉลุเป็นรูปดาวเล็ก ๆ มีแถบไฟประดับกระดาษสีทองอุ่นพาดอยู่ (ไม่มีตัวหนังสือ) มือกระดาษของเธอลังเลค้างอยู่เหนือการ์ด ความรู้สึกกังวล ตัดสินใจไม่ได้ การ์ดอยู่กลางเฟรม",
+      "text": "แล้วงานเลี้ยงปีใหม่ก็มาถึง... เราจะไปนั่งตรงไหนดี",
+      "cards": [
+        "งานเลี้ยงปีใหม่มาถึง",
+        "เราจะไปนั่งตรงไหนดี"
+      ]
+    },
+    {
+      "id": "tables",
+      "image": "images/03-party-hall-wide.png",
+      "image_prompt": "Wide establishing paper-cut diorama of a company party hall at night: round paper tables each already filled with little paper-cut groups, warm-gold paper fairy lights strung across the top layer, the young worker as a small figure standing at the entrance in the foreground layer, holding a plate, seen from behind; small and unsure; she is in the lower middle of the frame, above the bottom quarter",
+      "image_prompt_th": "ภาพมุมกว้างเปิดฉาก ไดโอรามากระดาษตัดของห้องจัดเลี้ยงบริษัทตอนกลางคืน: โต๊ะกลมกระดาษแต่ละโต๊ะมีกลุ่มคนกระดาษนั่งเต็มอยู่แล้ว ไฟประดับกระดาษสีทองอุ่นขึงอยู่ชั้นบนสุด คนทำงานสาวเป็นร่างเล็ก ๆ ยืนถือจานอยู่ตรงทางเข้าในชั้นหน้าสุด เห็นจากด้านหลัง ตัวเล็กและไม่แน่ใจ เธออยู่ช่วงกลางล่างของเฟรม เหนือส่วนล่างหนึ่งในสี่",
+      "text": "ทุกโต๊ะ เหมือนมีกลุ่มของมันอยู่แล้ว",
+      "cards": [
+        "ทุกโต๊ะ",
+        "มีกลุ่มของมันอยู่แล้ว"
+      ]
+    },
+    {
+      "id": "doubt",
+      "image": "images/04-paper-figure-shrinking.png",
+      "image_prompt": "Close-up of the young worker paper figure in her teal cardigan, head lowered, her own paper cast shadow behind her drawn oddly small and crooked, other figures' shadows tall and overlapping each other in the background layer; self-doubt, feeling strange; figure centered in the middle third",
+      "image_prompt_th": "ภาพระยะใกล้ของตัวละครกระดาษคนทำงานสาวใส่คาร์ดิแกนสีเขียวหัวเป็ด ก้มหน้า เงาของเธอที่ทอดอยู่ด้านหลังเล็กและเบี้ยวผิดรูป ส่วนเงาของคนอื่นในชั้นหลังสูงและซ้อนทับกัน ความรู้สึกสงสัยในตัวเอง รู้สึกว่าตัวเองแปลก ตัวละครอยู่ช่วงกลางของเฟรม",
+      "text": "เราเลยคิดไปเองว่า... เราคงเป็นคนแปลกของออฟฟิศ",
+      "cards": [
+        "เราคิดไปเองว่า",
+        "เราคงเป็นคนแปลก"
+      ]
+    },
+    {
+      "id": "reframe",
+      "image": "images/05-quiet-desks-many.png",
+      "image_prompt": "Medium shot paper-cut office at night: several separate desks, at each desk one quiet paper-cut person working alone, each with a tiny pool of soft light, all of them unaware of each other; gentle realisation that many people are quiet too; the group of desks centered",
+      "image_prompt_th": "ภาพระยะกลาง ออฟฟิศกระดาษตัดตอนกลางคืน: โต๊ะหลายตัวแยกกัน แต่ละโต๊ะมีคนกระดาษเงียบ ๆ ทำงานอยู่คนเดียว มีแสงนุ่ม ๆ วงเล็ก ๆ ของตัวเอง ทุกคนไม่รู้ว่ามีอีกคนเป็นแบบเดียวกัน ความรู้สึกค่อย ๆ เข้าใจว่าคนเงียบมีหลายคน กลุ่มโต๊ะอยู่กลางเฟรม",
+      "text": "[softly] เราเองก็เคยคิดแบบนั้น... แต่เงียบในที่ทำงาน ไม่ได้แปลว่าแปลก แค่ยังไม่มีใครเริ่มก่อน",
+      "cards": [
+        "เงียบในที่ทำงาน",
+        "ไม่ได้แปลว่าแปลก",
+        "แค่ยังไม่มีใครเริ่มก่อน"
+      ]
+    },
+    {
+      "id": "beat",
+      "image": "images/06-looking-up.png",
+      "image_prompt": "Close-up profile of the young worker paper figure lifting her head slightly, looking toward the left edge of the frame as if remembering something, soft backlight rim along her paper edge; still, quiet moment; figure in the middle third",
+      "image_prompt_th": "ภาพระยะใกล้ด้านข้างของตัวละครกระดาษคนทำงานสาว ค่อย ๆ เงยหน้าขึ้นเล็กน้อย มองไปทางซ้ายของเฟรมเหมือนนึกอะไรบางอย่างออก มีแสงย้อนนุ่ม ๆ ตามขอบกระดาษของเธอ ช่วงเวลานิ่ง เงียบ ตัวละครอยู่ช่วงกลางของเฟรม",
+      "text": "แต่ลองนึกดี ๆ...",
+      "cards": [
+        "แต่ลองนึกดี ๆ..."
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/07-morning-greeter.png",
+      "image_prompt": "Two-shot paper-cut scene in soft morning light: by the office pantry, the coworker figure with round glasses holding a small glowing gold paper mug, one hand raised in a small wave toward the young worker in her teal cardigan; the gold mug is the brightest point of the image; warm, quietly surprising; both figures centered",
+      "image_prompt_th": "ภาพสองคนในฉากกระดาษตัด แสงยามเช้านุ่ม ๆ: ข้างมุมแพนทรีของออฟฟิศ เพื่อนร่วมงานกระดาษใส่แว่นกลมถือแก้วกระดาษสีทองเรืองแสงใบเล็ก ยกมือโบกเบา ๆ ให้คนทำงานสาวในคาร์ดิแกนสีเขียวหัวเป็ด แก้วสีทองเป็นจุดที่สว่างที่สุดในภาพ อบอุ่น เซอร์ไพรส์แบบเงียบ ๆ ทั้งสองคนอยู่กลางเฟรม",
+      "text": "คนที่ทักเราว่า อรุณสวัสดิ์ ทุกเช้า... เขาก็อยู่ตรงนั้นมาทั้งปีแล้วนะ",
+      "cards": [
+        "คนที่ทักเราทุกเช้า",
+        "อยู่ตรงนั้นมาทั้งปีแล้ว"
+      ]
+    },
+    {
+      "id": "takeaway",
+      "image": "images/08-two-lunch-boxes.png",
+      "image_prompt": "Top-down close-up of a small indigo paper table: two paper-cut lunch boxes side by side, a gold paper mug beside one of them, two pairs of paper chopsticks; simple, hopeful feeling; table centered",
+      "image_prompt_th": "ภาพมุมบนระยะใกล้ของโต๊ะกระดาษสีครามตัวเล็ก: กล่องข้าวกระดาษตัดสองกล่องวางข้างกัน มีแก้วกระดาษสีทองวางข้างกล่องหนึ่ง ตะเกียบกระดาษสองคู่ ความรู้สึกเรียบง่าย มีหวัง โต๊ะอยู่กลางเฟรม",
+      "text": "พรุ่งนี้... ลองชวนคนนั้นกินข้าวสักมื้อ ก่อนถึงงานเลี้ยง",
+      "cards": [
+        "พรุ่งนี้ ลองชวนคนนั้น",
+        "กินข้าวสักมื้อ"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/09-two-seats-under-lights.png",
+      "image_prompt": "Medium-wide paper-cut party scene: under strings of warm-gold paper fairy lights, a round table with two paper figures sitting side by side, the young worker and the coworker with round glasses, seen from behind, a little gap of light between their shoulders; calm, open ending; both figures centered above the bottom quarter",
+      "image_prompt_th": "ภาพระยะกลางค่อนกว้าง ฉากงานเลี้ยงกระดาษตัด: ใต้สายไฟประดับกระดาษสีทองอุ่น มีโต๊ะกลมที่คนกระดาษสองคนนั่งข้างกัน คือคนทำงานสาวกับเพื่อนร่วมงานใส่แว่นกลม เห็นจากด้านหลัง มีช่องแสงเล็ก ๆ ระหว่างไหล่ทั้งสอง ตอนจบที่สงบ เปิดกว้าง ทั้งสองอยู่กลางเฟรม เหนือส่วนล่างหนึ่งในสี่",
+      "text": "[warmly] บางทีที่นั่งของเรา... อาจมีคนเก็บไว้ให้นานแล้ว เซฟไว้นะ",
+      "cards": [
+        "ที่นั่งของเรา",
+        "อาจมีคนเก็บไว้ให้นานแล้ว"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261216-010004-b561",
+    "session": "45ea1a52-c5be-553c-a789-389fd4a82de0",
+    "auto": true
+  }
+}

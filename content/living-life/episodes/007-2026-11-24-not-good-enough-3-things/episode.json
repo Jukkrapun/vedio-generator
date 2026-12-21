@@ -11,11 +11,13 @@
       "date": "2026-11-28",
       "time": "12:00",
       "url": "https://www.tiktok.com/@tonteesong/video/7712885079114059029",
-      "views": 0,
+      "views": 96,
       "likes": 0,
       "saves": 0,
       "source": "web",
-      "version": "20261126-161226-image"
+      "version": "20261126-161226-image",
+      "comments": 0,
+      "stats_at": "2026-12-18T22:48+07:00"
     },
     {
       "platform": "facebook",
@@ -41,7 +43,7 @@
       "source": "web",
       "version": "20261126-161226-image",
       "comments": 0,
-      "stats_at": "2026-12-15T03:00+07:00"
+      "stats_at": "2026-12-16T03:00+07:00"
     }
   ],
   "tts": "elevenlabs",

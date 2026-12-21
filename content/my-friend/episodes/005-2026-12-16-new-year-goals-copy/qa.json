@@ -1,0 +1,275 @@
+{
+  "at": "2026-12-16T07:48+07:00",
+  "video": "005-2026-12-16-new-year-goals-copy-image.mp4",
+  "score": 7,
+  "summary": "จุดแข็ง: มุกสองชั้น (แบงค์ท่องข้อได้เอง → สมุดปีที่แล้ว → แบงค์ก็ลอกของตัวเอง) ชัด เดินเร็ว ฉากดอย+ตะเกียงไม่ซ้ำตอนก่อน และหน้าตัวละครสว่างอ่านง่ายทุกช็อต. ปัญหาใหญ่: ภาพใน images/ ของ hook, kong-second, twist-older-page, kong-honest ไม่ตรงกับเฟรมในคลิปที่เรนเดอร์ (ดูเหมือน regen หลังเรนเดอร์) และความต่อเนื่องของหมวก/ผ้าห่ม/สมุดยังสลับไปมา ควรเรนเดอร์ใหม่ก่อนอนุมัติ.",
+  "bad": 1,
+  "warn": 7,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "36.8s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-13.9 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 90% · ได้ยิน: เป้าหมายปีใหม่ 20 ข้อ ทำได้แน่นอน ข้อแรก ตื่น 6 โมงทุกวัน ตอนนี้ ตี 2 นะ ข้อ 2 เก็บเงินเดือนละ 5,000 ข้อ 3 ลด 5 กิโล ข้อ 4 เลิกกาแฟ เดี๋ยวนะ นายรู้ได้ไง โน้ดปีท",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยก้องหน้าใกล้ ยิ้มมั่นใจชูสมุด + 'เป้าหมายปีใหม่ ยี่สิบข้อ ทำได้แน่นอน!' สั้น เข้าใจทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "คำว่า 'ทำได้แน่นอน!' ทำให้คนดูรอดูว่าจะพังยังไง; loop ที่ 2 'นายรู้ได้ไง' (kong-shock) ถูกปิดใน bank-old-notebook",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / punchline",
+      "status": "ok",
+      "segment": "twist-older-page",
+      "detail": "หักมุมซ้อน: คนจับผิดโดนจับเอง แล้ว bank-caught สารภาพ + button 'ข้อนี้เราลอกด้วย' callback คำว่าลอก ลงตัว",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ตรรกะสมุดเล่มเก่า",
+      "status": "warn",
+      "segment": "twist-older-page",
+      "detail": "บท: แบงค์ถือสมุดเก่าที่จดเป้าหมาย 'ของก้อง' แต่ก้องพลิกเจอ 'ลายมือนาย' (แบงค์) ซึ่งคนดูอาจงงว่าสมุดเล่มนี้ของใคร; 'ลอกของตัวเองมาทุกปี' ก็ยังกำกวมว่าแบงค์ลอกของตัวเอง หรือลอกของก้อง",
+      "fix": "ถ้าจะแก้ให้ชัด: twist-older-page = 'อันนี้ปีก่อนโน้น… ของนายเอง ข้อเดียวกันเป๊ะ!' (เป้าหมายของแบงค์เองก็ซ้ำทุกปี) — ไม่บังคับ มุกยังเวิร์กพอ",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว / จังหวะ",
+      "status": "warn",
+      "segment": "",
+      "detail": "36.8 วิ เกินเป้า 20–35 วิเล็กน้อย; 11 ช็อต ≈ 3.3 วิ/ช็อต จังหวะดี",
+      "fix": "ถ้าอยากเข้าเป้า: ตัด 'ทำได้แน่นอน!' ออกจากเสียงไม่ได้ (เป็น hook) แต่ย่อ kong-honest เป็น 'ปีหน้าข้อเดียวพอ… ยังนั่งด้วยกันอีกปี' หรือลด pause_sec เป็น 0.25",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนซีรีส์ (แกงกัน + จริงใจ 1 บรรทัด)",
+      "status": "ok",
+      "segment": "kong-honest",
+      "detail": "ภาษาสะอาด เรา/นาย ไม่หยาบ, จริงใจบรรทัดเดียวแล้วจบด้วยมุก ตรง series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ภาพในโฟลเดอร์ตรงกับคลิป",
+      "status": "bad",
+      "segment": "hook, kong-second, twist-older-page, kong-honest",
+      "detail": "เฟรมคลิป hook = หมวกส้ม ถือสมุดข้างเดียว แต่ภาพ 01 ปัจจุบัน = หมวกเบจ ถือสองมือ; kong-second ในคลิปเป็นสมุดริมห่วงเลียนิ้ว ภาพ 04 เป็นสมุดปกหนัง; twist-older-page ในคลิปหน้ากระดาษว่าง ภาพ 08 มีเส้นขีดเขียน; kong-honest ในคลิปผ้าลายแฟร์ไอส์ลเห็นขา ภาพ 10 ผ้าถักเบจหันหน้ามองกัน — คลิปที่จะอนุมัติไม่ใช่ภาพล่าสุด",
+      "fix": "เรนเดอร์ใหม่ (render_reel.py) ให้ใช้ภาพล่าสุด แล้วรัน QA อีกรอบ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของสมุด",
+      "status": "warn",
+      "segment": "kong-shock",
+      "detail": "ภาพ 06 ก้องกอดแผ่นปกเรียบสีเบจขนาดใหญ่ (เหมือนแท็บเล็ต/แฟ้ม) ไม่ใช่สมุดพกปกหนังน้ำตาลจาก hook/kong-second",
+      "fix": "regen kong-shock ด้วยสมุดพกปกหนังน้ำตาลเล่มเล็ก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องหมวก/ผ้าห่ม",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "hook: ก้องห่มผ้าเบจเรียบ หมวกเบจ (ในคลิปหมวกส้ม) ขณะที่ช็อตอื่นผ้าลายแฟร์ไอส์ลแดง-ครีม หมวกลายเกล็ดหิมะ; แบงค์ด้านหลังไม่มีผ้าห่ม/หมวก ถือมือถือ แต่ช็อตต่อมาห่มผ้าสีน้ำเงินใส่หมวก; หมวกแบงค์สลับ เทา/น้ำเงิน/ดำ/ลายแฟร์ไอส์ล",
+      "fix": "ใส่ same_as ให้ทุกช็อตอ้าง kong-first (ก้อง) และ bank-2am (แบงค์) หรือยอมรับเพราะเป็นคลิปตลก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครตรงแบบ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ก้องผมแอฟโฟร ไฝแก้ม นาฬิกาขาว เสื้อลายใบไม้ แว่นกันแดดห้อย; แบงค์หน้ากลม เสื้อเชิ้ตฟ้า สายกระเป๋า นาฬิกาดำ สายสิญจน์แดง — ตรงกันทุกช็อต",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ/ร่างกาย/ใบหน้า",
+      "status": "ok",
+      "segment": "bank-predicts",
+      "detail": "ไม่เห็นนิ้วเกินชัด ๆ; bank-predicts มือนับนิ้วดูแปลกเล็กน้อย (นิ้วชี้ชนกัน) แต่อ่านออกว่านับ — ควรให้คนดูซ้ำบนมือถือ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "สมุดทุกเล่มเป็นเส้นหยัก อ่านไม่ออก ไม่มีโลโก้; ซองขนมไม่มีแบรนด์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ผู้ใหญ่ในภาพกว้าง",
+      "status": "warn",
+      "segment": "kong-honest",
+      "detail": "ภาพ 10 ใหม่ แบงค์ตัวเล็ก หน้าเด็กเมื่อมองจากด้านหลัง; ในคลิปเก่า (ด้านหลัง ขาสั้น รองเท้าผ้าใบ) ดูเหมือนเด็กสองคน",
+      "fix": "ถ้า regen ย้ำ adult proportions",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "แสง/ทิศทางศิลป์",
+      "status": "ok",
+      "segment": "",
+      "detail": "ตะเกียงอำพัน + จันทร์เขียวอมฟ้า คงที่ทุกช็อต หน้าสว่าง ไม่ดำจม ไม่ซ้ำ 4 ตอนล่าสุด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย / safe zone",
+      "status": "warn",
+      "segment": "kong-first",
+      "detail": "ซับอยู่กลางค่อนล่าง (~y 700/960) อ่านได้ แต่ตัวเล็กบนพื้นภาพลายใบไม้/ผ้าถัก; kong-shock ซับทับปกสมุดสีเบจ ตัวขาวขอบดำยังอ่านได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป 9:16 / parallax",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "หน้าไม่โดนตัด; hook แบงค์ด้านหลังโดนตัดขอบขวา ไม่เป็นไร",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันซื่อสัตย์",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'อันนี้ของปีที่แล้วนี่' ตรงกับเนื้อหา; FB ปิดด้วยคำถาม; playlist ตรง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "YouTube Altered content = Yes, TikTok AI-generated ON, Facebook AI info ระบุครบ (ต้องกดใน Meta Business Suite / fb_suite)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "สถานที่/แสง/พร็อพใหม่ (ดอย หนาว ตะเกียง); โครงสร้าง hook–twist–จริงใจ–มุกท้าย เหมือนทุกตอนของซีรีส์ แต่บท/ฉากต่างพอ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เวลาโพสต์ตามฤดู",
+      "status": "warn",
+      "segment": "",
+      "detail": "หัวข้อปีใหม่ — ค่าสูงสุดช่วง 20 ธ.ค.–2 ม.ค.",
+      "fix": "ลงให้ทันก่อน 1 ม.ค.",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "kong-shock",
+      "reason": "ก้องกอดแผ่นปกเบจใหญ่ ไม่ใช่สมุดพกปกหนังน้ำตาลเล่มเดียวกับ hook",
+      "prompt_hint": "clutching the same small brown leather-covered pocket notebook from the hook shot to his chest, not a large plain board or tablet"
+    },
+    {
+      "segment": "kong-honest",
+      "reason": "ตัวละครดูเหมือนเด็กจากด้านหลัง",
+      "prompt_hint": "two adult men with adult proportions and adult body size, broad shoulders, Bank clearly a chubby grown man"
+    }
+  ]
+}

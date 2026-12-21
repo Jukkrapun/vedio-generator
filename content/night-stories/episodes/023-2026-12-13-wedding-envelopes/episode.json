@@ -15,7 +15,22 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-16",
+      "time": "21:00",
+      "url": "https://youtu.be/4YKkBFiqIPM",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-021244-story-th",
+      "checked_at": "2026-12-16T21:39+07:00",
+      "verified": "live"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #2: ซองงานแต่งสามงานในเดือนเดียว",

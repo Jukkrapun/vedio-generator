@@ -1,0 +1,94 @@
+{
+  "total": 28.02,
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: extreme close-up coloured-pencil drawing of a hand holding a smartphone at night, the screen glowing butter yellow and showing a photo-album grid of many small drawn thumbnails that are all the same plain lunch box of rice with basil stir-fry and a fried egg, no letters on screen. The phone glow lights the fingers. Hand and phone centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground hand / midground phone / dark graphite background layers for depth parallax. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวาดดินสอสีระยะใกล้มาก มือถือสมาร์ตโฟนตอนกลางคืน จอเรืองแสงสีเหลืองเนย แสดงตารางอัลบั้มรูปภาพย่อขนาดเล็กวาดด้วยมือหลายช่อง ทุกช่องเป็นข้าวกล่องธรรมดาแบบเดียวกัน ข้าวกะเพราไข่ดาว ไม่มีตัวอักษรบนจอ แสงจากจอส่องนิ้วมือ มือและโทรศัพท์อยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นมือด้านหน้า/โทรศัพท์ตรงกลาง/พื้นหลังสีเทาดินสอมืดชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] ทุกคนโพสต์สรุปปี… ของเรามีแต่รูปข้าวกล่อง",
+      "cards": [
+        "ทุกคนโพสต์สรุปปี",
+        "ของเรามีแต่\nรูปข้าวกล่อง"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.54,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "feed",
+      "image": "images/02-feed.png",
+      "image_prompt": "Shot: medium shot coloured-pencil drawing, a faceless young adult in a grey hoodie sitting on a single bed with a pale blue blanket in a small dark room at 2 a.m., knees up, holding the glowing phone; floating above the phone like soft bubbles, small drawn pictures of other people's highlights: a beach trip, a mountain, a couple holding hands, a party with confetti, drawn in bright colours, while the person stays in dim graphite tones. Same room: single bed with pale blue blanket, small round desk lamp switched off, one window with a thin curtain. Figure centered, head in the middle third, face softly lit by the phone glow. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground blanket / midground figure / background wall layers. No text, letters, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวาดดินสอสีระยะกลาง คนหนุ่มสาวไม่มีหน้าใส่เสื้อฮู้ดสีเทานั่งชันเข่าบนเตียงเดี่ยวผ้าห่มสีฟ้าอ่อนในห้องเล็ก ๆ มืด ๆ ตอนตีสอง ถือโทรศัพท์ที่เรืองแสง เหนือโทรศัพท์มีรูปเล็ก ๆ ลอยเหมือนฟองอากาศนุ่ม ๆ เป็นช่วงเวลาดี ๆ ของคนอื่น: ทริปทะเล ภูเขา คู่รักจับมือ ปาร์ตี้มีกระดาษโปรย วาดด้วยสีสด ส่วนตัวคนยังเป็นโทนเทาดินสอมืด ๆ ห้องเดิม: เตียงเดี่ยวผ้าห่มสีฟ้าอ่อน โคมไฟตั้งโต๊ะกลมเล็กที่ปิดอยู่ หน้าต่างบานเดียวมีผ้าม่านบาง ตัวคนอยู่กลางเฟรม ศีรษะอยู่ช่วงกลาง หน้าได้แสงนุ่มจากจอ แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นผ้าห่มด้านหน้า/ตัวคนตรงกลาง/ผนังด้านหลังชัดเจน ไม่มีตัวอักษร โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "ฟีดเต็มไปด้วยทริป งานใหม่ คนรัก… ส่วนอัลบั้มเรา ไม่มีรูปไหนน่าโพสต์เลย",
+      "cards": [
+        "ฟีดเต็มไปด้วยทริป\nงานใหม่ คนรัก",
+        "ส่วนอัลบั้มเรา\nไม่มีรูปไหนน่าโพสต์"
+      ],
+      "audio": "01-feed.mp3",
+      "start": 4.99,
+      "end": 11.79,
+      "align": "01-feed.align.json"
+    },
+    {
+      "id": "album",
+      "image": "images/03-album.png",
+      "image_prompt": "Shot: top-down detail coloured-pencil drawing of a small desk at night under a warm butter-yellow desk lamp: scattered drawn photo prints of ordinary days, the same plain lunch box of rice with basil stir-fry and a fried egg again and again, and many views of the sky through the same window with a thin curtain (morning blue, rainy grey, orange evening), arranged loosely like a diary collage; one hand in a grey hoodie sleeve gently touching a photo. Photos clustered in the center. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground photos / midground desk / background shadow layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวาดดินสอสีมุมมองจากบนลงล่าง โต๊ะเล็กตอนกลางคืนใต้แสงโคมไฟตั้งโต๊ะสีเหลืองเนยอุ่น ๆ มีรูปถ่ายวาดด้วยมือของวันธรรมดากระจายอยู่ เป็นข้าวกล่องธรรมดาแบบเดิม ข้าวกะเพราไข่ดาว ซ้ำไปซ้ำมา และท้องฟ้าหลายแบบที่มองผ่านหน้าต่างบานเดิมมีผ้าม่านบาง (ฟ้าตอนเช้า เทาตอนฝนตก ส้มตอนเย็น) วางหลวม ๆ เหมือนคอลลาจในไดอารี่ มือหนึ่งในแขนเสื้อฮู้ดสีเทาแตะรูปหนึ่งเบา ๆ รูปรวมกลุ่มอยู่กลางเฟรม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นรูปด้านหน้า/โต๊ะตรงกลาง/เงาด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "hook",
+        "feed"
+      ],
+      "text": "ข้าวกะเพราเดิม ๆ… ท้องฟ้าจากหน้าต่างเดิม ๆ วนอยู่ทั้งปี",
+      "cards": [
+        "ข้าวกะเพราเดิม ๆ",
+        "ท้องฟ้าจากหน้าต่างเดิม ๆ\nวนอยู่ทั้งปี"
+      ],
+      "audio": "02-album.mp3",
+      "start": 12.24,
+      "end": 17.28,
+      "align": "02-album.align.json"
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: close-up coloured-pencil drawing of the same faceless young adult in the grey hoodie, pale blue blanket around the shoulders, face lit warm by the butter-yellow desk lamp and phone glow, a soft gentle smile (simple curved line), eyes lowered to the phone; tiny drawn lunch-box and sky thumbnails reflected softly in the glow around the face like a quiet halo of days. Face centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground phone / midground face / background wall layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวาดดินสอสีระยะใกล้ คนหนุ่มสาวไม่มีหน้าคนเดิมใส่เสื้อฮู้ดสีเทา ผ้าห่มสีฟ้าอ่อนคลุมไหล่ ใบหน้าสว่างอุ่นจากโคมไฟตั้งโต๊ะสีเหลืองเนยและแสงจอ ยิ้มบาง ๆ อ่อนโยน (เส้นโค้งเรียบง่าย) สายตาก้มมองโทรศัพท์ มีภาพย่อข้าวกล่องและท้องฟ้าเล็ก ๆ สะท้อนอยู่ในแสงรอบใบหน้าเบา ๆ เหมือนรัศมีเงียบ ๆ ของวันที่ผ่านมา ใบหน้าอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นโทรศัพท์ด้านหน้า/ใบหน้าตรงกลาง/ผนังด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "feed"
+      ],
+      "text": "แต่ทุกรูปนั่นแหละ… คือหลักฐานว่าเราผ่านมาได้ ครบทุกวัน",
+      "cards": [
+        "แต่ทุกรูปนั่นแหละ",
+        "คือหลักฐานว่าเราผ่านมาได้\nครบทุกวัน"
+      ],
+      "audio": "03-twist.mp3",
+      "start": 17.73,
+      "end": 22.69,
+      "align": "03-twist.align.json"
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: medium-wide coloured-pencil drawing from behind, the same person in the grey hoodie sitting at the window with the thin curtain pulled open in the same small room (single bed with pale blue blanket, small round desk lamp on), holding up the phone to take a photo of the early-dawn sky outside, the sky turning from deep graphite to pale blue with a first butter-yellow glow over quiet rooftops; on the windowsill an empty lunch box. Figure and window centered. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground windowsill / midground figure / background sky and rooftops layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพวาดดินสอสีระยะกลางค่อนกว้างจากด้านหลัง คนเดิมใส่เสื้อฮู้ดสีเทานั่งริมหน้าต่างที่เปิดผ้าม่านบางออกแล้ว ในห้องเล็กห้องเดิม (เตียงเดี่ยวผ้าห่มสีฟ้าอ่อน โคมไฟตั้งโต๊ะกลมเล็กเปิดอยู่) ยกโทรศัพท์ขึ้นถ่ายรูปท้องฟ้ารุ่งสางข้างนอก ฟ้าเปลี่ยนจากเทาเข้มเป็นฟ้าอ่อน มีแสงสีเหลืองเนยแรกเหนือหลังคาบ้านเงียบ ๆ บนขอบหน้าต่างมีกล่องข้าวเปล่าวางอยู่ ตัวคนและหน้าต่างอยู่กลางเฟรม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นขอบหน้าต่างด้านหน้า/ตัวคนตรงกลาง/ท้องฟ้าและหลังคาด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "feed",
+        "twist"
+      ],
+      "text": "[warmly] พรุ่งนี้ถ่ายข้าวกล่องอีกรูปนะ… เก็บไว้เป็นหลักฐานอีกวัน",
+      "cards": [
+        "พรุ่งนี้ถ่ายข้าวกล่องอีกรูปนะ",
+        "เก็บไว้เป็นหลักฐาน\nอีกวัน"
+      ],
+      "audio": "04-closing.mp3",
+      "start": 23.14,
+      "end": 26.82,
+      "align": "04-closing.align.json"
+    }
+  ]
+}

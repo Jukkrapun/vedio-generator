@@ -1,0 +1,280 @@
+{
+  "at": "2026-12-18T19:09+07:00",
+  "video": "009-2026-12-18-first-to-grab-phone-image.mp4",
+  "score": 7.8,
+  "summary": "จุดแข็งคือกติกาเดิมพันชัดตั้งแต่เฟรมแรก ภาพสว่าง และมือถือสีน้ำเงินทำให้เฉลยอ่านออกทันที. ปัญหาใหญ่สุดคือกองหม้อหายไปจากซิงก์ในภาพ bank-loophole แล้วกลับมาในภาพถัดไป และภาพ bank-easy วางมือถือสลับฝั่งจนดูเหมือนเครื่องน้ำเงินเป็นของแบงค์",
+  "bad": 1,
+  "warn": 7,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "27.4s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.3 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 98% · ได้ยิน: ใครหยิบมือถือก่อน หล้างจานทั้งอันทิฟธิ์ ง่าย เราไม่ติดมือถือ ไม่ดู ไม่ดู ของนายสั่นสามรอบแล้วนะ อาจเป็นแม่ หรือแฟน หรือโปรเกม นายไม่มีแฟน เดี๋ยว... มือถือเราอยู",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุก 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "พูด \"ใครหยิบมือถือก่อน\" จบที่ 1.58s และ title บอกกติกาครบตั้งแต่ต้น หน้าก้อง มือถือ และกองหม้ออยู่ด้วยกันกลางเฟรม สว่าง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ใน 3 วินาที",
+      "status": "ok",
+      "segment": "bank-hears-rule",
+      "detail": "บทลงโทษ \"ล้างจานทั้งอาทิตย์\" จบที่ 3.32s คนดูรู้ว่ารอดูว่าใครแพ้ และได้เห็นรีแอคชันแบงค์ตั้งแต่ราว 1.6-1.9s",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "จังหวะเปลี่ยนภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "11 ภาพใน 27.4s เฉลี่ยราว 2.5s ต่อภาพ ยาวสุดราว 3.5s สลับโคลสอัพ รีแอคชัน และภาพคู่",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม/มุกปิด",
+      "status": "ok",
+      "segment": "twist-phone",
+      "detail": "เฉลยที่ 17.7s (ราว 65%) คนที่บอกไม่ติดมือถือกลับถือเครื่องเพื่อน มีคำใบ้มือใกล้เครื่องและแสงใต้คางมาก่อน แล้วปิดด้วยแบงค์ต้องล้างจาน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ตรรกะมุกช่องโหว่",
+      "status": "warn",
+      "segment": "bank-loophole",
+      "detail": "แบงค์อ้างว่าก้องห้ามหยิบมือถือ \"ตัวเอง\" แต่กติกาที่ได้ยินไม่มีคำนี้ คนดูบางคนอาจงงว่าเป็นการแถ และก้องไม่ได้แย้งตรง ๆ",
+      "fix": "ใช้บทเดิมได้เพราะเจ้าของอนุมัติแล้ว ถ้าจะทำเสียงใหม่ ลองให้ก้องตอบ \"ไม่ได้บอกว่าของใคร… ล้างไป\"",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "แกล้งกันแบบเพื่อนสนิท ใช้เรา/นาย ไม่หยาบ \"นายไม่มีแฟน\" เจ็บแต่ไม่ใจร้าย ไม่มีบรรทัดซึ้ง แต่เป็นไปตามบทที่อนุมัติ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของกองหม้อ",
+      "status": "bad",
+      "segment": "bank-loophole",
+      "detail": "ซิงก์ด้านหลังแบงค์ว่างเปล่า ทั้งที่ภาพ twist-phone ก่อนหน้ามีกองหม้อแดงตรงนั้น และภาพ button กลับมามีหม้ออีก เห็นซิงก์ว่างในเฟรมจริงด้วย เหมือนจานล้างเสร็จแล้ว",
+      "fix": "สร้างภาพ 10 ใหม่ ให้มีกองหม้อแดงที่ยังไม่ล้างในซิงก์ด้านหลังซ้าย ตำแหน่งเดียวกับภาพ 09",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือถือเครื่องไหนของใคร",
+      "status": "warn",
+      "segment": "bank-easy",
+      "detail": "เครื่องน้ำเงินของก้องวางฝั่งแบงค์ ส่วนเครื่องขาวของแบงค์วางฝั่งก้อง คนดูอาจเข้าใจว่าน้ำเงินเป็นของแบงค์ ทำให้เฉลยอ่อนลง",
+      "fix": "สร้างภาพ 03 ใหม่ สลับที่ ให้เครื่องน้ำเงินอยู่หน้าก้องและเครื่องขาวอยู่หน้าแบงค์",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "หน้าถูกตัดขอบ",
+      "status": "warn",
+      "segment": "bank-easy",
+      "detail": "ในเฟรมจริงผมและหูของแบงค์ถูกตัดที่ขอบซ้าย ภาพ twist-phone ก็ตัดหูซ้ายแบงค์นิดหน่อย แต่ตา ปาก และมือถือยังเห็นครบ",
+      "fix": "ภาพ 03 ใหม่ให้หัวทั้งสองชิดกลางขึ้น เหลือขอบซ้ายขวาอย่างน้อย 15%",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "แสงจอใต้คาง",
+      "status": "warn",
+      "segment": "bank-no-girlfriend",
+      "detail": "แสงเป็นปื้นขาวขอบคมเฉพาะปลายคาง ดูเหมือนทาสีหรือเคราขาวมากกว่าแสงจอ คำใบ้จึงอ่านยาก",
+      "fix": "สร้างใหม่ให้แสงขาวฟ้าไล่นุ่มจากอกเสื้อขึ้นคาง แก้ม และใต้จมูก",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ฉากครัวต่อเนื่อง",
+      "status": "warn",
+      "segment": "button",
+      "detail": "ภาพปิดมีซิงก์อยู่บนเคาน์เตอร์หน้าตัวละคร แต่ภาพก่อนหน้าซิงก์ติดผนังใต้หน้าต่าง ภาพ kong-notices มีไฟดาวน์ไลต์และครัวกว้าง ดูหรูกว่าห้องเช่าเล็ก ๆ ตามบท",
+      "fix": "ไม่จำเป็นต้องแก้ก่อนโพสต์ ตอนหน้าให้ล็อกผังครัวและสั่ง \"tiny cramped kitchen, no ceiling downlights\"",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครตรงกัน",
+      "status": "ok",
+      "segment": "",
+      "detail": "หน้ากลม ผมสั้น เชิ้ตฟ้าของแบงค์ และแอฟโฟร เสื้อลายใบไม้ของก้องจำได้ทุกภาพ จุดเล็ก: ไฝก้องสลับไปแก้มอีกข้างใน kong-resists นาฬิกาก้องสลับข้อมือ และลายเชิ้ตแบงค์เปลี่ยนจากริ้วเป็นตาราง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือและกายวิภาค",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่เห็นนิ้วเกินหรือแขนผิดรูปชัดเจน ท่าที่ซับซ้อนคือมือปิดหน้าใน kong-resists สามนิ้วใน kong-guesses และมือประสานของก้องใน bank-easy",
+      "fix": "ให้คนดูซ้ำสามภาพนี้ด้วยตาก่อนอนุมัติ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ของแปลกในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่พบตัวหนังสือ โลโก้ หรือลายน้ำที่อ่านได้ จอมือถือว่างตามที่สั่ง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "title เฟรมแรก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "ตัวเหลืองขอบดำสองบรรทัด อ่านง่ายบนผมสีเข้ม ไม่บังตาหรือปาก สระและวรรณยุกต์ครบ อยู่ใต้ขอบบน 250px",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย/พื้นที่ปลอดภัย",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับอยู่ราว 1410px จาก 1920 พ้นแถบปุ่มด้านล่าง อยู่กลางจอ ไม่บังหน้า ขอบดำช่วยให้อ่านออกทั้งบนโต๊ะครีมและเสื้อ ตัวค่อนข้างเล็กเมื่อเทียบกับ title",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียงประกอบ",
+      "status": "warn",
+      "segment": "bank-three-buzzes",
+      "detail": "จากไฟล์ที่ให้ตรวจ ไม่มีเพลง (music: null) และ script.md ระบุว่ายังไม่ได้ใส่เสียงสั่น มุก \"สั่นสามรอบ\" จึงพึ่งเส้นสั่นในภาพอย่างเดียว",
+      "fix": "ใส่เสียงมือถือสั่นเบา ๆ ช่วง kong-resists ถึง bank-three-buzzes (6.0-8.7s) ให้ต่ำกว่าเสียงพูด ถ้าตัวเรนเดอร์รองรับ",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงเนื้อหา",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อคือกติกาจริงและคลิปจ่ายมุกครบ แคปชันไม่สปอยล์ว่าใครแพ้ Facebook ปิดเนื้อความด้วยคำถามก่อนแฮชแท็ก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบทั้ง YouTube (Altered content: Yes) TikTok และ Facebook",
+      "fix": "ตอนโพสต์ให้เช็กว่าป้ายขึ้นจริงทุกที่ โดยเฉพาะ AI info ของ Facebook ที่ API ตั้งให้ไม่ได้",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "warn",
+      "segment": "",
+      "detail": "โครงใกล้กับ 008 มาก: \"ใคร…ก่อน\" แบ่งกติกาสอง segment แบงค์รับคำนิ่ง ๆ แล้วพลิกตอนท้าย และร่าง 010 กับ 013 ก็ใช้ \"ใคร…ก่อน\" กับช่องโหว่อีก แต่ฉาก สี และบทลงโทษของตอนนี้ต่างชัด",
+      "fix": "โพสต์ได้ แต่อย่าลงติดกับ 008, 010 หรือ 013 คั่นด้วย 011 หรือ 012 หรือซีรีส์อื่น และเปลี่ยนวิธีหักมุมในตอนถัดไป",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "bank-loophole",
+      "reason": "กองหม้อแดงหายไปจากซิงก์ ไม่ต่อเนื่องกับภาพก่อนและหลัง",
+      "prompt_hint": "The same wobbly stack of three dirty tomato-red enamel noodle pots with noodles hanging over the rims must be clearly visible in the sink behind Bank on the left, exactly where it stands in the twist-phone image; the sink is not empty."
+    },
+    {
+      "segment": "bank-easy",
+      "reason": "มือถือสลับฝั่ง ดูเหมือนเครื่องน้ำเงินเป็นของแบงค์ และหัวแบงค์ถูกตัดขอบซ้ายในเฟรมจริง",
+      "prompt_hint": "Swap the phones: the cobalt-blue phone lies on the right side directly in front of Kong (it is Kong's phone), the white phone lies on the left side directly in front of Bank. Move both heads closer to the centre, with at least 15% empty margin at the left and right edges, so no hair or ear is cropped."
+    },
+    {
+      "segment": "bank-no-girlfriend",
+      "reason": "แสงจอเป็นปื้นขาวที่คาง ดูเหมือนสีหรือเครา ไม่เหมือนแสงมือถือ",
+      "prompt_hint": "Soft, smooth cool-white phone-screen glow from below, gradually fading from the shirt collar and neck up over the chin, lower cheeks and under the nose; natural skin colour still visible, no hard-edged white patch on the chin."
+    }
+  ]
+}

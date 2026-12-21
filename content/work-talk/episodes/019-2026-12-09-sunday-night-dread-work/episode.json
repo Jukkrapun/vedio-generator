@@ -14,13 +14,17 @@
       "date": "2026-12-12",
       "time": "12:00",
       "url": "https://www.tiktok.com/@tonteesong/video/7717882893783305479",
-      "views": 111,
+      "views": 112,
       "likes": 5,
       "saves": 0,
       "source": "web",
       "version": "20261210-014613-image",
       "comments": 0,
-      "stats_at": "2026-12-14T03:00+07:00"
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 3.43,
+      "full_watch": 1.6,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
     }
   ],
   "tts": "elevenlabs",

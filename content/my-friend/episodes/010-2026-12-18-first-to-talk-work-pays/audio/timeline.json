@@ -1,0 +1,211 @@
+{
+  "total": 28.5,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-grill-dare.png",
+      "image_prompt": "Bright close-up of Kong leaning over the table toward the camera, big face filling the middle of the frame, huge challenging toothy grin, eyebrows high, one index finger raised beside his cheek as he announces a rule. Right under his chin sits the golden brass dome-shaped grill pan full of sizzling pork slices with a ring of clear broth around the rim, on a small clay charcoal stove with glowing orange coals. Hot-pink canvas canopy behind, bright white bulb light on his whole face. Only Kong in frame. Face, finger and grill pan stacked close together in the centre, the pan above the lower 30% of the frame, some empty pink canopy above his hair.",
+      "image_prompt_th": "ภาพระยะใกล้สว่าง ๆ ก้องโน้มข้ามโต๊ะเข้าหากล้อง หน้าใหญ่เต็มกลางเฟรม ยิ้มเห็นฟันกว้างแบบท้าทาย เลิกคิ้วสูง ชูนิ้วชี้หนึ่งนิ้วข้างแก้มขณะประกาศกติกา ใต้คางพอดีมีกระทะหมูกระทะทรงโดมสีทองเหลือง เต็มไปด้วยหมูสไลซ์กำลังย่างฉ่า มีน้ำซุปใสล้อมรอบขอบ ตั้งบนเตาดินเผาเล็กที่ถ่านแดงส้มเรืองแสง ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องทั้งใบหน้า มีก้องคนเดียวในเฟรม หน้า นิ้ว และกระทะเรียงชิดกันตรงกลาง กระทะอยู่เหนือ 30% ล่างของเฟรม เหลือผ้าใบสีชมพูว่างเหนือผมเล็กน้อย",
+      "text": "ใครพูดเรื่องงานก่อน",
+      "cards": [
+        "ใครพูดเรื่องงานก่อน"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 1.66,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-hears-rule",
+      "speaker": "kong",
+      "image": "images/02-bank-reaction.png",
+      "same_as": [
+        "hook"
+      ],
+      "image_prompt": "Reaction close-up of Bank at the same table, completely deadpan, very narrow sleepy eyes looking straight at the camera, one eyebrow slightly raised, one pork slice hanging from the corner of his mouth as he stops chewing. The golden brass dome-shaped grill pan full of sizzling pork slices sits just below his chin. No phone visible, his hands are out of frame. Hot-pink canvas canopy behind, bright white bulb light on his full face. Only Bank in frame. Big face and pan together in the centre, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพรีแอคชันระยะใกล้ของแบงค์ที่โต๊ะเดียวกัน หน้านิ่งสนิท ตาง่วงแคบมากมองตรงมาที่กล้อง เลิกคิ้วข้างหนึ่งนิดเดียว มีหมูสไลซ์หนึ่งชิ้นห้อยจากมุมปาก หยุดเคี้ยวกลางคัน กระทะหมูกระทะทรงโดมสีทองเหลืองที่เต็มไปด้วยหมูกำลังย่างอยู่ใต้คางพอดี ไม่เห็นมือถือ มืออยู่นอกเฟรม ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องเต็มหน้า มีแบงค์คนเดียวในเฟรม หน้าใหญ่กับกระทะอยู่ด้วยกันตรงกลาง เหนือ 30% ล่างของเฟรม",
+      "text": "เลี้ยงหมูกระทะมื้อนี้!",
+      "cards": [
+        "เลี้ยงหมูกระทะมื้อนี้!"
+      ],
+      "audio": "01-bank-hears-rule.mp3",
+      "start": 1.96,
+      "end": 3.72,
+      "align": "01-bank-hears-rule.align.json"
+    },
+    {
+      "id": "bank-empty-head",
+      "speaker": "bank",
+      "image": "images/03-bank-empty-head.png",
+      "same_as": [
+        "hook",
+        "bank-hears-rule"
+      ],
+      "image_prompt": "Tight two-shot across the small round stainless-steel table: Bank on the left, smug one-sided half-smile, very narrow eyes, lazily tapping his own temple with one finger, his other hand empty on the table; Kong on the right, leaning in with a suspicious competitive squint, holding plain silver tongs. The golden brass dome-shaped grill pan full of sizzling pork slices steams between them. No phone visible. Hot-pink canvas canopy behind, bright white bulb light on both faces. Heads close together, both faces fully inside the central 70% of the width, pan above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพสองคนระยะใกล้ข้ามโต๊ะสเตนเลสกลมเล็ก แบงค์อยู่ซ้าย ยิ้มมุมปากข้างเดียวกวน ๆ ตาแคบมาก ใช้นิ้วเดียวเคาะขมับตัวเองอย่างขี้เกียจ อีกมือวางบนโต๊ะมือว่าง ก้องอยู่ขวา โน้มเข้ามาหรี่ตาจับผิดแบบอยากเอาชนะ ถือที่คีบสีเงินเรียบ กระทะหมูกระทะทรงโดมสีทองเหลืองที่เต็มไปด้วยหมูกำลังย่างมีไอลอยอยู่ระหว่างทั้งคู่ ไม่เห็นมือถือ ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องทั้งสองหน้า หัวอยู่ใกล้กัน หน้าทั้งสองอยู่ใน 70% กลางความกว้าง กระทะอยู่เหนือ 30% ล่างของเฟรม",
+      "text": "ได้ เรื่องงานไม่มีในหัวเลย",
+      "cards": [
+        "ได้ เรื่องงาน",
+        "ไม่มีในหัวเลย"
+      ],
+      "audio": "02-bank-empty-head.mp3",
+      "start": 4.02,
+      "end": 6.66,
+      "align": "02-bank-empty-head.align.json"
+    },
+    {
+      "id": "kong-deadline-pork",
+      "speaker": "kong",
+      "image": "images/04-kong-deadline-pork.png",
+      "same_as": [
+        "hook",
+        "bank-empty-head"
+      ],
+      "image_prompt": "Close-up of Kong proudly holding up one perfectly golden grilled pork slice with plain silver tongs right beside his cheek, admiring it like a jeweller with a diamond, one eye squeezed shut, mouth open in awe. The glistening pork slice is large, juicy and easy to read. Hot-pink canvas canopy behind, bright white bulb light on his face and the meat, orange charcoal glow from below. Only Kong in frame. Face and pork slice close together in the centre.",
+      "image_prompt_th": "ภาพระยะใกล้ของก้อง ใช้ที่คีบสีเงินเรียบคีบหมูย่างสีทองกำลังพอดีหนึ่งชิ้นชูข้างแก้มอย่างภูมิใจ ส่องดูเหมือนช่างเพชรดูเพชร หลับตาข้างหนึ่ง อ้าปากทึ่ง ชิ้นหมูใหญ่ ฉ่ำวาว มองเห็นชัด ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องหน้าและชิ้นหมู มีแสงถ่านสีส้มจากด้านล่าง มีก้องคนเดียวในเฟรม หน้ากับชิ้นหมูอยู่ใกล้กันตรงกลาง",
+      "text": "เนื้อชิ้นนี้ สุกแบบ… ส่งงานทันเดดไลน์",
+      "cards": [
+        "เนื้อชิ้นนี้ สุกแบบ…",
+        "“ส่งงานทันเดดไลน์”"
+      ],
+      "audio": "03-kong-deadline-pork.mp3",
+      "start": 6.96,
+      "end": 10.72,
+      "align": "03-kong-deadline-pork.align.json"
+    },
+    {
+      "id": "bank-you-lose",
+      "speaker": "bank",
+      "image": "images/05-bank-you-lose.png",
+      "same_as": [
+        "bank-hears-rule"
+      ],
+      "image_prompt": "Extreme close-up of Bank, perfectly deadpan like a bored referee, very narrow eyes looking straight into the camera, pointing at the viewer with a pair of plain wooden chopsticks held beside his chin. No phone visible. Hot-pink canvas canopy softly blurred behind, bright white bulb light on his full face. Only Bank in frame. Face and chopsticks close together in the centre.",
+      "image_prompt_th": "ภาพระยะใกล้มากของแบงค์ หน้านิ่งสนิทเหมือนกรรมการขี้เบื่อ ตาแคบมากมองตรงเข้ากล้อง ใช้ตะเกียบไม้เรียบหนึ่งคู่ที่ถืออยู่ข้างคางชี้มาที่คนดู ไม่เห็นมือถือ ด้านหลังเป็นผ้าใบสีชมพูสดเบลอนุ่ม ๆ ไฟหลอดสีขาวสว่างส่องเต็มหน้า มีแบงค์คนเดียวในเฟรม หน้ากับตะเกียบอยู่ใกล้กันตรงกลาง",
+      "text": "นั่นเรื่องงาน นายแพ้",
+      "cards": [
+        "นั่นเรื่องงาน นายแพ้"
+      ],
+      "audio": "04-bank-you-lose.mp3",
+      "start": 11.02,
+      "end": 13.26,
+      "align": "04-bank-you-lose.align.json"
+    },
+    {
+      "id": "kong-life-matter",
+      "speaker": "kong",
+      "image": "images/06-kong-life-matter.png",
+      "same_as": [
+        "kong-deadline-pork"
+      ],
+      "image_prompt": "Slightly low-angle close-up of Kong protesting like a tragic stage actor, eyes squeezed shut, mouth wide open, one hand pressed flat on his chest, his other hand holding plain silver tongs with the golden grilled pork slice up beside his face. Hot-pink canvas canopy rising behind him, bright white bulb light on his face. Only Kong in frame. Face, hand on chest and pork slice close together in the centre, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพระยะใกล้มุมต่ำเล็กน้อย ก้องเถียงเหมือนนักแสดงละครเวทีเรื่องเศร้า หลับตาปี๋ อ้าปากกว้าง มือหนึ่งทาบอก อีกมือถือที่คีบสีเงินเรียบคีบหมูย่างสีทองชูไว้ข้างหน้า ด้านหลังเป็นผ้าใบสีชมพูสดสูงขึ้นไป ไฟหลอดสีขาวสว่างส่องหน้า มีก้องคนเดียวในเฟรม หน้า มือที่ทาบอก และชิ้นหมูอยู่ใกล้กันตรงกลาง เหนือ 30% ล่างของเฟรม",
+      "text": "ไม่! เดดไลน์คือเรื่องชีวิต",
+      "cards": [
+        "ไม่! เดดไลน์",
+        "คือเรื่องชีวิต"
+      ],
+      "audio": "05-kong-life-matter.mp3",
+      "start": 13.56,
+      "end": 16.2,
+      "align": "05-kong-life-matter.align.json"
+    },
+    {
+      "id": "bank-boss-texts",
+      "speaker": "bank",
+      "image": "images/07-bank-boss-texts.png",
+      "same_as": [
+        "bank-hears-rule"
+      ],
+      "image_prompt": "Medium close-up of Bank looking down at a smartphone in a plain white case held at chest height, shoulders dropped in a tired sigh, mouth pulled to one side, very narrow eyes. The back of the phone faces the camera and its screen is not visible; a soft white glow from it touches his chin. The golden brass dome-shaped grill pan steams at the side, softly blurred. Hot-pink canvas canopy behind, bright white bulb light on his face. Only Bank in frame. Face and phone close together in the centre, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพระยะกลางค่อนใกล้ของแบงค์ ก้มมองมือถือเคสสีขาวเรียบที่ถือระดับอก ไหล่ตกถอนหายใจเหนื่อย ๆ ปากเบ้ไปข้างหนึ่ง ตาแคบมาก ด้านหลังมือถือหันเข้ากล้อง ไม่เห็นหน้าจอ มีแสงขาวนุ่ม ๆ จากจอแตะคาง กระทะหมูกระทะทรงโดมสีทองเหลืองมีไอลอยอยู่ด้านข้างแบบเบลอ ๆ ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องหน้า มีแบงค์คนเดียวในเฟรม หน้ากับมือถืออยู่ใกล้กันตรงกลาง เหนือ 30% ล่างของเฟรม",
+      "text": "[sighs] หัวหน้าทักมาพอดี",
+      "cards": [
+        "หัวหน้าทักมาพอดี"
+      ],
+      "audio": "06-bank-boss-texts.mp3",
+      "start": 16.5,
+      "end": 18.98,
+      "align": "06-bank-boss-texts.align.json"
+    },
+    {
+      "id": "kong-caught-you",
+      "speaker": "kong",
+      "image": "images/08-kong-caught-you.png",
+      "same_as": [
+        "bank-empty-head",
+        "bank-boss-texts"
+      ],
+      "image_prompt": "Tight two-shot: Kong on the right exploding with joy, half standing, eyes popping, huge open-mouthed grin, pointing plain silver tongs at Bank's face from very close; Bank on the left frozen, still holding the smartphone in the plain white case at chest height with its back to the camera, only his eyes sliding sideways toward the tongs. Hot-pink canvas canopy behind, bright white bulb light on both faces. Heads close together, both faces, tongs and phone fully inside the central 70% of the width, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพสองคนระยะใกล้ ก้องอยู่ขวา ดีใจสุดขีด ลุกขึ้นครึ่งตัว ตาถลน อ้าปากยิ้มกว้าง ใช้ที่คีบสีเงินเรียบชี้หน้าแบงค์จากระยะประชิด แบงค์อยู่ซ้าย ตัวค้าง ยังถือมือถือเคสสีขาวเรียบระดับอก ด้านหลังเครื่องหันเข้ากล้อง มีแค่ตาที่เหลือบไปมองที่คีบ ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องทั้งสองหน้า หัวอยู่ใกล้กัน หน้าทั้งสอง ที่คีบ และมือถืออยู่ใน 70% กลางความกว้าง เหนือ 30% ล่างของเฟรม",
+      "text": "แบงค์พูดคำว่าหัวหน้า! แพ้!",
+      "cards": [
+        "แบงค์พูดคำว่า",
+        "“หัวหน้า”! แพ้!"
+      ],
+      "audio": "07-kong-caught-you.mp3",
+      "start": 19.28,
+      "end": 22.08,
+      "align": "07-kong-caught-you.align.json"
+    },
+    {
+      "id": "bank-wait",
+      "speaker": "bank",
+      "image": "images/09-bank-wait.png",
+      "same_as": [
+        "bank-boss-texts"
+      ],
+      "image_prompt": "Close-up of Bank calmly raising one open palm beside his cheek to stop the celebration, deadpan, very narrow eyes looking straight into the camera, the smartphone in the plain white case pressed face-down against his chest just below his chin so the screen is hidden. Hot-pink canvas canopy behind, bright white bulb light on his full face. Only Bank in frame. Face, palm and phone close together in the centre, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพระยะใกล้ของแบงค์ ยกฝ่ามือข้างหนึ่งข้างแก้มอย่างใจเย็นเพื่อเบรกการฉลอง หน้านิ่ง ตาแคบมากมองตรงเข้ากล้อง อีกมือคว่ำจอมือถือเคสสีขาวเรียบแนบอกใต้คางพอดี จึงไม่เห็นหน้าจอ ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องเต็มหน้า มีแบงค์คนเดียวในเฟรม หน้า ฝ่ามือ และมือถืออยู่ใกล้กันตรงกลาง เหนือ 30% ล่างของเฟรม",
+      "text": "…หัวหน้าทักมาชวน",
+      "cards": [
+        "…หัวหน้าทักมาชวน"
+      ],
+      "audio": "08-bank-wait.mp3",
+      "start": 22.38,
+      "end": 23.82,
+      "align": "08-bank-wait.align.json"
+    },
+    {
+      "id": "twist-invite",
+      "speaker": "bank",
+      "image": "images/10-twist-invite.png",
+      "same_as": [
+        "kong-caught-you",
+        "hook"
+      ],
+      "image_prompt": "Tight reveal shot: the smartphone in the plain white case is held up by Bank's hand in the centre of the frame with its screen facing the camera, showing only one simple bright picture of a golden brass dome-shaped grill pan full of pork, no words and no interface. Right beside the phone Kong's face stares at the screen from very close, jaw dropped, eyes huge, plain silver tongs frozen in mid-air. Bank's face is not in frame. Hot-pink canvas canopy behind, bright white bulb light on Kong's face. Phone and Kong's face close together inside the central 70% of the width, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพเฉลยระยะใกล้ มือแบงค์ชูมือถือเคสสีขาวเรียบกลางเฟรม หันจอเข้ากล้อง ในจอมีแค่ภาพสว่างเรียบง่ายหนึ่งภาพเป็นกระทะหมูกระทะทรงโดมสีทองเหลืองเต็มไปด้วยหมู ไม่มีตัวหนังสือและไม่มีหน้าตาแอป ข้างมือถือพอดีเป็นหน้าก้องจ้องจอจากระยะประชิด อ้าปากค้าง ตาโตมาก ที่คีบสีเงินเรียบค้างกลางอากาศ ไม่เห็นหน้าแบงค์ในเฟรม ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องหน้าก้อง มือถือกับหน้าก้องอยู่ใกล้กันใน 70% กลางความกว้าง เหนือ 30% ล่างของเฟรม",
+      "text": "กินหมูกระทะ",
+      "cards": [
+        "กินหมูกระทะ"
+      ],
+      "audio": "09-twist-invite.mp3",
+      "start": 24.12,
+      "end": 25.4,
+      "align": "09-twist-invite.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/11-call-the-boss.png",
+      "same_as": [
+        "hook",
+        "kong-caught-you"
+      ],
+      "image_prompt": "Close two-shot of the friends suddenly united, cheek to cheek behind the golden brass dome-shaped grill pan: Kong on the right with a huge scheming toothy grin, one long arm around Bank's shoulders, his other hand pushing a clean empty white bowl toward the camera as if setting a place for a new guest; Bank on the left with a sly one-sided half-smile, very narrow eyes, holding the smartphone in the plain white case to his ear. Hot-pink canvas canopy behind, bright white bulb light on both faces. Both faces in the upper half, heads touching, faces, phone, bowl and pan fully inside the central 70% of the width, above the lower 30% of the frame.",
+      "image_prompt_th": "ภาพสองคนระยะใกล้ เพื่อนสองคนสามัคคีกันขึ้นมาทันที แก้มชนแก้มอยู่หลังกระทะหมูกระทะทรงโดมสีทองเหลือง ก้องอยู่ขวา ยิ้มเห็นฟันกว้างแบบเจ้าแผนการ แขนยาวข้างหนึ่งโอบไหล่แบงค์ อีกมือดันชามขาวเปล่าสะอาดมาทางกล้อง เหมือนจัดที่ให้แขกคนใหม่ แบงค์อยู่ซ้าย ยิ้มมุมปากเจ้าเล่ห์ ตาแคบมาก ถือมือถือเคสสีขาวเรียบแนบหู ด้านหลังเป็นผ้าใบสีชมพูสด ไฟหลอดสีขาวสว่างส่องทั้งสองหน้า หน้าทั้งสองอยู่ครึ่งบนของภาพ หัวชิดกัน หน้า มือถือ ชาม และกระทะอยู่ใน 70% กลางความกว้าง เหนือ 30% ล่างของเฟรม",
+      "text": "งั้นเรียกมาจ่ายเลย",
+      "cards": [
+        "งั้นเรียกมาจ่ายเลย"
+      ],
+      "audio": "10-button.mp3",
+      "start": 25.7,
+      "end": 27.3,
+      "align": "10-button.align.json"
+    }
+  ]
+}

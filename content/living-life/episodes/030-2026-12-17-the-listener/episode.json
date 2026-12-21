@@ -1,0 +1,106 @@
+{
+  "mode": "image",
+  "title": "เป็นคนฟังมาตลอด แล้วเรื่องของเราล่ะ",
+  "tags": [
+    "friends",
+    "listening",
+    "one-sided-friendship",
+    "late-night-call",
+    "self-worth",
+    "reframe"
+  ],
+  "posts": [],
+  "tts": "elevenlabs",
+  "voice": "MYZYcGOqrkYQcwDunXl7",
+  "model": "eleven_v3",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-PremwadeeNeural",
+    "rate": "-8%"
+  },
+  "pause_sec": 0.45,
+  "music": null,
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "style_anchor": false,
+  "image_style": "East Asian sumi ink-wash painting on warm grey rice paper, soft wet ink bleeds and dry-brush edges, visible paper fibre texture, palette of graded ink black #1A1A1E, misty ink greys and warm paper #E8E2D6 with ONE accent colour only: mustard gold #D9A93B used for the light source (phone screen or a small lamp) and the glow it throws on the figure, generous empty paper space, simple quiet young adult figure with soft minimal brush features, quiet honest late-night mood, no photographic realism, no other colours",
+  "segments": [
+    {
+      "id": "hook",
+      "style": "Hook",
+      "image": "images/01-hook.png",
+      "image_prompt": "Shot: close-up ink-wash painting of a young adult lying on their side in bed at night, a smartphone pressed to their ear, eyes half closed and tired, the phone screen glowing mustard gold and lighting the cheek, ear and hand warm gold, the rest of the bedroom dissolving into soft ink-black washes. Small loose ink ripples drawn coming out of the phone like a stream of someone else's voice filling the dark. Narrator wears a loose light-grey T-shirt, short messy dark hair. Face centered in the middle third and clearly lit by the phone. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground pillow / midground face and phone / background dark wash layers for depth parallax. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพหมึกจีนระยะใกล้ คนหนุ่มสาวนอนตะแคงบนเตียงตอนกลางคืน แนบสมาร์ตโฟนไว้ที่หู ตาปรือดูเหนื่อย จอโทรศัพท์เรืองแสงสีเหลืองมัสตาร์ดส่องแก้ม หู และมือให้เป็นสีทองอุ่น ส่วนที่เหลือของห้องนอนจางหายไปเป็นหมึกดำนุ่ม ๆ มีระลอกหมึกบาง ๆ วาดออกมาจากโทรศัพท์เหมือนสายเสียงของอีกคนที่ไหลเต็มความมืด ผู้เล่าใส่เสื้อยืดตัวหลวมสีเทาอ่อน ผมสั้นสีเข้มยุ่ง ๆ ใบหน้าอยู่กลางเฟรมช่วงกลางและได้แสงจากโทรศัพท์ชัดเจน แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นหมอนด้านหน้า/ใบหน้าและโทรศัพท์ตรงกลาง/พื้นหลังหมึกมืดชัดเจนเพื่อทำพารัลแลกซ์ ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "text": "[softly] เพื่อนโทรมาระบายชั่วโมงนึง… แต่ไม่มีใครถามเราเลย",
+      "cards": [
+        "เพื่อนโทรมาระบายชั่วโมงนึง",
+        "แต่ไม่มีใครถามเราเลย"
+      ]
+    },
+    {
+      "id": "listening",
+      "image": "images/02-listening.png",
+      "image_prompt": "Shot: medium shot ink-wash painting of the same narrator in the loose light-grey T-shirt, short messy dark hair, now sitting up on the edge of the bed with the smartphone at the ear, nodding gently with a patient kind expression, free hand resting on the knee, a small bedside clock shape with no numbers on the nightstand. The phone screen glows mustard gold and lights the face warm gold, the room in soft grey and ink-black washes, a dark window behind with a pale ink moon. Figure centered, head in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground nightstand / midground figure / background window layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพหมึกจีนระยะกลาง ผู้เล่าคนเดิมใส่เสื้อยืดตัวหลวมสีเทาอ่อน ผมสั้นสีเข้มยุ่ง ๆ ตอนนี้ลุกขึ้นนั่งที่ขอบเตียง แนบสมาร์ตโฟนไว้ที่หู พยักหน้าเบา ๆ สีหน้าอดทนและใจดี อีกมือวางบนเข่า มีนาฬิกาข้างเตียงรูปทรงเรียบ ๆ ไม่มีตัวเลขบนโต๊ะหัวเตียง จอโทรศัพท์เรืองแสงสีเหลืองมัสตาร์ดส่องหน้าให้เป็นสีทองอุ่น ห้องเป็นสีเทานุ่มและหมึกดำ หน้าต่างมืดด้านหลังมีพระจันทร์หมึกจาง ๆ ตัวคนอยู่กลางเฟรม ศีรษะอยู่ช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นโต๊ะหัวเตียงด้านหน้า/ตัวคนตรงกลาง/หน้าต่างด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "hook"
+      ],
+      "text": "ตีหนึ่งเหมือนทุกครั้ง… เราฟัง เราปลอบ จนเขาบอก ขอบใจนะ ไปนอนละ",
+      "cards": [
+        "ตีหนึ่งเหมือนทุกครั้ง",
+        "เราฟัง เราปลอบ",
+        "จนเขาบอก\nขอบใจนะ ไปนอนละ"
+      ]
+    },
+    {
+      "id": "silence",
+      "image": "images/03-silence.png",
+      "image_prompt": "Shot: wide ink-wash painting from a high angle of the same small bedroom, the narrator in the loose light-grey T-shirt sitting alone on the edge of the bed, shoulders dropped, the smartphone lying face-down on the blanket beside them so its mustard gold glow only leaks faintly around its edges, one small mustard gold bedside lamp now the only light, lighting the narrator's face and shoulders. Huge empty grey paper space around the figure to feel the silence, bedside clock with no numbers on the nightstand, dark window with a pale ink moon. Figure centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground blanket / midground figure / background wall and window layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพหมึกจีนมุมกว้างจากมุมสูง ห้องนอนเล็กห้องเดิม ผู้เล่าใส่เสื้อยืดตัวหลวมสีเทาอ่อนนั่งคนเดียวที่ขอบเตียง ไหล่ตก สมาร์ตโฟนคว่ำหน้าอยู่บนผ้าห่มข้างตัว แสงสีเหลืองมัสตาร์ดลอดออกมาจาง ๆ แค่ตามขอบเครื่อง โคมไฟหัวเตียงเล็ก ๆ สีเหลืองมัสตาร์ดหนึ่งดวงเป็นแสงเดียวในห้อง ส่องหน้าและไหล่ของผู้เล่า มีพื้นที่กระดาษสีเทาว่างกว้าง ๆ รอบตัวให้รู้สึกถึงความเงียบ นาฬิกาข้างเตียงไม่มีตัวเลขบนโต๊ะหัวเตียง หน้าต่างมืดมีพระจันทร์หมึกจาง ๆ ตัวคนอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นผ้าห่มด้านหน้า/ตัวคนตรงกลาง/ผนังและหน้าต่างด้านหลังชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "listening"
+      ],
+      "text": "วางสายแล้ว… ห้องเงียบกว่าตอนก่อนเขาโทรมาอีก",
+      "cards": [
+        "วางสายแล้ว",
+        "ห้องเงียบกว่า\nตอนก่อนเขาโทรมาอีก"
+      ]
+    },
+    {
+      "id": "twist",
+      "style": "Hook",
+      "image": "images/04-twist.png",
+      "image_prompt": "Shot: extreme close-up ink-wash painting of the same narrator's face, short messy dark hair, loose light-grey T-shirt collar, lit warm mustard gold from the bedside lamp on one side, eyes open and looking slightly down, lips just parted as if about to speak for the first time tonight. A few small loose mustard gold ink ripples beginning to come from the narrator's own lips, the mirror of the ripples that came out of the phone earlier. Soft ink-black wash behind. Face centered in the middle third. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground shoulder / midground face / background dark wash layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพหมึกจีนระยะใกล้มาก ใบหน้าผู้เล่าคนเดิม ผมสั้นสีเข้มยุ่ง ๆ เห็นคอเสื้อยืดตัวหลวมสีเทาอ่อน หน้าได้แสงสีเหลืองมัสตาร์ดอุ่นจากโคมไฟหัวเตียงข้างหนึ่ง ลืมตามองต่ำลงเล็กน้อย ริมฝีปากเผยอนิด ๆ เหมือนกำลังจะพูดเป็นครั้งแรกของคืนนี้ มีระลอกหมึกสีเหลืองมัสตาร์ดเล็ก ๆ เริ่มลอยออกมาจากปากของผู้เล่าเอง เหมือนภาพสะท้อนของระลอกที่เคยออกมาจากโทรศัพท์ก่อนหน้านี้ พื้นหลังหมึกดำนุ่ม ๆ ใบหน้าอยู่กลางเฟรมช่วงกลาง แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นไหล่ด้านหน้า/ใบหน้าตรงกลาง/พื้นหลังหมึกมืดชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "silence"
+      ],
+      "text": "เป็นคนฟังที่ดี… ไม่ได้แปลว่าเราต้องไม่มีเรื่องเล่านะ",
+      "cards": [
+        "เป็นคนฟังที่ดี",
+        "ไม่ได้แปลว่า\nเราต้องไม่มีเรื่องเล่า"
+      ]
+    },
+    {
+      "id": "closing",
+      "style": "Hook",
+      "image": "images/05-closing.png",
+      "image_prompt": "Shot: close-up ink-wash painting of the narrator's hand in the loose light-grey T-shirt sleeve, holding the same smartphone face-up above the blanket, thumb hovering over the screen as if about to call someone back, the screen glowing mustard gold with no letters or icons, the glow lighting the fingers and the lower half of the narrator's softly smiling face just above, bedside lamp glow at the edge. Hand, phone and smiling face stacked in the centre. Vertical 9:16. Key subject inside the central 70% width, nothing important in the top 15% or bottom 30%. Clear foreground hand and phone / midground face / background dark wash layers. No text, letters, numbers, logos, watermarks or signatures anywhere.",
+      "image_prompt_th": "ช็อต: ภาพหมึกจีนระยะใกล้ มือของผู้เล่าในแขนเสื้อยืดตัวหลวมสีเทาอ่อน ถือสมาร์ตโฟนเครื่องเดิมหงายหน้าจอขึ้นเหนือผ้าห่ม นิ้วโป้งลอยอยู่เหนือจอเหมือนกำลังจะโทรกลับหาใครสักคน จอเรืองแสงสีเหลืองมัสตาร์ด ไม่มีตัวอักษรหรือไอคอน แสงส่องนิ้วและครึ่งล่างของใบหน้าผู้เล่าที่ยิ้มบาง ๆ อยู่ด้านบน มีแสงโคมไฟหัวเตียงที่ขอบภาพ มือ โทรศัพท์ และใบหน้าที่ยิ้มเรียงกันอยู่กลางเฟรม แนวตั้ง 9:16 สิ่งสำคัญอยู่ในพื้นที่กว้าง 70% ตรงกลาง ไม่มีสิ่งสำคัญใน 15% บนและ 30% ล่าง แยกชั้นมือและโทรศัพท์ด้านหน้า/ใบหน้าตรงกลาง/พื้นหลังหมึกมืดชัดเจน ไม่มีตัวอักษร ตัวเลข โลโก้ ลายน้ำ หรือลายเซ็น",
+      "same_as": [
+        "hook",
+        "twist"
+      ],
+      "text": "[warmly] คราวหน้า… ลองพูดดูสักครั้งนะ ว่าวันนี้เราก็เหนื่อยนะ",
+      "cards": [
+        "คราวหน้า ลองพูดดูสักครั้ง",
+        "\"วันนี้เราก็เหนื่อยนะ\""
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261217-010002-3d23",
+    "session": "7b23f6f6-8383-57c4-97dc-2f2f918521d4",
+    "auto": true
+  }
+}

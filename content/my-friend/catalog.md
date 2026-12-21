@@ -7,34 +7,101 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 5,650 views / 66 likes / 0 saves |
-| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 1,967 views / 12 likes / 0 saves |
-| 003-2026-12-12-fast-reply-theory | ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด | chat, fast-reply, loneliness, hostel, theory, 2am-phone | image | posted | 28.8s | 653 views / 13 likes / 0 saves |
+| 001-2026-12-09-seven-eleven-2am | ใครหยิบเยอะสุด คนนั้นจ่าย | 7-eleven, who-pays, money, snacks, 2am-shopping | image | posted | 29.9s | 11,966 views / 151 likes / 0 saves |
+| 002-2026-12-09-road-trip-gps | GPS บอกถึงทะเลแล้ว… แต่เป็นบ่อกุ้ง | road-trip, gps, sea, getting-lost, sunrise | image | posted | 27.2s | 4,533 views / 45 likes / 0 saves |
+| 003-2026-12-12-fast-reply-theory | ตอบแชตตอนตีสองในสิบวิ = คนเหงาสุด | chat, fast-reply, loneliness, hostel, theory, 2am-phone | image | posted | 28.8s | 973 views / 15 likes / 0 saves |
+| 004-2026-12-16-countdown-300-budget | งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด | countdown, new-year, beach-night, who-pays, money, fireworks | image | posted | 37.2s | 4,460 views / 88 likes / 2 saves |
+| 005-2026-12-16-new-year-goals-copy | เป้าหมายปีใหม่ 20 ข้อ… เดี๋ยวนะ อันนี้ของปีที่แล้วนี่ | new-year, resolutions, goals, notebook, mountain-homestay, copying | image | posted | 36.8s | 384 views / 5 likes / 0 saves |
+| 006-2026-12-16-life-report-2026 | ผลประกอบการชีวิตปีนี้ของเพื่อน… ขาดทุนยับ | year-end, life-report, slides, projector, money, sleep, raft-house | image | posted | 35.0s | 1,096 views / 19 likes / 1 saves |
+| 007-2026-12-18-gift-exchange-200 | แลกของขวัญงบสองร้อย ใครได้ของห่วยสุด เลี้ยงหมูกระทะ | gift-exchange, new-year, who-pays, money, grocery-shop, lucky-draw, mookata | image | posted | 36.4s | 513 views / 8 likes / 0 saves |
+| 008-2026-12-18-who-sleeps-first-pays | ใครหลับก่อน คนนั้นจ่ายค่าโรงแรม | who-pays, bet, sleep, hotel-balcony, seaside, lullaby, snail-documentary, pillow | image | posted | 26.5s | 4,276 views / 35 likes / 0 saves |
+| 009-2026-12-18-first-to-grab-phone | ใครหยิบมือถือก่อน ล้างจานทั้งอาทิตย์ | bet, phone-addiction, dishes, rental-room, instant-noodles, loophole, roommates | image | posted | 27.4s | 167 views / 1 likes / 0 saves |
+| 010-2026-12-18-first-to-talk-work-pays | ใครพูดเรื่องงานก่อน เลี้ยงหมูกระทะ | bet, who-pays, work, boss, deadline, mookata, mookata-restaurant, loophole | image | posted | 28.5s | 433 views / 3 likes / 0 saves |
+| 011-2026-12-18-priciest-pick-pays-gas | ใครหยิบแพงสุด จ่ายค่าน้ำมันทั้งทริป | bet, who-pays, money, gas-station, road-trip, new-year, snacks, gift-hamper, mom | image | posted | 27.5s | 0 views / 0 likes / 0 saves |
+| 012-2026-12-18-lowest-karaoke-score-pays | ใครคะแนนต่ำสุด เลี้ยงข้าวต้มตีสอง | bet, who-pays, karaoke, coin-karaoke-booth, singing, score, rice-soup, laughing | image | posted | 30.5s | 0 views / 0 likes / 0 saves |
+| 013-2026-12-18-first-to-grab-blanket-boils-water | ใครห่มผ้าก่อน ลุกไปต้มน้ำ | bet, cold, blanket, boil-water, hot-water-flask, socks, mountain-homestay, winter-trip, loophole | image | rendered | 27.7s | - |
 
 ## Tags
 
 - **2am-phone** (1): 003
 - **2am-shopping** (1): 001
 - **7-eleven** (1): 001
+- **beach-night** (1): 004
+- **bet** (6): 008, 009, 010, 011, 012, 013
+- **blanket** (1): 013
+- **boil-water** (1): 013
+- **boss** (1): 010
 - **chat** (1): 003
+- **coin-karaoke-booth** (1): 012
+- **cold** (1): 013
+- **copying** (1): 005
+- **countdown** (1): 004
+- **deadline** (1): 010
+- **dishes** (1): 009
 - **fast-reply** (1): 003
+- **fireworks** (1): 004
+- **gas-station** (1): 011
 - **getting-lost** (1): 002
+- **gift-exchange** (1): 007
+- **gift-hamper** (1): 011
+- **goals** (1): 005
 - **gps** (1): 002
+- **grocery-shop** (1): 007
 - **hostel** (1): 003
+- **hot-water-flask** (1): 013
+- **hotel-balcony** (1): 008
+- **instant-noodles** (1): 009
+- **karaoke** (1): 012
+- **laughing** (1): 012
+- **life-report** (1): 006
 - **loneliness** (1): 003
-- **money** (1): 001
-- **road-trip** (1): 002
+- **loophole** (3): 009, 010, 013
+- **lucky-draw** (1): 007
+- **lullaby** (1): 008
+- **mom** (1): 011
+- **money** (5): 001, 004, 006, 007, 011
+- **mookata** (2): 007, 010
+- **mookata-restaurant** (1): 010
+- **mountain-homestay** (2): 005, 013
+- **new-year** (4): 004, 005, 007, 011
+- **notebook** (1): 005
+- **phone-addiction** (1): 009
+- **pillow** (1): 008
+- **projector** (1): 006
+- **raft-house** (1): 006
+- **rental-room** (1): 009
+- **resolutions** (1): 005
+- **rice-soup** (1): 012
+- **road-trip** (2): 002, 011
+- **roommates** (1): 009
+- **score** (1): 012
 - **sea** (1): 002
-- **snacks** (1): 001
+- **seaside** (1): 008
+- **singing** (1): 012
+- **sleep** (2): 006, 008
+- **slides** (1): 006
+- **snacks** (2): 001, 011
+- **snail-documentary** (1): 008
+- **socks** (1): 013
 - **sunrise** (1): 002
 - **theory** (1): 003
-- **who-pays** (1): 001
+- **who-pays** (7): 001, 004, 007, 008, 010, 011, 012
+- **winter-trip** (1): 013
+- **work** (1): 010
+- **year-end** (1): 006
 
 ## Best performing (by views)
 
-1. 001-2026-12-09-seven-eleven-2am - 5,650 views / 66 likes / 0 saves
-2. 002-2026-12-09-road-trip-gps - 1,967 views / 12 likes / 0 saves
-3. 003-2026-12-12-fast-reply-theory - 653 views / 13 likes / 0 saves
+1. 001-2026-12-09-seven-eleven-2am - 11,966 views / 151 likes / 0 saves
+2. 002-2026-12-09-road-trip-gps - 4,533 views / 45 likes / 0 saves
+3. 004-2026-12-16-countdown-300-budget - 4,460 views / 88 likes / 2 saves
+4. 008-2026-12-18-who-sleeps-first-pays - 4,276 views / 35 likes / 0 saves
+5. 006-2026-12-16-life-report-2026 - 1,096 views / 19 likes / 1 saves
+6. 003-2026-12-12-fast-reply-theory - 973 views / 15 likes / 0 saves
+7. 007-2026-12-18-gift-exchange-200 - 513 views / 8 likes / 0 saves
+8. 010-2026-12-18-first-to-talk-work-pays - 433 views / 3 likes / 0 saves
+9. 005-2026-12-16-new-year-goals-copy - 384 views / 5 likes / 0 saves
+10. 009-2026-12-18-first-to-grab-phone - 167 views / 1 likes / 0 saves
 
 ## Lines already used
 
@@ -72,3 +139,134 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - ก็… เหงาจริงแหละ
 - เออ… เหมือนกันแหละ
 - แต่นายทักมาตอนตีสอง นายเหงากว่า
+
+### 004-2026-12-16-countdown-300-budget - งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด
+- เคาท์ดาวน์ปีนี้ งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด!
+- สามร้อย ทั้งคืนเคาท์ดาวน์เนี่ยนะ
+- เกินได้ แต่ห้ามให้อีกคนจับได้
+- แปลว่านายเกินไปแล้วแน่นอน
+- ว่าแต่… นายหายไปไหนมาตั้งนาน
+- ไปห้องน้ำ
+- สาม… สอง… หนึ่ง…
+- เดี๋ยว… นายก็ซื้อพลุมาให้เราเหรอ
+- ห้าร้อย… เกินงบเหมือนกันนั่นแหละ
+- ปีใหม่ทั้งที… เกินงบเพื่อนเรา ก็คุ้มแหละ
+- งั้นหารสอง… ยกเว้นปลาหมึกสามไม้ของนาย
+
+### 005-2026-12-16-new-year-goals-copy - เป้าหมายปีใหม่ 20 ข้อ… เดี๋ยวนะ อันนี้ของปีที่แล้วนี่
+- เป้าหมายปีใหม่ ยี่สิบข้อ ทำได้แน่นอน!
+- ข้อแรก… ตื่นหกโมงทุกวัน
+- ตอนนี้ตีสองนะ
+- ข้อสอง เก็บเงินเดือนละห้าพัน
+- ข้อสาม ลดห้ากิโล ข้อสี่ เลิกกาแฟ
+- เดี๋ยวนะ… นายรู้ได้ไง
+- โน้ตปีที่แล้วของนาย ตรงทุกข้อ
+- อันนี้ปีก่อนโน้น… ลายมือนาย!
+- …ก็ลอกของตัวเองมาทุกปีแหละ
+- งั้นปีหน้าข้อเดียวพอ… ยังนั่งด้วยกันครบอีกปี
+- ได้… ข้อนี้เราลอกด้วย
+
+### 006-2026-12-16-life-report-2026 - ผลประกอบการชีวิตปีนี้ของเพื่อน… ขาดทุนยับ
+- ผลประกอบการชีวิตแบงค์ปีนี้… ขาดทุนยับ!
+- ใครให้นายเปิดประชุมตอนตีสอง
+- สไลด์หนึ่ง เงินเก็บ ดิ่งเหวตั้งแต่มีนา
+- มีนาเปลี่ยนมือถือ นั่นคือการลงทุน
+- สไลด์สอง KPI การนอน เป้าแปดชั่วโมง ทำได้สี่
+- แล้วใครโทรมาตอนตีสองทุกคืนล่ะ
+- …ไม่ใช่ประเด็น สไลด์สุดท้าย ช่องกำไร
+- …มีเพื่อนนั่งฟังจนตีสอง
+- …งั้นขอดูสไลด์ของนายบ้าง
+- ของเรา… เป็นความลับบริษัท!
+
+### 007-2026-12-18-gift-exchange-200 - แลกของขวัญงบสองร้อย ใครได้ของห่วยสุด เลี้ยงหมูกระทะ
+- งบสองร้อย ใครได้ของห่วยสุด เลี้ยงหมูกระทะ!
+- แลกของขวัญสองคน หน้าร้านของชำตอนตีสอง
+- ห่อเราชนะขาด ผูกโบว์เองกับมือ
+- ส่วนห่อเรา… ตั้งใจซื้อห่วยที่สุดในร้าน
+- จับฉลาก! หลับตาหยิบ ห้ามโกง
+- เดี๋ยว ๆ ห่อนี้… ทำไมหน้าตาคุ้น ๆ
+- ไม้แขวนเสื้อ กับถุงเท้าข้างเดียว! ห่วยสุด แบงค์เลี้ยง!
+- …ก็ดี เหลืออีกร้อยแปดสิบ กะเลี้ยงนายอยู่แล้ว
+- แบงค์…
+- งั้นเพิ่มชุดทะเลนะ!
+
+### 008-2026-12-18-who-sleeps-first-pays - ใครหลับก่อน คนนั้นจ่ายค่าโรงแรม
+- ใครหลับก่อน
+- คนนั้นจ่ายค่าโรงแรม!
+- ตกลง เราไม่ง่วงเลย
+- เปิดเพลงกล่อมเด็กละ ฟังด้วยกัน
+- นายเปิดให้ตัวเองฟังมากกว่า
+- เปิดสารคดีหอยทากต่อ… สามชั่วโมง
+- แบงค์… แบงค์…
+- เย้! แบงค์หลับ!
+- ลืมตาอยู่
+- นายพูดกับหมอนมาสิบนาทีแล้ว
+- …งั้นใครตื่นก่อน จ่าย!
+
+### 009-2026-12-18-first-to-grab-phone - ใครหยิบมือถือก่อน ล้างจานทั้งอาทิตย์
+- ใครหยิบมือถือก่อน
+- ล้างจานทั้งอาทิตย์!
+- ง่าย เราไม่ติดมือถือ
+- ไม่ดู… ไม่ดู…
+- ของนายสั่นสามรอบแล้วนะ
+- อาจเป็นแม่ หรือแฟน หรือโปรเกม
+- นายไม่มีแฟน
+- เดี๋ยว…
+- มือถือเราอยู่ในมือนาย!
+- ก็นายบอกห้ามหยิบมือถือ… ตัวเอง
+- …จานกองนั้น ของนายแล้ว
+
+### 010-2026-12-18-first-to-talk-work-pays - ใครพูดเรื่องงานก่อน เลี้ยงหมูกระทะ
+- ใครพูดเรื่องงานก่อน
+- เลี้ยงหมูกระทะมื้อนี้!
+- ได้ เรื่องงานไม่มีในหัวเลย
+- เนื้อชิ้นนี้ สุกแบบ… ส่งงานทันเดดไลน์
+- นั่นเรื่องงาน นายแพ้
+- ไม่! เดดไลน์คือเรื่องชีวิต
+- หัวหน้าทักมาพอดี
+- แบงค์พูดคำว่าหัวหน้า! แพ้!
+- …หัวหน้าทักมาชวน
+- กินหมูกระทะ
+- งั้นเรียกมาจ่ายเลย
+
+### 011-2026-12-18-priciest-pick-pays-gas - ใครหยิบแพงสุด จ่ายค่าน้ำมันทั้งทริป
+- ใครหยิบแพงสุด
+- จ่ายค่าน้ำมันทั้งทริป!
+- เราเอาน้ำเปล่าขวดเดียว
+- เราก็… ขนมห่อเล็ก ๆ
+- ใต้ห่อนั้นมีอะไร
+- ไม่มี! ตะกร้าว่างเปล่า!
+- งั้นเราขอเพิ่มอันเดียว
+- กระเช้าของฝาก!
+- แบงค์แพงสุด จ่าย!
+- …ของฝากแม่นาย
+- บอกว่านายคิดถึง
+- …ทริปหน้า เราจ่ายเอง
+
+### 012-2026-12-18-lowest-karaoke-score-pays - ใครคะแนนต่ำสุด เลี้ยงข้าวต้มตีสอง
+- ใครคะแนนต่ำสุด
+- เลี้ยงข้าวต้มตีสอง!
+- ไม่ร้อง
+- กลัวแพ้ใช่ไหม ฟังเสียงคอนเสิร์ตก่อน
+- โอ้… โฮ… โอ้!
+- ห้าสิบสองคะแนน
+- เครื่องเสีย! ตาแบงค์!
+- ลา… ลา… ลา…
+- ฮ่าฮ่าฮ่า! หน้านิ่งมาก! ฮ่าฮ่า!
+- …ร้อยคะแนน
+- เครื่องนับเสียงหัวเราะนาย
+- …งั้นข้าวต้มนี้ เครื่องเลี้ยง
+
+### 013-2026-12-18-first-to-grab-blanket-boils-water - ใครห่มผ้าก่อน ลุกไปต้มน้ำ
+- ใครห่มผ้าก่อน
+- ลุกไปต้มน้ำ!
+- สิบองศาเอง… ไม่หนาวเลย
+- ฟันนายกระทบกัน เป็นจังหวะเพลงเลยนะ
+- นายก็ตัวสั่น จนเตียงสั่น
+- นี่คือการเต้น!
+- แล้วที่กอดอยู่ใต้เสื้อ คืออะไร
+- กระติกน้ำร้อน…
+- แต่ไม่ใช่ผ้าห่ม!
+- งั้นเราก็ไม่แพ้
+- ใส่ถุงเท้าสามชั้น
+- …แบ่งกระติกกันไหม

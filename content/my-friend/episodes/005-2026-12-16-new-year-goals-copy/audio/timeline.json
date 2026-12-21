@@ -1,0 +1,181 @@
+{
+  "total": 36.82,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-goals.png",
+      "image_prompt": "Close-up of Kong wrapped in a thick knitted blanket and a wool beanie squashed over his afro, proudly holding up a small open notebook full of scribbled lines (no readable writing) like a trophy, chin up, eyes shining, huge confident grin; warm amber lantern light on his face, cool teal misty night behind. Bank small and blurred in the background. Kong's face centered in the middle third, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะใกล้ ห่มผ้าห่มถักหนา ๆ ใส่หมวกไหมพรมกดทับทรงแอฟโฟร ชูสมุดเล่มเล็กที่เปิดอยู่ เต็มไปด้วยเส้นขีดเขียน (อ่านไม่ออก) เหมือนชูถ้วยรางวัล เชิดคาง ตาเป็นประกาย ยิ้มกว้างมั่นใจสุด ๆ แสงตะเกียงสีอำพันอุ่นส่องหน้า ด้านหลังเป็นกลางคืนหมอกสีเขียวอมฟ้าเย็น แบงค์ตัวเล็กเบลออยู่ด้านหลัง หน้าก้องอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "เป้าหมายปีใหม่ ยี่สิบข้อ ทำได้แน่นอน!",
+      "cards": [
+        "เป้าหมายปีใหม่",
+        "ยี่สิบข้อ ทำได้แน่นอน!"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.06,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "kong-first",
+      "speaker": "kong",
+      "image": "images/02-kong-reads.png",
+      "image_prompt": "Medium shot of Kong standing up on the wooden porch, blanket draped like a cape, reading from the notebook like a solemn speech, one finger raised, eyes closed with pride; the brass kerosene lantern glowing on the table below him, misty pine silhouettes behind. Upper body centered, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะกลาง ยืนบนระเบียงไม้ ผ้าห่มคลุมเหมือนเสื้อคลุมฮีโร่ อ่านจากสมุดเหมือนกล่าวสุนทรพจน์ ชูนิ้วหนึ่งนิ้ว หลับตาอย่างภูมิใจ ตะเกียงน้ำมันทองเหลืองเรืองแสงบนโต๊ะด้านล่าง เงาต้นสนในหมอกด้านหลัง ครึ่งตัวบนอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "ข้อแรก… ตื่นหกโมงทุกวัน",
+      "cards": [
+        "ข้อแรก…",
+        "ตื่นหกโมงทุกวัน"
+      ],
+      "audio": "01-kong-first.mp3",
+      "start": 4.36,
+      "end": 7.24,
+      "align": "01-kong-first.align.json"
+    },
+    {
+      "id": "bank-2am",
+      "speaker": "bank",
+      "image": "images/03-bank-flat.png",
+      "image_prompt": "Close-up reaction of Bank huddled in a blanket up to his chin, holding a steaming enamel mug, completely deadpan, half-closed eyes staring at Kong off-screen; a little breath mist in front of his face, amber lantern light on one cheek, cool teal moonlight on the other. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ (ช็อตรีแอคชัน) ห่มผ้าห่มถึงคาง ถือแก้วสังกะสีเคลือบมีไอร้อน หน้านิ่งสนิท ตาครึ่งปิดจ้องก้องที่อยู่นอกเฟรม มีไอลมหายใจจาง ๆ หน้าใบหน้า แสงตะเกียงอำพันที่แก้มข้างหนึ่ง แสงจันทร์สีเขียวอมฟ้าเย็นอีกข้าง หน้าอยู่กลางภาพ",
+      "text": "ตอนนี้ตีสองนะ",
+      "cards": [
+        "ตอนนี้ตีสองนะ"
+      ],
+      "audio": "02-bank-2am.mp3",
+      "start": 7.54,
+      "end": 9.06,
+      "align": "02-bank-2am.align.json"
+    },
+    {
+      "id": "kong-second",
+      "speaker": "kong",
+      "image": "images/04-kong-money.png",
+      "image_prompt": "Close-up of Kong ignoring the comment, licking his thumb and flipping the notebook page with dramatic flair, eyebrows raised high, lips pursed confidently; a pile of empty snack wrappers (no logos) beside him on the table, amber lantern light. Face centered in the middle third.",
+      "image_prompt_th": "ก้องระยะใกล้ ทำเป็นไม่ได้ยิน เลียนิ้วโป้งแล้วพลิกหน้าสมุดอย่างอลังการ เลิกคิ้วสูง เม้มปากมั่นใจ ข้าง ๆ บนโต๊ะมีกองซองขนมเปล่า (ไม่มีโลโก้) แสงตะเกียงสีอำพัน หน้าอยู่ช่วงกลางภาพ",
+      "text": "ข้อสอง เก็บเงินเดือนละห้าพัน",
+      "cards": [
+        "ข้อสอง",
+        "เก็บเงินเดือนละห้าพัน"
+      ],
+      "audio": "03-kong-second.mp3",
+      "start": 9.36,
+      "end": 12.0,
+      "align": "03-kong-second.align.json"
+    },
+    {
+      "id": "bank-predicts",
+      "speaker": "bank",
+      "image": "images/05-bank-predicts.png",
+      "image_prompt": "Medium close-up of Bank, not even looking at Kong, eyes on the dark misty valley, counting on his fingers lazily as he recites, perfectly bored expression; lantern glow from the side, pine silhouettes and mist behind. Face centered.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ ไม่หันมองก้องเลย ตามองหุบเขามืดมีหมอก นับนิ้วอย่างขี้เกียจขณะพูด สีหน้าเบื่อสุด ๆ แสงตะเกียงจากด้านข้าง เงาต้นสนและหมอกด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "ข้อสาม ลดห้ากิโล ข้อสี่ เลิกกาแฟ",
+      "cards": [
+        "ข้อสาม ลดห้ากิโล",
+        "ข้อสี่ เลิกกาแฟ"
+      ],
+      "audio": "04-bank-predicts.mp3",
+      "start": 12.3,
+      "end": 16.46,
+      "align": "04-bank-predicts.align.json"
+    },
+    {
+      "id": "kong-shock",
+      "speaker": "kong",
+      "image": "images/06-kong-shock.png",
+      "image_prompt": "Extreme close-up of Kong frozen in shock, mouth open, eyes huge, clutching the notebook to his chest protectively, beanie slipping off his afro; warm amber light on his face, cool teal background. Face centered.",
+      "image_prompt_th": "ก้องระยะใกล้มาก ค้างตกใจ อ้าปาก ตาโตมาก กอดสมุดแนบอกเหมือนปกป้อง หมวกไหมพรมเลื่อนหลุดจากทรงแอฟโฟร แสงอำพันอุ่นบนหน้า ฉากหลังสีเขียวอมฟ้าเย็น หน้าอยู่กลางภาพ",
+      "text": "เดี๋ยวนะ… นายรู้ได้ไง",
+      "cards": [
+        "เดี๋ยวนะ…",
+        "นายรู้ได้ไง"
+      ],
+      "audio": "05-kong-shock.mp3",
+      "start": 16.76,
+      "end": 19.08,
+      "align": "05-kong-shock.align.json"
+    },
+    {
+      "id": "bank-old-notebook",
+      "speaker": "bank",
+      "image": "images/07-bank-old-notebook.png",
+      "image_prompt": "Two-shot: Bank calmly pulls a worn, dog-eared old notebook out from under his blanket and holds it open next to Kong's new notebook; the two open pages look like the same scribbled list (no readable writing). Kong leans in, squinting. Lantern light between them, misty night behind. Both faces in the middle third.",
+      "image_prompt_th": "สองคน: แบงค์ดึงสมุดเก่ามุมยับ ๆ ออกมาจากใต้ผ้าห่มอย่างใจเย็น แล้วเปิดวางเทียบข้างสมุดเล่มใหม่ของก้อง สองหน้าที่เปิดดูเป็นรายการขีดเขียนแบบเดียวกัน (อ่านไม่ออก) ก้องโน้มตัวเข้ามาหรี่ตามอง แสงตะเกียงอยู่ระหว่างทั้งคู่ กลางคืนหมอกด้านหลัง หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "โน้ตปีที่แล้วของนาย ตรงทุกข้อ",
+      "cards": [
+        "โน้ตปีที่แล้วของนาย",
+        "ตรงทุกข้อ"
+      ],
+      "audio": "06-bank-old-notebook.mp3",
+      "start": 19.38,
+      "end": 22.18,
+      "align": "06-bank-old-notebook.align.json"
+    },
+    {
+      "id": "twist-older-page",
+      "speaker": "kong",
+      "image": "images/08-twist-older-page.png",
+      "image_prompt": "Close-up of Kong having grabbed the old notebook, flipped further back, now pointing triumphantly at an even older yellowed page with a sly, vindicated grin, eyes darting toward Bank; amber lantern light, pages slightly curled. Kong's face centered, notebook held below the face.",
+      "image_prompt_th": "ก้องระยะใกล้ คว้าสมุดเก่ามาได้ พลิกย้อนไปอีก แล้วชี้อย่างได้ใจไปที่หน้ากระดาษที่เก่ากว่าและเหลืองกว่า ยิ้มเจ้าเล่ห์แบบจับได้แล้ว เหลือบตาไปทางแบงค์ แสงตะเกียงสีอำพัน หน้ากระดาษม้วนนิด ๆ หน้าก้องอยู่กลางภาพ สมุดอยู่ต่ำกว่าหน้า",
+      "text": "อันนี้ปีก่อนโน้น… ลายมือนาย!",
+      "cards": [
+        "อันนี้ปีก่อนโน้น…",
+        "ลายมือนาย!"
+      ],
+      "audio": "07-twist-older-page.mp3",
+      "start": 22.48,
+      "end": 25.76,
+      "align": "07-twist-older-page.align.json"
+    },
+    {
+      "id": "bank-caught",
+      "speaker": "bank",
+      "image": "images/09-bank-caught.png",
+      "image_prompt": "Close-up of Bank caught: deadpan face cracking, eyes sliding sideways away from Kong, slowly pulling the blanket up over his mouth in embarrassment; breath mist, amber light on his cheeks, teal moonlight behind. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ โดนจับได้ หน้านิ่งเริ่มแตก ตาเหลือบหลบไปด้านข้าง ค่อย ๆ ดึงผ้าห่มขึ้นมาปิดปากอย่างเขิน ๆ มีไอลมหายใจ แสงอำพันบนแก้ม แสงจันทร์สีเขียวอมฟ้าด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "…ก็ลอกของตัวเองมาทุกปีแหละ",
+      "cards": [
+        "…ก็ลอกของตัวเอง",
+        "มาทุกปีแหละ"
+      ],
+      "audio": "08-bank-caught.mp3",
+      "start": 26.06,
+      "end": 28.22,
+      "align": "08-bank-caught.align.json"
+    },
+    {
+      "id": "kong-honest",
+      "speaker": "kong",
+      "image": "images/10-wide-porch.png",
+      "image_prompt": "Wide shot from behind and slightly above: the two friends sitting shoulder to shoulder on the edge of the wooden porch under one shared blanket, two notebooks closed on the step beside them, the small lantern glowing between them, a vast misty valley under a moonlit sky full of faint stars ahead. Figures in the middle third, sky above.",
+      "image_prompt_th": "ภาพกว้างจากด้านหลังมุมสูงเล็กน้อย สองเพื่อนนั่งไหล่ชนไหล่ที่ขอบระเบียงไม้ ห่มผ้าห่มผืนเดียวกัน สมุดสองเล่มปิดวางบนขั้นบันไดข้าง ๆ ตะเกียงเล็กเรืองแสงอยู่ระหว่างทั้งคู่ ข้างหน้าเป็นหุบเขาหมอกกว้างใต้ท้องฟ้าแสงจันทร์มีดาวจาง ๆ เต็มฟ้า ทั้งสองอยู่ช่วงกลางภาพ ท้องฟ้าด้านบน",
+      "text": "งั้นปีหน้าข้อเดียวพอ… ยังนั่งด้วยกันครบอีกปี",
+      "cards": [
+        "ปีหน้าข้อเดียวพอ…",
+        "ยังนั่งด้วยกันครบอีกปี"
+      ],
+      "audio": "09-kong-honest.mp3",
+      "start": 28.52,
+      "end": 32.44,
+      "align": "09-kong-honest.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "bank",
+      "image": "images/11-bank-button.png",
+      "image_prompt": "Close-up of Bank, back to deadpan with the tiniest hidden smile, already scribbling Kong's one-line goal into his own old notebook without looking up; Kong's soft-focused delighted face at the edge of frame; amber lantern light, misty teal night behind. Bank's face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ กลับมาหน้านิ่งแต่แอบยิ้มนิดเดียว กำลังจดเป้าหมายข้อเดียวของก้องลงสมุดเก่าของตัวเองโดยไม่เงยหน้า หน้าก้องที่ดีใจเบลออยู่ริมภาพ แสงตะเกียงอำพัน กลางคืนหมอกสีเขียวอมฟ้าด้านหลัง หน้าแบงค์อยู่กลางภาพ",
+      "text": "ได้… ข้อนี้เราลอกด้วย",
+      "cards": [
+        "ได้…",
+        "ข้อนี้เราลอกด้วย"
+      ],
+      "audio": "10-button.mp3",
+      "start": 32.74,
+      "end": 35.62,
+      "align": "10-button.align.json"
+    }
+  ]
+}

@@ -15,7 +15,22 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-18",
+      "time": "21:00",
+      "url": "https://youtu.be/xl6AvuN0BbQ",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-094903-story-th",
+      "checked_at": "2026-12-18T21:23+07:00",
+      "verified": "live"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #4: เจ้านายทักมาตีสองว่า \"ว่างไหม\"",

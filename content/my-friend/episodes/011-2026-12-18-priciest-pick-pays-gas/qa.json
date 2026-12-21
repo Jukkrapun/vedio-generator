@@ -1,0 +1,279 @@
+{
+  "at": "2026-12-19T02:05+07:00",
+  "video": "011-2026-12-18-priciest-pick-pays-gas-image.mp4",
+  "score": 7.2,
+  "summary": "จุดแข็งคือกติกาชัดตั้งแต่เฟรมแรก หน้าใหญ่สว่าง และหักมุม \"ของฝากแม่นาย\" อบอุ่นและปิดปมได้จริง ปัญหาใหญ่สุดคือภาพ kong-empty-basket ที่กระป๋องใต้เสื้อดูเป็นหน้าอกผู้หญิง แถมเป็นภาพกว้างตัวเล็ก มุกซ่อนของจึงอ่านผิด ต้องทำภาพใหม่ก่อนลง",
+  "bad": 2,
+  "warn": 8,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "27.5s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.7 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 87% · ได้ยิน: ใครหยิบแพงสุด จ่ายค่าน้ RIGHT THRiF เราเอาน้ำเปล่าขวดเดียว เราก็ ขนมหอเล็ก เล็ก ใต้หอนั้นมีอะไร ไม่มี ตะก้าวว่างเปล่า งั้น เราขอเพิ่มอันเดียว กระเช้าของฝาก แบ้น",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ใน 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "\"ใครหยิบแพงสุด\" จบที่ 1.58s หน้าก้องใหญ่สว่าง ถือหัวจ่ายส้ม มี title กติกาเต็มบนจอ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ใน 3 วินาที",
+      "status": "ok",
+      "segment": "bank-hears-rule",
+      "detail": "กติกาครบที่ 3.56s และ title บอกครบตั้งแต่ต้น คนดูรอว่าใครจะเสียเงิน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "เปลี่ยนภาพทุก 3-5 วินาที",
+      "status": "ok",
+      "segment": "",
+      "detail": "12 ภาพใน 27.5s เฉลี่ยราว 2.3s ต่อภาพ สลับคนพูดกับรีแอคชันดี",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม/มุกปิด",
+      "status": "ok",
+      "segment": "twist-for-mom",
+      "detail": "หักมุมที่ราว 20s (73%) ของที่ทำให้แพ้คือของฝากแม่ก้อง แล้วก้องยอมคืนกระป๋องทองใน button ปิดปมครบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนเข้ากับซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "กวนกันแบบเพื่อนสนิท ภาษาสุภาพ มีช่วงจริงใจสั้น ๆ ตอนท้าย",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนก่อนหน้า",
+      "status": "warn",
+      "segment": "bank-water",
+      "detail": "ใกล้ตอน 001 (ใครหยิบเยอะสุด คนนั้นจ่าย) ทั้งกติกาหยิบของและมุกแบงค์ถือน้ำขวดเดียว แต่จุดหักมุมกับสถานที่ต่างกัน",
+      "fix": "ลงได้ แต่เว้นระยะจากตอนเดิมพันอื่น ถ้าจะแก้บทให้เปลี่ยนน้ำเปล่าเป็นของถูกอย่างอื่น เช่น ลูกอมเม็ดเดียว (ต้องทำเสียงและภาพใหม่)",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพสื่อผิดความหมาย",
+      "status": "bad",
+      "segment": "kong-empty-basket",
+      "detail": "กระป๋องใต้เสื้อนูนเป็นสองลูก มีร่องตรงกลางและเสื้อปริ ดูเป็นหน้าอกผู้หญิง ไม่ใช่กระป๋องกลมใบเดียว เสี่ยงดูล่อแหลมและมุกเสีย",
+      "fix": "ทำภาพใหม่ ให้เป็นแผ่นกลมแบนใบเดียวที่หน้าท้อง เห็นขอบทองโผล่จากชายเสื้อ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ขนาดช็อต",
+      "status": "bad",
+      "segment": "kong-empty-basket",
+      "detail": "สั่ง close-up แต่ได้ภาพกว้างเต็มตัว หน้าก้องเล็ก พื้นปั๊มว่างเกือบครึ่งล่าง จังหวะตื่นตระหนกจึงอ่อนบนมือถือ",
+      "fix": "ทำภาพใหม่เป็นครึ่งตัว หน้าใหญ่ในครึ่งบน ตะกร้าว่างอยู่ใต้หน้า",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ชุดตัวละครต่อเนื่อง",
+      "status": "warn",
+      "segment": "hamper-reveal",
+      "detail": "แบงค์ใส่กางเกงยีนส์ดำและมีสายสะพายดำใน bank-water แต่ตั้งแต่ hamper-reveal เป็นกางเกงขาสั้นสีกากีและไม่มีสายสะพาย ส่วน bank-hears-rule เป็นเสื้อแขนยาว ขณะที่ภาพอื่นแขนสั้น",
+      "fix": "ถ้ามีโควตา ทำ bank-hears-rule, bank-water และ bank-one-more ใหม่ให้แขนสั้น ไม่มีสายสะพาย ในเฟรมจริงแทบไม่เห็นกางเกงดำ จึงไม่บล็อกการลง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "พร็อพต่อเนื่อง (กระป๋องทอง)",
+      "status": "warn",
+      "segment": "kong-you-pay",
+      "detail": "กระป๋องที่ซ่อนใต้เสื้อหายไป เสื้อก้องแบนปกติทั้งใน kong-you-pay และ kong-melts แล้วกลับมาใน button",
+      "fix": "ยอมรับได้เพราะตัดเร็ว ถ้าทำภาพใหม่ให้มีรอยนูนกลมแบนใบเดียวใต้เสื้อ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ นิ้ว ใบหน้า",
+      "status": "warn",
+      "segment": "button",
+      "detail": "ไม่พบมือหรือหน้าที่ผิดชัดเจนในภาพอื่น แต่ button ก้องใส่นาฬิกาขาวทั้งสองข้อมือ ทั้งที่ภาพอื่นมีข้างเดียว",
+      "fix": "ให้คนซูมตรวจมือใน hook, kong-melts และ button อีกครั้ง ถ้าทำ button ใหม่ให้เหลือนาฬิกาข้างเดียว",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ใบหน้าตัวละครคงที่",
+      "status": "ok",
+      "segment": "",
+      "detail": "ก้องผมแอฟโร ไฝที่แก้ม เสื้อลายใบไม้ แบงค์หน้ากลม หูใหญ่ ตาแคบ จำได้ทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "warn",
+      "segment": "kong-you-pay",
+      "detail": "ช่องตะกร้าเขียวที่พื้นดูคล้ายตัวอักษร และซองขนมไกล ๆ บางภาพมีลายคล้ายโลโก้ แต่เล็กและอ่านไม่ออก",
+      "fix": "ไม่ต้องแก้ก่อนลง ถ้าทำภาพใหม่ให้สั่งช่องตะกร้าเป็นขีดตั้งเรียบ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ลุคและแสง",
+      "status": "ok",
+      "segment": "",
+      "detail": "ส้ม ม่วงคราม เขียวมะนาวคุมโทนทั้งคลิป หน้าสว่างชัดทุกภาพ และต่างจากตอนล่าสุด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "Hook title บนเฟรมแรก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "ตัวเหลืองขอบดำ 2 บรรทัดบนผมสีเข้ม อ่านง่าย ไม่บังตา อยู่ในเขตปลอดภัย",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย",
+      "status": "warn",
+      "segment": "bank-whats-under",
+      "detail": "ซับอยู่เหนือเขตปุ่มแอปทุกภาพ แต่ตัวค่อนข้างเล็ก และทับซองชมพูกับกระป๋องทองที่เป็นจุดสนใจ ส่วน kong-small-snack ซับทับขอบตะกร้า",
+      "fix": "เพิ่มขนาดซับเล็กน้อย หรือขยับซับของสองช็อตนี้ลงโดยไม่เข้าเขต 420px ล่าง",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอป/เขตปลอดภัย",
+      "status": "warn",
+      "segment": "kong-you-pay",
+      "detail": "กระเช้าชนขอบซ้ายและแขนก้องหลุดขอบขวา ใน bank-one-more โบว์คำใบ้ถูกตัดที่ขอบขวาและอาจโดนปุ่มแอปบัง แต่หน้ายังครบ",
+      "fix": "ลด parallax zoom ของตอนนี้ หรือขยับโบว์ใน bank-one-more เข้าใกล้ไหล่",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงกับคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อคือกติกาจริงในคลิปและมีคนแพ้จริง คำโปรยไม่สปอยล์เรื่องแม่ Facebook มีคำถามชวนเมนต์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ช่วงเวลาลง",
+      "status": "ok",
+      "segment": "",
+      "detail": "เรื่องขับรถกลับบ้านปีใหม่ เหมาะกับช่วง 26 ธ.ค.-3 ม.ค. ตามที่ publish.md แนะนำ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบทั้ง YouTube (Altered content: Yes), TikTok และ Facebook",
+      "fix": "ตอนตั้งเวลา ตรวจว่าป้าย AI ของ Facebook ขึ้นจริง เพราะ Graph API ตั้งให้ไม่ได้",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "YouTube repetitive content",
+      "status": "warn",
+      "segment": "",
+      "detail": "ตอน 007-013 เป็นเดิมพัน \"ใคร... จ่าย/ต้อง...\" ติดกัน เสียงคู่เดิม ความยาวและโครงเปิดคล้ายกัน แต่สถานที่ สี และจุดหักมุมต่างกัน จึงเสี่ยงปานกลาง",
+      "fix": "อย่าลงตอนเดิมพันติดกันทุกคลิป สลับกับซีรีส์อื่นหรือตอนที่เปิดเรื่องแบบอื่น",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "kong-empty-basket",
+      "reason": "รอยนูนใต้เสื้อดูเป็นหน้าอกผู้หญิง และเป็นภาพกว้างตัวเล็กแทน close-up",
+      "prompt_hint": "Waist-up close shot, Kong's head and afro fill the upper half of the frame, no legs, no shoes, no empty floor. His chest is completely flat and skinny. One single flat round disc-shaped gold tin is tucked under the shirt at his belly, low at the waist, with its hard circular edge showing through the fabric and a wide crescent of shiny gold metal sticking out below the shirt hem. Only one bulge, at the stomach, never two rounded shapes, no cleavage-like gap between buttons. He holds the empty lime-green basket tilted toward the camera beside the tin, not covering it."
+    }
+  ]
+}

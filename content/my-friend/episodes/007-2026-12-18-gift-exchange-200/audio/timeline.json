@@ -1,0 +1,194 @@
+{
+  "total": 36.44,
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-rules.png",
+      "image_prompt": "Close-up of Kong standing in front of the half-shuttered grocery shop, holding up two fingers for 'two hundred' in one hand and pointing at the camera with the other, huge hype grin, eyebrows high, like announcing a game show; Bank slightly soft-focus on the wooden bench behind him, deadpan. Warm tungsten bulb above lights Kong's face, mint cooler glow on the side. Kong's face centered in the middle third, hands inside the central area, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะใกล้ ยืนหน้าร้านของชำที่ดึงประตูเหล็กลงครึ่งหนึ่ง มือหนึ่งชูสองนิ้วแทน 'สองร้อย' อีกมือชี้มาที่กล้อง ยิ้มกว้างเว่อร์ เลิกคิ้วสูงเหมือนพิธีกรเกมโชว์ประกาศกติกา แบงค์เบลอเล็กน้อยนั่งหน้านิ่งบนม้านั่งไม้ด้านหลัง หลอดไฟไส้สีเหลืองอุ่นด้านบนส่องหน้าก้อง แสงเขียวมิ้นต์จากตู้แช่ด้านข้าง หน้าก้องอยู่ช่วงกลางภาพ มืออยู่ในพื้นที่ตรงกลาง เว้นที่ว่างด้านบนและล่าง",
+      "text": "งบสองร้อย ใครได้ของห่วยสุด เลี้ยงหมูกระทะ!",
+      "cards": [
+        "งบสองร้อย ใครได้ของห่วยสุด",
+        "เลี้ยงหมูกระทะ!"
+      ],
+      "audio": "00-hook.mp3",
+      "start": 0.3,
+      "end": 4.06,
+      "align": "00-hook.align.json"
+    },
+    {
+      "id": "bank-where",
+      "speaker": "bank",
+      "image": "images/02-bank-bench.png",
+      "same_as": [
+        "hook"
+      ],
+      "image_prompt": "Medium close-up reaction of Bank sitting on the wooden bench under the tin awning, arms crossed, completely deadpan with half-closed eyes, glancing sideways at the half-shuttered grocery shop; a red plastic stool and a bottle-green crate beside him. Warm tungsten bulb from above, mint cooler glow on his cheek. Face centered in the middle third.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ (ช็อตรีแอคชัน) นั่งบนม้านั่งไม้ใต้กันสาดสังกะสี กอดอก หน้านิ่งสนิท ตาครึ่งปิด เหลือบมองร้านของชำที่ดึงประตูเหล็กลงครึ่งหนึ่ง ข้าง ๆ มีเก้าอี้พลาสติกสีแดงกับลังสีเขียวขวด แสงหลอดไฟไส้อุ่นจากด้านบน แสงเขียวมิ้นต์จากตู้แช่ที่แก้ม หน้าอยู่ช่วงกลางภาพ",
+      "text": "แลกของขวัญสองคน หน้าร้านของชำตอนตีสอง",
+      "cards": [
+        "แลกของขวัญสองคน",
+        "หน้าร้านของชำตอนตีสอง"
+      ],
+      "audio": "01-bank-where.mp3",
+      "start": 4.36,
+      "end": 8.12,
+      "align": "01-bank-where.align.json"
+    },
+    {
+      "id": "kong-gift",
+      "speaker": "kong",
+      "image": "images/03-kong-gift.png",
+      "same_as": [
+        "hook"
+      ],
+      "image_prompt": "Close-up of Kong proudly holding up his gift with both hands at chest height: a neat square box wrapped in glossy tomato-red paper with a big shiny gold ribbon bow (no text, no pattern of letters), Kong's eyes closed in smug pride, chin up. Warm tungsten bulb makes the gold ribbon sparkle, mint cooler glow behind. Face and gift centered in the middle third, away from the frame edges.",
+      "image_prompt_th": "ก้องระยะใกล้ ชูของขวัญของตัวเองด้วยสองมือระดับอก เป็นกล่องสี่เหลี่ยมห่อเรียบร้อยด้วยกระดาษมันสีแดงมะเขือเทศ ผูกโบว์ริบบิ้นสีทองเงาวับขนาดใหญ่ (ไม่มีตัวหนังสือ ไม่มีลวดลายตัวอักษร) ก้องหลับตาเชิดคางภูมิใจแบบกวน ๆ หลอดไฟไส้อุ่นทำให้ริบบิ้นทองระยิบ แสงเขียวมิ้นต์จากตู้แช่ด้านหลัง หน้าและของขวัญอยู่ช่วงกลางภาพ ห่างขอบภาพ",
+      "text": "ห่อเราชนะขาด ผูกโบว์เองกับมือ",
+      "cards": [
+        "ห่อเราชนะขาด",
+        "ผูกโบว์เองกับมือ"
+      ],
+      "audio": "02-kong-gift.mp3",
+      "start": 8.42,
+      "end": 11.46,
+      "align": "02-kong-gift.align.json"
+    },
+    {
+      "id": "bank-junk",
+      "speaker": "bank",
+      "image": "images/04-bank-junk.png",
+      "same_as": [
+        "bank-where"
+      ],
+      "image_prompt": "Close-up of Bank on the wooden bench, half-hiding his own gift behind his back and peeking at it: a lumpy, badly wrapped package in a crumpled brown paper bag tied with a single pink rubber band (no text); a tiny sly smug smile at one corner of his mouth, eyes sideways toward the viewer like sharing a secret. Warm tungsten light from above, mint cooler glow on one side. Face and package centered in the middle third.",
+      "image_prompt_th": "แบงค์ระยะใกล้บนม้านั่งไม้ แอบซ่อนของขวัญของตัวเองไว้ข้างหลังครึ่งหนึ่งแล้วแอบมอง เป็นห่อเบี้ยว ๆ ห่อลวก ๆ ด้วยถุงกระดาษสีน้ำตาลยับ ๆ มัดด้วยหนังยางสีชมพูเส้นเดียว (ไม่มีตัวหนังสือ) ยิ้มเจ้าเล่ห์มุมปากนิดเดียว เหลือบตามาทางคนดูเหมือนบอกความลับ แสงหลอดไฟไส้อุ่นจากด้านบน แสงเขียวมิ้นต์ด้านหนึ่ง หน้าและห่อของอยู่ช่วงกลางภาพ",
+      "text": "ส่วนห่อเรา… ตั้งใจซื้อห่วยที่สุดในร้าน",
+      "cards": [
+        "ส่วนห่อเรา…",
+        "ตั้งใจซื้อห่วยที่สุดในร้าน"
+      ],
+      "audio": "03-bank-junk.mp3",
+      "start": 11.76,
+      "end": 15.76,
+      "align": "03-bank-junk.align.json"
+    },
+    {
+      "id": "kong-draw",
+      "speaker": "kong",
+      "image": "images/05-kong-draw.png",
+      "same_as": [
+        "kong-gift",
+        "bank-junk"
+      ],
+      "image_prompt": "Top-down close shot over the wooden bench: Kong's hands shaking a big plain striped plastic shopping bag with both gifts peeking out of it (the glossy tomato-red box with the gold ribbon bow and the lumpy crumpled brown paper bag package with a pink rubber band), Kong's face above it with eyes squeezed shut in dramatic concentration, tongue out. Warm tungsten bulb from above, mint glow on the bench. Bag and face in the central area, away from the edges.",
+      "image_prompt_th": "ช็อตมุมสูงระยะใกล้เหนือม้านั่งไม้ มือก้องเขย่าถุงพลาสติกลายทางใบใหญ่ (ไม่มีตัวหนังสือ) ที่มีของขวัญสองห่อโผล่ออกมา (กล่องห่อกระดาษมันสีแดงมะเขือเทศผูกโบว์ทอง กับห่อถุงกระดาษสีน้ำตาลยับ ๆ มัดหนังยางสีชมพู) หน้าก้องอยู่เหนือถุง หลับตาปี๋ตั้งสมาธิแบบเว่อร์ แลบลิ้น หลอดไฟไส้อุ่นจากด้านบน แสงเขียวมิ้นต์บนม้านั่ง ถุงและหน้าอยู่พื้นที่ตรงกลาง ห่างขอบภาพ",
+      "text": "จับฉลาก! หลับตาหยิบ ห้ามโกง",
+      "cards": [
+        "จับฉลาก!",
+        "หลับตาหยิบ ห้ามโกง"
+      ],
+      "audio": "04-kong-draw.mp3",
+      "start": 16.06,
+      "end": 19.1,
+      "align": "04-kong-draw.align.json"
+    },
+    {
+      "id": "twist-familiar",
+      "speaker": "bank",
+      "image": "images/06-twist-familiar.png",
+      "same_as": [
+        "bank-junk"
+      ],
+      "image_prompt": "Close-up of Bank frozen, holding up the gift he just drew: the same lumpy package in a crumpled brown paper bag tied with a single pink rubber band; his deadpan face cracked into slow horror, eyes widening, mouth a small flat line, a single sweat drop. Warm tungsten bulb from above lights his face clearly, mint cooler glow on the side. Face and package centered in the middle third.",
+      "image_prompt_th": "แบงค์ระยะใกล้ ค้างนิ่ง ชูของขวัญที่เพิ่งจับได้ คือห่อเบี้ยว ๆ ในถุงกระดาษสีน้ำตาลยับ ๆ มัดหนังยางสีชมพูเส้นเดียวห่อเดิม หน้านิ่งค่อย ๆ แตกเป็นสยอง ตาค่อย ๆ โต ปากเป็นเส้นตรงเล็ก ๆ เหงื่อตกหนึ่งหยด หลอดไฟไส้อุ่นจากด้านบนส่องหน้าชัด แสงเขียวมิ้นต์ด้านข้าง หน้าและห่อของอยู่ช่วงกลางภาพ",
+      "text": "เดี๋ยว ๆ ห่อนี้… ทำไมหน้าตาคุ้น ๆ",
+      "cards": [
+        "เดี๋ยว ๆ ห่อนี้…",
+        "ทำไมหน้าตาคุ้น ๆ"
+      ],
+      "audio": "05-twist-familiar.mp3",
+      "start": 19.4,
+      "end": 23.16,
+      "align": "05-twist-familiar.align.json"
+    },
+    {
+      "id": "kong-reveal",
+      "speaker": "kong",
+      "image": "images/07-kong-reveal.png",
+      "same_as": [
+        "twist-familiar",
+        "kong-gift"
+      ],
+      "image_prompt": "Two-shot on the wooden bench under the tin awning: Bank has torn open the crumpled brown paper bag and holds up its contents, one plain wire coat hanger with a single odd grey sock hanging on it; Kong beside him, hugging his own unopened glossy tomato-red box with the gold ribbon bow, pointing at the sock and laughing so hard his eyes are tears. Bank deadpan and defeated. Warm tungsten bulb above, mint cooler glow. Both faces in the middle third, both bodies inside the central 70% of the frame.",
+      "image_prompt_th": "ภาพสองคนบนม้านั่งไม้ใต้กันสาดสังกะสี แบงค์ฉีกถุงกระดาษสีน้ำตาลยับ ๆ ออกแล้วชูของข้างใน เป็นไม้แขวนเสื้อลวดธรรมดาหนึ่งอันมีถุงเท้าสีเทาข้างเดียวห้อยอยู่ ก้องนั่งข้าง ๆ กอดกล่องสีแดงมะเขือเทศผูกโบว์ทองของตัวเองที่ยังไม่แกะ ชี้ไปที่ถุงเท้าแล้วหัวเราะจนน้ำตาไหล แบงค์หน้านิ่งแบบยอมแพ้ หลอดไฟไส้อุ่นด้านบน แสงเขียวมิ้นต์ หน้าทั้งสองอยู่ช่วงกลางภาพ ตัวทั้งคู่อยู่ในพื้นที่ 70% ตรงกลางของเฟรม",
+      "text": "ไม้แขวนเสื้อ กับถุงเท้าข้างเดียว! ห่วยสุด แบงค์เลี้ยง!",
+      "cards": [
+        "ไม้แขวนเสื้อ กับถุงเท้าข้างเดียว!",
+        "ห่วยสุด แบงค์เลี้ยง!"
+      ],
+      "audio": "06-kong-reveal.mp3",
+      "start": 23.46,
+      "end": 28.1,
+      "align": "06-kong-reveal.align.json"
+    },
+    {
+      "id": "bank-honest",
+      "speaker": "bank",
+      "image": "images/08-bank-honest.png",
+      "same_as": [
+        "kong-reveal"
+      ],
+      "image_prompt": "Close-up of Bank looking down at the coat hanger with the single grey sock in his lap, a small quiet genuine smile, eyes soft, shoulders relaxed; the warm tungsten bulb glows above his head with a couple of moths, the mint cooler light softly on his cheek, the empty blue-black village road far behind. Calm honest 2 a.m. moment. Face centered in the middle third.",
+      "image_prompt_th": "แบงค์ระยะใกล้ ก้มมองไม้แขวนเสื้อที่มีถุงเท้าสีเทาข้างเดียวบนตัก ยิ้มเล็ก ๆ เงียบ ๆ แบบจริงใจ ตาอ่อนลง ไหล่ผ่อนคลาย หลอดไฟไส้อุ่นเรืองอยู่เหนือหัวมีแมลงเม่าสองสามตัว แสงเขียวมิ้นต์จากตู้แช่ที่แก้มเบา ๆ ถนนหมู่บ้านว่างเปล่าสีน้ำเงินอมดำอยู่ไกล ๆ ด้านหลัง ช่วงเวลาจริงใจตอนตีสองที่สงบ หน้าอยู่ช่วงกลางภาพ",
+      "text": "…ก็ดี เหลืออีกร้อยแปดสิบ กะเลี้ยงนายอยู่แล้ว",
+      "cards": [
+        "…ก็ดี เหลืออีกร้อยแปดสิบ",
+        "กะเลี้ยงนายอยู่แล้ว"
+      ],
+      "audio": "07-bank-honest.mp3",
+      "start": 28.4,
+      "end": 31.84,
+      "align": "07-bank-honest.align.json"
+    },
+    {
+      "id": "kong-moved",
+      "speaker": "kong",
+      "image": "images/09-kong-moved.png",
+      "same_as": [
+        "kong-gift"
+      ],
+      "image_prompt": "Close-up reaction of Kong, still hugging his glossy tomato-red box with the gold ribbon bow, lips trembling and eyes watery, deeply touched for one second, about to hug Bank. Warm tungsten bulb from above, mint cooler glow on the side. Face centered in the middle third.",
+      "image_prompt_th": "ก้องระยะใกล้ (ช็อตรีแอคชัน) ยังกอดกล่องสีแดงมะเขือเทศผูกโบว์ทองไว้ ปากสั่น ตาแดง ๆ มีน้ำตาคลอ ซึ้งไปหนึ่งวินาที กำลังจะโผกอดแบงค์ หลอดไฟไส้อุ่นจากด้านบน แสงเขียวมิ้นต์ด้านข้าง หน้าอยู่ช่วงกลางภาพ",
+      "text": "แบงค์…",
+      "cards": [
+        "แบงค์…"
+      ],
+      "audio": "08-kong-moved.mp3",
+      "start": 32.14,
+      "end": 33.34,
+      "align": "08-kong-moved.align.json"
+    },
+    {
+      "id": "button",
+      "speaker": "kong",
+      "image": "images/10-kong-button.png",
+      "same_as": [
+        "kong-moved",
+        "bank-honest"
+      ],
+      "image_prompt": "Two-shot on the bench: Kong instantly switched from tears to a greedy grin, holding up a phone with a plain glowing food-delivery style screen (no text, no logo) toward Bank, already ordering; Bank deadpan again, slowly hanging the single grey sock on the wire coat hanger in surrender. Warm tungsten bulb above, mint cooler glow, red plastic stool beside them. Both faces in the middle third, both inside the central 70% of the frame.",
+      "image_prompt_th": "ภาพสองคนบนม้านั่ง ก้องเปลี่ยนจากน้ำตาเป็นยิ้มตะกละทันที ชูมือถือจอสว่างแบบแอปสั่งอาหาร (ไม่มีตัวหนังสือ ไม่มีโลโก้) ไปทางแบงค์ กำลังสั่งอยู่แล้ว แบงค์กลับมาหน้านิ่ง ค่อย ๆ แขวนถุงเท้าสีเทาข้างเดียวบนไม้แขวนเสื้อลวดแบบยอมแพ้ หลอดไฟไส้อุ่นด้านบน แสงเขียวมิ้นต์ เก้าอี้พลาสติกสีแดงข้าง ๆ หน้าทั้งสองอยู่ช่วงกลางภาพ ตัวทั้งคู่อยู่ในพื้นที่ 70% ตรงกลางของเฟรม",
+      "text": "งั้นเพิ่มชุดทะเลนะ!",
+      "cards": [
+        "งั้นเพิ่มชุดทะเลนะ!"
+      ],
+      "audio": "09-button.mp3",
+      "start": 33.64,
+      "end": 35.24,
+      "align": "09-button.align.json"
+    }
+  ]
+}

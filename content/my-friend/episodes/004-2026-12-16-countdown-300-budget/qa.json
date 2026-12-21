@@ -1,0 +1,266 @@
+{
+  "at": "2026-12-16T07:09+07:00",
+  "video": "004-2026-12-16-countdown-300-budget-image.mp4",
+  "score": 7,
+  "summary": "จุดแข็งคือมุก twist ซื้อพลุให้กันพร้อมกันลงตัว มี setup ปลาหมึก/ใบเสร็จแล้ว callback ตอนจบได้ดี ตัวละครตรงชีทครบทุกภาพ และแสงกองไฟ→พลุไม่ซ้ำตอนก่อน ๆ ปัญหาใหญ่สุดคือการครอปแนวตั้งในเรนเดอร์ตัดหน้าก้องออกในช็อตปิด (button) และตัดขอบหน้าทั้งคู่ใน twist ทำให้ reaction ที่ขายมุกหายไป",
+  "bad": 1,
+  "warn": 7,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "37.2s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.4 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 87% · ได้ยิน: เขาดาวปีนี้ งบคนละ 300 ใครเกินงบ คนนั้นจ่ายหมด 300 ทั้งคืนเขาดาวเนี่ยนะ เกินได้ แต่ห้ามให้อีกคนจับได้ แปลว่า นายเกินไปแล้วแน่นอน ว่าแต่ นายหายไปไหนมาตั้งนาน ไปห",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยก้องหน้าตื่นเต้นตบแบงก์ลงขอนไม้ + บรรทัดกติกาทันที ไม่มีอินโทร ภาพอ่านง่ายในจอเล็ก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ใน 3 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "'ใครเกินงบ คนนั้นจ่ายหมด' ตั้งคำถามว่าใครจะเกิน/ใครจ่าย และถูกปิดใน bank-confess",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / punchline",
+      "status": "ok",
+      "segment": "twist-fireworks",
+      "detail": "ทั้งคู่เกินงบเพื่อซื้อพลุให้อีกคน (Ten ที่ ~60–70%) แล้วจริงใจ 1 บรรทัด + แกงปลาหมึกปิดท้าย ตรงโครงของ series",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว",
+      "status": "warn",
+      "segment": "",
+      "detail": "37.2 วิ เกินเป้า 20–35 วิเล็กน้อย",
+      "fix": "ตัด 'ทั้งคืนเคาท์ดาวน์' ใน bank-doubt เหลือ 'สามร้อย… เนี่ยนะ' หรือย่อ kong-honest เหลือ 'เกินงบเพื่อเรา ก็คุ้มแหละ'",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรง series",
+      "status": "ok",
+      "segment": "",
+      "detail": "แซวกันแบบเพื่อน ภาษาสุภาพ (เรา/นาย) จริงใจบรรทัดเดียวแล้วกลับมาแกง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนล่าสุด?",
+      "status": "warn",
+      "segment": "",
+      "detail": "ตั้งใจเป็นภาค 2 ของสูตร 'กติกาเงิน คนแพ้จ่าย' (ตอน 001) แต่สถานที่/แสง/twist ต่างกัน",
+      "fix": "อย่าใช้สูตรกติกาเงินอีกในตอนถัดไปของ series",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องตัวละคร",
+      "status": "ok",
+      "segment": "",
+      "detail": "แบงค์ (เสื้อเชิ้ตฟ้า กระเป๋าสะพาย นาฬิกาดำ+สายแดง) และก้อง (แอฟโฟร ไฝ เสื้อลายใบไม้ แว่นห้อย นาฬิกาขาว) ตรงกันทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของใบเสร็จ",
+      "status": "warn",
+      "segment": "button",
+      "detail": "kong-squid ใบเสร็จโผล่จากกระเป๋ากางเกงขาสั้น แต่ใน button แบงค์ดึงจากกระเป๋าเสื้อ",
+      "fix": "ยอมรับได้ หรือ regen button ให้ดึงจากกระเป๋ากางเกง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "เวลาเที่ยงคืนสมเหตุผล",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "ภาพก่อนนับถอยหลัง (hook, bank-doubt, kong-squid) มีพลุชัด ๆ บนขอบฟ้าแล้ว ทำให้ช่วง countdown ดูไม่ใช่จุดเริ่มพลุ แต่เป็นพลุไกลตามที่ prompt สั่ง",
+      "fix": "ปล่อยได้ ผู้ชมส่วนใหญ่ไม่สังเกต",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ/กายวิภาค",
+      "status": "ok",
+      "segment": "",
+      "detail": "มือในทุกภาพนิ้วครบดูเป็นธรรมชาติ (ตบแบงก์, ป้องปาก, จับพลุ, ดึงใบเสร็จ) ไม่เห็นนิ้วเกิน — ควรให้คนดูซ้ำอีกรอบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "bank-doubt",
+      "detail": "ไม่มีตัวหนังสือ ธนบัตรไม่มีตัวเลข (ใน bank-doubt ดูเป็นธนบัตรสีเขียวแบบต่างชาติ ไม่ตรงกับแบงก์สีม่วงใน hook แต่ไม่ขัดตา)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอป 9:16 ตัด reaction",
+      "status": "bad",
+      "segment": "button",
+      "detail": "ในเฟรมเรนเดอร์ หน้าก้องที่ตกใจ (ขวาของภาพต้นฉบับ) ถูกครอปออกหมด เหลือแค่เสื้อ — reaction ที่ทำให้มุกสุดท้ายขำหายไป",
+      "fix": "regen ภาพให้ก้องอยู่ใกล้กลางกว่านี้ หรือลด parallax zoom/margin ของ segment นี้",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอป 9:16 ตัดหน้า",
+      "status": "warn",
+      "segment": "twist-fireworks",
+      "detail": "หัวแบงค์ชิดขอบซ้ายและหน้าก้องถูกตัดขอบขวาครึ่งหนึ่ง ช็อต twist เสียความชัด",
+      "fix": "regen ให้ทั้งคู่ยืนใกล้กันกลางภาพ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "การครอป hook",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "แบงค์ด้านหลังถูกครอปเหลือครึ่งตัวที่ขอบซ้าย ไม่เสียหายมากเพราะโฟกัสคือก้อง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "อ่านซับ/safe zone",
+      "status": "warn",
+      "segment": "",
+      "detail": "ซับอยู่ล่างกลางภาพ ในเขตปลอดภัย แต่ตัวอักษรค่อนข้างเล็กบนจอมือถือ และบางเฟรมวางทับพื้นที่สว่าง (เสื้อขาวใน bank-confess)",
+      "fix": "เพิ่มขนาดฟอนต์ซับ lower ~15–20% หรือเพิ่ม outline",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เปลี่ยนภาพทุก 3–5 วิ",
+      "status": "ok",
+      "segment": "",
+      "detail": "11 ภาพ / 37 วิ ≈ 3.4 วิต่อภาพ สลับ CU / 2-shot / wide ดี",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด' คือบรรทัด hook จริง ไม่หลอก แคปชัน FB จบด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ YouTube Altered content = Yes, TikTok AI-generated ON, Meta AI info ครบ",
+      "fix": "อย่าลืมกดป้าย AI ใน Meta Business Suite หากโพสต์ FB ด้วยมือ",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยงเนื้อหาซ้ำ (YouTube)",
+      "status": "ok",
+      "segment": "",
+      "detail": "สถานที่ แสง สี เวลา ต่างจาก 001–003 ชัดเจน มีเพียงสูตรกติกาเงินที่คล้าย 001",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "button",
+      "reason": "หน้าก้องที่โดนจับได้ถูกครอปหลุดเฟรมในเรนเดอร์ 9:16",
+      "prompt_hint": "Kong's shocked face fully inside the frame, placed in the right third but at least 15% away from the right edge, both faces within the central 70% width; receipt pulled from Kong's shorts pocket"
+    },
+    {
+      "segment": "twist-fireworks",
+      "reason": "หัวแบงค์และหน้าก้องชิดขอบจนถูกครอปในเรนเดอร์",
+      "prompt_hint": "the two friends stand close together near the center, both heads fully inside the central 70% of the width, generous margin on left and right edges"
+    }
+  ]
+}

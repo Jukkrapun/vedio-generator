@@ -7,32 +7,36 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 | # | Title | Tags | Mode | Status | Length | Results |
 |---|---|---|---|---|---|---|
-| 001-2026-11-22-grown-up-lonely | โตแล้วเหงาเป็นเรื่องปกติ | loneliness, growing-up | image | posted | 17.0s | 0 views / 0 likes / 0 saves |
-| 002-2026-11-22-friends-drift-apart | เพื่อนที่ค่อย ๆ ห่างกันไป | friendship, growing-up | image | posted | 19.2s | 0 views / 0 likes / 0 saves |
-| 003-2026-11-22-slow-is-okay | ช้ากว่าคนอื่นไม่ได้แปลว่าแพ้ | comparison, self-worth | image | posted | 18.7s | 478 views / 18 likes / 0 saves |
-| 004-2026-11-22-living-alone | อยู่คนเดียวไม่ได้แปลว่าเหงา | living-alone, loneliness | image | posted | 20.8s | 1,094 views / 28 likes / 0 saves |
-| 005-2026-11-22-overthinking-2am | คิดมากตอนตีสอง | overthinking, sleep | image | posted | 18.9s | 0 views / 0 likes / 0 saves |
-| 006-2026-11-24-no-need-to-arrive-together | ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร | comparison, friendship, reframe | image | posted | 22.3s | 983 views / 15 likes / 0 saves |
-| 007-2026-11-24-not-good-enough-3-things | 3 เรื่องที่อยากบอกตัวเองในวันที่รู้สึกไม่เก่งพอ | self-doubt, signs-list | image | posted | 23.1s | 7 views / 0 likes / 0 saves |
-| 008-2026-11-24-one-bad-day | อย่ารีบตัดสินชีวิตตัวเองจากวันที่แย่วันเดียว | bad-day, reframe | image | posted | 21.6s | 989 views / 18 likes / 0 saves |
-| 009-2026-11-24-just-holding-on | บางช่วงของชีวิต แค่ประคองตัวเองให้ไหวก็เก่งแล้ว | tired, reframe | image | posted | 17.8s | 663 views / 10 likes / 0 saves |
-| 010-2026-11-24-start-again-small-steps | คิดถึงบ้าน แปลว่าเรายังมีที่ให้กลับไป | homesick, family, reframe | image | posted | 19.0s | 959 views / 22 likes / 0 saves |
+| 001-2026-11-22-grown-up-lonely | โตแล้วเหงาเป็นเรื่องปกติ | loneliness, growing-up | image | posted | 17.0s | 104 views / 4 likes / 0 saves |
+| 002-2026-11-22-friends-drift-apart | เพื่อนที่ค่อย ๆ ห่างกันไป | friendship, growing-up | image | posted | 19.2s | 111 views / 4 likes / 0 saves |
+| 003-2026-11-22-slow-is-okay | ช้ากว่าคนอื่นไม่ได้แปลว่าแพ้ | comparison, self-worth | image | posted | 18.7s | 563 views / 25 likes / 0 saves |
+| 004-2026-11-22-living-alone | อยู่คนเดียวไม่ได้แปลว่าเหงา | living-alone, loneliness | image | posted | 20.8s | 355 views / 14 likes / 0 saves |
+| 005-2026-11-22-overthinking-2am | คิดมากตอนตีสอง | overthinking, sleep | image | posted | 18.9s | 106 views / 8 likes / 0 saves |
+| 006-2026-11-24-no-need-to-arrive-together | ชีวิตไม่จำเป็นต้องไปถึงเป้าหมายพร้อมใคร | comparison, friendship, reframe | image | posted | 22.3s | 1,094 views / 15 likes / 0 saves |
+| 007-2026-11-24-not-good-enough-3-things | 3 เรื่องที่อยากบอกตัวเองในวันที่รู้สึกไม่เก่งพอ | self-doubt, signs-list | image | posted | 23.1s | 103 views / 0 likes / 0 saves |
+| 008-2026-11-24-one-bad-day | อย่ารีบตัดสินชีวิตตัวเองจากวันที่แย่วันเดียว | bad-day, reframe | image | posted | 21.6s | 1,078 views / 22 likes / 0 saves |
+| 009-2026-11-24-just-holding-on | บางช่วงของชีวิต แค่ประคองตัวเองให้ไหวก็เก่งแล้ว | tired, reframe | image | posted | 17.8s | 770 views / 13 likes / 0 saves |
+| 010-2026-11-24-start-again-small-steps | คิดถึงบ้าน แปลว่าเรายังมีที่ให้กลับไป | homesick, family, reframe | image | posted | 19.0s | 1,075 views / 24 likes / 0 saves |
 | 011-2026-11-26-no-need-to-be-strong-tonight | ไม่ต้องเข้มแข็งทุกวันก็ได้ | tired, self-kindness, reframe | post | rendered | - | - |
-| 012-2026-11-27-nobody-asked | วันนี้เธอเหนื่อยไหม | เหนื่อย, ไม่มีใครถาม, เช็กอินคนดู, ใบเตยพูดกับกล้อง | image | posted | 11.2s | 501 views / 14 likes / 0 saves |
+| 012-2026-11-27-nobody-asked | วันนี้เธอเหนื่อยไหม | เหนื่อย, ไม่มีใครถาม, เช็กอินคนดู, ใบเตยพูดกับกล้อง | image | posted | 11.2s | 611 views / 16 likes / 0 saves |
 | 013-2026-11-28-overthinking-at-night | เรื่องที่คิดตอนตีสอง | overthinking, night, reframe | post | draft | - | - |
 | 014-2026-11-28-slow-money-month | เดือนที่เงินไม่พอ | money, adulting, self-kindness | post | draft | - | - |
 | 015-2026-11-28-tears-not-wasted | น้ำตาที่ไหลไม่ได้สูญเปล่า | crying, letting-go, self-kindness, song-inspired | post | rendered | - | - |
 | 016-2026-11-28-someday-not-today | สักวันที่ยังไม่ใช่วันนี้ | hope, waiting, someday, song-inspired | post | rendered | - | - |
-| 017-2026-12-06-quarter-life-lost | อายุ 25 แล้ว ยังไม่รู้ว่าอยากเป็นอะไร | quarter-life, direction, growing-up, reframe | image | posted | 22.8s | 7 views / 1 likes / 0 saves |
-| 018-2026-12-06-too-tired-to-reply | ไม่มีแรงตอบแชตใคร | social-battery, tired, friendship, reframe | image | posted | 19.4s | 13 views / 1 likes / 0 saves |
-| 019-2026-12-06-parents-getting-older | วันที่เห็นพ่อแม่แก่ลง | family, parents, time, reframe | image | posted | 17.7s | 119 views / 1 likes / 0 saves |
-| 020-2026-12-06-cant-say-no | ปฏิเสธใครไม่เป็น | boundaries, people-pleasing, self-kindness, reframe | image | posted | 22.1s | 0 views / 0 likes / 0 saves |
+| 017-2026-12-06-quarter-life-lost | อายุ 25 แล้ว ยังไม่รู้ว่าอยากเป็นอะไร | quarter-life, direction, growing-up, reframe | image | posted | 22.8s | 460 views / 5 likes / 0 saves |
+| 018-2026-12-06-too-tired-to-reply | ไม่มีแรงตอบแชตใคร | social-battery, tired, friendship, reframe | image | posted | 19.4s | 358 views / 10 likes / 0 saves |
+| 019-2026-12-06-parents-getting-older | วันที่เห็นพ่อแม่แก่ลง | family, parents, time, reframe | image | posted | 17.7s | 125 views / 2 likes / 0 saves |
+| 020-2026-12-06-cant-say-no | ปฏิเสธใครไม่เป็น | boundaries, people-pleasing, self-kindness, reframe | image | posted | 22.1s | 100 views / 3 likes / 0 saves |
 | 021-2026-12-09-homesick | คิดถึงบ้าน หรือคิดถึงการเป็นลูก | family, distance, homesick, reframe | image | posted | 25.3s | 101 views / 1 likes / 0 saves |
 | 022-2026-12-09-sunday-scaries | เย็นวันอาทิตย์ที่ใจหวิว | sunday-scaries, anxiety, weekend, reframe | image | posted | 25.7s | 116 views / 3 likes / 0 saves |
-| 023-2026-12-09-phone-at-3am | ไถมือถือจนตีสาม แล้วใจว่างกว่าเดิม | doomscrolling, phone, sleep, emptiness, reframe | image | posted | 27.8s | 103 views / 5 likes / 0 saves |
-| 024-2026-12-11-birthday-quiet | วันเกิดที่เงียบกว่าที่คิด | birthday, loneliness, self-kindness, adulting, reframe | image | posted | 24.9s | 0 views / 0 likes / 0 saves |
-| 025-2026-12-11-old-photos | เจอรูปเก่า แล้วคิดถึงตัวเองตอนนั้น | nostalgia, old-photos, past-self, self-kindness, reframe | image | rendered | 22.7s | - |
-| 026-2026-12-11-rest-without-guilt | พักได้ โดยไม่ต้องรู้สึกผิด | rest, guilt, productivity, self-kindness, reframe | image | rendered | 23.9s | - |
+| 023-2026-12-09-phone-at-3am | ไถมือถือจนตีสาม แล้วใจว่างกว่าเดิม | doomscrolling, phone, sleep, emptiness, reframe | image | posted | 27.8s | 112 views / 6 likes / 0 saves |
+| 024-2026-12-11-birthday-quiet | วันเกิดที่เงียบกว่าที่คิด | birthday, loneliness, self-kindness, adulting, reframe | image | posted | 24.9s | 109 views / 2 likes / 2 saves |
+| 025-2026-12-11-old-photos | เจอรูปเก่า แล้วคิดถึงตัวเองตอนนั้น | nostalgia, old-photos, past-self, self-kindness, reframe | image | posted | 22.7s | 194 views / 2 likes / 0 saves |
+| 026-2026-12-11-rest-without-guilt | พักได้ โดยไม่ต้องรู้สึกผิด | rest, guilt, productivity, self-kindness, reframe | image | posted | 23.9s | 276 views / 11 likes / 2 saves |
+| 027-2026-12-17-reunion-skip | ไม่อยากไปงานรวมรุ่น ไม่ได้แปลว่าเราแปลก | reunion, introvert, friends, year-end, social-battery, reframe | image | posted | 27.5s | 312 views / 3 likes / 0 saves |
+| 028-2026-12-17-year-recap-lunchbox | ทุกคนโพสต์สรุปปี ของเรามีแต่รูปข้าวกล่อง | year-end, comparison, social-media, ordinary-days, self-worth, reframe | image | rendered | 28.0s | - |
+| 029-2026-12-17-friend-got-the-job | เพื่อนได้งาน เราไม่ได้ | friends, job-hunting, comparison, mixed-feelings, self-compassion, reframe | image | rendered | 26.2s | - |
+| 030-2026-12-17-the-listener | เป็นคนฟังมาตลอด แล้วเรื่องของเราล่ะ | friends, listening, one-sided-friendship, late-night-call, self-worth, reframe | image | rendered | 26.0s | - |
 
 ## Tags
 
@@ -41,25 +45,33 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - **bad-day** (1): 008
 - **birthday** (1): 024
 - **boundaries** (1): 020
-- **comparison** (2): 003, 006
+- **comparison** (4): 003, 006, 028, 029
 - **crying** (1): 015
 - **direction** (1): 017
 - **distance** (1): 021
 - **doomscrolling** (1): 023
 - **emptiness** (1): 023
 - **family** (3): 010, 019, 021
+- **friends** (3): 027, 029, 030
 - **friendship** (3): 002, 006, 018
 - **growing-up** (3): 001, 002, 017
 - **guilt** (1): 026
 - **homesick** (2): 010, 021
 - **hope** (1): 016
+- **introvert** (1): 027
+- **job-hunting** (1): 029
+- **late-night-call** (1): 030
 - **letting-go** (1): 015
+- **listening** (1): 030
 - **living-alone** (1): 004
 - **loneliness** (3): 001, 004, 024
+- **mixed-feelings** (1): 029
 - **money** (1): 014
 - **night** (1): 013
 - **nostalgia** (1): 025
 - **old-photos** (1): 025
+- **one-sided-friendship** (1): 030
+- **ordinary-days** (1): 028
 - **overthinking** (2): 005, 013
 - **parents** (1): 019
 - **past-self** (1): 025
@@ -67,14 +79,17 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - **phone** (1): 023
 - **productivity** (1): 026
 - **quarter-life** (1): 017
-- **reframe** (16): 006, 008, 009, 010, 011, 013, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026
+- **reframe** (20): 006, 008, 009, 010, 011, 013, 017, 018, 019, 020, 021, 022, 023, 024, 025, 026, 027, 028, 029, 030
 - **rest** (1): 026
+- **reunion** (1): 027
+- **self-compassion** (1): 029
 - **self-doubt** (1): 007
 - **self-kindness** (7): 011, 014, 015, 020, 024, 025, 026
-- **self-worth** (1): 003
+- **self-worth** (3): 003, 028, 030
 - **signs-list** (1): 007
 - **sleep** (2): 005, 023
-- **social-battery** (1): 018
+- **social-battery** (2): 018, 027
+- **social-media** (1): 028
 - **someday** (1): 016
 - **song-inspired** (2): 015, 016
 - **sunday-scaries** (1): 022
@@ -82,6 +97,7 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - **tired** (3): 009, 011, 018
 - **waiting** (1): 016
 - **weekend** (1): 022
+- **year-end** (2): 027, 028
 - **เช็กอินคนดู** (1): 012
 - **เหนื่อย** (1): 012
 - **ใบเตยพูดกับกล้อง** (1): 012
@@ -89,16 +105,16 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 
 ## Best performing (by views)
 
-1. 004-2026-11-22-living-alone - 1,094 views / 28 likes / 0 saves
-2. 008-2026-11-24-one-bad-day - 989 views / 18 likes / 0 saves
-3. 006-2026-11-24-no-need-to-arrive-together - 983 views / 15 likes / 0 saves
-4. 010-2026-11-24-start-again-small-steps - 959 views / 22 likes / 0 saves
-5. 009-2026-11-24-just-holding-on - 663 views / 10 likes / 0 saves
-6. 012-2026-11-27-nobody-asked - 501 views / 14 likes / 0 saves
-7. 003-2026-11-22-slow-is-okay - 478 views / 18 likes / 0 saves
-8. 019-2026-12-06-parents-getting-older - 119 views / 1 likes / 0 saves
-9. 022-2026-12-09-sunday-scaries - 116 views / 3 likes / 0 saves
-10. 023-2026-12-09-phone-at-3am - 103 views / 5 likes / 0 saves
+1. 006-2026-11-24-no-need-to-arrive-together - 1,094 views / 15 likes / 0 saves
+2. 008-2026-11-24-one-bad-day - 1,078 views / 22 likes / 0 saves
+3. 010-2026-11-24-start-again-small-steps - 1,075 views / 24 likes / 0 saves
+4. 009-2026-11-24-just-holding-on - 770 views / 13 likes / 0 saves
+5. 012-2026-11-27-nobody-asked - 611 views / 16 likes / 0 saves
+6. 003-2026-11-22-slow-is-okay - 563 views / 25 likes / 0 saves
+7. 017-2026-12-06-quarter-life-lost - 460 views / 5 likes / 0 saves
+8. 018-2026-12-06-too-tired-to-reply - 358 views / 10 likes / 0 saves
+9. 004-2026-11-22-living-alone - 355 views / 14 likes / 0 saves
+10. 027-2026-12-17-reunion-skip - 312 views / 3 likes / 0 saves
 
 ## Lines already used
 
@@ -250,3 +266,31 @@ Check this before writing a new episode: avoid repeating a topic angle or a line
 - แต่ดินดี ๆ ยังต้องมีฤดูที่ได้พัก… ไม่งั้นก็ปลูกอะไรไม่ขึ้น
 - การพัก ไม่ใช่การหยุดเดิน… มันคือส่วนหนึ่งของการเดินต่อ
 - วันนี้พักได้นะ… ไม่ต้องขอโทษใครเลย
+
+### 027-2026-12-17-reunion-skip - ไม่อยากไปงานรวมรุ่น ไม่ได้แปลว่าเราแปลก
+- การ์ดงานรวมรุ่นเด้งมาในกลุ่ม… พิมพ์ว่าไม่ไป แล้วก็ลบอีกแล้ว
+- กลัวเพื่อนว่าเราหยิ่ง… กลัวเป็นคนแปลก ที่หายไปจากกลุ่ม
+- แต่บางคนไม่ได้ชาร์จใจด้วยเสียงหัวเราะเยอะ ๆ… เราชาร์จด้วยความเงียบ
+- คืนนั้นเราไม่ได้ตอบในกลุ่ม… แต่ทักไปหาเพื่อนสนิทคนเดียว ว่าคิดถึงนะ
+- ไม่ไปงานก็ได้นะ… แค่อย่าลืมคนที่ยังอยากเจอเรา
+
+### 028-2026-12-17-year-recap-lunchbox - ทุกคนโพสต์สรุปปี ของเรามีแต่รูปข้าวกล่อง
+- ทุกคนโพสต์สรุปปี… ของเรามีแต่รูปข้าวกล่อง
+- ฟีดเต็มไปด้วยทริป งานใหม่ คนรัก… ส่วนอัลบั้มเรา ไม่มีรูปไหนน่าโพสต์เลย
+- ข้าวกะเพราเดิม ๆ… ท้องฟ้าจากหน้าต่างเดิม ๆ วนอยู่ทั้งปี
+- แต่ทุกรูปนั่นแหละ… คือหลักฐานว่าเราผ่านมาได้ ครบทุกวัน
+- พรุ่งนี้ถ่ายข้าวกล่องอีกรูปนะ… เก็บไว้เป็นหลักฐานอีกวัน
+
+### 029-2026-12-17-friend-got-the-job - เพื่อนได้งาน เราไม่ได้
+- สมัครงานที่เดียวกัน… เพื่อนได้ เราไม่ได้
+- เราดีใจกับเพื่อนจริง ๆ นะ… กอดกันหน้าบริษัทเลย
+- แต่พอกลับถึงห้อง… ตีสองแล้ว ยังนั่งเงียบอยู่ตรงนี้
+- ดีใจกับเพื่อน… กับเสียใจกับตัวเอง มันเกิดพร้อมกันได้ ไม่ได้แปลว่าเราใจแคบ
+- คืนนี้เสียใจให้สุด… พรุ่งนี้ค่อยส่งใบสมัครใบต่อไปนะ
+
+### 030-2026-12-17-the-listener - เป็นคนฟังมาตลอด แล้วเรื่องของเราล่ะ
+- เพื่อนโทรมาระบายชั่วโมงนึง… แต่ไม่มีใครถามเราเลย
+- ตีหนึ่งเหมือนทุกครั้ง… เราฟัง เราปลอบ จนเขาบอก ขอบใจนะ ไปนอนละ
+- วางสายแล้ว… ห้องเงียบกว่าตอนก่อนเขาโทรมาอีก
+- เป็นคนฟังที่ดี… ไม่ได้แปลว่าเราต้องไม่มีเรื่องเล่านะ
+- คราวหน้า… ลองพูดดูสักครั้งนะ ว่าวันนี้เราก็เหนื่อยนะ

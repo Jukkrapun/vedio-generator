@@ -1,0 +1,277 @@
+{
+  "at": "2026-12-16T02:46+07:00",
+  "video": "024-2026-12-16-no-one-to-sit-with-image.mp4",
+  "score": 7.5,
+  "summary": "ลุคกระดาษตัดสีคราม-เขียวกับสีทองที่ย้ายจากไฟงานเลี้ยงมาอยู่ที่แก้วของเพื่อน เล่าเรื่องได้ดีมาก และ loop 'จะไปนั่งตรงไหน' ถูกปิดครบในตอนจบ ปัญหาใหญ่สุดคือคลิปยาว 43 วินาที (เป้า 20-30) และคนใส่แว่นถือแก้วทองเป็นผู้หญิงมวยผมในภาพ 01/03 แต่เป็นผู้ชายในภาพ 05/07/09 ทำให้ twist ว่า 'เขาอยู่ตรงนั้นมาทั้งปี' จับได้ไม่ชัด",
+  "bad": 1,
+  "warn": 7,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "43.3s (เป้า 20-30s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.5 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 95% · ได้ยิน: ทำงานมาปีนึงแล้ว ยังไม่สนิทกับใครสักคน แล้วงานเลยงปีใหม่ก็มาถึง เราจะไปนั่งตรงไหนดี ทุกโต๊ะ เหมือนมีกลุ่มของกันนedesอยู่แล้ว เราเลยคิดไปเองว่า เราคงเป็นคนแปลกขอ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ภายใน 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วย 'ทำงานมาปีนึงแล้ว... ยังไม่สนิทกับใครสักคน' ตรงเจ็บ เฉพาะเจาะจง ภาพนั่งคนเดียวหน้าคนอื่นที่จับกลุ่มกันอ่านออกทันที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วิ",
+      "status": "ok",
+      "segment": "loop",
+      "detail": "'เราจะไปนั่งตรงไหนดี' เป็นคำถามชัด ปิดใน closing ด้วย 'ที่นั่งของเรา อาจมีคนเก็บไว้ให้นานแล้ว'",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Twist / Ten",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "หักมุมแบบเงียบ: คนที่ทักทุกเช้าอยู่ตรงนั้นมาทั้งปี มี beat 'แต่ลองนึกดี ๆ...' คั่นก่อน ลงที่ราว 65-70% ของคลิป",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว / pacing",
+      "status": "warn",
+      "segment": "reframe",
+      "detail": "รวม 43.3 วิ เกินเป้า 20-30 วิ เฉลี่ย ~4.8 วิ/segment และ reframe ยาวที่สุด (3 ประโยค + 'เราเองก็เคยคิดแบบนั้น') น่าจะเกิน 6 วิบนภาพเดียว",
+      "fix": "ตัด 'เราเองก็เคยคิดแบบนั้น...' ออกจาก reframe หรือใส่ skip; ตัด 'ของออฟฟิศ' ใน doubt และ 'ก่อนถึงงานเลี้ยง' ใน takeaway; ถ้ายังเกิน 35 วิ ให้แยก 'แค่ยังไม่มีใครเริ่มก่อน' เป็น segment ใหม่ (ภาพ 05 มุมใกล้)",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "เห็นใจก่อนแล้วให้ทางออกเล็ก ๆ อย่างเดียว (ชวนกินข้าวหนึ่งมื้อ) ใบเตยพูดแบบเพื่อน ไม่ใช่โค้ช ตรงกับ series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำตอนเก่า?",
+      "status": "ok",
+      "segment": "",
+      "detail": "script.md ระบุว่าต่างจาก 015 (มีเพื่อนแล้ว) และ 018 (กินข้าวคนเดียว) มุมงานเลี้ยงปีใหม่ + ก้าวแรกไปหาคนหนึ่งคนถือว่าใหม่",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครหลักคงที่",
+      "status": "ok",
+      "segment": "",
+      "detail": "ผมหางม้าต่ำ + คาร์ดิแกนเขียวหัวเป็ดตรงกันทุกภาพ (01,03,04,05,06,07,09)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "เพื่อนแว่นกลม-แก้วทองคงที่",
+      "status": "bad",
+      "segment": "hook",
+      "detail": "ใน 01 (hook) และ 03 (tables) คนใส่แว่นถือแก้วทองเป็นผู้หญิงมวยผม/ผมสั้น แต่ใน 05, 07 (twist), 09 (closing) เป็นผู้ชายผมยุ่งเสื้อเชิ้ตครีม คนดูจะไม่รู้ว่าเป็นคนเดียวกัน ทั้งที่การโผล่ตลอดคลิปคือจุดที่ทำให้ twist ได้ผล",
+      "fix": "regen 01 และ 03 ให้คนแว่นถือแก้วทองหน้าตาเหมือน 07: ผู้ชาย ผมสั้นยุ่ง แว่นกลม เสื้อเชิ้ตครีม (หรือเพิ่มคำอธิบายนี้ใน image_rules แล้ว regen)",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ฉากงานเลี้ยงต่อเนื่อง",
+      "status": "warn",
+      "segment": "closing",
+      "detail": "tables เป็นห้องจัดเลี้ยงในอาคารวิวเมือง แต่ closing เป็นสวนกลางแจ้งมีเต็นท์ อ่านได้ว่าเป็นคนละงาน ทำให้การปิด loop 'ที่นั่งในงานเลี้ยง' อ่อนลงเล็กน้อย",
+      "fix": "regen closing ให้อยู่ในห้องจัดเลี้ยงเดียวกับ 03 (โต๊ะกลมผ้าคลุม หน้าต่างวิวเมือง ม่านครีม ไฟทอง)",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ / กายวิภาค / หน้า",
+      "status": "ok",
+      "segment": "loop",
+      "detail": "มือกระดาษใน loop มี 5 นิ้ว รูปทรงถูกต้อง ใน twist มือโบกและมือจับแก้วปกติ ใบหน้าเรียบตามกฎ ไม่มีหน้าแบบ AI",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "ไม่มีตัวหนังสือ/โลโก้ แต่ใน 07 มีขีดอีโมทแบบมังงะ (เส้นตกใจ) เหนือหัวตัวละครหลัก ผิดลุคกระดาษตัดเล็กน้อย; 07 ยังเป็นแสงเช้าโทนอ่อนกว่าภาพอื่น ซึ่งตั้งใจไว้ ยอมรับได้",
+      "fix": "ถ้า regen 07 ให้ลบขีดอีโมทออก (ไม่บังคับ)",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ลุคไม่ซ้ำตอนล่าสุด",
+      "status": "ok",
+      "segment": "",
+      "detail": "กระดาษตัดซ้อนชั้นคราม-เขียว-ทองต่างจาก 020-023 ชัดเจน ชั้นกระดาษให้ parallax ดี",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "อ่านซับบนมือถือ / safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับขาวขอบดำแบบ lower third อยู่เหนือขอบล่างที่ปลอดภัย ไม่ชนขอบ ไม่มีสระ/วรรณยุกต์ถูกตัด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับทับจุดสว่าง",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "คำว่า 'อยู่ตรงนั้น' ทับพอดีบนแก้วทองที่สว่างที่สุดในภาพ ความคมของตัวหนังสือลดลง และบังจุดสำคัญของ twist",
+      "fix": "regen 07 ให้แก้วทองอยู่สูงขึ้น (ระดับอก) หรือขยับตัวละครขึ้นให้ช่วง 25% ล่างว่าง",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป parallax",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "เฟรม hook ครอปจนตัวละครชิดซ้าย ไหล่/เก้าอี้ติดขอบ ยังอ่านออก แต่ภาพต้นฉบับมีขอบกรอบน้ำเงินกินที่ด้านล่างมาก ทำให้ subject ถูกบีบ",
+      "fix": "ตอน regen 01 ให้ตัวละครอยู่กลางจริง (central 60%)",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมแรกเป็นปก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "ภาพแรกสว่าง ชัด อ่านความโดดเดี่ยวได้ ใช้เป็นปกได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงกับคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'ทำงานมาปีนึง ยังไม่สนิทกับใครเลย' และแคปชันทุกแพลตฟอร์มพูดสิ่งที่คลิปให้จริง FB จบด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ปก YouTube",
+      "status": "warn",
+      "segment": "tables",
+      "detail": "publish.md ให้ใช้ seg 3 เป็น thumbnail แต่ cover text TikTok คือ hook — ภาพ 03 คนแว่นยังเป็นคนละคน ถ้า regen แล้วใช้ได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "YouTube Altered content = Yes, TikTok AI-generated ON, Facebook มีบันทึกให้ติด AI info ครบ (FB ต้องติดใน Business Suite / fb_suite.py)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความเสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "เสียงเดิม (Hammy) และโครง Kishōtenketsu ซ้ำกับตอนอื่น แต่ลุค ฉาก หัวข้อ และการ์ดต่างกัน — ซ้ำ 2/5 แกน ไม่ถึงเกณฑ์เตือน",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "hook",
+      "reason": "คนใส่แว่นถือแก้วทองในพื้นหลังเป็นผู้หญิง ไม่ตรงกับคนเดียวกันใน twist/closing และตัวละครหลักไม่อยู่กลางเฟรม",
+      "prompt_hint": "In the background group, the coworker with round glasses holding the small gold paper mug is a young man with short messy dark hair and a cream shirt (same figure as in later shots); main character centered within the central 60% of the width"
+    },
+    {
+      "segment": "tables",
+      "reason": "คนใส่แว่นถือแก้วทองที่โต๊ะเป็นผู้หญิง ต้องเป็นผู้ชายคนเดียวกับ twist",
+      "prompt_hint": "At one of the tables, the coworker with round glasses holding a small gold paper mug is a young man with short messy dark hair and a cream shirt, sitting next to an empty chair"
+    },
+    {
+      "segment": "closing",
+      "reason": "ฉากเป็นสวนกลางแจ้ง ไม่ใช่ห้องจัดเลี้ยงเดียวกับ tables ทำให้ปิด loop ไม่สนิท",
+      "prompt_hint": "Same indoor company party hall as the earlier wide shot: round tables with cream tablecloths, cream curtains, night city skyline paper windows, warm-gold paper fairy lights; no trees, no tents, no outdoor garden"
+    },
+    {
+      "segment": "twist",
+      "reason": "แก้วทองอยู่ตรงตำแหน่งซับพอดี ซับบังจุดสำคัญ และมีขีดอีโมทแบบมังงะ",
+      "prompt_hint": "He holds the glowing gold paper mug up at chest height, both figures placed higher so the bottom 25% of the frame is calm and empty; no manga emotion lines or symbols"
+    }
+  ]
+}

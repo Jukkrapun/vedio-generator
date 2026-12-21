@@ -1,0 +1,284 @@
+{
+  "at": "2026-12-19T02:01+07:00",
+  "video": "010-2026-12-18-first-to-talk-work-pays-image.mp4",
+  "score": 7.5,
+  "summary": "จุดแข็งคือกติกาชัดตั้งแต่เฟรมแรก มุกผลัดกันหลุดเรื่องงานเข้าใจง่าย และหักมุมหัวหน้าชวนกินหมูกระทะปิดได้สวย ภาพหมูน่ากินและสว่าง. ปัญหาใหญ่สุดคือภาพ hook เป็นมุมกว้างเห็นทั้งโต๊ะ ขา และรองเท้า หน้าก้องเล็ก ผิดกฎ 2 วินาทีแรกที่ต้องเป็นภาพใกล้หน้าใหญ่",
+  "bad": 1,
+  "warn": 8,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "28.5s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.4 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 81% · ได้ยิน: ใครพูดเรื่องงานก่อน เลี้ยงหมุกระฐะมือนี่ ได้ เรื่องงานไม่มีในหัวเลย เดือชินนี้ สุดแบบ ส่งงานทัน dem line นั่นเรื่องงาน นายแพ이죠 ไม่ jakiś dem line คือเรื่องชีวิต",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ใน 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "บรรทัดแรก 'ใครพูดเรื่องงานก่อน' จบที่ 1.66s และ title บอกกติกาเต็มพร้อมคนแพ้ต้องเลี้ยง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพแรกต้องเป็นภาพใกล้ หน้าใหญ่",
+      "status": "bad",
+      "segment": "hook",
+      "detail": "ภาพออกมาเป็นมุมกว้าง เห็นโต๊ะทั้งตัว ขา รองเท้า และเก้าอี้ว่างด้านหลัง หน้าก้องกว้างราว 1/5 ของเฟรม ไม่ตรงกับ prompt ที่สั่ง close-up และผิดกฎ First 2 seconds ของซีรีส์",
+      "fix": "สร้างภาพใหม่ให้เห็นแค่อกขึ้นไป หน้าก้องกว้างราวครึ่งเฟรม กระทะอยู่ใต้คาง ไม่เห็นขาและใต้โต๊ะ",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "bank-hears-rule",
+      "detail": "กติกาพูดครบที่ 3.72s แต่ title บนจอบอกครบตั้งแต่เฟรมแรก คนดูรู้ทันทีว่าต้องรอดูใครแพ้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "จังหวะเปลี่ยนภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "11 ภาพใน 28.5s เฉลี่ยราว 2.6s ต่อภาพ ยาวสุดคือ kong-deadline-pork ราว 4s ยังไม่อืด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุมและมุกปิด",
+      "status": "ok",
+      "segment": "twist-invite",
+      "detail": "เฉลยที่ 24.1s (ราว 85%) มีจังหวะหน่วงที่ bank-wait ก่อน แล้ว button 'งั้นเรียกมาจ่ายเลย' หาคนจ่ายคนใหม่ ปิดเดิมพันได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนตรงซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "แซวกันแบบเพื่อน ภาษาสะอาด ใช้ นาย ไม่มีแบรนด์หรือคนจริง ไม่มีบรรทัดซึ้ง แต่เป็นบทที่เจ้าของอนุมัติแล้ว และภาพกอดคอใน button สื่อความสนิทแทน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ซ้ำกับตอนล่าสุด",
+      "status": "warn",
+      "segment": "",
+      "detail": "ตอน 008-013 เป็นเดิมพันเหมือนกันหมด เปิดด้วย 'ใคร…ก่อน/สุด' แบ่งกติกา 2 ท่อน แล้วจบด้วยช่องโหว่ และตอน 007 ก็เดิมพันเลี้ยงหมูกระทะเหมือนกัน แต่หัวข้อเรื่องงาน ร้านหมูกระทะ และหักมุมหัวหน้าเป็นของใหม่",
+      "fix": "อย่าลงติดกับตอน 007 และ 009 เว้นด้วยซีรีส์อื่นหรือตอนที่ปิดมุกคนละแบบ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวละครเหมือนเดิม",
+      "status": "ok",
+      "segment": "",
+      "detail": "แบงค์หน้ากลม เสื้อฟ้า นาฬิกาดำ เชือกแดง และก้องผมแอฟโร เสื้อเขียวลายใบไม้ นาฬิกาขาว จำได้ทันทีทุกภาพ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตำแหน่งไฝของก้อง",
+      "status": "warn",
+      "segment": "twist-invite",
+      "detail": "ไฝอยู่แก้มซ้ายของก้อง แต่ภาพอื่นทุกภาพอยู่แก้มขวา คนดูทั่วไปอาจไม่สังเกต",
+      "fix": "ถ้าจะสร้างภาพนี้ใหม่ ให้ย้ายไฝไปแก้มขวาของก้อง ไม่จำเป็นต้องแก้ก่อนโพสต์",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "แว่นกันแดดซ้อน",
+      "status": "warn",
+      "segment": "bank-empty-head",
+      "detail": "แว่นที่ห้อยอกเสื้อก้องดูเหมือนมีเลนส์เกิน 2 อัน เหมือนแว่นซ้อนกัน ภาพอื่นมีอันเดียว",
+      "fix": "ให้คนซูมดูบนมือถือ ถ้าสะดุดตาให้สร้างใหม่โดยระบุแว่นอันเดียว เลนส์ 2 อัน",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ นิ้ว และใบหน้า",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่เห็นนิ้วเกินหรือหน้าเพี้ยนชัดเจน ตะเกียบใน bank-you-lose ปลายหนาเพราะชี้เข้ากล้อง ควรให้คนดูซ้ำที่มือถือตะเกียบและมือทาบอกใน kong-life-matter",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตำแหน่งเตาต่อเนื่อง",
+      "status": "warn",
+      "segment": "bank-boss-texts",
+      "detail": "เตาหมูกระทะไปตั้งบนเก้าอี้ไม้ข้างหลังแบงค์ และ bank-wait ก็เช่นกัน แต่ kong-caught-you ที่อยู่คั่นกลางเตากลับมาอยู่กลางโต๊ะ",
+      "fix": "ถ้าจะสร้างใหม่ ให้เตาอยู่บนโต๊ะเดียวกันทั้ง bank-boss-texts และ bank-wait ไม่จำเป็นต้องแก้ก่อนโพสต์",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือหรือขยะในภาพ",
+      "status": "ok",
+      "segment": "twist-invite",
+      "detail": "จอมือถือมีแค่รูปหมูกระทะ ไม่มีตัวหนังสือหรือหน้าแอป ภาพอื่นไม่มีป้ายหรือโลโก้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ขนาดภาพปิดท้าย",
+      "status": "warn",
+      "segment": "button",
+      "detail": "สั่งเป็นภาพใกล้แต่ได้มุมกว้าง ครึ่งล่างเป็นขาโต๊ะและพื้นว่าง สีหน้าเจ้าแผนการของทั้งคู่จึงเล็ก แต่ชามเปล่ายังอ่านออก",
+      "fix": "สร้างใหม่แบบครึ่งตัว แก้มชนแก้ม หน้าใหญ่ขึ้น ชามอยู่หน้ากระทะ ไม่เห็นขาโต๊ะ",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่ายและอยู่ในเขตปลอดภัย",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับอยู่ราว 74% ของความสูง เหนือแถบแคปชัน ขาวขอบดำไม่บังหน้า สระและวรรณยุกต์ครบ ตัวค่อนข้างเล็กเทียบกับ title และใน bank-hears-rule กับ kong-caught-you ทับเตาไฟสีส้มแต่ยังอ่านได้",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เครื่องหมายคำพูดลอย",
+      "status": "warn",
+      "segment": "kong-deadline-pork",
+      "detail": "กลางช่วงภาพมีแค่เครื่องหมาย “ ลอยอยู่ตัวเดียวก่อนคำว่า ส่งงานทันเดดไลน์ จะขึ้น ดูเหมือนซับค้าง",
+      "fix": "ลบเครื่องหมายคำพูดออกจาก card ให้เหลือ 'ส่งงานทันเดดไลน์' แล้ว render ใหม่ ไม่ต้องทำเสียงใหม่",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "title บนเฟรมแรก",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "ตัวเหลืองขอบดำบรรทัดเดียว อ่านชัด ทับผมก้องแต่ไม่บังหน้า",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เสียงพูดชัด",
+      "status": "warn",
+      "segment": "kong-deadline-pork",
+      "detail": "ระบบถอดเสียงได้ยิน 'เนื้อชิ้นนี้ สุกแบบ' เป็น 'เดือชินนี้ สุดแบบ' อาจเป็นแค่ถอดผิด แต่เป็นบรรทัดตั้งมุก (ตรวจจากข้อความถอดเสียง ไม่ได้ฟังเอง)",
+      "fix": "ฟังช่วง 7.0-10.7s หนึ่งรอบ ถ้าคำว่า สุก ไม่ชัดค่อยสร้างเสียง segment นี้ใหม่",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อและแคปชันตรงกับคลิป",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อคือกติกาจริงในคลิป แคปชันไม่เฉลยหักมุม Facebook จบเนื้อหาด้วยคำถามและมี 2 แฮชแท็ก playlist ถูกต้อง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI ทุกแพลตฟอร์ม",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุครบทั้ง YouTube Altered content = Yes, TikTok AI-generated content และ Facebook AI info",
+      "fix": "ตอนโพสต์ตรวจว่าป้ายติดจริง โดยเฉพาะ Facebook ที่ตั้งผ่าน API ไม่ได้",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เสี่ยงเนื้อหาซ้ำของ YouTube",
+      "status": "warn",
+      "segment": "",
+      "detail": "เทียบตอนใกล้เคียง โครงเรื่อง เสียง และรูปแบบวิดีโอเหมือนกัน 3 ด้าน ส่วนสถานที่ สี และบทพูดต่างกัน จึงเป็นความเสี่ยงปานกลาง ไม่ถึงขั้นห้ามลง",
+      "fix": "กระจายวันลงของตอนเดิมพัน และให้ตอนถัดไปเปลี่ยนวิธีเปิดหรือวิธีจบ",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "hook",
+      "reason": "ภาพกว้างเกินไป หน้าก้องเล็ก เห็นขาและใต้โต๊ะ ผิดกฎภาพแรกต้องเป็นภาพใกล้หน้าใหญ่",
+      "prompt_hint": "Tight chest-up close-up, camera very near: Kong's face alone fills about half of the frame width, raised index finger touching the edge of his cheek, grill pan directly under his chin and cropped by the frame sides. Do not show legs, shoes, the table edge, table legs, floor or empty chairs; only pink canopy behind him."
+    },
+    {
+      "segment": "button",
+      "reason": "ภาพปิดกว้างเกินไป ครึ่งล่างเป็นพื้นและขาโต๊ะ สีหน้าตัวละครเล็ก",
+      "prompt_hint": "Tight waist-up two-shot, the two touching heads together fill about 80% of the frame width, grill pan and empty white bowl close in front of them. Do not show table legs, floor or the far side of the restaurant; only pink canopy behind."
+    }
+  ]
+}

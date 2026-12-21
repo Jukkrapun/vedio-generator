@@ -16,7 +16,20 @@
     "season-1",
     "th-only"
   ],
-  "posts": [],
+  "posts": [
+    {
+      "platform": "youtube_long",
+      "date": "2026-12-21",
+      "time": "21:00",
+      "url": "https://youtu.be/MFb3yTABhdw",
+      "source": "publish_yt",
+      "lang": "th",
+      "views": 0,
+      "likes": 0,
+      "saves": 0,
+      "version": "20261213-112245-story-th"
+    }
+  ],
   "languages": {
     "th": {
       "title": "ไอ้เพื่อนรัก #7: เพื่อนเก่าชวนกินข้าว แต่ทำไมมีรูปสามเหลี่ยม (ตอนจบซีซัน)",

@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-18T19:06+07:00",
+  "stage": "script",
+  "rows": [
+    {
+      "area": "script",
+      "rule": "ความยาวโดยประมาณ",
+      "status": "ok",
+      "detail": "~31s (เป้า 20-35s, 224 ตัวอักษร × 8.5/วิ)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "โครงสร้าง episode.json",
+      "status": "ok",
+      "detail": "12 segment, ภาพ 12 รูป",
+      "segment": "",
+      "fix": ""
+    }
+  ],
+  "bad": 0,
+  "warn": 0
+}

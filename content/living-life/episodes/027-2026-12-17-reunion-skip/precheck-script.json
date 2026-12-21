@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-17T01:01+07:00",
+  "stage": "script",
+  "rows": [
+    {
+      "area": "script",
+      "rule": "ความยาวโดยประมาณ",
+      "status": "warn",
+      "detail": "~31s (เป้า 20-20s, 282 ตัวอักษร × 9.7/วิ)",
+      "segment": "",
+      "fix": "ย่อบท ~107 ตัวอักษร"
+    },
+    {
+      "area": "script",
+      "rule": "โครงสร้าง episode.json",
+      "status": "ok",
+      "detail": "5 segment, ภาพ 5 รูป",
+      "segment": "",
+      "fix": ""
+    }
+  ],
+  "bad": 0,
+  "warn": 1
+}

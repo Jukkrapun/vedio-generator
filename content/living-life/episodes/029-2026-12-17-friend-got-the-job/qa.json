@@ -1,0 +1,243 @@
+{
+  "at": "2026-12-17T02:02+07:00",
+  "video": "029-2026-12-17-friend-got-the-job-image.mp4",
+  "score": 7,
+  "summary": "จุดแข็งคือภาพโทรศัพท์สองเครื่อง (สว่าง/มืด) อ่านได้ทันทีใน 1.5 วิ และภาพหน้าสองสีในช่วงหักมุมเล่าเรื่อง 'สองความรู้สึกในคืนเดียว' ได้ชัดและสวย ปัญหาใหญ่สุดคือภาพ hug ดูเหมือนจูบปากกันแบบคู่รัก ทำให้คนดูเข้าใจผิดว่าเป็นเรื่องแฟน ควรสร้างภาพใหม่ก่อนลง",
+  "bad": 1,
+  "warn": 6,
+  "verdict": "bad",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "detail": "26.2s (เป้า 20-20s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.6 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 97% · ได้ยิน: สมัครงานที่เดียวกัน เพื่อนได้ เราไม่ได้ เราดีใจกับเพื่อนจริง ๆ นะ ก่อดกันหน้าบริษัทเลย แต่พอกลับถึงห้อง ตี 2 แล้ว ยังนั่งเมียดอยู่ตรงนี้ ดีใจกับเพื่อน กับเสียใจ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · เรื่องชีวิต",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "Hook ใน 1.5 วิ",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วย 'สมัครงานที่เดียวกัน… เพื่อนได้ เราไม่ได้' พร้อมภาพโทรศัพท์สว่างมีพลุกระดาษ คู่กับโทรศัพท์มืด อ่านได้ในแวบเดียว ไม่มีอินโทร",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ใน 3 วิ",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "บอกสถานการณ์ชัด แต่คำถามว่า 'แล้วคืนนี้เรารู้สึกยังไง' ยังเป็นนัย ไม่ได้พูดออกมา",
+      "fix": "ถ้าต้องการกระชับขึ้น เติมท้าย hook ว่า 'แล้วทำไมคืนนี้ถึงนอนไม่หลับ' หรือใช้ hook B ทดสอบบน TikTok",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม / payoff",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "หักมุมแบบ reframe 'ดีใจกับเพื่อนกับเสียใจกับตัวเองเกิดพร้อมกันได้ ไม่ได้แปลว่าเราใจแคบ' ปิด loop ได้ และ closing ให้ takeaway เล็ก ๆ ทำได้จริง ตรง series.md",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "ความยาว",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "26.2 วิ เทียบเป้า ~20 วิ ประโยค twist ยาวที่สุด (~6 วิ)",
+      "fix": "ยอมรับได้สำหรับ 5 segment; ถ้าจะตัด ให้ย่อ twist เป็น 'ดีใจกับเพื่อน… กับเสียใจกับตัวเอง มันเกิดพร้อมกันได้นะ' (ตัด 'ไม่ได้แปลว่าเราใจแคบ' ไว้ในแคปชันแทน)",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนเข้าซีรีส์",
+      "status": "ok",
+      "segment": "",
+      "detail": "เงียบ ซื่อตรง แบบเพื่อนเล่า ไม่สอน มีแท็ก v3 ไม่เกิน 1 ต่อ segment",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพสื่อความหมายผิด (กอด → จูบ)",
+      "status": "bad",
+      "segment": "hug",
+      "detail": "ตัวละครสองคนหน้าชนกันที่ระดับปาก/แก้มขณะเงยหน้า ในเฟรมเรนเดอร์ดูเหมือนจูบกันแบบคู่รัก ไม่ใช่เพื่อนกอดแสดงความยินดี คนดูอาจเข้าใจว่าเป็นเรื่องแฟน",
+      "fix": "สร้างภาพใหม่: กอดแบบเพื่อน หน้าวางข้างไหล่กัน หันคนละทาง หรือกระโดดกอดเอวจากด้านข้าง",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องของตัวละคร",
+      "status": "ok",
+      "segment": "",
+      "detail": "ผู้เล่าผมหยิกมวยสีน้ำตาล เสื้อเชิ้ตเขียวหัวเป็ด กางเกงกรมท่า รองเท้าผ้าใบครีม ถุงผ้าแคนวาส ตรงกันทุกภาพ ห้องเดียวกัน (โคม ชั้นวาง ต้นไม้ เตียง) ใน room/twist/closing",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สไตล์ cut-paper",
+      "status": "warn",
+      "segment": "hug",
+      "detail": "hook และ twist เป็นกระดาษตัดชัด แต่ hug/room/closing ออกไปทางภาพวาดอนิเมะเท็กซ์เจอร์กระดาษมากกว่าเลเยอร์กระดาษ ยังกลมกลืนพอรับได้",
+      "fix": "ตอน regen hug ให้ย้ำ 'visible stacked paper layers with drop shadows'",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ / กายวิภาค",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "นิ้วของสองมือมาชนกันกลางเฟรม ดูเหมือนกำโทรศัพท์จากด้านในแปลก ๆ เล็กน้อย แต่ในสไตล์กระดาษพอรับได้ ภาพอื่นมือปกติ (closing พิมพ์คีย์บอร์ดโอเค)",
+      "fix": "ให้คนตรวจดูบนมือถือ ถ้าสะดุดตาค่อย regen",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวอักษร/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่พบตัวอักษร โลโก้ หรือลายน้ำ จอโทรศัพท์/แล็ปท็อปว่าง กระดาษโน้ตบนผนังว่าง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพหน้าสองสี (twist)",
+      "status": "ok",
+      "segment": "twist",
+      "detail": "ครึ่งแอปริคอตยิ้ม ครึ่งเขียวมีน้ำตา อ่านง่าย ไม่น่ากลัว เป็นภาพที่แข็งแรงที่สุดของตอน",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับไตเติลอ่านง่าย / safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับล่างกลาง สีขาวไฮไลต์ทอง อ่านได้ทุกเฟรม ไม่ทับหน้า อยู่ประมาณ 68–73% ของความสูง ชิดขอบ safe zone ล่างแต่ยังพ้นแถบแคปชันแอป",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "Parallax crop",
+      "status": "ok",
+      "segment": "room",
+      "detail": "การซูมตัดพระจันทร์และขอบหน้าต่างออกบางส่วน แต่ตัวละครและน้ำตาอยู่ครบกลางเฟรม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "เปลี่ยนภาพทุก 3–5 วิ",
+      "status": "warn",
+      "segment": "twist",
+      "detail": "เฉลี่ย ~5.2 วิ/ภาพ, twist ยาว ~6 วิ เกินกฎ 5 วิเล็กน้อย",
+      "fix": "ถ้าย่อ twist ตามด้านบนจะผ่าน",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "ชื่อ/แคปชันตรงเนื้อหา",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ 'เพื่อนได้งาน เราไม่ได้' และปก = ภาพ hook ตรงกับคลิป FB ปิดด้วยคำถาม playlist ถูกต้อง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ YouTube Altered content = Yes, TikTok AI-generated ON, FB AI info ครบ",
+      "fix": "FB: ระบบ fb_suite ติดป้ายให้ ตรวจว่าขึ้นจริงหลังตั้งเวลา",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ความซ้ำ (inauthentic content)",
+      "status": "ok",
+      "segment": "closing",
+      "detail": "สื่อใหม่ (กระดาษตัด) พาเลตใหม่ เปิดด้วยภาพโทรศัพท์คู่ มีฉากนอกบ้าน; มีแค่ฉากจบหน้าต่างรุ่งเช้าคล้าย 028 แต่ต่างพาเลต/กิจกรรม",
+      "fix": "",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "hug",
+      "reason": "ท่ากอดดูเหมือนจูบปากแบบคู่รัก ทำให้เรื่องเพื่อนถูกอ่านเป็นเรื่องแฟน",
+      "prompt_hint": "Friendly celebratory side hug between two friends: chins resting on each other's shoulders, faces turned away from each other and both clearly visible in profile, big open laughs, the apricot friend jumping slightly; faces must NOT touch, no kiss, no romantic pose. Visible stacked cut-paper layers with soft drop shadows."
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+{
+  "at": "2026-12-18T01:30+07:00",
+  "video": "007-2026-12-18-gift-exchange-200-image.mp4",
+  "score": 8,
+  "summary": "จุดแข็งคือมุกหักมุมชัด อ่านได้จากภาพล้วน ๆ (ห่อแดงโบว์ทอง vs ถุงกระดาษหนังยางชมพู ต่อเนื่องทุกช็อต) ตัวละครคงที่ แสงหลอดไส้+ตู้แช่สวยและไม่ซ้ำตอนก่อน ๆ. ปัญหาใหญ่สุดคือช็อตปิดมุก (button) จอมือถือเป็นข้าวไก่ทอด ไม่ใช่หมูกระทะ/ชุดทะเลตามบท และความยาว 36.4 วินาทีเกินเป้า 35 เล็กน้อย",
+  "bad": 0,
+  "warn": 5,
+  "verdict": "warn",
+  "rows": [
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "ok",
+      "detail": "36.4s (เป้า 20-35s)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "images",
+      "rule": "ความสว่างภาพ",
+      "status": "ok",
+      "detail": "ไม่มีภาพมืดเกินไป",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "เฟรมดำ",
+      "status": "ok",
+      "detail": "ไม่มี",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "render",
+      "rule": "ความดังเสียง",
+      "status": "ok",
+      "detail": "-14.6 LUFS (เป้า -14)",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "voice",
+      "rule": "เสียงตรงบท",
+      "status": "ok",
+      "detail": "ตรง 91% · ได้ยิน: งบ 200 ใครได้ของหวยสุด เลี้ยงมูกระทะ แลกของขวัน 2 คน หน้าร้านของช่ำตอนตี 2 หอเราชนะคาด ผูกโบเองกับมือ ส่วนหอเราตั้งใจซื้อหวยที่สุดในร้าน จับฉลาก หลับตาหยิบ ห้าม",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · YouTube",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · TikTok",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "publish.md · Facebook",
+      "status": "ok",
+      "detail": "ครบ",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "publish",
+      "rule": "playlist",
+      "status": "ok",
+      "detail": "ตอนตีสอง · ไอ้เพื่อนรัก",
+      "segment": "",
+      "fix": ""
+    },
+    {
+      "area": "script",
+      "rule": "ฮุก 1.5 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "เปิดด้วยก้องชูสองนิ้วชี้กล้อง + กติกา 'งบสองร้อย ใครได้ของห่วยสุด เลี้ยงหมูกระทะ' ไม่มีอินโทร แต่ประโยคยาวราว 2.5–3 วินาที",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "Open loop ภายใน 3 วินาที",
+      "status": "ok",
+      "segment": "hook",
+      "detail": "คำถาม 'ใครจะเลี้ยง' ชัดตั้งแต่ประโยคแรก และ bank-junk ให้คนดูรู้ล่วงหน้าว่าแบงค์แกล้ง (dramatic irony) ปิดลูปที่ twist-familiar/kong-reveal",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "หักมุม / ปิดมุก",
+      "status": "ok",
+      "segment": "twist-familiar",
+      "detail": "แผนแกล้งย้อนเข้าตัว แบงค์จับได้ห่อตัวเอง แล้วหักซ้อนด้วยความจริงใจหนึ่งบรรทัด (เหลือ 180 กะเลี้ยงอยู่แล้ว) → ก้องซึ้ง → สั่งชุดทะเล ตรงโครงซีรีส์",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "script",
+      "rule": "โทนซีรีส์ / ภาษา",
+      "status": "ok",
+      "segment": "",
+      "detail": "แซวกันแบบเพื่อน ไม่แรง ใช้ เรา/นาย ไม่มีคำหยาบ ไม่มีแบรนด์จริง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ความยาว",
+      "status": "warn",
+      "segment": "",
+      "detail": "36.4 วินาที เกินเป้า 20–35 วินาทีไป 1.4 วินาที (ยังไม่เกินลิมิต 90)",
+      "fix": "ตัด bank-where ให้สั้นลง เช่น 'แลกของขวัญ หน้าร้านของชำตีสอง' หรือเพิ่ม voice_settings speed 1.05",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ภาพตรงบท (ปิดมุก)",
+      "status": "warn",
+      "segment": "button",
+      "detail": "จอมือถือที่ก้องชูเป็นข้าวกับไก่ทอด ไม่ใช่หมูกระทะ/ชุดทะเล ทำให้มุก 'เพิ่มชุดทะเล' ไม่ลงภาพ; แบงค์ถือไม้แขวนถุงเท้าอยู่แล้ว ไม่ได้ 'ค่อย ๆ แขวน' แต่ยังอ่านออก",
+      "fix": "regen ภาพ button ให้จอมือถือเป็นรูปหมูกระทะ/กุ้งหอยชุดทะเล ไม่มีตัวหนังสือ",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ความต่อเนื่องตัวละคร",
+      "status": "ok",
+      "segment": "",
+      "detail": "แบงค์ (เสื้อเชิ้ตฟ้า กระเป๋าสะพาย นาฬิกาดำ สายสิญจน์แดง) และก้อง (แอฟโฟร ไฝแก้ม เสื้อลายใบไม้เขียว นาฬิกาขาว แว่นเกี่ยวคอเสื้อ) ตรงกันทุกภาพ; ของขวัญสองห่อคงรูปทรง/สีตลอด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "สีหน้าตามบท",
+      "status": "warn",
+      "segment": "hook",
+      "detail": "แบงค์ด้านหลังยิ้มถือมือถือ แทนที่จะหน้านิ่ง (prompt ขอ deadpan) — ไม่เสียมุกแต่ลดคอนทราสต์ไฮป์/นิ่ง",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มุมกล้อง top-down",
+      "status": "warn",
+      "segment": "kong-draw",
+      "detail": "ไม่ใช่ top-down ใกล้เหนือม้านั่ง แต่เป็นมุมสูงไกล ก้องยืนบนถนน ม้านั่งว่างกินครึ่งล่างของเฟรม (ในเฟรมเรนเดอร์ซับลอยอยู่บนแผ่นไม้) ยังอ่านมุกได้เพราะเห็นของสองห่อในถุงชัด",
+      "fix": "ถ้าจะ regen: ให้ถุงและหน้าก้องเต็มเฟรมกลาง ไม่มีม้านั่งว่างในโฟร์กราวด์",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "มือ / กายวิภาค",
+      "status": "ok",
+      "segment": "",
+      "detail": "มือส่วนใหญ่ครบ 5 นิ้ว ไม่มีนิ้วเกิน/วัตถุหลอม เห็นชัดใน kong-gift, twist-familiar, bank-honest; hook ขาก้องจางเป็นหมอกด้านล่าง (ถูกครอปไปส่วนใหญ่ในเรนเดอร์) ควรให้คนตรวจมือ kong-reveal อีกครั้งเพราะเล็ก",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "ตัวหนังสือ/ขยะในภาพ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ไม่เห็นตัวหนังสือหรือโลโก้อ่านได้ ตู้แช่/ขนมบนชั้นเป็นแพ็กเกจไม่มีชื่อ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "images",
+      "rule": "แสงหน้า / ไม่มืด",
+      "status": "ok",
+      "segment": "",
+      "detail": "หน้าทุกตัวสว่างจากหลอดไส้ แสงมิ้นต์จากตู้แช่ ไม่มีดำทึบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ซับอ่านง่าย / safe zone",
+      "status": "ok",
+      "segment": "",
+      "detail": "ซับ lower third อยู่ราว 73% ของความสูง เหนือโซน UI ล่าง ตัวขาวขอบดำอ่านชัดทุกฉาก ไม่มีสระ/วรรณยุกต์ขาด",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "ครอป 9:16 / parallax",
+      "status": "ok",
+      "segment": "kong-reveal",
+      "detail": "2-shot ทั้งสองคนอยู่ในเฟรมครบ; button หน้าก้องชิดขวาแต่ไม่หลุดขอบ; bank-junk หน้าแบงค์ชิดซ้ายพอดีขอบ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "render",
+      "rule": "Pattern interrupt",
+      "status": "ok",
+      "segment": "",
+      "detail": "10 ภาพใน 36 วินาที ≈ 3.6 วินาที/ภาพ สลับ CU/reaction/มุมสูง/2-shot",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "แพ็กเกจจริงใจ",
+      "status": "ok",
+      "segment": "",
+      "detail": "ชื่อ/แคปชันตรงกับคลิปจริง ไม่สปอยล์หักมุม FB ลงท้ายด้วยคำถาม",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "ป้าย AI",
+      "status": "ok",
+      "segment": "",
+      "detail": "publish.md ระบุ YouTube Altered content = Yes, TikTok AI-generated ON, Facebook AI info (ต้องกดใน Meta Business Suite / fb_suite)",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "policy",
+      "rule": "เสี่ยง repetitive content",
+      "status": "ok",
+      "segment": "",
+      "detail": "โลเคชันใหม่ (หน้าร้านโชห่วย หลอดไส้+ตู้แช่) ต่างจาก 003–006, หัวข้อปีใหม่/แลกของขวัญไม่ซ้ำ โครงฮุก-หักมุมเหมือนซีรีส์แต่เนื้อหาต่างพอ",
+      "fix": "",
+      "source": "claude"
+    },
+    {
+      "area": "publish",
+      "rule": "จังหวะลง",
+      "status": "warn",
+      "segment": "",
+      "detail": "หัวข้อปีใหม่ ควรลงก่อน 1 ม.ค.",
+      "fix": "จัดลงช่วง 20–31 ธ.ค. สล็อตกลางวัน TikTok 12:00/19:00",
+      "source": "claude"
+    }
+  ],
+  "regen": [
+    {
+      "segment": "button",
+      "reason": "จอมือถือเป็นข้าวไก่ทอด ไม่ใช่หมูกระทะ/ชุดทะเลตามบท 'งั้นเพิ่มชุดทะเลนะ'",
+      "prompt_hint": "the phone screen clearly shows a Thai mookata grill pan with a seafood platter (shrimp, squid, shellfish) and a big order button shape, no text, no logo"
+    }
+  ]
+}

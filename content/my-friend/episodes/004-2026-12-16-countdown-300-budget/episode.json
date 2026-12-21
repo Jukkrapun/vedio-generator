@@ -1,0 +1,222 @@
+{
+  "mode": "image",
+  "title": "งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด",
+  "tags": [
+    "countdown",
+    "new-year",
+    "beach-night",
+    "who-pays",
+    "money",
+    "fireworks"
+  ],
+  "posts": [
+    {
+      "platform": "youtube",
+      "date": "2026-12-17",
+      "time": "12:00",
+      "url": "https://youtube.com/shorts/TDj-Wx0PqU0",
+      "source": "publish_yt",
+      "views": 161,
+      "likes": 2,
+      "saves": 0,
+      "version": "20261216-012628-image",
+      "checked_at": "2026-12-17T12:23+07:00",
+      "verified": "live",
+      "comments": 1,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "stayed": 44.4,
+      "retention_at": "2026-12-18T15:50+07:00"
+    },
+    {
+      "platform": "facebook",
+      "date": "2026-12-17",
+      "time": "20:00",
+      "url": "https://www.facebook.com/reel/1647370367431561/",
+      "video_id": "1647370367431561",
+      "source": "publish_fb",
+      "views": 3725,
+      "likes": 80,
+      "saves": 0,
+      "version": "20261216-012628-image",
+      "checked_at": "2026-12-17T20:23+07:00",
+      "verified": "live",
+      "comments": 0,
+      "stats_at": "2026-12-21T03:09+07:00"
+    },
+    {
+      "platform": "tiktok",
+      "date": "2026-12-17",
+      "time": "22:00",
+      "url": "https://www.tiktok.com/@tonteesong/video/7720043139137801480",
+      "source": "publish_tt",
+      "views": 574,
+      "likes": 6,
+      "saves": 2,
+      "version": "20261216-012628-image",
+      "checked_at": "2026-12-17T22:23+07:00",
+      "verified": "live",
+      "comments": 1,
+      "stats_at": "2026-12-21T03:09+07:00",
+      "avg_watch": 20.2,
+      "full_watch": 29.8,
+      "shares": 0,
+      "retention_at": "2026-12-18T15:50+07:00"
+    }
+  ],
+  "characters": [
+    "bank",
+    "kong"
+  ],
+  "style_anchor": true,
+  "tts": "elevenlabs",
+  "voice": "aTRclOLKHVr9IdEjKoBd",
+  "model": "eleven_v4",
+  "fallback": {
+    "tts": "edge",
+    "voice": "th-TH-NiwatNeural"
+  },
+  "pause_sec": 0.3,
+  "music": null,
+  "subtitles": "lower",
+  "font": "shared/fonts/IBMPlexSansThai-SemiBold.ttf",
+  "image_style": "painterly digital caricature illustration, soft brush rendering with visible warm brush strokes, clean readable silhouettes, big heads on small bodies, a beach on New Year's Eve close to midnight, the key light is a small crackling driftwood bonfire on the sand lighting faces in ember orange from below and the side, deep navy-indigo sea and sky behind, a few distant magenta and gold firework sparkles far away on the horizon, warm sand texture, faces always clearly lit, high contrast but no crushed blacks, funny but likeable, no text, no logos, no readable price tags or brand names",
+  "segments": [
+    {
+      "id": "hook",
+      "speaker": "kong",
+      "style": "Hook",
+      "image": "images/01-hook-rule.png",
+      "image_prompt": "Close-up of Kong kneeling by a small bonfire on the beach, slapping a single folded 300-baht-style banknote (no readable numbers) onto a driftwood log like a judge's gavel, big excited grin, eyes wide; ember-orange firelight from below on his face, dark navy sea behind. Bank small and blurred in the background. Kong's face centered in the middle third, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะใกล้ คุกเข่าข้างกองไฟเล็ก ๆ บนชายหาด ตบธนบัตรพับหนึ่งใบ (ไม่มีตัวเลขอ่านออก) ลงบนขอนไม้เหมือนเคาะค้อนผู้พิพากษา ยิ้มกว้างตื่นเต้น ตาโต แสงไฟสีส้มถ่านจากด้านล่างส่องหน้า ทะเลสีกรมท่าเข้มด้านหลัง แบงค์ตัวเล็กเบลออยู่ด้านหลัง หน้าก้องอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "เคาท์ดาวน์ปีนี้ งบคนละสามร้อย ใครเกินงบ คนนั้นจ่ายหมด!",
+      "cards": [
+        "งบคนละสามร้อย",
+        "ใครเกินงบ จ่ายหมด!"
+      ]
+    },
+    {
+      "id": "bank-doubt",
+      "speaker": "bank",
+      "image": "images/02-bank-doubt.png",
+      "image_prompt": "Medium close-up of Bank sitting cross-legged on a beach mat, deadpan, one eyebrow raised, holding the banknote up between two fingers and looking at it like it's tiny; warm bonfire light on one side of his face, cool navy night on the other. Face centered.",
+      "image_prompt_th": "แบงค์ระยะกลางค่อนใกล้ นั่งขัดสมาธิบนเสื่อชายหาด หน้านิ่ง เลิกคิ้วข้างเดียว ชูธนบัตรด้วยสองนิ้วแล้วมองเหมือนมันเล็กนิดเดียว แสงกองไฟอุ่นส่องหน้าข้างหนึ่ง อีกข้างเป็นกลางคืนสีกรมท่าเย็น หน้าอยู่กลางภาพ",
+      "text": "สามร้อย ทั้งคืนเคาท์ดาวน์เนี่ยนะ",
+      "cards": [
+        "สามร้อย",
+        "ทั้งคืนเนี่ยนะ"
+      ]
+    },
+    {
+      "id": "kong-secret-rule",
+      "speaker": "kong",
+      "image": "images/03-kong-whisper.png",
+      "image_prompt": "Extreme close-up of Kong leaning in sideways with a hand cupped by his mouth like sharing a secret, sly narrowed eyes, mischievous smile; bonfire glow flickering orange on his afro, dark sea behind. Face centered.",
+      "image_prompt_th": "ก้องระยะใกล้มาก เอียงตัวเข้ามา เอามือป้องปากเหมือนกระซิบความลับ ตาหรี่เจ้าเล่ห์ ยิ้มซน แสงกองไฟสีส้มกระพริบบนทรงแอฟโฟร ทะเลมืดด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "เกินได้ แต่ห้ามให้อีกคนจับได้",
+      "cards": [
+        "เกินได้",
+        "แต่ห้ามโดนจับได้"
+      ]
+    },
+    {
+      "id": "bank-burn",
+      "speaker": "bank",
+      "image": "images/04-bank-flat.png",
+      "image_prompt": "Close-up of Bank, completely flat expression, half-closed eyes staring straight at Kong off-screen; a thin plume of bonfire smoke drifting past, warm orange rim light, navy sky behind. Face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ หน้านิ่งสนิท ตาครึ่งปิดจ้องไปที่ก้องนอกเฟรม ควันกองไฟบาง ๆ ลอยผ่าน แสงขอบสีส้มอุ่น ท้องฟ้ากรมท่าด้านหลัง หน้าอยู่กลางภาพ",
+      "text": "แปลว่านายเกินไปแล้วแน่นอน",
+      "cards": [
+        "แปลว่านาย",
+        "เกินไปแล้วแน่นอน"
+      ]
+    },
+    {
+      "id": "kong-squid",
+      "speaker": "kong",
+      "image": "images/05-kong-squid.png",
+      "image_prompt": "Medium shot of Kong holding three skewers of grilled squid behind his back while smiling far too innocently, whistling, a long paper receipt sticking out of his shorts pocket; bonfire light, a beach vendor's small charcoal grill glowing in the dark distance. Upper body centered, empty space top and bottom.",
+      "image_prompt_th": "ก้องระยะกลาง ซ่อนปลาหมึกย่างสามไม้ไว้ข้างหลัง ยิ้มใสซื่อเกินเหตุ ทำปากผิวปาก ใบเสร็จกระดาษยาวโผล่จากกระเป๋ากางเกงขาสั้น แสงกองไฟ เตาถ่านของแม่ค้าริมหาดเรืองแสงไกล ๆ ในความมืด ครึ่งตัวบนอยู่กลางภาพ เว้นที่ว่างด้านบนและล่าง",
+      "text": "ว่าแต่… นายหายไปไหนมาตั้งนาน",
+      "cards": [
+        "นายหายไปไหนมา",
+        "ตั้งนาน"
+      ]
+    },
+    {
+      "id": "bank-toilet",
+      "speaker": "bank",
+      "image": "images/06-two-shot-suspect.png",
+      "image_prompt": "Two-shot by the bonfire: Bank in the foreground, deadpan, both hands hidden behind his back holding something long wrapped in a plastic bag; Kong behind him squinting suspiciously at the bag. Warm firelight on both faces, navy sea behind. Both faces in the middle third.",
+      "image_prompt_th": "สองคนข้างกองไฟ แบงค์อยู่ด้านหน้า หน้านิ่ง ซ่อนสองมือไว้ข้างหลัง ถือของยาว ๆ ห่อถุงพลาสติก ก้องอยู่ด้านหลังหรี่ตามองถุงอย่างสงสัย แสงไฟอุ่นส่องหน้าทั้งคู่ ทะเลกรมท่าด้านหลัง หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "ไปห้องน้ำ",
+      "cards": [
+        "ไปห้องน้ำ"
+      ]
+    },
+    {
+      "id": "countdown",
+      "speaker": "kong",
+      "image": "images/07-countdown-wide.png",
+      "image_prompt": "Wide shot from behind: the two friends standing side by side at the waterline facing the dark sea, tiny bonfire glowing behind them on the sand, other distant groups of people as small silhouettes along the beach, deep navy sky with the first tiny gold sparkle on the horizon. Figures in the middle third, sky above.",
+      "image_prompt_th": "ภาพกว้างจากด้านหลัง สองเพื่อนยืนเคียงกันที่ริมน้ำหันหน้าสู่ทะเลมืด กองไฟเล็ก ๆ เรืองแสงอยู่ด้านหลังบนผืนทราย คนกลุ่มอื่นเป็นเงาเล็ก ๆ ไกล ๆ ตามแนวหาด ท้องฟ้ากรมท่าเข้มมีประกายทองเล็ก ๆ แรกบนขอบฟ้า ทั้งสองอยู่ช่วงกลางภาพ ท้องฟ้าด้านบน",
+      "text": "สาม… สอง… หนึ่ง…",
+      "cards": [
+        "สาม… สอง… หนึ่ง…"
+      ]
+    },
+    {
+      "id": "twist-fireworks",
+      "speaker": "kong",
+      "image": "images/08-twist-both-fireworks.png",
+      "image_prompt": "Two-shot, eye level: at the same moment both friends whip out a big handheld firework fountain toward each other from behind their backs, freezing mid-motion and staring at each other's firework in shock, mouths open; the first magenta and gold sparks light both faces. Dark navy sea behind. Both faces in the middle third.",
+      "image_prompt_th": "สองคนระดับสายตา ทั้งคู่ดึงพลุไฟถือขนาดใหญ่ออกมาจากข้างหลังยื่นให้กันในวินาทีเดียวกัน แล้วชะงักค้าง จ้องพลุของอีกฝ่ายอย่างตกใจ อ้าปาก ประกายไฟสีชมพูบานเย็นและทองแรก ๆ ส่องหน้าทั้งคู่ ทะเลกรมท่าเข้มด้านหลัง หน้าทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "เดี๋ยว… นายก็ซื้อพลุมาให้เราเหรอ",
+      "cards": [
+        "เดี๋ยว…",
+        "นายก็ซื้อพลุมาเหรอ"
+      ]
+    },
+    {
+      "id": "bank-confess",
+      "speaker": "bank",
+      "image": "images/09-bank-caught.png",
+      "image_prompt": "Close-up of Bank holding his lit firework fountain, golden sparks spraying, his deadpan face finally cracking into an embarrassed sideways glance, cheeks lit pink by the sparks. Face centered, sparks kept away from the face.",
+      "image_prompt_th": "แบงค์ระยะใกล้ ถือพลุไฟที่จุดแล้ว ประกายทองพุ่ง หน้านิ่งของเขาเริ่มแตกเป็นเหลือบตามองข้างอย่างเขิน ๆ แก้มเป็นสีชมพูจากแสงประกายไฟ หน้าอยู่กลางภาพ ประกายไฟไม่บังหน้า",
+      "text": "ห้าร้อย… เกินงบเหมือนกันนั่นแหละ",
+      "cards": [
+        "ห้าร้อย…",
+        "เกินงบเหมือนกัน"
+      ]
+    },
+    {
+      "id": "kong-honest",
+      "speaker": "kong",
+      "image": "images/10-sky-fireworks.png",
+      "image_prompt": "Wide shot, low angle from the sand: the two friends sitting shoulder to shoulder, small silhouettes against a sky full of big magenta and gold fireworks reflected on the dark sea, two little handheld fireworks still sparkling in their hands, bonfire embers in the foreground. Figures in the middle third.",
+      "image_prompt_th": "ภาพกว้างมุมต่ำจากผืนทราย สองเพื่อนนั่งไหล่ชนไหล่ เป็นเงาเล็ก ๆ ตัดกับท้องฟ้าเต็มไปด้วยพลุใหญ่สีชมพูบานเย็นและทองสะท้อนบนทะเลมืด พลุถือเล็ก ๆ สองอันยังมีประกายอยู่ในมือ ถ่านกองไฟอยู่ฉากหน้า ทั้งสองอยู่ช่วงกลางภาพ",
+      "text": "ปีใหม่ทั้งที… เกินงบเพื่อนเรา ก็คุ้มแหละ",
+      "cards": [
+        "ปีใหม่ทั้งที…",
+        "เกินงบเพื่อน ก็คุ้มแหละ"
+      ]
+    },
+    {
+      "id": "button",
+      "speaker": "bank",
+      "image": "images/11-bank-button.png",
+      "image_prompt": "Close-up of Bank, back to deadpan, slowly pulling the long receipt out of Kong's pocket with two fingers without looking, Kong's caught face soft-focused at the edge of frame; magenta firework glow on the sky behind, warm ember light on Bank's face. Bank's face centered.",
+      "image_prompt_th": "แบงค์ระยะใกล้ กลับมาหน้านิ่ง ค่อย ๆ ใช้สองนิ้วดึงใบเสร็จยาวออกจากกระเป๋าก้องโดยไม่หันมอง หน้าก้องที่โดนจับได้เบลออยู่ริมภาพ แสงพลุสีชมพูบานเย็นบนท้องฟ้าด้านหลัง แสงถ่านไฟอุ่นบนหน้าแบงค์ หน้าแบงค์อยู่กลางภาพ",
+      "text": "งั้นหารสอง… ยกเว้นปลาหมึกสามไม้ของนาย",
+      "cards": [
+        "งั้นหารสอง…",
+        "ยกเว้นปลาหมึกของนาย"
+      ]
+    }
+  ],
+  "review": {
+    "stage": "done",
+    "order": "20261216-010000-cfd7",
+    "session": "4d33be72-29b9-50e7-8541-806eef6ce1ac",
+    "auto": true
+  }
+}
